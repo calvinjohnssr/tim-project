@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-18T01:57:36-06:00",
+ "last_run": "2026-12-18T08:28:14.033283-06:00",
  "site_built_from": "source inventory below, as of this run",
- "deployment_id": "71862495-e37c-4968-8437-4edf764b92b9",
+ "deployment_id": "c9b45b38-7b4b-43a5-890b-a2b4e8ee6a8f",
  "deployment_status": "success",
  "verified_live": [
   "https://tim-project.pages.dev/",
@@ -13,8 +13,8 @@
   "https://calvinjohnssr.github.io/tim-project/docs.html",
   "https://calvinjohnssr.github.io/tim-project/data.json"
  ],
- "notes": "First watermark (file was missing at run start). Inventory excludes tim-project/site (output), growth-run/class-fork and d3/training (build/training artefacts), __pycache__, and .o/.a/.so/.pyc/.npz files. Stage the site EXCLUDING AZURE-RUNBOOK.md and this .last-update.json file. CDT-EFT round added manually Dec 17, 2026 evening (Calvin's order, immediate run): Tim's CDT-EFT specification (docs/tim-cdt-eft.html, original tim-cdt-eft.txt) + operative fact-check (docs/claude-cdt-eft-report.html, PDF; 22 claims 6/7/4/5), data.json versions entry 'cdt-eft', ai.html round added. Library now 69 documents (21 Tim, 48 Muse). Cloudflare deployment e1a919c9-ca7a-4b6b-82e2-9884c8c27a84; GitHub commit f4f739c143d6010d361f16f17de249c80ff7232f. All 8 URLs verified 200 on both hosts, new doc pages confirmed serving on both. | Dec 17, 2026 19:47-19:57 CST per-task update: Hydrophobic Condensate study + CDT-EFT rerun (deep report, 28 claims) added to library (71 docs) and ai/ sources (175 files); first CDT-EFT report relabelled \"First report \u2014 sent to Tim Dec 17, 2026\" (data.json status superseded). Cloudflare deployment 71862495; GitHub HEAD 0e3f1cf2 (concurrent pushes from the Last-24-Hours agent interleaved; final tree verified via contents API and live fetches on both hosts). Inventory refreshed for the 5 added/changed source files only; full re-inventory remains the daily cron's job.",
- "file_count": 13108,
+ "notes": "First watermark (file was missing at run start). Inventory excludes tim-project/site (output), growth-run/class-fork and d3/training (build/training artefacts), __pycache__, and .o/.a/.so/.pyc/.npz files. Stage the site EXCLUDING AZURE-RUNBOOK.md and this .last-update.json file. CDT-EFT round added manually Dec 17, 2026 evening (Calvin's order, immediate run): Tim's CDT-EFT specification (docs/tim-cdt-eft.html, original tim-cdt-eft.txt) + operative fact-check (docs/claude-cdt-eft-report.html, PDF; 22 claims 6/7/4/5), data.json versions entry 'cdt-eft', ai.html round added. Library now 69 documents (21 Tim, 48 Muse). Cloudflare deployment e1a919c9-ca7a-4b6b-82e2-9884c8c27a84; GitHub commit f4f739c143d6010d361f16f17de249c80ff7232f. All 8 URLs verified 200 on both hosts, new doc pages confirmed serving on both. | Dec 17, 2026 19:47-19:57 CST per-task update: Hydrophobic Condensate study + CDT-EFT rerun (deep report, 28 claims) added to library (71 docs) and ai/ sources (175 files); first CDT-EFT report relabelled \"First report \u2014 sent to Tim Dec 17, 2026\" (data.json status superseded). Cloudflare deployment 71862495; GitHub HEAD 0e3f1cf2 (concurrent pushes from the Last-24-Hours agent interleaved; final tree verified via contents API and live fetches on both hosts). Inventory refreshed for the 5 added/changed source files only; full re-inventory remains the daily cron's job. | Dec 18, 2026 daily update (08:17 CST run): D3 run-record Dec 18 entries added to site D3 status (chain relaunched Dec 17 22:18, Dec 18 07:47 and 08:15 CST, zero points lost, focused LCDM 1,908, still Stage B, NO results/evidence numbers); ai/ library +4 files (friend-paper-neon2 CDT-EFT cross-check sources cited by the operative rerun: cross-check-note, neon-felipe-research, recompute.py, recompute-output.txt; labelled Internal, not reports) \u2014 library 179 files (24 Tim, 155 Muse, reports 70); ai/reference/project-bible.md synced (Hydrophobic Condensate study entry). Cloudflare deployment c9b45b38-7b4b-43a5-890b-a2b4e8ee6a8f success; GitHub commit 8481f9ff640827fef6aea2f4cc3f305e9e0196bd. All 8 URLs verified 200 on both hosts (CF ai.html/docs.html 308->200 clean URLs), new neon2 page 200 on both, data.json file_count 179 on both. Inventory refreshed for the changed/new source files listed in this run only; venv/pycache artefacts in friend-paper*/ excluded as noise.",
+ "file_count": 13117,
  "files": {
   "tim-project/PROJECT-RULES.md": "88d965ef6f5654c0ea092825bcb780d2633ba1b2dfe2950d619d87e0e095049f",
   "tim-project/correction-furey-hughes-draft.md": "20120b28ea64ce31fcbf093f0e75882fdc92fde59ba2c2691cd5b90dd0b64674",
@@ -53,7 +53,7 @@
   "tim-project/reference/.nasa-research-notes.md": "1f15959dd58d8f4849463be49c3a8ccdb1a2c04bb39abeb0af95ae0b82efdde7",
   "tim-project/reference/.cern-research-notes.md": "3712d36a73677274dd489dbdf1a4c5f9c450edf3deecdf64453511e6d16558a8",
   "tim-project/reference/nasa-cern-benchmark.md": "0661d6fc2fb3408f79405a1c8429ca3e1f1205298785bf79d17da2b5c3ae8c13",
-  "tim-project/reference/project-bible.md": "7bdbcdc27e4d53078914462a38c35272eb326b6e7bf564505b1876180796c157",
+  "tim-project/reference/project-bible.md": "45529210d97223fd6c5ee7dd32238d0a2d5a2bc845bd9d4f41c618df4a9502a2",
   "tim-project/reference/own-model-sources.md": "29fc23a8ddeb4c4b49cbaffabb76b7139665324cee6e895f615200c0e1c01f52",
   "tim-project/reference/hydrophobicity-interfaces.md": "b8b06d1dea42fa03a9b87c647aeebad239b787a3b3b1e88455fbef3ababdd450",
   "tim-project/reference/sweep/phd2-01-modified-gravity-scalar-tensor.md": "49940d229184589c15e737d8c0d9eac207f262b7fc7c897df6da5dc21b15826c",
@@ -11485,7 +11485,7 @@
   "tim-project/incoming-2026-12-17-1553/ANALYSIS.md": "a8dcf6c8a854ab827bd42764904b50542823a66bf9886a4a74e890f22708cbe4",
   "tim-project/d3/design.md": "356b9db25d354e49f383a8e9e0ff46fcfdfb6d3d0c387b129e3bfd7f0ad365f3",
   "tim-project/d3/predictions-ledger.md": "d643dd922127065a5eb5e5baaa5a1d336a0f88cd5d4e2174c9a0ace873798eb8",
-  "tim-project/d3/run-record.md": "55d94d4ec521bf00e4b81a4eded28d4980d3639715003819c96b8955345e7680",
+  "tim-project/d3/run-record.md": "ab2245b17368ecef17f997840ac912fc5fe5bd9db3ce3b417fc0a1cbc1b5bcd3",
   "tim-project/d3/code/pilot_gen.py": "bd99cdb86cedbbe6084b7b837b4ecdddc07b856ace0af2252d9dbbcaa195cba9",
   "tim-project/d3/code/pilot_like_timing.py": "abd88d153150b452f9c20006b191200748d3dfb57d4d1a19ff2ceea28ea69a25",
   "tim-project/d3/code/fixedcl.py": "ad967b3e578b66c608992b59e7458cfc50bd73c08787bf344997034f6005c96f",
@@ -11494,7 +11494,7 @@
   "tim-project/d3/code/theory_routes.py": "dbdfb3aa648015479c76eb1c84e45398e172ed7ac4dccbe1e98cf7a1f36aa1be",
   "tim-project/d3/code/emu_common.py": "4d64aa1925a22999a2d2b7496b32effe8eb5c8e606853b68b9e528eb606a354b",
   "tim-project/d3/code/scout.py": "4fe1d9ce6c6379b611e6b57277ac09475fa9541e36f37bbb7c904216f3a32077",
-  "tim-project/d3/code/gen_focused.py": "50f83170ca1c94cfbf53f21cad67f0644593421a11931e52f1ce6b9c8740517e",
+  "tim-project/d3/code/gen_focused.py": "30d1b7479260627fd4fb1e7f2a7a15de3c78938f2165a987bab4a08e2c592fe6",
   "tim-project/d3/code/train_emu.py": "b25897fdaa82ac1a6dd1681c0c8bed93b74359353c6986ebad4642350c993962",
   "tim-project/d3/code/stageC.py": "2ca59b7cdcdbdaff552a564599ff055af0510e02d69db0ab3c2b299e1e535cf4",
   "tim-project/d3/code/plik_crosscheck.py": "d8cf93e173ef6849c8446c4a95b1de48d3977e0ddcb602a4253c9972662516df",
@@ -11515,9 +11515,9 @@
   "tim-project/d3/results/fwm_gates.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tim-project/d3/results/fwm_gates.json": "c26666835e5a6a0435e74cfb4b4b0eb5800a21f9e571308bad225d282ed0c9cd",
   "tim-project/d3/results/scout_lcdm.json": "a5dddc580caab6e23fbc4cbfb536f6291c944252668f71df017cc97158c181b2",
-  "tim-project/d3/results/chain_main.log": "70d457f926a487ad3286297bbf58e6361085c3191aec4be71380d84d7ec00b86",
-  "tim-project/d3/results/chain.log": "70d457f926a487ad3286297bbf58e6361085c3191aec4be71380d84d7ec00b86",
-  "tim-project/d3/results/gen_lcdm.log": "162fae0d7e85a4993545c18a34311a90a07503389d6c1f3d7bbd4404eb91a195",
+  "tim-project/d3/results/chain_main.log": "a46db73fdbda8fd2cf69ff979d99e8a9245a322c4d14053a6b5358ff24db7d32",
+  "tim-project/d3/results/chain.log": "a46db73fdbda8fd2cf69ff979d99e8a9245a322c4d14053a6b5358ff24db7d32",
+  "tim-project/d3/results/gen_lcdm.log": "c9486281dd27b90924cbdc928f1177368bf793d5f3a6cb7e4ecf5e6bf7e12f4d",
   "tim-project/d3/results/stageB-progress.md": "2959424b4d95f5bca00a9e4c8649d05dcedfc9cfce133f874ccd3a055965203a",
   "friend-paper/paper-full.txt": "e1ebbe87c1e496030d14dfbe71855cc0c2c062c61e633615c4efd97784628b65",
   "friend-paper/computations.py": "3eae07c83ab7b2659b7f8b51b00b755e74c185312bc8fea50d7b4e367c80cd51",
@@ -13123,6 +13123,16 @@
   "tim-project/cdt-eft/report-rerun.md": "e52487b4d9a2dd68d85920e773bd2ea6cae54c394f98c19a39b28148addfe07b",
   "tim-project/cdt-eft/report-rerun.html": "9c31f2ca559364e5f6d6955bc017568cc3e5cfcbe28cd7b7e4205d64ceffd508",
   "tim-project/cdt-eft/report-rerun.pdf": "be74055a2f613424b3bb4763eef58e53020b18d9af6a842ba247af92f479808f",
-  "tim-project/reference/hydrophobic-condensate.md": "09383be5fa7180e0bfb3bc0b762e1a7fa4415838f1435d3d89de4be1f7fef976"
- }
+  "tim-project/reference/hydrophobic-condensate.md": "09383be5fa7180e0bfb3bc0b762e1a7fa4415838f1435d3d89de4be1f7fef976",
+  "tim-project/d3/results/scout_cpl.log": "695ab147af8f80ea92d2a62ca756638a53239042309b1735683369a01c64b461",
+  "tim-project/d3/results/gen_lcdm_s0.log": "196b897830a10a72804e88c4baaa22fbd5323c0d8376c3b61a80a262c245a1c8",
+  "tim-project/d3/results/gen_lcdm_s1.log": "734e11667b6e975d6250f071bde51942ab3695a425f73a8aea3f82540eff315e",
+  "friend-paper-neon2/cdt-eft-specification-empirical-scorecard.txt": "f868deea39d062234d963240b499d9cf3be65125d24f9b8b737c55da5e27cb01",
+  "friend-paper-neon2/cross-check-note.md": "9ced5c518a394b6cfcc951f2323825484c2dd02a15a1d4cb2d0d45f6de04dbe3",
+  "friend-paper-neon2/neon-felipe-research.md": "138943f6934c45fdfcbc284f323f672eece2e2c21181a4edddaa69f786921a22",
+  "friend-paper-neon2/recompute.py": "be7c69c638f0e42019b57405212b757ed4e1c35d780ddd8965deb902f768ee8c",
+  "friend-paper-neon2/recompute-output.txt": "b08f86fc46f934b237e17cb4922b1ac9fe68b4c1e6973d7d52920a604dd7ac33",
+  "friend-paper-neon2/run-record.md": "03f87b2d2ebbbba3e9d164a649a61d748a94ef5934e238e3ed9dd4dec7345835"
+ },
+ "github_commit": "8481f9ff640827fef6aea2f4cc3f305e9e0196bd"
 }

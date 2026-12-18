@@ -1,0 +1,15 @@
+{
+  "name": "TIM Project",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.11-bookworm",
+  "hostRequirements": {
+    "cpus": 2
+  },
+  "postCreateCommand": "python -m venv /tmp/tim-project-venv && /tmp/tim-project-venv/bin/python -m pip install numpy scipy && /tmp/tim-project-venv/bin/python -m pip check && echo 'Audit scripts (code/audits, code/algorithms) run in this venv. The Boltzmann stack (CLASS/Cobaya/dynesty) for code/d3, code/growth-run and code/own-model lives in the project environment on the project machine - see code/README.md.'",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/tmp/tim-project-venv/bin/python"
+      }
+    }
+  }
+}

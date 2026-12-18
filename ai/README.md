@@ -9,7 +9,7 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**179 files** — 24 by Tim, 155 by Muse.
+**180 files** — 24 by Tim, 156 by Muse.
 
 ## Fact-Check Reports & Analyses (Muse) (70)
 
@@ -163,6 +163,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [sweep/sweep-index.md](sweep/sweep-index.md) | The PhD-2 Sweep — Master Index | Muse | 2026-12-16 | Reference | PhD sweep study, part of the project's reference library. |
 | [hydrophobicity-interfaces.md](hydrophobicity-interfaces.md) | Hydrophobicity & Interfaces — PhD Study | Muse | 2026-12-17 | Operative | Verdict: NO CHANGE to D3. MF-1 provably has no interface sector; sets the standing nucleation-audit gate for future pressure-medium constructions. |
 | [hydrophobic-condensate.md](hydrophobic-condensate.md) | The Hydrophobic Condensate — PhD-Level Study | Muse | 2026-12-17 | Operative | The condensate is the symmetron term for term; dual-Meissner analogy closed; 'hydrophobic' analogy only; domain walls obligatory and unfiled; §9 sets the six-item standing gate for condensate constructions. |
+| [chatgpt-research-crosswalk.md](chatgpt-research-crosswalk.md) | Cross-Walk: the ChatGPT Research Repo vs the Operative Record | Muse | 2026-12-18 | Reference | The independent ChatGPT repo graded against this record — adds, duplicates, conflicts. Their CG-004 caught a real MF-1 §5.3 error (P-23 refutes its <1% sentence); their A_planck objection to the D3 design stands; their repo is an inbox, this project the operative record. |
 | [own-model-sources.md](own-model-sources.md) | MF-1 Source Studies | Muse | 2026-12-17 | Operative | Primary sources behind MF-1: Scherrer (2004); Lim–Sawicki–Vikman (2010); Bertacca–Bartolo–Matarrese; Hu (1998); Aubourg (2015). |
 | [project-bible.md](project-bible.md) | The Project Bible | Muse | 2026-12-17 | Operative | Operative-document map, master claim ledger L-01…L-73, corrections ledgers C-01…C-14 and H-1…H-17, registered predictions P-01…P-20, discrepancy log D-01…D-48. |
 

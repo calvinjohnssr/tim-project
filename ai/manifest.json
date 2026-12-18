@@ -8,12 +8,12 @@
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 179,
+  "total": 180,
   "tim": 24,
-  "Muse": 155,
+  "Muse": 156,
   "by_area": {
    "models": 16,
-   "reference": 54,
+   "reference": 55,
    "reports": 70,
    "runs": 15,
    "tim-documents": 24
@@ -2167,6 +2167,18 @@
    "source": "friend-paper-neon2/recompute-output.txt",
    "bytes": 2493,
    "sha256": "b08f86fc46f934b237e17cb4922b1ac9fe68b4c1e6973d7d52920a604dd7ac33"
+  },
+  {
+   "path": "reference/chatgpt-research-crosswalk.md",
+   "title": "Cross-Walk: the ChatGPT Research Repo vs the Operative Record",
+   "author": "Muse",
+   "date": "2026-12-18",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "The full read of the independent ChatGPT research repo graded against the operative record: adds, duplicates, conflicts. Their CG-004 caught a real error in MF-1 §5.3 (P-23 refutes its <1% sentence); their A_planck objection to D3 design §8.4 stands; EFTCAMB/hi_class and GetDist/emcee adopted as future items; their repo is an inbox, this project the operative record.",
+   "source": "tim-project/reference/chatgpt-research-crosswalk.md",
+   "bytes": 18419,
+   "sha256": "7f3efa41844383ec5d16d721ebbe11efdc9b98f3056cf7ce7ba3e69a32535856"
   }
  ]
 }

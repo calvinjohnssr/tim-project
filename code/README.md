@@ -1,0 +1,77 @@
+# Code space — the Tim Project's own code
+
+Every script that produced a number in this project's record, in source form. This mirrors the layout of the independent ChatGPT research repo (a `code/` area beside the documents): organised by the run or audit that owns it, one index, nothing else. Data files, training points, virtual environments and solver binaries are **not** here — this is source only, and every entry names the document its output lives in.
+
+**How to run things, honestly.** The audit scripts (`audits/`, `algorithms/`) need only Python 3 with numpy/scipy and run in seconds to minutes. The run machinery (`d3/`, `growth-run/`, `own-model/`) needs the project's Boltzmann stack — CLASS (via `classy`), Cobaya and dynesty, in the project environment `~/workspace/tim-project/.venv-d2` on the project machine — plus the datasets named in each script's header. The `.devcontainer` at the repository root opens a basic Python 3.11 Codespace for reading and for the audit scripts; it does **not** recreate the full CLASS/Cobaya stack.
+
+## d3/ — D3, the full-Planck evidence run (ACTIVE)
+
+| File | What it is | Produced / status |
+|---|---|---|
+| `run_chain.sh` | The master chain: scout → focused generation (escalating tranches) → emulator gate → Stage C, per model, fully resumable from per-point checkpoints | Running since Dec 17, 2026; Stage B in progress |
+| `scout.py` | Posterior scout per model: MAP + Hessian at the Planck peak, defining the ~5σ training ellipsoid (Alt A) | ΛCDM scout complete (MAP χ² = 1001.73); CPL scout run Dec 17 |
+| `gen_focused.py` | Focused training-point generation: draws the ellipsoid pool once, computes CLASS spectra point by point, one file per point (the checkpointing unit). Carries the Dec 17 sharding switch (`D3_SHARD`/`D3_STRIDE`) for parallel workers | ΛCDM tranche 1 in progress (1,908+ of 4,256 points at last filing) |
+| `train_emu.py` | Emulator training + the validation gate: PCA + competing regressors, held-out ΔlogL RMS ≤ 0.1 / max ≤ 0.5 or the model gets no evidence number | Written; first gate pending the ΛCDM tranche |
+| `stageC.py` | Stage C evidence: dynesty (nlive = 600, checkpointed) over the frozen priors, plik_lite stack on the validated emulator. **Refuses to run without a passed-gate artefact** | Written; not yet run |
+| `emu_common.py` | Shared emulator/likelihood plumbing for the D3 code | Support module |
+| `theory_routes.py` | The five models' theory routes into CLASS (ΛCDM, CPL, FW-E, FW-M, MF-1) | Support module |
+| `fixedcl.py` | Fixed-spectra likelihood evaluation helpers (carries the pilot's unit-conversion fixes: FIRAS μK², ℓ to 2508) | Support module |
+| `plik_crosscheck.py` | Full-plik (clipy) MAP spot cross-checks against the plik_lite stack (Alt B) | Written for Stage C |
+| `fwm_gates.py` | The FW-M fork gates: ε→0 spectra recovery vs ΛCDM and the fiducial σ₈ recovery vs the D2 integrator | **Both gates PASS** (Dec 17, 2026) |
+| `pilot_gen.py`, `pilot_emu.py`, `pilot_diag.py` | The Stage A pilot: wide-box training generation, PCA+MLP emulator, accuracy diagnostics | **Stage A verdict: NO-GO as designed** — the measurements that forced the Alt A redesign |
+| `pilot_like_timing.py` | Likelihood per-call timing (plik_lite 0.0017 s vs full plik 0.124 s) | Stage A record |
+
+## growth-run/ — the D2 growth run (COMPLETE, Dec 17, 2026)
+
+| File | What it is | Produced / status |
+|---|---|---|
+| `backgrounds.py` | Background integrators for ΛCDM / CPL / the framework completions | Background gate passed exactly |
+| `check_background.py` | The background-gate check against the registered fiducial | PASS (record in the run's results-by-stage) |
+| `growth.py` | The growth integrator: σ₈ / S₈ / fσ₈ from the completions' own perturbation equations | FW-E 0.8074/0.7975 · FW-M 0.8192/0.8092 at the fiducial |
+| `fiducial_growth.py` | Fiducial-point growth evaluation driver | As above |
+| `stage1_fork_gates.py` | CLASS-fork regression gates for Completion E | PASS |
+| `stage3_gates.py` | Stage 3 gate checks (frame/closure diagnostics, incl. the Completion G double-counting diagnostic) | Filed with the run record |
+| `stage5.py` | Stage 5 evidence: dynesty evidences on the compressed stack (DESI BAO + Pantheon+ bins + fσ₈ + S₈) | lnZ: ΛCDM −38.343 · CPL −32.233 · FW-E −32.016 · FW-M −32.028 — the D2 verdict |
+| `planck_test.py` | Planck-leg point evaluations (plik recipe) per model | FW-E fiducial Δχ² = +61.93 vs the ΛCDM reference 1026.86 |
+| `verification_rerun.py` | The independent verification rerun: every fiducial value recomputed from scratch | Reproduced the run digit-for-digit (Dec 16, 2026) |
+| `apply_patch.py` | The CLASS fork patch implementing **Completion E** (exchange four-vector parallel to the dust frame) | Applied to the project's CLASS fork; gated |
+| `apply_patch_m.py` | The CLASS fork patch implementing **Completion M** (exchange parallel to the field frame; θ_ψ = 0 as scored in D2) | Applied; gated by `d3/fwm_gates.py` |
+
+**The CLASS fork itself is not in this repository.** It is a full source tree of CLASS (MontePython-team code, GPL) with the two patches above applied, kept on the project machine at `~/workspace/tim-project/growth-run/class-fork/`. The patches are the project's entire modification: E adds the dust-frame exchange to the perturbation equations; M adds the field-frame exchange with its rocket term. Everything else in the fork is upstream CLASS.
+
+## own-model/ — MF-1, the Medium Field (COMPLETE, Dec 17, 2026)
+
+| File | What it is | Produced / status |
+|---|---|---|
+| `medium.py` | MF-1's core: the F(X) kinetic function, background solution ρ(a), the c_s² = w_d identity | The model of `ai/models/model-mf1.md` |
+| `medium_quad.py` | MF-0, the rejected quadratic-minimum precursor | Computed and **rejected before adoption** (P-26: survives only where indistinguishable from ΛCDM) |
+| `growth_mf.py` | MF-1's growth from its own equations (validated against the D2 machinery) | S₈ = 0.808 at the Planck amplitude, log₁₀n = 6 fiducial |
+| `check_growth.py`, `debug_growth.py` | Growth validation and debugging drivers | Support |
+| `planck_leg_mf.py` | MF-1's Planck-leg point evaluation (split representation, labelled) | Total χ² = 1006.52 at log₁₀n = 6 vs ΛCDM reference 1026.86 — no Planck penalty |
+| `stage5_mf.py` | MF-1's evidence on the identical Stage-5 stack as D2 | lnZ = −40.042 ± 0.152 → ΔlnZ = −1.70 ± 0.21 vs ΛCDM (P-25 confirmed) |
+
+## algorithms/
+
+| File | What it is | Produced / status |
+|---|---|---|
+| `expansion_algorithm_v2.py` | Algorithm v2: the expansion-history scoring of ΛCDM / CPL / Tim v11.6 / Project Model v2 on the joint stack | Total χ² / AIC: CPL 29.8/35.8 · Model v2 34.7/40.7 · v11.6 35.3/41.3 · ΛCDM 57.0/63.0. (Algorithm v1 was document-only; no script survives separately from v2's lineage.) |
+
+## audits/ — the per-paper recomputation scripts
+
+Each is the independent recomputation behind one operative report; the report it feeds is named in its header or in the ai/ index.
+
+| File | Audit it serves |
+|---|---|
+| `v75-computations.py`, `build-v76.py` | The v7.5 fact-check (58 claims) and the repaired v7.6 build |
+| `v93-computations.py` | Working computations from the v9.3 folder — the v9.3 preliminary check itself is **DISREGARDED**; kept for provenance |
+| `v103-computations.py` | The v10.3 fact-check (36 claims) |
+| `recompute-v213.py` | The v21.3 Handbook / v21.9 reassessment |
+| `recompute-v231.py` | The v23.1 Groundwork Specification fact-check (28 claims) |
+| `recompute.py`, `recompute2.py` | The revised-V4-spec standalone research (40 claims) and its second pass |
+| `recompute-neon.py`, `recompute-v2.py`, `recompute-v3.py` | The Neon series: series-context, standalone v2, and the v3 re-research recomputations |
+| `repair-computations.py` | The Repair of UDO-EFT (the R1–R10 ledger computations) |
+| `v4-computations.py` | V4's computations (birefringence band, PPN profile, GDM placement) |
+| `recompute-cdt.py` | The operative CDT-EFT fact-check (22 claims) |
+| `cdt-crosscheck-recompute.py` | The independent cross-check of that report (agreed to the digit; filed as internal material in the ai/ library) |
+
+*Status key: a script's presence here means it is the code of record for its document — including where the document it served is superseded or disregarded, which the index says. Nothing in this folder is a library; scripts were written to be run once, read forever.*
