@@ -1,0 +1,9 @@
+{
+ "job": "p3_sigma8",
+ "request_file": "2026-12-18-p3_sigma8.request",
+ "started_utc": "2026-12-18T18:14:31.705943+00:00",
+ "finished_utc": "2026-12-18T18:15:21.301216+00:00",
+ "hostname": "runnervmee2he",
+ "python": "3.11.18",
+ "exit_code": 0
+}

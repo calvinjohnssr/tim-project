@@ -1,0 +1,6 @@
+P3 -- MF-1 sigma8: single-scale proxy vs window integral
+transfer source: classy
+control proxy: sigma8 = 0.7889 (filed 0.789), S8 = 0.8082 (filed 0.808)
+control P-23 profile max |diff| vs ledger: 0.0004
+INTEGRATED sigma8 = 0.7223 (S8 = 0.7399); EH98 0.7198; BBKS 0.7235
+challenge claimed integrated 0.725; proxy 0.789

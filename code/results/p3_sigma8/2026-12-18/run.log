@@ -1,0 +1,10 @@
+/home/runner/work/tim-project/tim-project/code/jobs/p3_sigma8.py:191: FutureWarning: pk is deprecated and will be removed in the future. Instead, call get_pk_all(k, z, pk_outputs, cdmbar) with pk_outputs='linear' or 'nonlinear', and cdmbar = False.
+  pk = np.array([cosmo.pk(k * H, 0.0) for k in kk])
+/home/runner/work/tim-project/tim-project/code/own-model/growth_mf.py:83: RuntimeWarning: invalid value encountered in log
+  f = np.gradient(np.log(D), sol.t)
+P3 -- MF-1 sigma8: single-scale proxy vs window integral
+transfer source: classy
+control proxy: sigma8 = 0.7889 (filed 0.789), S8 = 0.8082 (filed 0.808)
+control P-23 profile max |diff| vs ledger: 0.0004
+INTEGRATED sigma8 = 0.7223 (S8 = 0.7399); EH98 0.7198; BBKS 0.7235
+challenge claimed integrated 0.725; proxy 0.789
