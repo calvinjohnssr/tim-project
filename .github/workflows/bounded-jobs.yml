@@ -1,0 +1,68 @@
+name: bounded-jobs
+
+# Bounded verification jobs (see code/jobs/README.md).  Two triggers:
+#   * workflow_dispatch -- for a human with repo access;
+#   * a push to main touching code/jobs/*.request -- the request-file
+#     pattern, because the project's API token can push files but
+#     cannot call workflow_dispatch.
+# The job commits its results back under code/results/ (outside the
+# trigger path, so no self-triggering loop).
+
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "Job script stem in code/jobs/"
+        required: true
+        type: choice
+        options:
+          - p3_sigma8
+  push:
+    branches: [main]
+    paths:
+      - "code/jobs/*.request"
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          pip install numpy scipy
+          pip install classy || echo "classy unavailable on this runner; jobs will record their fallback"
+
+      - name: Run bounded job
+        run: |
+          if [ -n "${{ inputs.job }}" ]; then
+            python3 code/jobs/run_job.py --job "${{ inputs.job }}"
+          else
+            python3 code/jobs/run_job.py
+          fi
+
+      - name: Commit results back to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add code/results
+          if git diff --cached --quiet; then
+            echo "no results to commit"
+          else
+            git commit -m "bounded-jobs: results from ${{ github.run_id }}"
+            git push
+          fi
+
+      - name: Upload results artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bounded-job-results
+          path: code/results

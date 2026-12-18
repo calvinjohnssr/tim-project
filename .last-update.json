@@ -1,20 +1,19 @@
 {
- "last_run": "2026-12-18T10:20:45-06:00",
+ "last_run": "2026-12-18T11:47:00-06:00",
  "site_built_from": "source inventory below, as of this run",
- "deployment_id": "9d14c8e2-ec78-4471-ac32-4277bd265d7c",
+ "deployment_id": "840a872c-a0fb-4a68-9fac-ead0f674cfc4",
  "deployment_status": "success",
  "verified_live": [
   "https://tim-project.pages.dev/",
   "https://tim-project.pages.dev/ai.html",
   "https://tim-project.pages.dev/docs.html",
   "https://tim-project.pages.dev/data.json",
-  "https://tim-project.pages.dev/ai/runs/d3/design.md",
   "https://tim-project.pages.dev/recent.json",
+  "https://tim-project.pages.dev/code/jobs/p3_sigma8.py",
   "https://calvinjohnssr.github.io/tim-project/",
   "https://calvinjohnssr.github.io/tim-project/ai.html",
   "https://calvinjohnssr.github.io/tim-project/docs.html",
-  "https://calvinjohnssr.github.io/tim-project/data.json",
-  "https://calvinjohnssr.github.io/tim-project/ai/runs/d3/design.md"
+  "https://calvinjohnssr.github.io/tim-project/data.json"
  ],
  "notes": "Dec 18, 2026 manual update: ChatGPT-research cross-walk filed (reference/ + ai/ library, 180 files) and the code/ space (49 files) + .devcontainer added; Cloudflare deployment 2fdfd63e success, GitHub commit 232a467d; both hosts verified (home, ai, docs, data.json, code/README.md all 200). Full re-inventory left to the daily cron, per convention.",
  "file_count": 13118,
@@ -13138,5 +13137,6 @@
   "friend-paper-neon2/run-record.md": "03f87b2d2ebbbba3e9d164a649a61d748a94ef5934e238e3ed9dd4dec7345835",
   "tim-project/reference/chatgpt-research-crosswalk.md": "7f3efa41844383ec5d16d721ebbe11efdc9b98f3056cf7ce7ba3e69a32535856"
  },
- "github_commit": "9cadf89a15d587b00ebd9b8ab682cb9d9214ff9e"
+ "github_commit": "57025927283709200ad91e40b29421d72f5ba445",
+ "note_last_update": "Dec 18, 2026 (bounded-jobs + P3 task): code/jobs/ system added (dispatcher, p3_sigma8, README; 52 code files); P3 verdict published to data.json / recent.json / ai.html / index.html / digest.txt (MF-1 fiducial sigma8 corrected 0.789 -> 0.722 window-integrated). The .github/workflows/bounded-jobs.yml file could NOT be placed: the project PAT (Contents+Metadata only) is refused workflow-file creation on both git-trees and contents APIs (403 measured); canonical file held at ~/workspace/tim-project/github-workflows/bounded-jobs.yml outside the site tree so push-site stays functional. Source-hash inventory below not refreshed this run; full re-inventory left to the daily cron."
 }
