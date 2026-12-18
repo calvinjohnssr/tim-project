@@ -309,3 +309,7 @@ footer a{color:var(--acc)}
   a{color:#20509e;text-decoration:none}
   footer{max-width:none}
 }
+
+/* ---------- last 24 hours feed ---------- */
+.recent-item h3 a{text-decoration:none}
+.recent-item h3 a:hover{text-decoration:underline}

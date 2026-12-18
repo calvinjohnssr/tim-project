@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CDT-EFT — Complete Specification, Calibration &amp; NASA/CERN Empirical Scorecard (Tim&#x27;s document, as received) — Tim Project Documents</title>
+<meta name="description" content="Tim&#x27;s latest document, received Dec 17, 2026 (&#x27;Latest neon&#x27; email). A new model, distinct from UDO-EFT — it keeps particle CDM. Checked the same day (see Muse&#x27;s CDT-EFT report).">
+<meta property="og:title" content="CDT-EFT — Complete Specification, Calibration &amp; NASA/CERN Empirical Scorecard (Tim&#x27;s document, as received) — Tim Project Documents">
+<meta property="og:description" content="Tim&#x27;s latest document, received Dec 17, 2026 (&#x27;Latest neon&#x27; email). A new model, distinct from UDO-EFT — it keeps particle CDM. Checked the same day (see Muse&#x27;s CDT-EFT report).">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>CDT-EFT — Complete Specification, Calibration &amp; NASA/CERN Empirical Scorecard (Tim's document, as received)</h1>
+<p>Tim's document · 2026-12-17</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/tim-cdt-eft.txt">Download the original file (TXT)</a></p>
+<p><span class="badge">Operative</span><span class="meta">Tim's latest document, received Dec 17, 2026 ('Latest neon' email). A new model, distinct from UDO-EFT — it keeps particle CDM. Checked the same day (see Muse's CDT-EFT report).</span></p>
+<hr>
+<pre>================================================================================
+CDT-EFT (CONFORMAL DRAG-TRACE EFFECTIVE FIELD THEORY)
+COMPLETE SPECIFICATION, CALIBRATION &amp; NASA/CERN EMPIRICAL SCORECARD
+================================================================================
+
+1. MODEL IDENTITY &amp; CORE PHILOSOPHY
+--------------------------------------------------------------------------------
+Name:        CDT-EFT (Conformal Drag-Trace Effective Field Theory)
+Lineage:     Evolved from UDO-EFT after GW170817 forced the disformal optical
+             term to zero (beta_opt = 0), locking in universal conformal
+             coupling.
+
+Core Mechanism:
+  * Hydrophobic Condensate (psi): An ultra-light Ginzburg-Landau scalar field
+    that pools to equilibrium pressure (psi_void) in cosmic voids and is
+    expelled inside dense matter (psi -&gt; 0), mirroring the QCD dual-Meissner
+    effect.
+  * Universal Conformal Coupling: All Standard Model fields couple to the same
+    rescaled metric g_tilde_{mu nu} = A^2(psi) g_{mu nu}, linking cosmic
+    pressure directly to the stress-energy trace T^mu_mu (~99% QCD trace
+    anomaly) while preserving c_T = c and the Equivalence Principle.
+  * Velocity-Dependent Drag: A momentum-exchange drag operator (xi_drag)
+    resists gravitational collapse without introducing a static fifth force.
+
+
+2. MATHEMATICAL ACTION &amp; FIELD EQUATIONS
+--------------------------------------------------------------------------------
+Total Action:
+  S = Integral d^4x sqrt(-g) [
+        (M_Pl^2 / 2) R
+        - (1/2) g^{mu nu} (d_mu psi)(d_nu psi)
+        - (alpha / 4) (psi^2 - psi_void^2)^2
+      ]
+      + S_SM[Psi_SM, A^2(psi) g_{mu nu}]
+      + S_drag[u_m^mu d_mu psi]
+
+Conformal Factor (Symmetron-Type):
+  A(psi) = exp( (beta / 2) * psi^2 ),   with beta_opt = 0 (conformal lock)
+
+Klein-Gordon Field Equation:
+  Box(psi) - alpha * psi * (psi^2 - psi_void^2) = -(d ln A / d psi) * T^mu_mu
+                                                 = +beta * rho_m * psi
+
+Linear Structure Growth Equation (with Atmospheric Drag &amp; Fifth Force):
+  D'' + [2 + H'/H + xi_drag * Omega_psi(a)] D'
+      - (3/2) * Omega_m(a) * (G_eff / G) * D = 0
+  where G_eff / G = 1 + 2 * beta_tilde^2 * psi^2
+
+
+3. CALIBRATED PARAMETER WINDOW (6-GATE VERIFIED)
+--------------------------------------------------------------------------------
+Fixed Cosmology Baseline:
+  h = 0.674 | omega_b = 0.02236 | Omega_r = 9.15e-5 | alpha_tilde = 1.50
+
+Global Best-Fit Island (Consistent Across Both r_d Modes):
+  * Conformal Hydrophobic Coupling:  beta_tilde       = 0.02
+  * Initial Field Ratio:             psi_ini/psi_void = 1.45 - 1.46
+  * Atmospheric Drag:                xi_drag          = 0.00 (best fit)
+  * Optical Disformal Slip:          beta_opt         = 0.00 (locked)
+
+Mapped Viable Bounds &amp; Failure Boundary:
+  * Viable Coupling Window:          beta_tilde in [0.02, 0.05] (Profiled r_d)
+                                     up to 0.08 (Planck-anchored w/ xi_drag=0.30)
+  * Pure-Drag Branch (psi=psi_void): xi_drag = 0.24 (1-param S8 fix, chi2=3.01)
+  * Mapped Failure Boundary:         beta_tilde = 0.26 -&gt; runaway fifth force
+                                     (S8 = 1.3781, chi2 = 4618.34)
+
+
+4. SIX EMPIRICAL VERIFICATION GATES (AT CALIBRATED SWEET SPOT)
+--------------------------------------------------------------------------------
+Evaluated at: beta_tilde=0.02, xi_drag=0.00, psi_ini/psi_void=1.46, Om0=0.2930
+
+  Gate 1 - Positivity (rho_psi &gt; 0):     PASS | min(rho_psi) = 7.070e-1
+  Gate 2 - GW170817 (|c_T/c - 1|):       PASS | 0.00e+0 (limit &lt; 1.0e-15)
+  Gate 3 - EP &amp; Atomic Clocks:           PASS | Delta_mu/mu = 0, eta_EP = 0
+  Gate 4 - Cassini PPN (|gamma - 1|):    PASS | 8.89e-13 (limit &lt; 2.3e-5)
+                                                [Symmetron psi_SS = 3.3e-5]
+  Gate 5 - Growth (4 RSD + 3 S8):        PASS | chi2 = 3.29 vs LCDM 5.98
+                                                [S8 = 0.7964, sigma8 = 0.8059]
+  Gate 6 - DESI DR2 BAO (13 Points):     PASS | chi2 = 15.84 vs LCDM 76.75
+
+20-Point Joint Scorecard Summary (13 DESI DR2 BAO + 4 RSD + 3 S8):
+  * Planck-Anchored (r_d = 147.09 Mpc):
+      LCDM:    chi2 = 82.73 (BAO 76.75, RSD 1.53, S8 4.45) | S8 = 0.8136
+      CDT-EFT: chi2 = 19.13 (BAO 15.84, RSD 1.73, S8 1.57) | S8 = 0.7964
+      Result:  Delta_chi2 = -63.60 [CDT-EFT WINS]
+
+  * Profiled r_d (Shape-Only):
+      CDT-EFT: chi2 = 13.36 | Delta_chi2 = -4.54 | Delta_AIC = -0.54
+      Result:  [CDT-EFT EDGES OUT LCDM]
+
+
+5. NASA &amp; SPACE-ASTROPHYSICS SCORECARD VS. STANDARD MODEL (LCDM)
+--------------------------------------------------------------------------------
+  Observation / Mission          Standard Model       CDT-EFT (beta=0.02)   Verdict
+  ----------------------------------------------------------------------------------
+  DESI DR2 + Growth (Planck r_d) chi2 = 82.73         chi2 = 19.13          CDT-EFT
+  DESI DR2 + Growth (Shape Only) chi2 = 17.90         chi2 = 13.36          CDT-EFT
+  Cassini (Solar System PPN)     |gamma-1| = 0        |gamma-1| = 8.89e-13  TIE
+  Fermi / LIGO (GW170817)        |c_T/c-1| = 0        |c_T/c-1| = 0         TIE
+  MICROSCOPE (Equiv. Principle)  eta_EP = 0           eta_EP = 0            TIE
+  JWST (High-z Galaxies)         Mild tension         Same early H(z)       TIE
+  Planck / WMAP (Full CMB)       Gold standard        Needs Boltzmann refit SM/LCDM
+  Chandra / Hubble (Bullet Cl.)  Explained by CDM     Needs particle CDM    SM/LCDM
+
+
+6. CERN &amp; PARTICLE-PHYSICS SCORECARD VS. STANDARD MODEL (SM)
+--------------------------------------------------------------------------------
+  Observation / Experiment       Standard Model       CDT-EFT (beta=0.02)   Verdict
+  ----------------------------------------------------------------------------------
+  LHC 13.6 TeV (Higgs/EW/VBF)    Exact match          Exact match (psi-&gt;0)  TIE
+  Atomic Clocks (Delta_mu/mu)    0 (&lt; 1e-16/yr)       0 (universal A(psi))  TIE
+  QCD Trace Anomaly (T^mu_mu)    Hadron mass only     Links T^mu_mu to DE   CDT-EFT*
+  DM Direct Detection (XENON)    Null (WIMPs)         Null (inherits CDM)   TIE
+  UV Completion &amp; Positivity     Renormalizable SM    Low-energy EFT only   SM
+
+  *Conceptual link; requires full Boltzmann &amp; cluster validation.
+
+
+7. REMAINING OPEN WALLS (NEXT STEPS FOR FULL VALIDATION)
+--------------------------------------------------------------------------------
+  1. Full Joint Planck + DESI Boltzmann Refit:
+     Run CDT-EFT inside CAMB or CLASS jointly with Planck TT/TE/EE + lensing
+     + DESI DR2 to verify acoustic peaks (theta_*) and early sound horizon r_d.
+  2. Galactic &amp; Cluster Dark Matter:
+     CDT-EFT currently upgrades dark energy (Lambda) and late-time growth on
+     top of Cold Dark Matter; it does not yet replace particle CDM in the
+     Bullet Cluster or galactic rotation curves.
+  3. UV Positivity Bounds:
+     Verify causality and unitarity constraints on the momentum-exchange drag
+     operator S_drag[u_m^mu d_mu psi].
+================================================================================</pre>
+<hr>
+<p class="meta">Full text, copied faithfully from the project record. <a href="files/tim-cdt-eft.txt">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+</main>
+</body>
+</html>

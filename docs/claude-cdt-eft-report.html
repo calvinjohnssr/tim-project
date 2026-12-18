@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fact-Check: CDT-EFT — full report (Muse) — Tim Project Documents</title>
+<meta name="description" content="Operative report, emailed to Tim Dec 17, 2026. 22 claims: 6 hold, 7 partly, 4 don&#x27;t, 5 can&#x27;t verify.">
+<meta property="og:title" content="Fact-Check: CDT-EFT — full report (Muse) — Tim Project Documents">
+<meta property="og:description" content="Operative report, emailed to Tim Dec 17, 2026. 22 claims: 6 hold, 7 partly, 4 don&#x27;t, 5 can&#x27;t verify.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>Fact-Check: CDT-EFT — full report (Muse)</h1>
+<p>Muse's document · 2026-12-17</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-cdt-eft-report.pdf">Download the original file (PDF)</a></p>
+<p><span class="badge">Operative</span><span class="meta">Operative report, emailed to Tim Dec 17, 2026. 22 claims: 6 hold, 7 partly, 4 don't, 5 can't verify.</span></p>
+<hr>
+<h1>CDT-EFT — Independent Fact-Check</h1>
+<h2>Conformal Drag-Trace Effective Field Theory: Complete Specification, Calibration &amp; NASA/CERN Empirical Scorecard (Timothy Reynolds, December 17, 2026)</h2>
+<p><strong>Check date:</strong> December 17, 2026. <strong>Method:</strong> every claim extracted from the specification as sent; every load-bearing number that can be recomputed from published data was recomputed independently (script <code>recompute-cdt.py</code>, output filed with this report); empirical anchors traced to primary sources (DESI DR2, arXiv:2503.14738, Table IV; Planck 2018; the symmetron literature). Where the specification does not supply enough information to reproduce a number — no code, no field solution, no data tables — the verdict is <strong>can't verify</strong>, stated as such rather than upgraded or downgraded.</p>
+<p><strong>Score: 22 claims — 6 hold up · 7 partly · 4 don't hold up · 5 can't verify.</strong></p>
+<p><strong>The headline first, plainly:</strong> the paper's flagship result — CDT-EFT beats ΛCDM on DESI DR2 BAO by Δχ² = −63.60 under a Planck anchor — <strong>does not hold up as printed</strong>. The ΛCDM comparison number (BAO χ² = 76.75) is not the Planck-anchored ΛCDM value: recomputed from the DESI DR2 published table at Planck's Ωm = 0.315 with r_d = 147.09 Mpc, ΛCDM scores χ² = <strong>30.69</strong>, not 76.75. The printed 76.75 only appears at an unstated Ωm ≈ 0.30, and at the paper's own gate-evaluation value Ωm = 0.2930 the same ΛCDM computation gives 120.25. A comparison whose ΛCDM side swings from 24 to 120 depending on an anchor the paper never states cannot carry a −63.60 verdict. And CDT-EFT's own side of the comparison (BAO χ² = 15.84) <strong>cannot be reproduced from the specification at all</strong>: the document never gives ψ_void in physical units, never gives α, omits ω_c from its own "fixed cosmology baseline," and supplies no background solution, no code, and no distance table. What is solid in this paper is its skeleton — the action is a textbook symmetron-type conformally coupled scalar, and that structure genuinely delivers c_T = c, an exact equivalence-principle pass, and density screening. What is not yet solid is every number hung on that skeleton.</p>
+<p><strong>Does it solve anything toward a unified field theory? No.</strong> By its own §7, CDT-EFT keeps particle cold dark matter, inputs the entire Standard Model sector unchanged through S_SM, and derives no gauge group, no generations, no masses. Against the project's Unification Benchmark it meets none of the derivation requirements; it is a dark-energy EFT layered on top of ΛCDM's matter sector, and the paper — to its credit — says most of this itself in its open-walls section.</p>
+<hr />
+<h2>Scorecard</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Claim</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Internal arithmetic of the joint scorecard: 76.75+1.53+4.45 = 82.73; 15.84+1.73+1.57 = 19.13; Δχ² = −63.60; profiled Δχ² = −4.54</td>
+<td>✅ Holds up (as arithmetic — the inputs are the problem, see #14–15)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Tensor speed c_T = c exactly, Gate 2 pass</td>
+<td>✅ Holds up — a purely conformal coupling with a canonical kinetic term does not shift c_T; GW170817 is genuinely safe for this class</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Equivalence principle η_EP = 0 exactly, Gate 3 (EP half)</td>
+<td>✅ Holds up — a universal conformal coupling is composition-independent by construction</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Screening structure: A(ψ) = exp(βψ²/2) with the double-well potential gives density-dependent symmetry restoration, ψ → 0 in dense matter</td>
+<td>✅ Holds up — this is the standard symmetron mechanism (Hinterbichler–Khoury; Burrage–Sakstein); the printed Klein–Gordon source sign is the correct symmetron sign under (−,+,+,+) with T^μ_μ = −ρ_m</td>
+</tr>
+<tr>
+<td>5</td>
+<td>CDT-EFT's own S8 arithmetic: σ8 = 0.8059 at Ωm = 0.2930 → S8 = σ8√(Ωm/0.3) = 0.7964</td>
+<td>✅ Holds up (internal consistency; the σ8 input itself is #18)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Open walls §7: no Boltzmann CMB refit yet, no replacement of particle CDM in clusters/rotation curves, UV positivity of the drag operator unchecked</td>
+<td>✅ Holds up — accurate and honest; these concessions are correctly stated</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Klein–Gordon equation as printed</td>
+<td>⚠️ Partly — the form and sign are right for a symmetron, but β̃ = 0.02 is never defined against β and ψ: A(ψ) needs βψ² dimensionless, so either ψ is dimensionless (then say so and give ψ_void) or β carries units of mass⁻² (then give it). As printed, the coupling's physical size cannot be extracted</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Growth equation with G_eff/G = 1 + 2β̃²ψ²</td>
+<td>⚠️ Partly — that is the unscreened, long-wavelength limit only. A massive symmetron suppresses the fifth force by k²/(k²+m²(a)) on small scales; the printed equation applies the unsuppressed form at all scales, which sits awkwardly next to the screening the paper relies on for its Cassini pass</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Trace-anomaly link: T^μ_μ "(~99% QCD trace anomaly)" tied to dark energy</td>
+<td>⚠️ Partly — most of the proton's mass does come from QCD trace-anomaly/energy terms, but "99%" is unreferenced and high; and the link from T^μ_μ to the dark-energy sector is the model's assumption, not a derived result</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Cassini Gate 4: |γ−1| = 8.89e−13 from symmetron ψ_SS = 3.3e−5</td>
+<td>⚠️ Partly — the symmetron suppression pattern is real, but neither ψ_SS nor the β̃→β conversion is derived in the document, so the number cannot be checked</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Atomic clocks Δμ/μ = 0 (Gate 3)</td>
+<td>⚠️ Partly — μ = m_e/m_p is indeed protected because a universal A(ψ) rescales all masses together; but a cosmologically evolving ψ still rescales masses themselves over time, which is a separate (and constrained) statement the gate does not mention</td>
+</tr>
+<tr>
+<td>12</td>
+<td>JWST row: "same early H(z)," tie with ΛCDM</td>
+<td>⚠️ Partly — plausible if ψ is frozen and subdominant early, but the document never states at what epoch ψ_ini/ψ_void = 1.46 applies, so early H(z) is asserted, not shown</td>
+</tr>
+<tr>
+<td>13</td>
+<td>LHC row: exact SM match because ψ → 0 at laboratory densities</td>
+<td>⚠️ Partly — screening is the right mechanism, but collider vacuum and terrestrial densities are very different environments; the claim needs the field value in the relevant environment, not the slogan</td>
+</tr>
+<tr>
+<td>14</td>
+<td>ΛCDM DESI DR2 BAO χ² = 76.75 at the Planck anchor (r_d = 147.09 Mpc), joint 82.73</td>
+<td>❌ Doesn't hold up — recomputed: <strong>30.69</strong> at Planck Ωm = 0.315; 76.75 corresponds to an unstated Ωm ≈ 0.30; at the paper's own Ωm = 0.2930 it is <strong>120.25</strong>. The ΛCDM anchor Ωm is never stated, and no value of it reproduces all of the paper's ΛCDM rows at once</td>
+</tr>
+<tr>
+<td>15</td>
+<td>"Δχ² = −63.60 [CDT-EFT WINS]" (Planck-anchored)</td>
+<td>❌ Doesn't hold up — it is the difference between the unverifiable CDT number (#18) and the mis-anchored ΛCDM number (#14). With ΛCDM at its Planck anchor the gap shrinks to at most ~−15 even if CDT's 15.84 is taken on faith</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Profiled-r_d ΔAIC = −0.54, "CDT-EFT edges out ΛCDM"</td>
+<td>❌ Doesn't hold up — the count charges CDT-EFT only 2 extra parameters. ξ_drag was scanned (best fit 0.00, pure-drag branch quoted separately) and a scanned parameter counts: with Δk = 3, ΔAIC = <strong>+1.46</strong> and the edge changes sign. (α̃, if varied anywhere in the calibration, would widen it further)</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Gate 1 positivity: min(ρ_ψ) = 7.070e−1</td>
+<td>❌ Doesn't hold up as stated — 0.7070 is exactly 1 − Ωm = Ω_ψ at z = 0 for the gate's own Ωm = 0.2930. That is today's value relabelled as a scanned minimum; no scan over redshift is shown, and the units/normalisation of ρ_ψ are never stated</td>
+</tr>
+<tr>
+<td>18</td>
+<td>CDT-EFT's own empirical numbers: BAO χ² = 15.84, growth χ² = 3.29, σ8 = 0.8059, S8 = 0.7964</td>
+<td>❓ Can't verify — no code, no ψ(a) solution, no H(z) or distance table, ψ_void and α never given in physical units, and the "fixed cosmology baseline" omits ω_c entirely, so the background cannot even be set up from the document</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Viable window β̃ ∈ [0.02, 0.05] (to 0.08 Planck-anchored) and failure boundary β̃ = 0.26 with χ² = 4618.34</td>
+<td>❓ Can't verify — no scan data, grid, or code is provided for any of these figures</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Pure-drag branch: ξ_drag = 0.24, χ² = 3.01</td>
+<td>❓ Can't verify — S_drag[u_m^μ ∂_μψ] is written only as a symbol; the function, its variation, and the modified growth equation it produces are never given, so there is nothing to compute with</td>
+</tr>
+<tr>
+<td>21</td>
+<td>The "3 S8" data points in the 20-point scorecard</td>
+<td>❓ Can't verify — the three S8 measurements are never named (DES? KiDS? HSC? which releases?), and S8 χ² contributions are sensitive to that choice</td>
+</tr>
+<tr>
+<td>22</td>
+<td>ΛCDM S8 = 0.8136 in the joint scorecard</td>
+<td>❓ Can't verify — with the standard Planck σ8 = 0.811 anchor, ΛCDM gives S8 = 0.789 at the paper's Ωm = 0.2930 and 0.831 at Planck's 0.315. 0.8136 matches neither; its anchor is unstated</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tally: 6 hold up · 7 partly · 4 don't hold up · 5 can't verify.</strong></p>
+<hr />
+<h2>The recomputation (what was actually run)</h2>
+<p>From the DESI DR2 published anisotropic BAO table (arXiv:2503.14738, Table IV: six (D_M/r_d, D_H/r_d) pairs with correlations, plus the BGS D_V/r_d point — the paper's "13 points"), H0 = 67.4, r_d = 147.09 Mpc fixed (s ≡ (c/H0)/r_d = 30.24):</p>
+<table>
+<thead>
+<tr>
+<th>ΛCDM evaluation</th>
+<th>BAO χ² (13 pts)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ωm = 0.315 (Planck)</td>
+<td><strong>30.69</strong></td>
+</tr>
+<tr>
+<td>Ωm = 0.30</td>
+<td>80.47</td>
+</tr>
+<tr>
+<td>Ωm = 0.2930 (the paper's gate value)</td>
+<td><strong>120.25</strong></td>
+</tr>
+<tr>
+<td>Ωm = 0.32–0.33 (minimum of the scan)</td>
+<td>23.9</td>
+</tr>
+<tr>
+<td>Paper's printed ΛCDM value</td>
+<td>76.75</td>
+</tr>
+</tbody>
+</table>
+<p>Profiled r_d (s free): ΛCDM BAO χ² = 14.72 at Ωm = 0.315 (r_d → 148.6 Mpc) and 10.78 at Ωm = 0.2930 (r_d → 151.2 Mpc). Note what this does to the paper's profiled-mode story: ΛCDM's <em>BAO block alone</em>, profiled, is comparable to CDT-EFT's claimed <em>20-point total</em> of 13.36 — the "edges out" margin is inside the anchor and dataset choices, before the AIC parameter count (#16) is even corrected.</p>
+<p>Growth cross-check (same RSD points the project has used throughout, Planck σ8 anchor): ΛCDM RSD χ² = 1.35–1.40 at either Ωm — close to the paper's 1.53, so the RSD block is roughly right; it is the BAO anchor and the S8 anchor (#22) that move the headline.</p>
+<p>None of this says CDT-EFT's background <em>couldn't</em> fit DESI DR2 well — a thawing-type scalar with the right H(z) might. It says this document does not demonstrate it: the model's own H(z) is nowhere in the paper, and the comparison it is claimed to win is mis-anchored.</p>
+<h2>What is genuinely good here</h2>
+<p>Credit where it is earned, specifically:</p>
+<ul>
+<li><strong>The lineage decision is correct.</strong> Killing the disformal/optical term after GW170817 (β_opt = 0) and keeping a purely conformal coupling is exactly the move the data forced; Gates 2 and 3 (EP half) then pass for structural reasons, not by tuning.</li>
+<li><strong>The model class is respectable.</strong> Symmetron-type screening is a published, studied mechanism; the action, the conformal factor, and the Klein–Gordon sign are all in their standard forms.</li>
+<li><strong>The honesty of §7.</strong> The paper itself names its three real open walls — full Planck Boltzmann refit, no CDM replacement, drag-operator positivity — and its NASA/CERN scorecard concedes the CMB and Bullet Cluster rows to ΛCDM. That is the right posture, and rarer than it should be.</li>
+<li><strong>Internal arithmetic is clean.</strong> Every printed sum and difference in the scorecard checks out; the failures are in anchors, definitions, and reproducibility, not in addition.</li>
+</ul>
+<h2>The exact fixes that would make the next version checkable</h2>
+<ol>
+<li><strong>Publish the background.</strong> Give ψ_void in Planck units, α in physical units, ω_c in the baseline, the epoch at which ψ_ini applies, and the solved H(z) / D_M(z) / D_H(z) table (or the code). Without these, every CDT-EFT χ² in the paper is an assertion.</li>
+<li><strong>State the ΛCDM anchor.</strong> "Planck-anchored" must mean Planck's parameters: Ωm = 0.315 with r_d = 147.09 Mpc gives ΛCDM BAO χ² = 30.69. If a different ΛCDM point is intended, name it and use it consistently in every row, including S8.</li>
+<li><strong>Name the S8 data.</strong> Which three measurements, which releases, which errors.</li>
+<li><strong>Count the scanned parameters.</strong> ξ_drag was scanned; ΔAIC must charge for it. At Δk = 3 the profiled-mode AIC edge flips to +1.46 — report whichever count is used, openly.</li>
+<li><strong>Write S_drag as an equation.</strong> Give the functional form, its stress-energy/momentum-exchange equations, and the growth equation it produces; until then the pure-drag branch (ξ_drag = 0.24) should be labelled a conjecture, not a result.</li>
+<li><strong>Fix Gate 1.</strong> Either show min ρ_ψ over the solved redshift range (with units), or label 0.7070 as Ω_ψ(z = 0).</li>
+<li><strong>Use the scale-dependent G_eff.</strong> G_eff/G = 1 + 2β̃²ψ² · k²/(k² + m²(a)) (in the appropriate normalisation), and state which regime each gate is evaluated in — unsuppressed for cosmology, screened for Cassini — with m(a) given.</li>
+<li><strong>Run the Boltzmann refit the paper itself calls for.</strong> A model that anchors on Planck's r_d while conceding it has not passed Planck's spectra is borrowing its anchor; the CAMB/CLASS run in §7 item 1 is the single most valuable next step, ahead of any new gate.</li>
+</ol>
+<h2>Benchmark statements (project rules)</h2>
+<ul>
+<li><strong>Rule 30 (Unification Benchmark):</strong> CDT-EFT derives none of the required items — gauge group, generations, mass spectrum, Higgs sector are all input through S_SM unchanged; the cosmological constant problem is re-expressed as a potential choice, not solved; dark matter is inherited particle CDM by the paper's own admission. It does not solve anything toward a unified field theory, and the document's own scorecard (UV completion row: "SM") agrees.</li>
+<li><strong>Rule 31 (unified dark sector):</strong> CDT-EFT's equations contain <strong>no</strong> unified dark-sector regime — ψ is the dark-energy sector only, layered on top of a separate CDM component. That is a legitimate modelling choice, but it means the framework is, by construction, not a unified dark matter–dark energy theory.</li>
+<li><strong>Rule 29 (no derivations from the pressure system):</strong> complied with in the mathematics — every equation in the specification runs from the action, and no result is derived from pressure-ladder bookkeeping. The "hydrophobic condensate / pools to equilibrium pressure" language is narrative over a standard symmetron; it adds no dynamics and is credited with none.</li>
+</ul>
+<hr />
+<p><em>Recomputation script and full output: <code>recompute-cdt.py</code> / <code>recompute-cdt-output.txt</code>, filed with this report in the project folder <code>tim-project/cdt-eft/</code>. Data: DESI DR2 BAO, arXiv:2503.14738 Table IV; Planck 2018 parameters; symmetron references: Hinterbichler &amp; Khoury (2010), Burrage &amp; Sakstein (2018).</em></p>
+<hr>
+<p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-cdt-eft-report.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+</main>
+</body>
+</html>

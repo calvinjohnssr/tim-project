@@ -17,6 +17,7 @@
 </header>
 <nav class="main"><div class="wrap">
 <button data-view="home" class="active">Home</button>
+<button data-view="recent">Last 24 hours</button>
 <button data-view="timeline">Version timeline</button>
 <button data-view="claims">Claim ledger</button>
 <button data-view="predictions">Predictions</button>
@@ -43,6 +44,14 @@
 <div class="stat"><div class="stat-v">+61.9</div><div class="stat-l">FW-E Planck penalty at its fiducial point (Δχ², point evaluation) — the full-Planck evidence is still outstanding</div></div>
 <div class="stat"><div class="stat-v">D3 RUNNING</div><div class="stat-l">Full-Planck evidence for ΛCDM, CPL, FW-E, FW-M, MF-1 — the named remainder, now in progress (Stage B — Alt A+B)</div></div></div>
 <p class="small">Plain-language guide to the scores: a claim can <b>hold up</b>, hold up <b>partly</b>, <b>not hold up</b>, or be something we <b>can't verify</b> from the record. Δln Z ("delta log evidence") is how strongly the data prefer one model over another: around ±1 is a nudge, ±3 is strong, ±5 or more is decisive. S₈ and σ₈ measure how clumpy the universe's matter is; telescopes currently measure S₈ ≈ 0.79–0.83.</p>
+</section>
+
+<section class="view" id="recent">
+<h2>Last 24 hours</h2>
+<p><span class="badge">Window: past 24 hours</span> New posts only — reports filed, papers received, studies completed, run-stage handoffs, site milestones — newest first. The window is enforced in your browser: anything older than 24 hours drops off on its own, so this section resets continuously and starts again as new work lands. <span id="recent-when" class="small"></span></p>
+<div id="recent-list"><p class="small">Loading the last 24 hours…</p></div>
+<p class="small" id="recent-empty" hidden>Nothing in the last 24 hours — the window resets as new work lands.</p>
+<p class="small">Everything posted here also lands permanently in the Version timeline, the Claim ledger and the <a href="docs.html">Document Library</a> — this feed is only the rolling window. Feed data: <a href="recent.json">recent.json</a>.</p>
 </section>
 
 <section class="view" id="timeline">
@@ -521,6 +530,34 @@ function showView(id){views.forEach(s=>s.style.display=(s.id===id)?'':'none');na
 navBtns.forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
 // If JS runs, default to Home view only; without JS all sections stack visibly.
 showView('home');
+// Last 24 hours feed — the 24-hour window is enforced here, in the browser:
+// entries older than 24 hours at view time are hidden, so the section resets
+// itself continuously between deploys. Data: recent.json (newest first).
+const recentList=document.getElementById('recent-list');
+const recentEmpty=document.getElementById('recent-empty');
+const recentWhen=document.getElementById('recent-when');
+let recentEntries=[];
+const fmtCST=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',month:'short',day:'numeric',hour:'numeric',minute:'2-digit',hour12:true});
+function renderRecent(){
+  const cutoff=Date.now()-24*3600*1000;
+  const fresh=recentEntries.filter(e=>{const t=Date.parse(e.ts);return !isNaN(t)&&t>cutoff;});
+  recentList.innerHTML='';
+  fresh.forEach(e=>{
+    const art=document.createElement('article');art.className='version recent-item';
+    const when=document.createElement('p');when.className='vmeta';
+    when.textContent=fmtCST.format(new Date(e.ts))+' CST \u00b7 '+e.kind;
+    const h=document.createElement('h3');
+    const a=document.createElement('a');a.href=e.href;a.textContent=e.title;h.appendChild(a);
+    const p=document.createElement('p');p.textContent=e.text;
+    art.appendChild(when);art.appendChild(h);art.appendChild(p);
+    recentList.appendChild(art);
+  });
+  recentEmpty.hidden=fresh.length>0;
+  recentList.hidden=fresh.length===0;
+  if(recentWhen)recentWhen.textContent=fresh.length+' post'+(fresh.length===1?'':'s')+' in the window right now.';
+}
+fetch('recent.json').then(r=>r.json()).then(d=>{recentEntries=(d.entries||[]);renderRecent();setInterval(renderRecent,60000);})
+ .catch(()=>{recentList.innerHTML='';recentEmpty.hidden=false;recentEmpty.textContent='The feed could not be loaded — the Timeline and the Document Library carry the full record.';});
 // Claim ledger search + filter
 const q=document.getElementById('claim-search');
 const rows=[...document.querySelectorAll('#claims-table tbody tr')];
