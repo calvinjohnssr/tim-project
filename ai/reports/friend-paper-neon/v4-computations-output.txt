@@ -1,0 +1,36 @@
+/home/hatch/workspace/friend-paper-neon/v4-computations.py:56: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  val, _ = quad(lambda zp: oneplusw(zp)/(1.0+zp), 0, z, epsabs=1e-12)
+========================================================================
+1. R3 birefringence band from beta_3 = 11/200 and the filed excursions
+   canonical Dpsi = 0.1338 M_Pl -> beta = 0.2108 deg
+   Jordan    Dpsi = 0.1682 M_Pl -> beta = 0.2650 deg
+   band = [0.211, 0.265] deg ; joint ACT+Planck = 0.277 +- 0.057
+   pull lower edge: 1.16 sigma ; chi2 = 1.35
+   pull midpoint  : 0.69 sigma ; chi2 = 0.47
+   pull upper edge: 0.21 sigma ; chi2 = 0.04
+   measurement 1-sigma interval [0.220,0.334]; overlap = 0.045 deg = 83% of the band
+========================================================================
+2. Excursion fraction on the adopted trajectory (Model v2 w(z), repair S2.5)
+   shape integral: Dpsi(total) = 0.3296 M_Pl (shape normalization only),
+   Dpsi(z<0.5) = 0.1804 M_Pl -> excursion fraction f = 0.547
+   (registered envelope from the deeper pass: f in [0.45, 0.65])
+   sharpened beta(z~0.5) = f x band = [0.115, 0.145] deg
+   registered scored envelope (deeper pass S3): [0.10, 0.17] deg
+========================================================================
+3. PPN profile gamma(r)-1 = -2.96e-6 * beta^(6/5) * (r/AU)^(8/5)
+   beta = 1 (excluded by Oklo)  Cassini ray b=1.6 R_sun : gamma-1 = -1.16e-09
+   beta = 1 (excluded by Oklo)  Mercury orbit           : gamma-1 = -6.48e-07
+   beta = 1 (excluded by Oklo)  1 AU                    : gamma-1 = -2.96e-06
+                                force ratio F_psi/F_N (1 AU) = 2.96e-06
+   beta = beta_max = 4.1e-8     Cassini ray b=1.6 R_sun : gamma-1 = -1.59e-18
+   beta = beta_max = 4.1e-8     Mercury orbit           : gamma-1 = -8.85e-16
+   beta = beta_max = 4.1e-8     1 AU                    : gamma-1 = -4.04e-15
+                                force ratio F_psi/F_N (1 AU) = 4.04e-15
+========================================================================
+4. R1 proton lifetime: channel scalings from the dim-6 anchor at M0
+   dim-6 at M0 (mediator forbidden by Z3^B charge separation): 2.1e+27 yr (excluded channel)
+   dim-7: x (M0/m_p)^2 = 7.05e+27 -> tau ~ 1.5e+55 yr
+   Planck-suppressed dim-6 (deeper-pass-computations.py S5): tau ~ 1.9e45 yr  <- the floor
+   Super-K bound 2.4e34 yr -> floor is ~8e+10 x the bound (~11 orders)

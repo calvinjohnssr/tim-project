@@ -1,0 +1,38 @@
+=== 1. Exchange-law algebra (independent, analytic + numeric) ===
+q_min analytic = -3*eps/e = -0.088291   (filed: -0.0883)
+q numeric range on a in [0.02,1]: [-0.088291, -0.000006]  (filed: [-0.0883, 0])
+a=0.300: 1-T =  0.667%   w_A = 0.0064
+a=0.676: 1-T =  4.931%   w_A = 0.0294
+a=1.000: 1-T =  7.398%   w_A = 0.0102
+filed: -0.67% / +0.0064 (a=0.3); -4.93% / +0.0294 (a_c); -7.40% / +0.0102 (a=1); asymptote -7.69%
+asymptote 1-exp(-eps) = 7.688%
+
+=== 2. Closure deltaQ = Q * delta_A (numeric check) ===
+a        q from d ln rho_A/d ln a + 3    q direct
+0.300        -0.019221                -0.019221
+0.500        -0.064796                -0.064796
+0.676        -0.088290                -0.088291
+0.850        -0.065350                -0.065351
+1.000        -0.030751                -0.030514
+Gamma(a) = -Q/rho_A = 3 H eps u e^-u depends on a (and background H) only -> perturbing rho_A at fixed a gives deltaQ = Q delta_A. Closure CONFIRMED as forced by the law's form.
+
+=== 3. Completion M rocket-term sign (controlled toggle) ===
+D(1) E = 75.822378   D(1) M = 76.932147   M/E = 1.01464  (>1: enhancement)
+term sign: q<0 and theta_A<0 => -q*theta_A/Hc contribution to d(theta/Hc)/dx is negative, |theta| grows: anti-drag, CONFIRMED consistent with derivation doc Sec.4 and with M > E above.
+
+=== 4. Completion G excursion (exact percentages) ===
+G vs E: +6.48%   G vs M: +4.94%   (filed text says '+5%')
+Double-counting diagnosis: G's continuity eq. carries +3 w_A delta_A (background dilution booked again in the closure) while delta p_A uses the Hu form for a separately-conserved fluid; the action-faithful system has delta p_A = 0 and a source-free continuity eq. Diagnosis CONFIRMED as stated in derivation Sec.5.
+
+=== 5. Independent sigma8 anchor: stock classy LCDM ===
+classy sigma8() = 0.8232   (filed anchor: 0.8233)
+
+=== 6. S8 pulls vs growth data ===
+LCDM (integrator)          S8=0.8415   DES Y6: +4.37sig  KiDS-Legacy: +1.39sig  Planck: +0.73sig
+CPL (integrator)           S8=0.8218   DES Y6: +2.73sig  KiDS-Legacy: +0.36sig  Planck: -0.78sig
+FW-E (integrator)          S8=0.7975   DES Y6: +0.71sig  KiDS-Legacy: -0.92sig  Planck: -2.65sig
+FW-E (CLASS fork, filed)   S8=0.8153   DES Y6: +2.19sig  KiDS-Legacy: +0.02sig  Planck: -1.28sig
+FW-M (integrator)          S8=0.8092   DES Y6: +1.68sig  KiDS-Legacy: -0.31sig  Planck: -1.75sig
+FW-G (diagnostic)          S8=0.8491   DES Y6: +5.01sig  KiDS-Legacy: +1.79sig  Planck: +1.32sig
+
+Note: KiDS-Legacy error 0.019 is the symmetrised value filed in results-by-stage.md; DES Y6 0.789 +/- 0.012 and Planck 0.832 +/- 0.013 as specified for this check.

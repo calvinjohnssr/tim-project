@@ -1,0 +1,30 @@
+# PhD-2 Study 09 — Quantum Gravity Programmes & Foundations: No-Go Theorems, Swampland, Selection
+
+*Project questions served: (Q1) Rule 30 benchmark item 8 — quantum-gravity dynamics with a controlled semiclassical limit: does any programme's current state change the benchmark's scoring of Tim (or of anyone)? (Q2) Weinberg's self-tuning no-go is load-bearing in the audits (Λ item) — what is its exact modern status, and do the sequestering/well-tempered descendants move it? (Q3) Are there *theorem-grade* (not conjecture-grade) constraints the project is not yet using?*
+
+## Frontier state
+
+**No programme crossed the benchmark's bar; the honest map is now comparative.** The useful 2025 framing is the *relative vs absolute swampland* distinction (EPL perspective, "The absolute swampland"): each programme (string theory, asymptotic safety, LQG) defines its own relative landscape/swampland; only the *intersection* — constraints every programme agrees on — would be framework-independent law. Of the three conjectures that paper tracks across string theory and asymptotic safety (no global symmetries, weak gravity, de Sitter), **no-global-symmetries** has the widest independent support (it also follows from black-hole arguments programme-independently); the **de Sitter** conjecture remains string-motivated and contested elsewhere; the **weak gravity** conjecture sits between. For the project this yields a usable grading: constraints Tim's framework might violate should be cited at their true grade — theorem (Lovelock, Ostrogradsky, Coleman–Mandula, Weinberg–Witten, Nielsen–Ninomiya, Distler–Garibaldi within scope), strong argument (no global symmetries), or conjecture (dS swampland, distance conjecture). The audits already grade Weinberg 1989 correctly (theorem, four hypotheses); v4 should grade every foundations citation this way.
+
+**Programme status, one line each (unchanged in kind from the PhD tier, updated in detail):**
+- *String/M-theory:* holography gives exact QG in AdS; controlled dS vacua remain unestablished (2025 candidate constructions hold only at leading order, per their authors). Landscape counting (~10⁵⁰⁰) is a selection problem, not a solution.
+- *Asymptotic safety:* interacting UV fixed point with finitely many relevant directions — the only programme whose structure *promises* parameter reduction; conditional matter-sector results (e.g., top-mass relations) exist, but no SM derivation, and its swampland is the least charted (the EPL paper's point).
+- *LQG:* quantizes geometry (spin networks, discrete area spectra) with the Immirzi parameter fitted to black-hole entropy; dynamics (spin-foam amplitudes) and matter coupling remain open; no SM content.
+- *CDT / causal sets / GFT:* continuum limits and phase structure studied; matter by hand; no SM content.
+- *Gravity-mediated entanglement (BMV-type proposals):* the one QG-adjacent experiment approaching feasibility tests whether gravity is quantum at all — and, as the frontier assessments note, **all five programmes predict the same answer**, so it cannot rank them. Filed here because v4 will be asked: it is a real experiment with zero discriminating power for this project's questions.
+
+**Self-tuning after Weinberg: the descendants are known quantities.** Vacuum-energy sequestering (Kaloper–Padilla) evades the letter of the no-go by global (four-volume) terms and pays with known structural costs: it requires a finite total four-volume (in tension with eternal de Sitter futures), is non-local in a way that sits awkwardly with causal evolution, and leaves a residual Λ tied to the spacetime average of the trace — a *reparametrization with teeth*, not a prediction of the value. Well-tempered and related degravitation descendants similarly trade the no-go's hypotheses for specific tunings or future boundary conditions. **Net for the project:** the repair's Λ verdict (NOT REPAIRABLE as a prediction; integration constant chosen, V₀ shot, portal reintroduces a ~10⁵² radiative exposure) is not softened by any descendant mechanism that Tim's action contains — none of them is in his action. If a future version imports sequestering, it imports the four-volume finiteness cost with it, and the audit should say so in advance.
+
+**One theorem-grade item the project has underused: no global symmetries.** Tim's R1 repair needs a *selection rule* in the scalar sector. If that rule is an exact global symmetry, the no-global-symmetries argument (black-hole remnant/entropy reasoning; supported across programmes) says it cannot be exact in a UV-complete theory — it must be gauged or discrete-gauge (a Z_n from a broken gauge symmetry is safe; the Leontaris PS model's Z_n is of the safer discrete type, with domain-wall costs). v4's R1 construction (Study 06's lead) should therefore specify the rule as a *discrete gauge* symmetry from the start. This is a concrete design constraint the foundations literature hands the particle sector — the sweep's clearest cross-field transfer.
+
+## Decisive tests / what would have to be true
+
+- Nothing in this cluster is decided by near-term experiment for the project's purposes; the cluster's function is grading and design constraints, and v4 should use it that way rather than as a source of new claims.
+
+## Lead for the deeper pass / v4
+
+**Adopt the three-grade citation standard (theorem / strong argument / conjecture) project-wide, and apply the no-global-symmetries constraint to the R1 selection rule's design** (discrete gauge, not global). Small, concrete, and it hardens the repair's most conditional fix against the one foundations objection that would otherwise be fatal at the UV level.
+
+## Sources (primary)
+
+Weinberg, Rev. Mod. Phys. 61 (1989) 1; Kaloper & Padilla (sequestering, 2014– ); "The absolute swampland," EPL perspective (2025–26); "Asymptotic safety, quantum gravity, and the swampland: a conceptual assessment," arXiv:2502.12290; Banks & Seiberg (2011) and Harlow & Ooguri (2018) for no-global-symmetries; McAllister et al. (2025) for the dS-candidate status; the project's own missing-from-unified-field-theory.md for the standing benchmark text.

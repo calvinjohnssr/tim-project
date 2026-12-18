@@ -1,0 +1,63 @@
+==============================================================================
+RUN A -- late universe, ICs (phi,q) = (0.05, 0.04) at z=3 (radiation incl.)
+ z= 3.000  E=4.41104  w=-0.9432  Om_phi=0.0120  aK=0.00219  aB=+0.000096  Dkin=0.002186  cs2=0.7599
+ z= 2.000  E=2.88704  w=-0.9767  Om_phi=0.0272  aK=0.00201  aB=+0.000046  Dkin=0.002007  cs2=0.9141
+ z= 1.000  E=1.61957  w=-0.9782  Om_phi=0.0845  aK=0.00581  aB=+0.000079  Dkin=0.005812  cs2=0.9894
+ z= 0.500  E=1.10875  w=-0.9635  Om_phi=0.1759  aK=0.02031  aB=+0.000244  Dkin=0.020310  cs2=0.9975
+ z= 0.000  E=0.70826  w=-0.9142  Om_phi=0.4018  aK=0.10949  aB=+0.001229  Dkin=0.109494  cs2=0.9840
+ min D_kin = 0.001919 at z = 2.317   (v11.4 solver: 0.001919)
+ min c_s^2 = 0.7599 at z = 3.000   (v11.4 solver: 0.7601)
+ w(2)=-0.9767  w(0.5)=-0.9635  w(0)=-0.9142   (v11.4 solver: -0.9767 / -0.9633 / -0.9142)
+
+ CPL projection (fit 0<=z<=2): w0 = -0.9257, wa = -0.0968
+ Caldwell-Linder thawing band approx: wa in [-0.223, -0.074]
+ vs DESI+CMB: w0 -2.41 sigma | wa +2.85 sigma
+ vs DESI+CMB+Pantheon+: w0 -1.60 sigma | wa +1.64 sigma
+ vs DESI+CMB+Union3: w0 -2.87 sigma | wa +2.84 sigma
+ vs DESI+CMB+DES-Y5: w0 -2.90 sigma | wa +2.54 sigma
+
+==============================================================================
+RUN B -- early universe: (phi,q) = (0.05, 0) at z=1e6 -> 0, ONE run
+ z=   1000000.0  Om_psi=2.516e-21  w=-1.0000  phi=0.0500  q=+0.00000
+ z=      1089.2  Om_psi=4.404e-10  w=-1.0000  phi=0.0500  q=+0.00000
+ z=         3.0  Om_psi=1.152e-02  w=-0.9980  phi=0.0527  q=+0.00817
+ z=         0.0  Om_psi=4.057e-01  w=-0.9152  phi=0.1851  q=+0.31657
+ BBN run (start z=4e9): Om_psi(4e9) = 9.859e-36 | Om_psi(1090) = 4.432e-10 | w(0) = -0.9152
+ Bounds: persistent early-DE fraction Om_e <~ 0.04-0.06; ACT DR6 f_EDE < 0.12 (95%).
+
+==============================================================================
+ALGORITHM v1 -- DESI DR2 BAO, corrected trajectory (Run A w(z), Om_m = 0.30)
+ Corrected model (Run A)   : chi2 =   9.3 (13 pts), best s = 29.900, implied r_d = 148.8 Mpc
+ LCDM Planck Om=0.315      : chi2 =  14.6 (13 pts), best s = 29.925, implied r_d = 148.6 Mpc
+ DESI CPL                  : chi2 =   9.9 (13 pts), best s = 30.000, implied r_d = 148.3 Mpc
+ Ledger (Run B raw E(z), UNREPAIRED normalisation -- diagnostic of the E(0)=0.708 failure only): D_C(5)/(c/H0) = 2.012 | age = 16.10 Gyr | H(5)/H0 = 8.07
+ (Comparison: LCDM 1.786 / 13.79 / 8.29 ; CPL 1.795 / 13.80 / 8.20 ; v11.4 solver 1.801 / 13.86 / 8.10)
+
+==============================================================================
+LINEAR GROWTH -- QS mu, Sigma (alpha_M = alpha_T = 0, M_* = M_Pl):
+ mu = 1 + aB^2/(cs2 Dkin), Sigma = 1 + aB^2/(2 cs2 Dkin). Growth from z=3,
+ both models normalised identically there; sigma8_LCDM(0) = 0.811.
+ z= 2.0: alpha_B=+0.000046  mu_QS = 1.00000  Sigma_QS = 1.00000
+ z= 1.0: alpha_B=+0.000079  mu_QS = 1.00000  Sigma_QS = 1.00000
+ z= 0.5: alpha_B=+0.000244  mu_QS = 1.00000  Sigma_QS = 1.00000
+ z= 0.0: alpha_B=+0.001229  mu_QS = 1.00001  Sigma_QS = 1.00001
+ D(0)/D(3): model 3.5919 | LCDM 3.5919 | ratio 1.0000
+ Implied sigma8(0) = 0.811 -> S8 = 0.811
+   (Planck S8 = 0.832 +- 0.013 ; KiDS-Legacy 0.815 +0.016/-0.021 ; DES Y6 0.789 +- 0.012)
+ z=0.38 (BOSS DR12): model f*sigma8 = 0.545 | LCDM = 0.545 | data = 0.497 +- 0.045  (model +1.08 sigma, LCDM +1.08 sigma)
+ z=0.51 (BOSS DR12): model f*sigma8 = 0.517 | LCDM = 0.517 | data = 0.458 +- 0.038  (model +1.57 sigma, LCDM +1.57 sigma)
+ z=0.61 (BOSS DR12): model f*sigma8 = 0.496 | LCDM = 0.496 | data = 0.436 +- 0.034  (model +1.77 sigma, LCDM +1.77 sigma)
+ z=0.70 (eBOSS DR16 LRG): model f*sigma8 = 0.478 | LCDM = 0.478 | data = 0.473 +- 0.041  (model +0.11 sigma, LCDM +0.11 sigma)
+
+==============================================================================
+STATIC SECTOR -- u [1 + 0.75 a2 (u/M_gal^2)^4] = J_src, both source branches
+ Mercury  0.387 AU | papers: J = bare x Phi_N  : u = 3.808e-24 GeV^2 | K_eff = 2.83649 | |g-1|_5th = 4.59e-16 | |g-1|_dis = 1.24e-60
+ Mercury  0.387 AU | bare: J = M/(4 pi Mpl r^2): u = 1.371e-22 GeV^2 | K_eff = 3.0882e+06 | |g-1|_5th = 4.21e-22 | |g-1|_dis = 1.60e-57
+ Venus    0.723 AU | papers: J = bare x Phi_N  : u = 1.572e-24 GeV^2 | K_eff = 1.05341 | |g-1|_5th = 3.54e-16 | |g-1|_dis = 2.11e-61
+ Venus    0.723 AU | bare: J = M/(4 pi Mpl r^2): u = 1.068e-22 GeV^2 | K_eff = 1.13611e+06 | |g-1|_5th = 3.28e-22 | |g-1|_dis = 9.73e-58
+ Earth    1.000 AU | papers: J = bare x Phi_N  : u = 6.252e-25 GeV^2 | K_eff = 1.00133 | |g-1|_5th = 1.95e-16 | |g-1|_dis = 3.34e-62
+ Earth    1.000 AU | bare: J = M/(4 pi Mpl r^2): u = 9.379e-23 GeV^2 | K_eff = 676150 | |g-1|_5th = 2.88e-22 | |g-1|_dis = 7.51e-58
+ Disformal deformation at 1 AU (papers' branch): X/M_dis^4 = 1.67e-62
+ M_Pl(red) = 2.4353e+18 GeV | AU = 7.5812e+26 GeV^-1 | Phi_N(1AU) = 9.871e-09 | Cassini |g-1| < 2.3e-5
+
+ALL STAGES DONE

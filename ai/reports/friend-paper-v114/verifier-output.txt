@@ -1,0 +1,8 @@
+P_0=4.633e+113 Pa | M_gal=1.794e-12 GeV | P_crit=7.752e+24 Pa
+chi=0.68 -> r_ph=2.0502 -> df/f=0.29%
+chi=0.88 -> r_ph=1.6151 -> df/f=1.25%
+chi=0.98 -> r_ph=1.2395 -> df/f=4.48%
+1 AU X^3: |psi'|=1.607e-44 GeV^2 | K_eff=1.000000 | |gamma-1|_dis=1.67e-93 | |gamma-1|_tot=1.95e-16
+Baseline: w(2.0)=-0.9767 | w(0.5)=-0.9633 | w(0)=-0.9142
+Baseline stability: min(D_kin)=0.001919 | min(c_s^2)=0.7601
+27-run grid: min(D_kin)=0.000444 | min(c_s^2)=0.5355

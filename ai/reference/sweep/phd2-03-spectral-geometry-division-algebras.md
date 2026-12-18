@@ -1,0 +1,24 @@
+# PhD-2 Study 03 — Spectral Geometry, Division Algebras, and the Selection Problem
+
+*Project questions served: (Q1) Rule 30 benchmark items 1–3 — can any current programme *derive* (not input) the gauge group, three generations, and the Yukawa sector? (Q2) The repair's named open problem: a ψ-dependent finite spectral geometry D_F(ψ) whose spectral action is minimized at the SM point. (Q3) Does the Furey–Hughes triality construction change what Tim's Path B would need to supply?*
+
+## Frontier state
+
+**Furey–Hughes is confirmed and is representation theory, full stop.** Furey & Hughes, *Phys. Lett. B* 865 (2025) 139473, identify su(3)⊕su(2)⊕u(1) inside tri(ℂ)⊕tri(ℍ)⊕tri(𝕆); Ψ₊ and Ψ₋ supply two generations of irreps (sterile neutrinos included), and a defined *Cartan factorization* recasts the V sector as spinor ⊕ conjugate-spinor, yielding the third generation — with the Higgs representation sitting inside the same V sector. What the paper does **not** contain: a Lagrangian, a kinetic term, masses, mixings, or a reason the construction is *selected*. Furey's own roadmap (Ann. Phys. 2025, 2400323, "An Algebraic Roadmap of Particle Theories, Part II") scores the broader ℂ⊗ℍ⊗𝕆 programme against five checkpoints — Coleman–Mandula compliance, fermion doubling, chirality without ad-hoc projectors, exclusion of low-energy U(1)_{B−L}, and three generations — and is candid that the checkpoints are structural, not dynamical.
+
+**NCG's status is unchanged in kind.** The Chamseddine–Connes spectral action derives the SM gauge group + Higgs + gravity from Tr f(D/Λ) *given* the finite algebra A_F = ℂ ⊕ ℍ ⊕ M₃(ℂ), the fermion representation, and N_gen = 3 as inputs; the original Higgs-mass output (~170 GeV) failed and was repaired by the σ-field extension (≈125 GeV). No published work derives A_F from a dynamics; classification results single it out only under fitted hypotheses (irreducibility, KO-dimension 6 mod 8, first-order condition). The 2025–26 literature adds reformulations, not a selection principle. A March 2026 Baez–Schwahn conjecture (SM gauge group as an intersection of maximal subgroups of F₄ preserving ℂP² inside 𝕆P²) circulates in note form; it is explicitly presented by its authors as *not* an explanation of the SM, and the sweep files it as a flagged conjecture, not a result.
+
+**The selection problem is the field's own named gap.** Across NCG, division algebras, and string compactifications alike, the pattern the project's benchmark documented holds: representations can now be *matched* to three generations by at least two independent programmes (NCG by input; Furey–Hughes by construction), and in neither case does a dynamics pick the structure. The missing object is uniform: **an action on the space of finite geometries/algebraic data whose extremum is the SM point.** Tim's D2/E2 object (a ψ-dependent D_F) is one parametrization of exactly this gap — the repair's MaVaN analysis showed the specific M_R(ψ) realization is either unstable (|β_ν| ≈ 20 where active) or inert (≲1% where allowed), which closes Tim's *version* of the route without closing the route.
+
+## Decisive tests / what would have to be true
+
+- Any claimed selection dynamics must extremize over a space that *contains non-SM points* and must output at least one number not used in its construction (a mass ratio, a mixing angle, or N_gen against a counterfactual). Nothing in the current literature passes this test; it is the test v4 should print at the head of its unification section.
+- For Furey–Hughes specifically: a kinetic/action principle on the triality triple, or an embedding into a spectral triple with a Dirac operator whose coefficients are the Yukawas — either would convert representation-matching into the beginnings of dynamics.
+
+## Lead for the deeper pass / v4
+
+**Reframe the project's "missing object" as a variational problem and prove the elementary obstruction:** for any spectral action Tr f(D(ψ)/Λ) with D depending on a single scalar ψ, the ψ-dependence enters through finitely many trace moments; show (or refute) that the resulting effective potential for the finite-geometry moduli is a polynomial in traces whose SM-point extremum requires coefficient tuning of the same order as the Yukawa tuning it was meant to explain. If the obstruction holds, it is a theorem-level closure of the D_F(ψ) route — the strongest negative result available to v4. If it fails, the failure point is the construction.
+
+## Sources (primary)
+
+Furey & Hughes, PLB 865 (2025) 139473; Furey, Ann. Phys. (Berlin) 2025, 2400323 (roadmap/checkpoints); Chamseddine & Connes, spectral-action framework papers (incl. the σ-field Higgs repair, 2012); Devastato, Lizzi & Martinetti on finite-spectral-triple classification; Baez–Schwahn (2026, note form — flagged conjecture).

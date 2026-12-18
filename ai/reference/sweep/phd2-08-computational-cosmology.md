@@ -1,0 +1,24 @@
+# PhD-2 Study 08 — Computational Cosmology: Boltzmann Codes, Emulators, Evidence, and Simulation-Based Inference
+
+*Project questions served: (Q1) The project's Algorithm v2 scored models on compressed statistics (BAO + distance priors + binned SNe + fσ₈ points) and stated its own boundary (no full CMB likelihood, no Boltzmann perturbations). What does the current computational frontier make feasible for the next stage? (Q2) The repair's top open computation — implement and score the Q(a) exchange with a growth run — needs a concrete, costed implementation path.*
+
+## Frontier state
+
+**The cost barrier that shaped Algorithm v2 has fallen.** A full Bayesian analysis (parameter estimation *and* evidence) that classically costs ~10⁶ Einstein–Boltzmann solver calls (CLASS evidence run ≈ 30,000 CPU-hours in the CONNECT validation) now runs in days: (i) *emulators* — CosmoPower-JAX and CONNECT (neural surrogates of CLASS/CAMB observables) reproduce solver outputs at a minute fraction of the cost, with CONNECT+PolyChord evidence validated against direct CLASS evidence (Sørensen et al., JCAP 03 (2025) 043); (ii) *differentiable pipelines* — JAX + NumPyro + gradient MCMC (HMC/NUTS) plus evidence-from-posterior-samples (learned harmonic mean, `harmonic`) complete a 37–39-dimensional Stage-IV analysis in ~2 days on 12 GPUs vs ~8 months on 48 CPU cores for the traditional route (the "future of likelihood-based inference" programme paper, 2025–26). Prior-sensitivity pathologies of evidence ratios (documented in the project's PhD tier) remain the user's responsibility — the machinery computes the number; it does not choose the priors.
+
+**Simulation-based inference is powerful and has a named failure mode the project must respect.** Field-level SBI (CNN posteriors from N-body/hydro fields) now matches summary-statistic inference where simulators agree — and fails *catastrophically* out-of-distribution: models trained on one N-body code/resolution and tested on another (especially AMR vs non-AMR) return biased posteriors larger than the hydrodynamic effects being measured (Bayer et al., ApJ 2025, the field-level code-comparison study). Smoothing and OOD metrics (PQMass) mitigate but do not abolish this. *Consequence:* for a single bespoke model like UDO-EFT — where the "simulator" is a hand-patched CLASS fork — SBI is the wrong tool at this stage; the right stack is: patched solver → emulator trained on the patched solver → gradient MCMC + evidence, with solver-verification (the project's five-point standard: convergence, constraint recovery, cross-code agreement, IC sensitivity, hyperbolicity scope) applied to the patch first.
+
+**The patched-solver step is the real bottleneck, and it is specific.** Tim's CLASS/hi_class fragments set the condensate closures (c_s,A², π_A) by hand. The repair replaced those with derived closures (Study 02/04: GDM-parametrized condensate). A defensible implementation therefore means: (1) implement the condensate as a GDM fluid with the repaired (w_A(a), c_s,A²(a), π_A) functions, (2) add the Q(a) exchange as an explicit energy-transfer term in the background *and* perturbation equations (the abstract's ρ_A(a) law is background-only; the perturbation-side exchange is genuinely new work), (3) verify against unmodified CLASS on the CDM limit (Q → 0, c_s² → 0 must reproduce ΛCDM spectra to solver precision), (4) only then emulate and sample.
+
+## Decisive tests / what would have to be true
+
+- The Q → 0 regression test is the gate: a patch that cannot reproduce ΛCDM in its own CDM limit cannot score anything.
+- Evidence comparisons must fix priors *across* models on shared parameters and report the prior-sensitivity of Δln Z, per the project's standing Bayesian standard.
+
+## Lead for the deeper pass / v4
+
+**Costed implementation plan for the Q(a) growth run** (the repair's open deliverable #1, and the framework's only route off exact CDM behaviour): GDM-fluid implementation in a CLASS fork → CDM-limit regression → emulator → joint likelihood (CMB distance priors + full-shape BAO + SNe + fσ₈) with evidence vs ΛCDM and CPL. Every stage has a published, validated tool in the current literature; nothing in the plan requires new methodology. Estimated character: a research-code project of weeks, not a new field — v4 should carry the plan with its gates stated, and the deeper pass should prototype stage (1)–(3) if time allows.
+
+## Sources (primary)
+
+Sørensen, Hannestad, Nygaard & Tram, JCAP 03 (2025) 043 (CONNECT evidence); Spurio Mancini et al. (CosmoPower) and Piras & Spurio Mancini (CosmoPower-JAX); "The future of cosmological likelihood-based inference" (2025–26 programme paper: emulation + differentiable programming + harmonic evidence); Bayer et al., ApJ (2025) (field-level SBI code comparison and OOD failure); Blas, Lesgourgues & Tram (CLASS, 2011) and the hi_class literature (Horndeski in CLASS) for the patch target.

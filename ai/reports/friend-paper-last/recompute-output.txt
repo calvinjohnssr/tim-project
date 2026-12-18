@@ -1,0 +1,88 @@
+========================================================================
+1. PRINTED SCALE ARITHMETIC
+========================================================================
+V0^(1/4)/Lambda_a = 4.0409   (printed: 4.04)
+rho_DE = 2.5145e-47 GeV^4 ; rho_DE^(1/4) = 2.239 meV   (printed V0^(1/4): 2.25 meV -- the measured scale restated)
+hbar*a0/c = 2.5468e-34 eV ; Lambda_a^2/M_Pl = 1.2732e-34 eV ; ratio = 2.0003
+  -> printed pair is consistent with hbar*a0/c = 2*Lambda_a^2/M_Pl, a formula the document does not print.
+a0 vs SPARC central: 0.17 sigma (sys)
+
+========================================================================
+2. B_mu SECTOR: QUADRATIC FLUCTUATION ANALYSIS (from the printed L_B)
+   L_B = -1/4 F^2 - (lam/4)(B^2 + M_B^2)^2,  signature -,+,+,+
+========================================================================
+Hessian of the potential at the condensate minimum (basis b0,bx,by,bz):
+⎡     2             ⎤
+⎢2⋅M_B ⋅λ_B  0  0  0⎥
+⎢                   ⎥
+⎢    0       0  0  0⎥
+⎢                   ⎥
+⎢    0       0  0  0⎥
+⎢                   ⎥
+⎣    0       0  0  0⎦
+Eigenvalues: {2*M_B**2*lambda_B: 1, 0: 3}
+-> Rank one: only the norm (b0, rest-frame) direction is massed.
+   (1/2) m^2 = lambda_B*M_B^2  =>  m^2 = 2*lambda_B*M_B^2,
+   i.e. the document's m_B = sqrt(2 lambda_B) M_B is the mass of the
+   AUXILIARY norm direction. Transverse bx,by (and bz) get NO mass
+   term at quadratic order: transverse photons are exactly massless
+   at tree level. Confirmed by direct expansion.
+
+--- Longitudinal (khronon) dispersion ---
+EOM matrix [[k^2-m_B^2, k*w],[k*w, w^2]] ; determinant = -m2*omega**2
+-> det = -m_B^2 * omega^2 : nontrivial solutions exist ONLY at
+   omega = 0. The scalar/longitudinal sector has NO propagating mode
+   at quadratic order (no massive wave, no ghost pole): the khronon
+   gradient term is absent because F^(B) vanishes identically on a
+   pure gradient. The constraint degenerates (pole in b0 response)
+   at k = m_B -- a strong-coupling locus, not a 'ghost threshold'.
+
+--- Khronon kinetic term via tau = t + pi ---
+V_quad(pi) = M_B**4*lambda_B*pidot**2  -- depends on pidot only through the
+auxiliary b0 = -M_B*pidot; pi itself carries NO (grad pi)^2 term at
+quadratic order: c_s(khronon) = 0 identically in this action.
+
+========================================================================
+3. OPTICAL METRIC: WEAK-FIELD POTENTIALS (linear order)
+   g_tilde = exp(-2phi) g - 2 sinh(2phi) A A,  A_mu = (-1,0,0,0)
+========================================================================
+g_tilde_00 = 4*Phi_N*phi - 2*Phi_N - 2*phi - 1  -> Phi_tilde = Phi_N + phi
+g_tilde_ij = 4*Phi_N*phi - 2*Phi_N - 2*phi + 1  -> Psi_tilde = Phi_N + phi
+-> Phi_tilde = Psi_tilde at linear order: the document's weak-field
+   lensing claim HOLDS for the metric as written (Bekenstein form).
+
+========================================================================
+4. BULLET CLUSTER MAGNETIC PRESSURE (canonical set, cf. v3 ledger O-4)
+========================================================================
+p_B = 3.979e-14 erg/cm^3 ; p_ram = 4.197e-10 ; p_B/p_ram = 9.48e-05
+-> Magnetic pressure is ~1e-4 of ram pressure: 'MHD braking' cannot
+   be the agent that separates gas from galaxies; ram pressure /
+   collisional hydrodynamics is, as in the standard reading.
+
+========================================================================
+5. DESI DR2 POSITION OF THE SERIES TRAJECTORY (for the PARTIAL line)
+   (v23.1 prints no w(z) of its own; the series trajectory is the
+    handbook's (w0, wa) = (-0.9083, -0.1553), DESI+CMB centrals
+    (-0.42 +- 0.21, -1.75 +- 0.58), arXiv:2503.14738)
+========================================================================
+w0 distance: 2.33 sigma ; wa distance: 2.75 sigma
+
+========================================================================
+6. WHAT CANNOT BE COMPUTED FROM THE DOCUMENT (input audit)
+========================================================================
+  - M_B (condensate VEV magnitude) -- never valued; only M_Pl and m_B ~ M_Pl
+  - lambda_B -- never valued (m_B ~ M_Pl needs M_B ~ M_Pl AND lambda_B ~ 1)
+  - m_Phi -- never valued: dust-phase perturbation sound speed, free-
+  -    streaming / subhalo survival, and the superfluid core all depend on it
+  - lambda_4, lambda_6, M_* -- never valued: no equation of state in
+  -    either phase can be formed
+  - T_c -- no formula: 'set to' the virial scale; no finite-temperature
+  -    effective potential, no order-parameter analysis
+  - v (decay constant in Phi = (rho/sqrt2) exp(i psi/v)) -- never valued;
+  -    psi is simultaneously Phi's phase and the argument of V(psi) and of
+  -    phi_tilde, with no periodicity discussion (phase vs thawing field)
+  - beta, phi_max -- never valued: no static solution, no gamma_PPN, no
+  -    Cassini number, no shadow shift can be computed
+  - f in V(psi) = V0 f(beta psi / M_Pl) -- unspecified function: no w(z)
+  - Omega_Phi h^2 -- never printed: the CMB 'PASS' has no density to check
+  - D_mu acting on Phi -- gauge group unstated

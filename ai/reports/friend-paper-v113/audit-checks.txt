@@ -1,0 +1,43 @@
+ implied dimensionless c2 from paper params ~ 1.761e+00  (script uses 0.1)
+ rough implied c3 scale ~ 2.849e+00 (script uses 0.08) -- order-of-magnitude scaling check only
+ Mgal^4 = 1.036e-47 GeV^4 ; H0^2 Mpl^2 = 1.229e-47 GeV^4
+P_0=4.633e+113 Pa | M_gal=1.794e-12 GeV | P_crit=7.752e+24 Pa
+chi=0.68 -> r_ph=2.0502 -> df/f=+0.29%
+chi=0.88 -> r_ph=1.6151 -> df/f=+1.25%
+chi=0.98 -> r_ph=1.2395 -> df/f=+4.48%
+1 AU: |psi'|=1.607e-44 GeV^2 | K_eff=1.000e+00 | |gamma-1|=1.95e-16
+
+constraint residual 3H^2-(rho_m+rho_phi): max|.|=4.438e-10
+D_kin: min=0.00047 at z=3.000 ; max=0.1087
+cs2: min=0.8940 at z=3.000 ; max=1.0042 at z=0.658  (>1 = superluminal if >1)
+w: min=-0.9906 max=-0.9147 w0=-0.9147
+Omega_phi(z=0)=0.4049 (input V0=0.72 suggests target ~0.70)
+H(z=0) in H0 units = 0.7100  (should be 1.0 by definition if H is H/H0!)
+phi range 0.0500..0.1890, dphi range 0.0200..0.3176
+
+-- cs2 formula test, canonical quintessence limit c2=c3=0 --
+P_0=4.633e+113 Pa | M_gal=1.794e-12 GeV | P_crit=7.752e+24 Pa
+chi=0.68 -> r_ph=2.0502 -> df/f=+0.29%
+chi=0.88 -> r_ph=1.6151 -> df/f=+1.25%
+chi=0.98 -> r_ph=1.2395 -> df/f=+4.48%
+1 AU: |psi'|=1.607e-44 GeV^2 | K_eff=1.000e+00 | |gamma-1|=1.95e-16
+c2=c3=0: cs2 min=1.0000 max=1.0000  Dmin=0.00040  H(0)=0.7093
+P_0=4.633e+113 Pa | M_gal=1.794e-12 GeV | P_crit=7.752e+24 Pa
+chi=0.68 -> r_ph=2.0502 -> df/f=+0.29%
+chi=0.88 -> r_ph=1.6151 -> df/f=+1.25%
+chi=0.98 -> r_ph=1.2395 -> df/f=+4.48%
+1 AU: |psi'|=1.607e-44 GeV^2 | K_eff=1.000e+00 | |gamma-1|=1.95e-16
+c3=0 only: cs2 min=0.9991 max=1.0000  Dmin=0.00040  H(0)=0.7093
+P_0=4.633e+113 Pa | M_gal=1.794e-12 GeV | P_crit=7.752e+24 Pa
+chi=0.68 -> r_ph=2.0502 -> df/f=+0.29%
+chi=0.88 -> r_ph=1.6151 -> df/f=+1.25%
+chi=0.98 -> r_ph=1.2395 -> df/f=+4.48%
+1 AU: |psi'|=1.607e-44 GeV^2 | K_eff=1.000e+00 | |gamma-1|=1.95e-16
+c2=0 only: cs2 min=0.8941 max=1.0042  Dmin=0.00047  H(0)=0.7100
+
+-- sensitivity to initial conditions (script params) --
+P_0=4.633e+113 Pa | M_gal=1.794e-12 GeV | P_crit=7.752e+24 Pa
+chi=0.68 -> r_ph=2.0502 -> df/f=+0.29%
+chi=0.88 -> r_ph=1.6151 -> df/f=+1.25%
+chi=0.98 -> r_ph=1.2395 -> df/f=+4.48%
+1 AU: |psi'|=1.607e-44 GeV^2 | K_eff=1.000e+00 | |gamma-1|=1.95e-16

@@ -1,0 +1,90 @@
+======================================================================
+1. TRANSMUTATION CASCADE
+  M_dis (S/2=34.82846) = 1822.6 GeV   (claimed 1822.6)
+  M_dis (S/2=34.8285 ) = 1822.5 GeV
+  a_0 = 1.1604e-10 m/s^2   (claimed 1.1604e-10)
+  rho_DE (with C_1loop=1.00438) = 2.5239e-47 GeV^4  (claimed 2.5239e-47)
+  rho_DE (C_1loop=1)            = 2.5129e-47 GeV^4
+  rho_crit(h=0.674) = 3.6768e-47 GeV^4 -> Omega_DE = 0.68645 (claimed 0.68645)
+  Gamma_dis = M_dis/(16 pi) = 36.26 GeV (claimed 36.26)
+  v_dis = 2*M_dis = 3.6452 TeV (claimed 3.6452)
+  omega_m,eff = 0.02242+0.11944+0.00054 = 0.14240 (claimed 0.14240)
+  Omega_m,eff = 0.14240/0.6740^2 = 0.31347 (claimed 0.31347)
+  flatness: 0.31347+0.00008+0.68645 = 1.00000
+  a0/(c*H0_local): cH0(72.81) = 7.0739e-10 -> ratio 0.1640 (claimed 0.1640; 1/2pi=0.1592)
+======================================================================
+2. GAUGE COUPLINGS
+  alpha_PS^-1 from g_PS=0.53785: 43.440 (handbook uses 43.440)
+  v19.5 single-stage with his b_eff: [58.72063675 29.56787695  7.93809957] (he claimed 59.01, 29.57, 8.47; v19.5 audit found 58.72, 29.57, 7.94)
+  v19.5 required b_eff for exact: [ 3.55945022 -3.17071466 -7.99430429] (v19.5 audit said 3.5595 and -7.994)
+  ln(M0/Mdis)=24.4897  ln(Mdis/mZ)=2.9951
+  v21.3 two-stage result: [59.00783998 29.57104736  8.46707872] (claimed 59.01, 29.57, 8.47)
+  v21.3 with alpha_PS^-1=43.440 instead of 43.440: [59.00761008 29.57081745  8.46684882]
+======================================================================
+3. LEPTOGENESIS (Davidson-Ibarra)
+  eps_CP^max at M1=M0=7.878e13, m3=0.05 eV, v=246.22: 3.878e-03 (he claims 3.88e-6)
+  ratio claimed/true = 1.00e-03; with his extra sin(2th)=0.50: eps=1.939e-03
+  M1 implied by eps=3.88e-6: 7.882e+10 GeV
+  eta_B ~ 0.025*eps*kappa: eps_true -> kappa needed for 6.12e-10: 6.31e-06
+                          eps_his  -> kappa needed: 6.31e-03
+  y_nu implied by m3 = y^2 v^2/(2 M0) = 0.05 eV: y_nu = 0.3605 (v19.5 noted 0.360, a fitted input)
+======================================================================
+4. PROTON DECAY (dim-6 at M0)
+  tau_p ~ M0^4/(alpha_PS^2 m_p^5) = 2.08e+27 yr (he claims >1e36; Super-K limit 2.4e34)
+======================================================================
+5. GAMMA_DIS / H0
+  gamma_dis(0) = 1.08025 (claimed 1.08025); 67.40*gamma = 72.81 (claimed 72.81)
+  abstract alpha_v*|delta_v| = 0.4087*0.35 = 0.14305 (handbook constant: 0.14306)
+======================================================================
+6. n_dis(z) AT RECOMBINATION AND BBN (both documents' coefficients)
+  z=1090: screen factor=0.99763339  n_dis(coef 0.00614454, handbook)=1.00613000   n_dis(coef 0.004634, abstract)=1.00462303
+  z=4e+08: screen factor=0.00000000  n_dis(coef 0.00614454, handbook)=1.00000000   n_dis(coef 0.004634, abstract)=1.00000000
+  z=0: screen factor=0.00000000  n_dis(coef 0.00614454, handbook)=1.00000000   n_dis(coef 0.004634, abstract)=1.00000000
+  handbook claims n_dis(1090)=1.00613000, n_dis(BBN)=1.0000000000000000
+  abstract claims n_dis(1090)=1.004623 (Delta n0=0.004634)
+======================================================================
+7. PSR B1913+16 DRAG CORRECTION (his formula, real orbit)
+  a=1.949e+09 m, v_rel(a)=439 km/s, g_N(a)=98.8 m/s^2 -> corr=7.59e-10 (he prints 7.59e-10)
+  periastron: g=674, v=902 km/s -> 1.48e-12
+  apastron : g=38, v=214 km/s -> 3.54e-08
+  orbit-averaged correction = 1.16e-08  (timing bound 1.6e-3)
+======================================================================
+8. SMBH INSPIRAL CHAIN (re-verify)
+  g_N(1pc)=2.788e-05 (his 2.79e-5), B0=4.017e+06 (his 4.02e6), t=2.91e14/B0=72.4 Myr (his 72.4)
+  r_screen = 0.482 pc (his 0.482)
+  at 0.01 pc: g_N=0.279 (his 0.279), factor=4.02e-06 (his 4.02e-6)
+======================================================================
+9. COMA GAUSSIAN + CLUSTER FACTORS
+  exp(-(1500/769)^2) = 0.0223 (vorticity suppression at the 11.07x point)
+  (1500/15)^0.86 = 52.5;  (250/15)^0.86 = 11.24
+  exp(-(150/769)^2) = 0.9627 (Bullet core point, r_core=769 kpc assumed)
+======================================================================
+10. AETHER PERTURBATION SCALES
+  c_s,A^2 at k=0.02 h/Mpc (a=1, c_ratio=0.25): 1.23e-87  (handbook text claims ~1e-58)
+  c_s,A^2 at k=0.2 h/Mpc (a=1, c_ratio=0.25): 1.23e-85  (handbook text claims ~1e-58)
+  c_s,A^2 at k=1.0 h/Mpc (a=1, c_ratio=0.25): 3.08e-84  (handbook text claims ~1e-58)
+  k_J,reg = sqrt(a M_dis H) at z=2.33: 1.48e+19 Mpc^-1 (handbook claims ~1e29 h/Mpc)
+  M_dis in Mpc^-1 = 2.850e+41; code uses 1.8226e3*1.5637e38 = 2.850e+41
+======================================================================
+11. INFLATION r (alpha-attractor)
+  N=55: r = 12*(5/3)/N^2 = 0.00661 (claimed range 0.00556-0.00661); n_s=1-2/N=0.9636
+  N=60: r = 12*(5/3)/N^2 = 0.00556 (claimed range 0.00556-0.00661); n_s=1-2/N=0.9667
+======================================================================
+12. VAINSHTEIN (abstract Eq.1) NUMBERS
+  r_V(1 Msun) = 0.356 pc (claimed 0.36)
+  binary self-tide at 20000 AU: T=4.95e-27 s^-2, T/T_V=49.5, unscreened fraction=0.020 -> boost +6.18% x that = 0.122% (abstract claims +0.06%)
+  galaxy tide (1e11 Msun, 10 kpc): T=4.52e-31, T/T_V=4.5e-03 -> unscreened 0.9955 (abstract: >99.5% unscreened)
+======================================================================
+13. Q(a) EXCHANGE CONSISTENCY (abstract Eq.2)
+  a=0.3: (rho_dot+3H rho)/(H rho) from rho_A(a) = -0.01925; printed Q/(H rho_A) = -0.01925
+  a=0.676: (rho_dot+3H rho)/(H rho) from rho_A(a) = -0.08829; printed Q/(H rho_A) = -0.08829
+  a=1.0: (rho_dot+3H rho)/(H rho) from rho_A(a) = -0.03042; printed Q/(H rho_A) = -0.03042
+  a_c=1/1.48=0.6757 -> z_c=0.48 (claimed 0.48)
+  DESI DR2+CMB (w0,wa)=(-0.42+-0.21,-1.75+-0.58): his point is -2.33 sigma in w0, 2.75 sigma in wa (1-D)
+======================================================================
+14. CASSINI 1 AU SCREENING ARITHMETIC (handbook Eq.1)
+  g_N(solar,1AU)=5.930e-03; Delta g/g_N = 3.881e-10 (claimed 3.88e-10)
+======================================================================
+15. ABSTRACT AMPLITUDE SUM RULE (spot check, fixed-angle s>>M^2)
+  sum rule a_s^2 + g_r^2 (v/M)^2 = 1 with a_s^2=0.5, v=2M -> g_rho^2 = 0.125
+  sigma_VBF=0.041 fb at 3000 fb^-1 HL-LHC -> expected events = 123.00

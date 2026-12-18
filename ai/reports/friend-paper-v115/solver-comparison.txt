@@ -1,0 +1,11 @@
+=== BRAIDING TERM CHECK: v11.5 get_H2 vs the standard KGB density ===
+Standard (Kobayashi/Bellini-Sawicki): rho_phi = 2X G2X - G2 + 6 H phidot X G3X
+In e-fold variables (phidot = H q, X = H^2 q^2 / 2): 6 H phidot X G3X = 3 c3 H^4 q^3
+v11.4 code used: 6 E^2 q X c3 = 3 c3 E^4 q^3   -> matches the standard term.
+v11.5 code uses: 6 (H^2)^1.5 q^3 c3 = 6 c3 H^3 q^3 -> differs by factor 2/H. NOT the standard term.
+
+Consequence: v11.5's cosmology is a DIFFERENT dynamical system from v11.3/v11.4's,
+for the same action and parameters. Its w(0) = -0.8294 vs v11.4's -0.9142 (delta = 0.085).
+At most one implementation integrates the stated Horndeski action; the standard
+rho_phi formula sides with the v11.4 form. The v11.5 'sealed' trajectory and its
+stability minima (different D normalization, no /H^2) are not comparable to v11.4's.

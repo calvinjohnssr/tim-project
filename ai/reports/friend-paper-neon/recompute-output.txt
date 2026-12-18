@@ -1,0 +1,45 @@
+=== A. UV cascade (abstract S3) ===
+M_dis = M_Pl*exp(-34.82846) = 1822.6 GeV = 1.8226 TeV  (claimed 1.8226 TeV)
+a0 = (1/3)(c/hbar)(M_dis^4/M_Pl^3) = 1.1604e-10 m/s^2  (claimed 1.1604e-10)
+v_dis = 2*M_dis = 3.6452 TeV  (claimed 3.6452)
+Gamma_dis = M_dis/(16 pi) = 36.26 GeV  (claimed 36.26)
+
+=== B. rho_DE closed form (D3) ===
+rho_DE with C_1loop=1.00438: 2.5239e-47 GeV^4  (claimed 2.5239e-47)
+rho_DE without C_1loop     : 2.5129e-47 GeV^4  -> Omega_DE scales by 1/1.00438: 0.68346
+
+=== C. Vainshtein tidal screen (abstract Eq.1, E6) ===
+r_V(1 Msun) = (GM/T_V)^(1/3) = 0.356 pc  (claimed 0.36)
+binary self-tide at 20,000 AU: T = 4.955e-27 s^-2, T/T_V = 49.6, unscreened frac = 0.0198
+  residual boost if unscreened boost is handbook's +6.18%: +0.122%  (abstract claims +0.06%)
+  residual boost if unscreened boost is +3.03%:           +0.060%
+galaxy tide (1e11 Msun, 10 kpc): T/T_V = 0.00452, unscreened = 99.55%  (claimed >99.5%)
+cluster tide (1e15 Msun, 1 Mpc): T/T_V = 0.000045, unscreened = 100.00%
+
+=== D. Directional void lapse (E4) ===
+alpha_v*|delta_v| = 0.14305  (handbook's gamma_dis amplitude: 0.14306)
+gamma_dis(0) = (1-0.14305)^-1/2 = 1.08024;  67.40*gamma = 72.81  (claimed 72.81)
+
+=== E. Aether refraction, abstract coefficient (E5) ===
+abstract: n_dis(1090) = 1 + 0.004634*0.997633 = 1.004623  (claimed 1.004623)
+handbook: n_dis(1090) = 1 + 0.00614454*0.997633 = 1.006130  (handbook's 1.00613000)
+
+=== F. Q(a) exchange spot check (E3) ===
+  a=0.300: rho_A deviation from a^-3 = exp(-eps*(1-exp(-(a/ac)^3)))-1 = -0.0067
+  a=0.676: rho_A deviation from a^-3 = exp(-eps*(1-exp(-(a/ac)^3)))-1 = -0.0493
+  a=1.000: rho_A deviation from a^-3 = exp(-eps*(1-exp(-(a/ac)^3)))-1 = -0.0740
+  z_c = 1/a_c - 1 = 0.48  (claimed 0.48)
+
+=== G. MHD magnitudes (abstract Eq.1 new terms) ===
+Bullet ICM: p_B = 3.98e-15 Pa, p_gas = 1.38e-12 Pa, beta = 347
+  p_B/p_gas = 0.0029;  p_B/p_ram = 1.08e-04
+  c_s = 1514 km/s, v_A = 69.0 km/s, M_ms at 4700 km/s = 3.10 (canonical shock Mach ~3)
+dwarf ISM: v_A = 15.4 km/s; (v_A/v_rot)^2 at v_rot=50 km/s = 9.5%  (claimed shift -3% to -7%, as standard-MHD support)
+
+=== H. VBF event count at HL-LHC ===
+sigma_VBF = 0.041 fb x 3000 fb^-1 = 123 raw events before cuts/efficiency (his own benchmark line: ATLAS+CMS limits 0.1-3 fb)
+
+=== I. Determinant / clock algebra (abstract S2) ===
+conformal factor (1+2 psi_dot^2/M^4)^(-1/4) x bracket g00 factor -(1+2 psi_dot^2/M^4)
+  -> g~_00 = -(1+2 psi_dot^2/M^4)^(3/4)  [matches printed exponent 3/4]
+  det: (conf)^4 x det(bracket) = (1+2x)^(-1) x (-(1+2x)) = -1  [doubly-unimodular holds for homogeneous psi]

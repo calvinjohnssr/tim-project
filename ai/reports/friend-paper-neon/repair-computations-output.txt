@@ -1,0 +1,56 @@
+== 1. Proton decay ==
+tau_p(dim6, M0) = 2.08e+27 yr   (Super-K > 2.4e34; shortfall 1.15e+07)
+|C| needed for Super-K: 2.95e-04; for 1e36 yr: 4.57e-05
+dim7 scaling factor (M0/mp)^2 = 7.05e+27 -> tau ~ 1.5e+55 yr
+M0 needed for tau=2e+34: 4.59e+15 GeV
+M0 needed for tau=1e+36: 1.17e+16 GeV
+moving M0 to 4.6e15: dln=4.07, Delta alpha^-1 = [ 2.305709   -2.05261181 -5.17263354]
+  y_nu at M0=4.60e+15: 2.75
+  y_nu at M0=1.17e+16: 4.39
+
+== 2. Leptogenesis ==
+eps_max(M1=M0) = 3.878e-03
+  eps=3.88e-03 -> kappa_req = 1.58e-05
+  eps=3.88e-06 -> kappa_req = 1.58e-02
+  eps=2.00e-05 -> kappa_req = 3.06e-03
+K = m3/m* = 46; eta_B at eps_max, kappa=3e-3: 1.2e-07 (x190 over)
+  M1=4.10e+11: eps_max=2.02e-05, kappa_req=3.0e-03
+  M1=1.24e+11: eps_max=6.10e-06, kappa_req=1.0e-02
+Gamma_N/M1 = y_nu^2/8pi = 5.17e-03  (resonance needs dM/M1 <~ this)
+
+== 3. Birefringence repair ==
+  beta=0.215 deg -> g*dtheta = 7.505e-03
+  beta=0.3 deg -> g*dtheta = 1.047e-02
+  beta=0.342 deg -> g*dtheta = 1.194e-02
+g needed (beta=0.30, canonical excursion): 3.21e-20 GeV^-1 ; g*Mpl = 0.078
+beta3=0.055: predicted beta = 0.211 deg (canonical), 0.265 deg (Jordan)
+
+== 5. Dark energy / portal ==
+portal loop dV ~ lambda_Hs/(16pi^2) m_H^4 = 1.06e+06 GeV^4 = 4.2e+52 x rho_DE
+closed form (4pi/sqrt3) Mdis^8/Mpl^4 = 2.5130e-47 GeV^4 (C_1loop=1, reduced Mpl)
+
+== 6. Aether sound speed (handbook formula, his numbers) ==
+  k=0.2 Mpc^-1: cs2 = 0.25*(k/Mdis)^2 = 1.2e-85
+  k=6.7 Mpc^-1: cs2 = 0.25*(k/Mdis)^2 = 1.4e-82
+  Landau vc at cluster scale = 3.5e-33 m/s (needed window ~1e5-1e6 m/s)
+  k_J,reg scale ~ 1e19 Mpc^-1 per audits (his print: 1e29)
+
+== 7. Resonance ceiling ==
+sigma x BR(WW) now = 0.0205 fb; ceiling (a^2->1, BR->1) = 0.082 fb vs reach 0.2-0.9 fb
+
+== 8. SPARC / clusters ==
+error floor from Li18/Desmond23: sqrt(0.057^2-0.034^2) = 0.046 dex
+  sigma_B=0.02: sigma_int=0.039, sigma_tot=0.060 dex
+  sigma_B=0.04: sigma_int=0.052, sigma_tot=0.070 dex
+Coma Gaussian exp(-(1500/769)^2) = 0.0223
+V_cluster(1.5Mpc, generous Mbary) = 2.7; without Gaussian = 122
+p_B(2uG) = 1.6e-13 erg/cm3; p_B/p_ram ~ 1e-4 (audits)
+
+== 9. MaVaN regimes ==
+perturbativity: y_psi << M0/psi0 = 6.5e-04
+|beta_nu| at y_psi=3e-6: 0.09; natural y_psi~1: beta_nu ~ Mpl/psi0 = 20
+
+== 10. Static source ==
+bare conformal source at Earth (beta=1) ~ 6.3e-17 GeV^2 vs crossover u_c ~ 3.3e-24 GeV^2
+honest gamma estimate 2/K_eff = 3.0e-06 vs Cassini 2.3e-5 (margin x8)
+papers' estimator 2 Phi_N^2/K_eff(linear branch) = 1.9e-16

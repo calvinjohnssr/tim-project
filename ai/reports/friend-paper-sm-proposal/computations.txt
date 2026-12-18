@@ -1,0 +1,54 @@
+==============================================================================
+SM+ GKP PROPOSAL — RECOMPUTATIONS
+==============================================================================
+
+--- 1. The kink formula test (same as v10.3 check, repeated for this document) ---
+M_dis^4 as energy density = 2.443e+50 Pa
+ alpha: predicted kink from formula = 1.256e-05 Hz
+ beta: predicted kink from formula = 1.432e-05 Hz
+ gamma: predicted kink from formula = 1.571e-05 Hz
+Paper prints -92.28 / -105.20 / -115.40 Hz. Shortfall factor: 7346605.6964573525
+Kinks/nu0: 4.0906e-13, 4.0905e-13, 4.0907e-13 — identical: generated from one assumed DeltaK.
+
+--- 2. 'Null SM Theorem' — numerical counterexample ---
+Take plausible SM constants and REALISTIC delta<r^2> values (fm^2, Angeli-like, kink at 150->152):
+dmu (1/u): [9.03044480e-05 1.78223904e-04 2.63860060e-04]
+Pure-SM mass-normalized matrix M (Hz*u):
+[[-5.66701257e+12 -7.77909612e+12 -6.87452261e+12]
+ [-3.98952291e+12 -5.53002180e+12 -4.86377117e+12]
+ [-2.51135898e+12 -3.50468290e+12 -3.03067071e+12]]
+det(M) = 1.2656e+34  -- NOT zero. The 'theorem' fails on generic SM inputs.
+Rank of M: 3 (full rank 3, as expected for A.B with both factors invertible)
+det(A)*det(B) = 1.2656e+34 = det(M). Factorization confirmed.
+
+Parameter counting: data = 3 transitions x 3 pairs = 9 numbers.
+SM unknowns: K_i,F_i,G_i = 9, PLUS the 3 nuclear values delta<r^2>_j themselves = 12 unknowns.
+12 unknowns vs 9 measurements -> UNDERDETERMINED. There is no residual left to test with;
+a genuine test needs redundancy (more pairs/transitions than the square 3x3 used here).
+Sm has a 5th spin-0 isotope, 144Sm (3.07% abundance), the proposal does not use it.
+
+--- 3. Signal size vs kink size ---
+Field shift scale: for heavy atoms F ~ 1-10 GHz/fm^2; delta<r^2>(148->154) ~ 0.7-0.9 fm^2
+-> raw isotope shifts are ~GHz. A 92 Hz kink is ~1e-7..1e-8 of the raw shift:
+   F=3.0 GHz/fm^2, dr2=0.8: raw IS ~ 2.40e+09 Hz; kink/raw = 3.8e-08
+So the claimed cancellation must hold to ~1 part in 1e7-1e8 in the presence of
+higher-order SM terms (2nd-order mass shift, nuclear polarization, delta<r^4> Seltzer terms)
+that do NOT lie in the {1, r2, r2^2} span. The proposal never estimates any of them.
+
+--- 4. QPN / Ramsey feasibility arithmetic ---
+ cycle time 0.2s: N=50000, single-ion QPN limit = 3.6 mHz
+ cycle time 0.4s: N=25000, single-ion QPN limit = 5.0 mHz
+ cycle time 1.0s: N=10000, single-ion QPN limit = 8.0 mHz
+QPN is NOT the blocker (paper's <0.3 Hz is conservative IF the upper states live >>200 ms
+and readout is near-ideal). The blockers are unmeasured: 5d level lifetimes/coherence,
+quadrupole moments, branching — none measured for these Sm II levels.
+
+--- 5. Internal consistency ---
+Abstract: '>130 sigma'. Body S4: '>180/>210/>230 sigma'. 92.28/0.5=185, 105.20/0.5=210, 115.40/0.5=231.
+Body matches budget arithmetic; abstract's >130 sigma matches nothing stated (would need sigma~0.7 Hz).
+Falsification scaling: 1.85*(92.28/1.5)^(1/4) = 5.18 TeV (paper 5.2) — scaling OK, normalization wrong (see #1).
+Du_E from table: 3.75-3.07 = 0.68e31 Pa — arithmetic OK.
+148Sm: alpha-radioactive, t1/2 ~ 7e15 yr (effectively stable, but 'stable' is imprecise);
+abundances: 148: 11.24%, 150: 7.38%, 152: 26.75%, 154: 22.75% — loading/enrichment unaddressed.
+
+--- DONE ---

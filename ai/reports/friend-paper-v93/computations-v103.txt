@@ -1,0 +1,69 @@
+==============================================================================
+V10.3 RECOMPUTATIONS
+==============================================================================
+
+--- S5 ladder ---
+Planck pressure c^7/(hbar G^2) = 4.6329e+113 Pa  (paper P0=4.633e113, P_P=4.633e113) ratio 1.0000
+-> P0 IS the Planck pressure, exactly. A Planck unit, not a measured vacuum pressure.
+ bag B^(1/4)=145 MeV -> B = 9.218e+33 Pa (paper B_QCD~1.000e34)
+ bag B^(1/4)=200 MeV -> B = 3.336e+34 Pa (paper B_QCD~1.000e34)
+ Sm-148: surface-field u_E=2.611e+31 Pa = 2.61e31 (paper 2.84e31) ratio 0.92
+ Sm-150: surface-field u_E=2.745e+31 Pa = 2.74e31 (paper 3.07e31) ratio 0.89
+ Sm-152: surface-field u_E=3.148e+31 Pa = 3.15e31 (paper 3.75e31) ratio 0.84
+ Sm-154: surface-field u_E=3.251e+31 Pa = 3.25e31 (paper 3.95e31) ratio 0.82
+ (surface point-charge estimate; interior/uniform models shift O(1). Paper's u_E ladder is the right ballpark.)
+Magnetar B=1e11 T: B^2/2mu0 = 3.979e+27 Pa (paper 3.980e27) ratio 1.000
+P_vac,crit check: m_e^4 c^5/hbar^3 = 1.4218e+24 (paper 1.418e24)
+mm clock step: g*1mm/c^2 = 1.091e-19 (paper +1.093e-19) ratio 0.998
+rho_Lambda c^2 (Planck-like) = 5.253e-10 J/m3 (paper 5.300e-10 Pa)
+
+--- S4 Regime 2: Tully-Fisher + wide binaries ---
+v_flat=(GMa0)^1/4 for 5e10 Msun = 167.98 km/s (paper 168.02) — MOND's law, arithmetic exact
+Unscreened v_ratio 1.9701 implies gN = a0/1.9701^4 = 7.966e-12 m/s^2 = 0.066 a0
+EFE-suppressed v_ratio 1.0489 is in the range MOND+EFE predicts (~1.05-1.19 velocity). The FORM is standard MOND+EFE phenomenology.
+Claimed 'Gaia DR4: 1.058 +/- 0.141': DR4 released Dec 2, 2026 — 13 days before this log. No DR4 wide-binary analysis can be established literature in 13 days; DR3 literature is SPLIT (Chae gamma_accel=1.43; Banik Newton 19sigma; 2026 reanalysis gamma=1.05).
+
+--- S4 Regime 1: dark energy numbers ---
+z_cross nonlinear 0.4960 vs CPL 0.3314: no formulas given for the 'nonlinear braiding' model -> cannot recompute. DESI DR2 w0wa CPL fits do show w crossing -1 at low z in central values (w0~-0.8, wa~-0.7..-1) — qualitative echo, numbers unverifiable as printed.
+mu(0)=Sigma(0)=1.0335 'zero slip': no derivation shown; cannot recompute.
+
+--- S4 Regime 3: PPN + dipole ---
+|gamma-1|=2.88e-12, |beta-1|=1.44e-12: far below Cassini (2.3e-5) and LLR bounds — consistent but unfalsifiable-by-current-data small; no derivation shown.
+P_dipole/P_GR=1.60e-18 for J1738+0333: scalar dipole in shift-symmetric theories is suppressed; number not derivable from anything given.
+
+--- S6 Sm proposal: wavelengths, frequencies, kink scaling ---
+ alpha: 1e7/7524.86 = 1328.928 nm (paper matches), nu0 = 225.590 THz, kink/nu0 = -4.0906e-13
+ beta: 1e7/8578.7 = 1165.678 nm (paper matches), nu0 = 257.183 THz, kink/nu0 = -4.0905e-13
+ gamma: 1e7/9410.0 = 1062.699 nm (paper matches), nu0 = 282.105 THz, kink/nu0 = -4.0907e-13
+Kink ratios kink/nu0 are IDENTICAL (4.091e-13) for all three lines -> kinks were generated as nu0 * 4.091e-13, i.e. a single fractional shift DeltaK=4.091e-13 was assumed.
+
+Now test the paper's own generating formula: DeltaK_EM = 2*u_E / M_dis^4, with the 150->152 jump Du_E = +0.68e31 Pa, M_dis=1.85 TeV.
+M_dis^4 as energy density = 2.443e+50 Pa
+ 2*jump Du_E/M_dis^4 = DeltaK = 5.568e-20 -> kink on line alpha = 1.256e-05 Hz
+ 2*full u_E(152)/M_dis^4 = DeltaK = 3.071e-19 -> kink on line alpha = 6.927e-05 Hz
+ 2*full u_E(148)/M_dis^4 = DeltaK = 2.325e-19 -> kink on line alpha = 5.246e-05 Hz
+Paper needs DeltaK=4.091e-13. Formula gives ~5.6e-20 (jump) — short by a factor ~7.35e+06.
+M_dis that WOULD give the printed kinks: 35.5 GeV (paper says 1850 GeV) — off by ~52x in mass, ~1e7 in the shift.
+
+Falsification-threshold check: paper says null <1.5 Hz rules out M_dis <= 5.2 TeV.
+Scaling kink ~ M^-4: from (1.85 TeV, 92.28 Hz), kink=1.5 Hz at M = 1.85*(92.28/1.5)^(1/4) = 5.181145756827698 TeV (paper 5.2) — internal scaling consistent GIVEN the (wrong) normalization.
+Significance claims: 92.28/0.5 =  184.56 sigma (abstract says >130 sigma; S4 of proposal says >180 sigma for alpha: 92.28/0.5=185 — abstract and body disagree with each other).
+
+--- S6 Null theorem linear algebra ---
+M_ij = sum over 3 SM terms: M = A(3x3 transitions x K,F,G) . B(terms x 3 pairs).
+det(M) = det(A)det(B), generically NONZERO for 3x3. A 3x3 determinant does NOT vanish identically.
+Standard GKP logic: nonlinearity tests need MORE data than parameters (extra transitions/pairs give over-determined system);
+with exactly 3 transitions x 3 pairs and 3 SM basis functions the SM fits EXACTLY and det != 0 in general.
+The printed 'rank <= 3 -> zeta=0 identically' confuses rank of the 3-row basis with vanishing of a square determinant. UNSOUND as stated.
+Also S4 claims zeta_GKP^SM = 0.000e+00 'exact algebraic cancellation' from a SIMULATOR — a numerical code returning exactly 0.000e+00 for a determinant of measured-style inputs indicates the cancellation was imposed, not computed.
+
+--- S3 generation ceiling arithmetic ---
+Paper: modes >=3 nodes 'exceed M_dis=1.85 TeV'. No mass for ANY mode is computed anywhere in the log.
+Known masses: Gen3 heaviest = top 172.5 GeV = 0.093 * M_dis. A 4th radial node costing >10x the 3rd mode's mass needs a spectrum formula; none given.
+B_QCD ~1e34 Pa vs mode energy density: no mode energy is ever computed, so 'exceeds B_QCD' is untestable as printed.
+
+--- S1 benchmark count ---
+Paper says 'all 12 empirical benchmarks' but lists 10 names: ['Eot-Wash', 'MICROSCOPE', 'LHC Run-3', 'SN 1987A', 'NIST Sm II', 'Gaia DR4', 'LIGO O4b GW250114', 'EHT M87*', 'DESI DR2 BAO+CMB', 'Planck CMB']
+'NIST Sm II' cannot be a PASSED benchmark: the Sm+ measurement is the paper's own un-run proposal (S6).
+
+--- DONE ---

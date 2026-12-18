@@ -1,0 +1,110 @@
+=== A. Derived scales D1-D7 ===
+D1 M_dis = Mpl*exp(-34.82846) = 1822.60 GeV = 1.8226 TeV (paper 1.8226 TeV)
+D2 a0 = (1/3)(c/hbar)(Mdis^4/Mpl^3) = 1.16038e-10 m/s^2 (paper 1.1604e-10)
+   SPARC g_dagger = 1.20e-10 +-0.02 stat +-0.24 sys -> a0 is 0.17 sigma_sys below central
+D3 rho_DE closed form with C_1loop=1: 2.51293e-47 GeV^4 ; paper prints 2.5239e-47
+   required C_1loop = 1.00436  (value never printed in the paper)
+   observed rho_DE (Planck 2018): rho_c=3.6724e-47, OmL*rho_c=2.5145e-47 GeV^4
+   observed rho_DE (paper H0 + Planck OmL): rho_c=3.6768e-47, OmL*rho_c=2.5175e-47 GeV^4
+D6 v_dis = 2*M_dis = 3.6452 TeV (paper 3.6452 TeV)
+Eq3 Gamma_dis = M_dis/(16 pi) = 36.26 GeV (paper 36.26 GeV)
+
+=== B. Determinant / clock algebra (symbolic check by evaluation) ===
+  psidot^2/Mdis^4=0.065: det(g_tilde)=-1.000000 (claim -1); g00_tilde=-1.0967 vs -(1+2psidot^2/Mdis^4)^(3/4)=-1.0967
+  psidot^2/Mdis^4=0.226: det(g_tilde)=-1.000000 (claim -1); g00_tilde=-1.3225 vs -(1+2psidot^2/Mdis^4)^(3/4)=-1.3225
+  psidot^2/Mdis^4=0.005: det(g_tilde)=-1.000000 (claim -1); g00_tilde=-1.0078 vs -(1+2psidot^2/Mdis^4)^(3/4)=-1.0078
+
+=== C. Screening: r_V, solar system, wide binaries ===
+r_V(1 Msun) = 0.356 pc (paper 0.36 pc)
+1 AU: T = 3.964e-14 s^-2, T/T_V = 3.964e+14, screen factor = 2.523e-15
+   a_EFE=1.20e-10 (Galactic field at Sun): Delta g/g_N = 5.10e-23 (paper ~5e-23)
+   a_EFE=1.96e-10 (Galactic field at Sun): Delta g/g_N = 8.34e-23 (paper ~5e-23)
+Wide binaries (M=1 Msun), implicit solve g_tot = g_N[1 + S*(sqrt(1/4 + a_EFE/g_tot)-1/2)], a_EFE=1.2e-10:
+   s=0.010 pc: T/T_V= 4.52e+04, screened fraction=100.00%, boost=  +0.000%
+   s=0.020 pc: T/T_V= 5.65e+03, screened fraction= 99.98%, boost=  +0.005%
+   s=0.050 pc: T/T_V=      361, screened fraction= 99.72%, boost=  +0.289%
+   s=0.077 pc: T/T_V=     98.9, screened fraction= 99.00%, boost=  +1.795%
+   s=0.100 pc: T/T_V=     45.2, screened fraction= 97.83%, boost=  +5.207%
+   s=0.200 pc: T/T_V=     5.65, screened fraction= 84.95%, boost= +62.209%
+   s=0.360 pc: T/T_V=    0.968, screened fraction= 49.19%, boost=+258.991%
+   99%-screened separation: s = r_V/99^(1/3) = 0.077 pc (wider systems are LESS than 99% screened)
+   MW @ solar circle: T=8.82e-31 s^-2, T/T_V=8.82e-03 -> unscreened fraction 99.13% (paper: >99.5% unscreened)
+   cluster core: T=2.89e-32 s^-2, T/T_V=2.89e-04 -> unscreened fraction 99.97% (paper: >99.5% unscreened)
+
+=== D. Equation 2: exchange solution, w_A(a), void lapse, refraction ===
+   a=0.01: dlnrho_A/dlna analytic=-3.00000 numeric=-3.00000
+   a=0.3: dlnrho_A/dlna analytic=-3.01925 numeric=-3.01925
+   a=0.676: dlnrho_A/dlna analytic=-3.08829 numeric=-3.08829
+   a=1.0: dlnrho_A/dlna analytic=-3.03042 numeric=-3.03042
+   max total transfer = 1-exp(-0.08) = 7.69% of rho_A
+   effective w_A(a) = eps*u*exp(-u), u=(a/a_c)^3 (from the paper's own rho_A):
+     a=0.3: w_A = +0.0064   (never negative; max eps/e = 0.0294 at a=a_c)
+     a=0.5: w_A = +0.0216   (never negative; max eps/e = 0.0294 at a=a_c)
+     a=0.676: w_A = +0.0294   (never negative; max eps/e = 0.0294 at a=a_c)
+     a=1.0: w_A = +0.0101   (never negative; max eps/e = 0.0294 at a=a_c)
+gamma_dis(0, delta_v=-0.35) = 1.08024; 67.40*gamma = 72.81 (paper local H0 72.81)
+   SH0ES 73.04+-1.04: paper value is 0.22 sigma below. CCHP TRGB 70.39 (benchmark).
+n_dis: 1+Delta n0 = 1.004634 but paper prints n_dis(1090)=1.004623 -> suppression factors must supply 0.99763 (Theta functions never specified)
+
+=== E. DESI CPL crossing redshifts (benchmark sec.1.7 central values) ===
+   DESI+CMB: (w0,wa)=(-0.42,-1.75) -> CPL crossing z = 0.50 (paper claims its own crossing at 0.48; paper prints no w(z))
+   DESI+CMB+Pantheon+: (w0,wa)=(-0.838,-0.62) -> CPL crossing z = 0.35 (paper claims its own crossing at 0.48; paper prints no w(z))
+   DESI+CMB+Union3: (w0,wa)=(-0.667,-1.09) -> CPL crossing z = 0.44 (paper claims its own crossing at 0.48; paper prints no w(z))
+   DESI+CMB+DES-Y5: (w0,wa)=(-0.752,-0.86) -> CPL crossing z = 0.41 (paper claims its own crossing at 0.48; paper prints no w(z))
+
+=== F. MHD: Bullet Cluster and dwarfs ===
+   B=1 uG: p_B/p_gas=0.0014 (beta=694), v_A=64 km/s, c_s=1514 km/s
+   B=2 uG: p_B/p_gas=0.0058 (beta=173), v_A=128 km/s, c_s=1514 km/s
+   B=3 uG: p_B/p_gas=0.0130 (beta=77), v_A=191 km/s, c_s=1514 km/s
+   magnetosonic speed = 1516 km/s; paper M_ms=2.54-2.94 -> v_rel = 3850-4456 km/s
+   published (benchmark sec.1.6): shock Mach 3.0+-0.4, v ~ 4700 km/s (Markevitch+06)
+   p_B/p_ram at B=1uG, v=4700 km/s: 9.20e-05
+   Dwarf magnetic support term |grad(B^2/8pi)|/rho, as fraction of a0:
+     B=1 uG, n=0.01 cm^-3, L=1 kpc: a_B = 7.71e-12 m/s^2 =   6.6% of a0
+     B=1 uG, n=0.06 cm^-3, L=3 kpc: a_B = 4.28e-13 m/s^2 =   0.4% of a0
+     B=2 uG, n=0.03 cm^-3, L=2 kpc: a_B = 5.14e-12 m/s^2 =   4.4% of a0
+     B=5 uG, n=0.06 cm^-3, L=1 kpc: a_B = 3.21e-11 m/s^2 =  27.7% of a0
+     B=5 uG, n=0.01 cm^-3, L=3 kpc: a_B = 6.42e-11 m/s^2 =  55.4% of a0
+     B=5 uG, n=0.01 cm^-3, L=1 kpc: a_B = 1.93e-10 m/s^2 = 166.1% of a0
+
+=== G. PSR B1913+16 drag factor, incl. eccentric-orbit average ===
+   a = 1.950e+09 m, g_N(a) = 98.8 m/s^2, v_rel(a) = 439 km/s
+   factor at semi-major axis = 7.578e-10 (paper: 7.59e-10)
+   time-averaged factor over e=0.617 orbit = 1.153e-08 (benchmark quotes 1.16e-8); timing bound 1.6e-3
+
+=== H. Equation 3: amplitude growth scan and event counts ===
+   a_sigma^2=0.5 -> g_rho^2 = 0.1250
+   sqrt(s)=2 TeV, theta=90deg: M = -0.6350+0.0857j (O(s) growth must cancel -> ~constant)
+   sqrt(s)=5 TeV, theta=90deg: M = 0.0534+0.0033j (O(s) growth must cancel -> ~constant)
+   sqrt(s)=10 TeV, theta=90deg: M = 0.1051+0.0027j (O(s) growth must cancel -> ~constant)
+   sqrt(s)=20 TeV, theta=90deg: M = 0.1199+0.0025j (O(s) growth must cancel -> ~constant)
+   Run 2, 139 fb^-1: produced events = 6 total; WW 3 / ZZ 1 / hh 1 (before BR/acceptance)
+   HL-LHC, 3 ab^-1: produced events = 123 total; WW 62 / ZZ 31 / hh 31 (before BR/acceptance)
+   FCC-hh, 20 ab^-1: produced events = 820 total; WW 410 / ZZ 205 / hh 205 (before BR/acceptance)
+   FCC-hh, 30 ab^-1: produced events = 1230 total; WW 615 / ZZ 308 / hh 308 (before BR/acceptance)
+   HL-LHC ZZ->4l (BR~0.0045): 0.14 events in the full HL-LHC programme
+   HL-LHC WW->lnulnu (BR~0.047): 2.9 events before acceptance/efficiency
+   Benchmark sec.4: Run-2 VBF limits on sigma x BR at 1.8 TeV ~ 3.5-4.4 fb; HL-LHC reach ~0.2-0.9 fb;
+   paper per-channel sigma x BR <= 0.0205 fb -> factor 10-44 below projected reach
+
+=== I. Equation 4: implied RGE coefficients; seesaw; proton decay; eta_B ===
+   alpha_PS^-1 = 4pi/g_PS^2 = 43.440; ln(M0/M_dis) = 24.490; ln(M_dis/m_Z) = 2.995
+   SM-stage terms (b^SM/2pi)ln(Mdis/mZ) = [ 1.954 -1.51  -3.337]
+   required UV-stage + threshold total = [ 13.616 -12.36  -31.633]
+   implied b^UV if Delta^th=0: [ 3.493 -3.171 -8.116]  (paper prints neither b^UV, b^SM, nor Delta^th)
+   PDG-derived targets (benchmark sec.2.5): (59.02, 29.58, 8.47); paper prints (59.01, 29.57, 8.47)
+   seesaw: m3=0.0500 eV requires y_nu = 0.3605 (never stated); sqrt(Delta m^2_atm)= sqrt(2.5e-3) = 0.0500 eV
+   minimal NH sum with m1=0: Sigma m_nu = 0.0586 eV; DESI bounds: <0.0642 (LCDM) / <0.163 (w0wa) eV (benchmark)
+   proton decay at M0 (dim-6, OOM): tau_p ~ 2.1e+27 yr vs Super-K > 2.4e34 yr -> short by 1e+07
+   Davidson-Ibarra eps_CP^max at M1=M0: 3.88e-03; eta_B=6.12e-10 then needs washout kappa ~ 1.6e-05 (nowhere computed)
+
+=== J. Birefringence requirement ===
+   isotropic rotation beta=0.30 deg needs g_(psi gamma) * Delta psi = 2*beta = 0.0105 (dimensionless);
+   the paper prints no parity-odd operator, no coupling value, and no Delta psi.
+   Data (benchmark/v1 sources): ACT DR6 beta=0.215+-0.074 deg; Planck PR4 0.342 +0.094/-0.091; joint 0.277+-0.057 — a hint, calibration-degenerate.
+
+=== K. Benchmark-tagged headline consistencies ===
+   omega_A,stiff=0.11944 vs Planck Omega_c h^2=0.1200+-0.0012: 0.47 sigma
+   m_H: paper 125.18 vs PDG 125.20+-0.11 -> 0.18 sigma; paper cites 'PDG 2026: 125.13' — PDG 2024 published value is 125.20+-0.11 (benchmark sec.2.1)
+   mu_H: paper 0.999997 vs ATLAS 1.05+-0.06 / CMS 1.002+-0.057 / PDG comb 1.03+-0.04 (benchmark sec.2.1): consistent, uncomputed
+   kappa_lambda interval (ATLAS+CMS HH): -0.71 < k_l < 6.1; paper's lambda_Hsigma=0.67951 is not related to kappa_lambda by any printed equation

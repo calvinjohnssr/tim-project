@@ -1,0 +1,3 @@
+Baseline: min(D_kin) = 1.081710, min(c_s^2) = 0.943131
+Early Universe: Om_psi(z=1e6) = 7.55e-21, Om_psi(z_rec=1090) = 1.32e-09
+27-Point Grid: 27/27 pass | worst min(D_kin) = 1.037713 | worst min(c_s^2) = 0.747148

@@ -1,0 +1,18 @@
+--- S_gal independent recompute ---
+M_gal=1.7935e-12 GeV, M_Pl(reduced)=2.4353e+18 GeV, H0=1.4377e-42 GeV
+S_gal=1.1848 (paper 1.1848); c2=1.25*S^2=1.7548 (paper 1.7548); c3=0.065*S=0.0770 (paper 0.0770)
+NOTE: alpha_3 was 2.4 in v11.2/v11.3 S2; v11.4 uses 0.065 with no change-log entry.
+With alpha_3=2.4, c3 would be 2.843603227045507
+
+--- Path B closure math ---
+V_int = M_Pl^2/M_dis^8 = 4.323e+10 GeV^-6 (paper 4.323e10); R = 59.24 GeV^-1 (paper 59.24) = 1.169e-14 m (paper 1.169e-14)
+Convention: uses REDUCED Planck mass; with unreduced 1.22e19 GeV, V is 25.1x larger, R 1.71x larger.
+Implied A=1.000, B=2339.6 (units GeV^6, GeV^10 if V_mod is a density) — A~1, but neither A nor B is ever
+specified or derived from Casimir/flux physics in the paper; R_min is set to B3's R by construction.
+
+--- Anomaly traces, one SM generation (with nu_R, Y=0) ---
+Tr(Y)=0.0, Tr(Y^3)=-4.44e-01, Tr(SU2^2 Y) prop: 0.0, Tr(SU3^2 Y) prop: 0.6666666666666667 — all zero, standard result. x3 gens still 0.
+
+--- Anomaly traces REDONE with left-handed Weyl fields (correct counting) ---
+Tr(Y)=0.0, Tr(Y^3)=2.29e-16, Tr(SU(3)^2 Y)=0.0, Tr(SU(2)^2 Y)=0.0 — all exactly zero.
+The paper's anomaly claim is the standard correct result (its 6.7e-16 for Tr(Y^3) is float noise).

@@ -1,0 +1,13 @@
+v0=2.817791 S_gal=1.1848 c2=1.7548 c3=0.0770
+baseline min D_kin=0.002206 at idx 0 z=3.000 N=-1.386 q=see sol
+baseline min cs2=0.825578 at idx 300 z=0.000 N=0.000 q=see sol
+w0=-0.8464 w(z=0.5)=-0.9166 w(z=2)=-0.9806
+CPL fit over z=0..3: w0=-0.8495 wa=-0.1976
+phi/q final: Om_m=0.300000 Om_psi=0.699910 sum+r=1.000000
+grid Dmin=0.000446 phi_i=0.1 q_i=0.02 a3=0.04 at z=3.000 | cs2min=0.795776 at z=0.000
+grid Dmin=0.000446 phi_i=0.05 q_i=0.02 a3=0.04 at z=3.000 | cs2min=0.779124 at z=0.000
+grid Dmin=0.000446 phi_i=0.02 q_i=0.02 a3=0.04 at z=3.000 | cs2min=0.769114 at z=0.000
+grid Dmin=0.000474 phi_i=0.1 q_i=0.02 a3=0.065 at z=3.000 | cs2min=0.839626 at z=0.000
+grid Dmin=0.000475 phi_i=0.05 q_i=0.02 a3=0.065 at z=3.000 | cs2min=0.824271 at z=0.000
+early run (q_i=1e-12 at z=1e6): Om_psi(z=1e6)=6.964e-18 Om_psi(z_rec)=1.720e-09 its w(0)=-0.8470 Om_m(0)=0.3008
+J_src still carries Phi_N factor: solve_planet uses J_src = (M_sun/(4pi Mpl r^2))*Phi_N -- unchanged from v11.5, no derivation added in v11.6 text

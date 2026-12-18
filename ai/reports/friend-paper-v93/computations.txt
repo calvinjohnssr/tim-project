@@ -1,0 +1,144 @@
+==============================================================================
+V9.3 RECOMPUTATIONS
+==============================================================================
+
+--- 1.1  c0 from eps0*mu0 (paper's own rounded constants) ---
+paper constants give c = 299,792,458.06 m/s (exact c=299,792,458)
+CODATA eps0 gives c = 299,792,458.00 m/s
+NOTE: since 2019 SI, c, e, h are exact and eps0/mu0 are measured;
+c = 1/sqrt(eps0 mu0) is now a consistency relation, not a definition.
+
+--- 1.4  Schwinger critical fields ---
+E_crit = 1.3233e+18 V/m   (paper: 1.323e18)  ratio 1.0002
+B_crit = 4.4140e+09 T    (paper: 4.414e9)   ratio 1.0000
+m_e^4 c^5 / hbar^3 = 1.4218e+24 Pa  (paper: 1.42e24) ratio 1.001
+Actual EM energy density at Ecrit: eps0 E^2/2 = 7.752e+24 Pa
+Actual EM energy density at Bcrit: B^2/2mu0  = 7.752e+24 Pa
+-> Paper's P_vac,crit is ~5.5x SMALLER than the actual field energy density at Ecrit;
+   it is a dimensional scale (Compton pressure m^4c^5/hbar^3), not the field pressure. Order-of-magnitude OK, equality not exact.
+B giving B^2/2mu0 = 1e6 Pa: B = 1.59 T (strong lab magnet, plausible)
+1e6 Pa / Pcrit(paper scale) = 7.04e-19  (paper says perturb K by ~1e-23)
+
+--- Nuclear surface field: U/Pb nucleus ---
+Pb-208: E_surf = 2.342e+21 V/m  (E/Ecrit=1770)
+U-238: E_surf = 2.393e+21 V/m  (E/Ecrit=1809)
+Yb-172: E_surf = 2.117e+21 V/m  (E/Ecrit=1600)
+Paper's 2.26e21 V/m for 172-Yb: recomputed point-charge value ~1.9e21 — same ballpark, OK as estimate.
+alpha/(3pi)*ln(E/Ecrit) for E=2.26e21: 0.0058
+Paper claims Delta_K_QED ~1e-3 in this regime. ln term gives ~0.0058 = 5.8e-3. Same order, factor ~6 off the stated 1e-3.
+More importantly: Uehling is a potential correction ~alpha, range = electron Compton wavelength;
+it is NOT a refractive-index shift of 1e-3 applied to the metric. See report.
+
+--- 2.2/2.5  Exponential metric vs Schwarzschild (isotropic) ---
+Let u = GM/(rc^2). Paper: g00 = -exp(-2u), gij = exp(2u) delta.
+Expansion: exp(-2u)=1-2u+2u^2-4/3 u^3...; exp(2u)=1+2u+2u^2+...
+True Schwarzschild in ISOTROPIC coords: g00 = -[(1-u/2)/(1+u/2)]^2, gij=(1+u/2)^4 delta
+ u=1e-06: paper g00=-0.9999980000 true=-0.9999980000 diff=0.00e+00
+         paper gij=1.0000020000 true=1.0000020000 diff=5.00e-13
+ u=0.01: paper g00=-0.9801986733 true=-0.9801985099 diff=1.63e-07
+         paper gij=1.0202013400 true=1.0201505006 diff=5.08e-05
+Paper's printed g00 expansion: -(1-2u+2u^2) MATCHES true isotropic g00 through u^2. Good.
+Paper's printed gij expansion: (1+2u) only, O(u^2) dropped. True gij = 1+2u+3/2 u^2+...
+  Paper's own exp(2u) gives 1+2u+2u^2 — coefficient 2 vs true 3/2. So exponential metric
+  DIVERGES from Schwarzschild at 2PN in gij. At 1PN (through u in gij, u^2 in g00) it matches.
+  Consequence: Mercury perihelion needs g00 to u^2 AND gij to u (beta,gamma PPN).
+  Exponential metric has beta=1, gamma=1 -> gives correct 1PN perihelion 42.98. TRUE but it is
+  Yilmaz (1958) exponential metric, known to fail at 2PN / strong field / binary pulsars.
+
+At horizon r=rs (u=1/2): paper K=exp(1)=e=2.718, g00=-1/e=-0.368 (finite, no horizon).
+Paper admits this in 6.1 — honest. But then it cannot describe black holes at all.
+ Sun surface: u=2.1226e-06, K-1=4.2451e-06, clock factor exp(-u)=0.9999978774
+ Earth surface: u=6.9613e-10, K-1=1.3923e-09, clock factor exp(-u)=0.9999999993
+ GPS orbit r=26560km: u=1.6698e-10, K-1=3.3396e-10, clock factor exp(-u)=0.9999999998
+
+--- 1.3  Ruler scaling claim check ---
+Paper 1.3: L(r)=L0*K^(-1/2). In its own metric gij=K, proper length = sqrt(K)*coord length,
+so a fixed proper rod has coordinate length L0/sqrt(K) — statement is about COORDINATE length.
+Paper 2.5 prints gij=(1+2u) while 1.3's rescaling uses K^(-1/2) for BOTH clocks and rulers.
+Clocks: sqrt(-g00)=K^(-1/2) OK. This is standard isotropic-coordinate bookkeeping, not new physics.
+
+--- 2.3  Casimir term dimensions ---
+Term as printed: [(pi^2 hbar)/(360 c0 d^4)] * G_geom subtracted from dimensionless K.
+hbar/(c d^4) has units: (J s)/((m/s) m^4) = kg/m^3?? Let's check: hbar [kg m^2/s], /(c [m/s] * d^4 [m^4]) = kg/m^3.
+So the term has units of DENSITY, not dimensionless — cannot be subtracted from K unless G_geom
+carries units m^3/kg, never defined. The correct Casimir PRESSURE is pi^2 hbar c/(240 d^4) [Pa];
+the printed term looks like pressure/(360/240)/c^2 ... i.e. an energy-density/c^2 with wrong coefficient.
+Correct dimensionless Scharnhorst shift: Delta n ~ (something) alpha^2 (lambda_C/d)^4 — see below.
+ d=1e-09 m: Casimir pressure = 1.300e+09 Pa
+ d=1e-06 m: Casimir pressure = 1.300e-03 Pa
+ d=1e-07 m: Casimir pressure = 1.300e+01 Pa
+Electron Compton wavelength (reduced) = 3.862e-13 m
+Scharnhorst |Delta n| at d=1nm, one common form (44/135) alpha^2 (lamBar/d)^4 = 3.86e-19  (paper claims Delta_K ~ -1.6e-24)
+ d=1e-09: alpha^2*(lam_full/d)^4 = 1.85e-15 (order-of-magnitude cross-check)
+ d=1e-06: alpha^2*(lam_full/d)^4 = 1.85e-27 (order-of-magnitude cross-check)
+Depending on polarization/coefficient conventions the Scharnhorst shift at 1nm is ~1e-18..1e-19,
+i.e. the paper's -1.6e-24 is ~5 orders of magnitude SMALLER, with no derivation shown for its number.
+At realistic gaps (0.1-1 micron) the shift falls as d^-4 to ~1e-30..1e-34 — utterly unmeasurable.
+Either way: the effect has NEVER been measured, and no d=1nm light-speed cavity test exists.
+Also d=1nm plates: Casimir pressure would be 1.3e9 Pa (~13,000 atm).
+
+--- 2.3  Weak-field Delta_K_QED (Euler-Heisenberg) vs PVLAS ---
+ B=1.0T: QED Delta_n ~ 4.0e-24 (scaling paper's 2.5T value)
+ B=2.5T: QED Delta_n ~ 2.5e-23 (scaling paper's 2.5T value)
+Paper coeff = 1.6646e-30 (units: 1/(energy density))
+ Paper Delta_K at B=2.5T (magnetic part only) = 8.279e-24  vs claimed 2.5e-23. Ratio 0.33x
+ -> Numerically the paper's formula lands within a factor ~3 of the QED birefringence number —
+    same ballpark. The real problem is conceptual: Delta_K (a single scalar mean-index shift)
+    is not Delta_n (birefringence = DIFFERENCE between two polarizations). Euler-Heisenberg vacuum
+    is birefringent; a single scalar K gives both polarizations the same index and predicts Delta_n = 0.
+    So the formula gets a similar-sized number for the wrong quantity. See report for EH coefficients.
+ (B/Bcrit)^2 at 2.5T = 3.208e-19; alpha*(that) = 2.341e-21
+
+--- 3.2  Delta_K_grav per nucleon ~1e-39? ---
+ proton at r=5.29e-11 m: 2u = 4.70e-44
+ proton at r=1e-10 m: 2u = 2.48e-44
+ proton at r=1e-15 m: 2u = 2.48e-39
+At atomic radius ~1e-10, 2GM/rc^2 ~ 2.5e-43, not 1e-39. At nuclear 1e-15: ~2.5e-38.
+Paper's 1e-39 sits between — order-of-magnitude hand-wave, off by ~1e4 at the stated atomic scale.
+
+--- 4.2  Magnetic moments ---
+Fe atom free: 3d6 -> 4 unpaired -> spin-only 4.90 muB (sqrt(n(n+2))=4.90); paper says '4 muB' (counts unpaired, common shorthand).
+Metallic Fe measured moment: 2.22 muB/atom (band ferromagnet, NOT 4). Paper omits this — in the metal it teaches from, the number is 2.2.
+Gd: 4f7 -> 7 unpaired, measured ~7.55 muB (incl 5d). Nd 4f4 -> 4 unpaired, measured ~3.3 muB (orbital partially quenched/J mixing).
+Mn: half-filled 3d5, antiferromagnetic — Bethe-Slater placement correct qualitatively.
+Si bandgap: 1.12 eV at 300K — paper gives no number, just 'narrow'. OK.
+London moment coeff: 2 m_e/e = 1.1371e-11 (SI: T per rad/s). Formula B=-(2m/e)omega is the standard London moment. CORRECT.
+ lambda_L=5e-08: fine, typical range 20-100nm for many; 500nm is high end (near Tc / cuprates). Broadly OK.
+ lambda_L=5e-07: fine, typical range 20-100nm for many; 500nm is high end (near Tc / cuprates). Broadly OK.
+
+--- 4.4  Superheavy 5g counting ---
+5g subshell: l=4 -> 2(2l+1)=18 electrons, 9 orbitals. Hund max unpaired = 9 (half-filled), not '6-9 around Z=124-126' as a peak:
+Z=121:5g1 ... Z=129:5g9 (half, max 9 unpaired) ... Z=139:5g18 full. So max unpaired at Z~129, and relativistic
+calculations (Fricke, Mann) put 5g/6f/7d/8p levels nearly degenerate — clean Hund filling is NOT predicted.
+Element 120 [Og]8s2 non-magnetic alkaline-earth-like: consistent with standard predictions. That part is fine — and standard.
+
+--- 5.1  Benchmarks ---
+GPS: GR blueshift +45.7 us/day, SR redshift -7.2 us/day, net +38.5 us/day. Paper +38.6: CORRECT (standard).
+Mercury: 42.98"/cy anomalous precession: CORRECT standard GR value.
+Solar deflection 1.75": CORRECT (1.74-1.75).
+Lorentz invariance <1e-18: optical cavity tests reach ~1e-18 (e.g. Nagel et al 2015 ~ few e-18). Plausible/CORRECT as quoted.
+
+--- 5.2 TEST2 null frame dragging 1e-8 rad/s ---
+Earth Lense-Thirring at GP-B: 39 mas/yr =  9.166719299576711e-13 — in rad/s: 5.991499215172226e-15
+GP-B measured frame-dragging 37.2±7.2 mas/yr (19% precision) — a DETECTION, not a 'null down to 1e-8 rad/s'.
+1e-8 rad/s = huge: Earth rotation is 7.27e-5 rad/s; 1e-8 rad/s over a year = 65 arcsec/yr. As a 'null bound' it is meaningless/vague.
+Tajmar claimed ~1e-8-ish anomalous couplings (2006) that were NOT replicated (Canterbury ring laser, etc. null). Paper conflates claim + nulls.
+
+--- 7.1  MOND numbers ---
+ M_b=1e+10 Msun: v_flat=(GMa0)^1/4 = 112 km/s (observed BTFR: correct relation, this IS Milgrom's law)
+ M_b=5e+10 Msun: v_flat=(GMa0)^1/4 = 168 km/s (observed BTFR: correct relation, this IS Milgrom's law)
+v_flat formula is MOND's, quoted correctly. a0=1.2e-10 correct.
+
+--- DONE ---
+
+--- ADDENDUM: Scharnhorst with primary-literature prefactor ---
+prefactor 11pi^2/8100 * alpha^2 = 7.137e-07
+ d=1e-09 m: dc/c = 1.587e-20
+ d=1e-08 m: dc/c = 1.587e-24
+ d=1e-06 m: dc/c = 1.587e-32
+Paper claims Delta_K ~ -1.6e-24 at d=1nm. Primary formula gives ~1.6e-20 at 1nm;
+1.6e-24 is the value at d=10nm. Paper's number is off by 10^4 for its stated gap (or its gap is off by 10x).
+
+--- ADDENDUM: EH birefringence check ---
+Delta_n_QED = alpha/(30pi)*(B/Bcrit)^2 at B=2.5T = 2.484e-23 (PVLAS QED value 2.5e-23) MATCH
+PVLAS measured (12+/-17)e-23: uncertainty ~7x the QED signal -> NULL LIMIT, not a detection.

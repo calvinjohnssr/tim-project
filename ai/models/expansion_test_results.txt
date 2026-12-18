@@ -1,0 +1,39 @@
+=== EMPIRICAL DATA: DESI DR2 BAO, Table IV (arXiv:2503.14738) ===
+P_0=4.633e+113 Pa | M_gal=1.794e-12 GeV | P_crit=7.752e+24 Pa
+chi=0.68 -> r_ph=2.0502 -> df/f=0.29%
+chi=0.88 -> r_ph=1.6151 -> df/f=1.25%
+chi=0.98 -> r_ph=1.2395 -> df/f=4.48%
+1 AU X^3: |psi'|=1.607e-44 GeV^2 | K_eff=1.000000 | |gamma-1|_dis=1.67e-93 | |gamma-1|_tot=1.95e-16
+LCDM (Planck Om=0.315): best-fit scale s=29.900 -> implied r_d=148.8 Mpc (at H0=67.4) | chi2=14.6 for 13 data points
+DESI CPL w0=-0.838 wa=-0.62 (Om=0.310): best-fit scale s=30.000 -> implied r_d=148.3 Mpc (at H0=67.4) | chi2=9.9 for 13 data points
+Tim v11.4 thawing (his own w(z), Om=0.30): best-fit scale s=29.900 -> implied r_d=148.8 Mpc (at H0=67.4) | chi2=9.3 for 13 data points
+
+=== EXTRAPOLATION / PREDICTION (what each model says where there is no data yet) ===
+LCDM: D_C(z=5)/(c/H0)=1.786 | age of universe=13.79 Gyr | H(z=5)/H0=8.29
+DESI CPL: D_C(z=5)/(c/H0)=1.795 | age of universe=13.80 Gyr | H(z=5)/H0=8.20
+Traceback (most recent call last):
+  File "<stdin>", line 71, in <module>
+  File "/usr/lib/python3/dist-packages/scipy/integrate/_quadpack_py.py", line 465, in quad
+    retval = _quad(func, a, b, args, full_output, epsabs, epsrel, limit,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/scipy/integrate/_quadpack_py.py", line 577, in _quad
+    return _quadpack._qagse(func,a,b,args,full_output,epsabs,epsrel,limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<stdin>", line 71, in <lambda>
+  File "<stdin>", line 60, in E_tim
+  File "<stdin>", line 59, in rhoDE
+OverflowError: math range error
+P_0=4.633e+113 Pa | M_gal=1.794e-12 GeV | P_crit=7.752e+24 Pa
+chi=0.68 -> r_ph=2.0502 -> df/f=0.29%
+chi=0.88 -> r_ph=1.6151 -> df/f=1.25%
+chi=0.98 -> r_ph=1.2395 -> df/f=4.48%
+1 AU X^3: |psi'|=1.607e-44 GeV^2 | K_eff=1.000000 | |gamma-1|_dis=1.67e-93 | |gamma-1|_tot=1.95e-16
+Tim v11.4: D_C(z=5)/(c/H0)=1.801 | age=13.86 Gyr | H(z=5)/H0=8.10 | w(z=3)=-0.9433 (his solver's edge; frozen beyond)
+
+VERDICT (BAO alone, 13 DESI DR2 points, 1 fitted scale each):
+Tim v11.4 chi2=9.3 | DESI CPL chi2=9.9 | LCDM chi2=14.6
+-> BAO distances alone do NOT exclude Tim's thawing trajectory; they mildly prefer it over LCDM.
+-> The discrimination against it comes only from joint CMB+supernova fits (DESI DR2 paper, 2.8-4.2 sigma for CPL over LCDM-class trajectories).
+PREDICTION LEDGER (registered 2026-12-15): the three models differ in D_C(z=5) by <1% and age by <0.1 Gyr;
+the sharp discriminators are w(z) at z=0.3-1 (CPL crosses -1 at z~0.4; Tim never crosses; LCDM constant) and
+H(z) at z~2-3 to <1% — DESI full-survey + Euclid territory.

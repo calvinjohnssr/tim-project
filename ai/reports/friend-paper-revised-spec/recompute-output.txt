@@ -1,0 +1,41 @@
+======================================================================
+1. gamma(r)-1 = -3.0e-6 * beta^(6/5) * (r/AU)^(8/5)
+   beta=1, Cassini b=1.6 Rsun   r=0.00744 AU -> gamma-1 = -1.180e-09   (doc: -1.2e-9 / -6.5e-7 / -3.0e-6)
+   beta=1, Mercury              r=0.38710 AU -> gamma-1 = -6.571e-07   (doc: -1.2e-9 / -6.5e-7 / -3.0e-6)
+   beta=1, 1 AU                 r=1.00000 AU -> gamma-1 = -3.000e-06   (doc: -1.2e-9 / -6.5e-7 / -3.0e-6)
+   beta=4e-8, 1 AU -> gamma-1 = -3.977e-15   (doc: ~-4e-15)
+======================================================================
+2. Oklo bound: beta * (psidot/Mpl) * 1.8 Gyr < 2e-9, psidot/Mpl = 2.7e-11/yr
+   beta_max = 4.115e-08   (doc: 4e-8)
+======================================================================
+3. Closed form (4pi/sqrt3) * M_dis^8 / M_Pl^4, M_dis = 1822.6 GeV
+   M_Pl reduced 2.435e18     -> 2.5130e-47 GeV^4   (doc: 2.513e-47)
+   M_Pl unreduced 1.2209e19  -> 3.9761e-50 GeV^4   (doc: 2.513e-47)
+   rho_DE (Planck18 H0=67.36 OmL=0.6847) = 2.5145e-47 GeV^4; closed form 2.513e-47 is -0.06% from it
+   rho_DE (doc OmDE=0.68645, H0=67.4) = 2.5239e-47 GeV^4; closed form 2.513e-47 is -0.43% from it
+   C_1loop^4 for C=1.00436: 1.01755 (a factor on rho if C scales rho^(1/4))
+======================================================================
+4. Portal: dV ~ (lambda_Hs / 16 pi^2) * m_H^4, lambda=0.67951, m_H=125.13 GeV
+   dV = 1.0549e+06 GeV^4 = 4.198e+52 rho_DE   (doc: ~4e52)
+======================================================================
+5. GDM table: w_A = eps * u * exp(-u), u=(a/ac)^3, eps=0.08, ac=0.676
+   rho_A deviation from a^-3: exp(-eps*(1-exp(-u))) - 1
+   a=0.300: w_A = +0.0064 (doc +0.006/+0.029/+0.010), dev = -0.67% (doc -0.67/-4.93/-7.40)
+   a=0.676: w_A = +0.0294 (doc +0.006/+0.029/+0.010), dev = -4.93% (doc -0.67/-4.93/-7.40)
+   a=1.000: w_A = +0.0102 (doc +0.006/+0.029/+0.010), dev = -7.40% (doc -0.67/-4.93/-7.40)
+======================================================================
+6. CPL equivalence: w(a) = -0.8465 - 0.2098*(1-a) vs printed w(z)
+   z=0: CPL -0.8465 vs printed -0.848  (residual +0.0015)
+   z=0.5: CPL -0.9164 vs printed -0.917  (residual +0.0006)
+   z=1: CPL -0.9514 vs printed -0.954  (residual +0.0026)
+   z=2: CPL -0.9864 vs printed -0.981  (residual -0.0054)
+======================================================================
+7. DESI DR2 + CMB pulls, published combination (w0, wa) = (-0.42 +- 0.21, -1.75 +- 0.58)
+   w0 pull: model -0.8465 -> 2.03 sigma   (doc: 2.33)
+   wa pull: model -0.2098 -> 2.66 sigma   (doc: 2.75)
+   distance of w0=-0.8465 from LambdaCDM (-1) in units of 0.21: 0.73 sigma (doc: <1)
+======================================================================
+8. Planck pressure P_Pl = c^7/(hbar G^2)
+   P_Pl = 4.633e+113 Pa   (doc: 4.63e113)
+======================================================================
+9. cs,A^2 denominator pole: c14*(2+3*c2) = 0 -> c2 = -0.6666666666666666  (doc: pole at c2 = -2/3)

@@ -1,0 +1,171 @@
+====================================================================================================
+1. CASCADE (abstract sec.3 A/B/D)
+====================================================================================================
+M_dis = M_Pl*exp(-34.82846) [GeV]                          1822.5984  paper: 1822.6 GeV = 1.8226 TeV
+v_dis = 2*M_dis [TeV]                                      3.6452  paper: 3.6452
+Gamma_dis = M_dis/(16 pi) [GeV]                            36.2594  paper: 36.26
+a0 = (1/3)(c/hbar)(Mdis^4/Mpl^3) [m/s^2]                   1.16038e-10  paper: 1.1604e-10
+a0 vs SPARC g_dag: (gdag-a0)/sys [sigma_sys]               0.165  standalonev2 said 0.17
+rho_DE(C_1loop=1) [GeV^4]                                  2.51293e-47  standalone v1/v2: 2.5129e-47
+C_1loop required for printed 2.5239e-47                    1.00436  standalone: 1.00436 ; v213/series (handbook print): 1.00438
+Planck rho_DE = OmL*rho_c [GeV^4]                          2.51449e-47  
+|C=1 value - Planck| / Planck                              0.062 %  
+|printed - Planck| / Planck                                0.374 %  
+====================================================================================================
+2. CONDENSATE DENSITY vs PLANCK CDM
+====================================================================================================
+(0.1200-0.11944)/0.0012 [sigma]                            0.47  standalonev2: 0.47
+====================================================================================================
+3. EXCHANGE SYSTEM (Eq.2): ODE check, deviations, w_A(a)
+====================================================================================================
+rho_A(0.3000): ODE 36.789550 vs printed-form 36.789550     rel.diff 3.65e-10  
+   deviation from a^-3 at a=0.300                          -0.67 %  
+rho_A(0.6757): ODE 3.081932 vs printed-form 3.081932       rel.diff 3.94e-10  
+   deviation from a^-3 at a=0.676                          -4.93 %  
+rho_A(1.0000): ODE 0.926008 vs printed-form 0.926008       rel.diff 4.43e-10  
+   deviation from a^-3 at a=1.000                          -7.40 %  
+w_A(a=0.300) = eps*u*e^-u                                  +0.0064  standalonev2: +0.006 / +0.029 / +0.010
+w_A(a=0.676) = eps*u*e^-u                                  +0.0294  standalonev2: +0.006 / +0.029 / +0.010
+w_A(a=1.000) = eps*u*e^-u                                  +0.0101  standalonev2: +0.006 / +0.029 / +0.010
+max transfer fraction 1-exp(-0.08)                         0.0769  7.7%
+z_c = 1/a_c - 1                                            0.48  paper: 0.48
+====================================================================================================
+4. VOID LAPSE / LOCAL H0
+====================================================================================================
+gamma_dis(0) = [1-0.4087*0.35]^-1/2                        1.08024  reports: 1.08024/1.08025
+67.40 * gamma                                              72.81  paper: 72.81
+alpha_v*|dv|                                               0.14305  handbook gamma amplitude: 0.14306
+(73.04-72.81)/1.04 [sigma vs SH0ES]                        0.22  standalonev2: 0.2
+====================================================================================================
+5. TIDAL SCREEN: r_V and unscreened fractions
+====================================================================================================
+r_V(1 Msun) [pc]                                           0.3562  paper: ~0.36
+unscreened binary self-tide 20,000 AU                      1.98 %  T/TV=4.956e+01
+unscreened galaxy 1e11 Msun @ 10 kpc                       99.55 %  T/TV=4.518e-03
+unscreened solar circle 1e11 Msun @ 8 kpc                  99.13 %  T/TV=8.825e-03
+unscreened cluster 1e15 Msun @ 1 Mpc                       100.00 %  T/TV=4.518e-05
+0.0198 * 6.18% (series-context composition)                0.122 %  series: +0.122% vs claimed +0.06%
+implied unscreened boost for +0.06%: 0.06/0.0198           3.03 %  series: +3.03%
+====================================================================================================
+6. WIDE BINARIES: self-consistent solution of abstract Eq.1 (V_cluster=0)
+====================================================================================================
+s= 0.010 pc: boost                                         +0.000 %  screened 100.00%, T/TV=4.52e+04
+s= 0.020 pc: boost                                         +0.005 %  screened 99.98%, T/TV=5.65e+03
+s= 0.030 pc: boost                                         +0.031 %  screened 99.94%, T/TV=1.67e+03
+s= 0.050 pc: boost                                         +0.289 %  screened 99.72%, T/TV=361
+s= 0.077 pc: boost                                         +1.795 %  screened 99.00%, T/TV=99
+s= 0.100 pc: boost                                         +5.205 %  screened 97.83%, T/TV=45.2
+s= 0.200 pc: boost                                         +62.191 %  screened 84.96%, T/TV=5.65
+s= 0.356 pc: boost                                         +253.639 %  screened 50.04%, T/TV=1
+v1 table: +0.3%@0.05, +5%@0.1 ; v2 table: +0.29%@0.05, +1.8%@0.077, +5.2%@0.1, +62%@0.2, +259%@rV   
+====================================================================================================
+7. SOLAR SYSTEM Delta g/g_N at 1 AU
+====================================================================================================
+abstract Eq.1: bracket*(1+T/TV)^-1                         5.102e-23  abstract: ~5e-23 ; standalone: 5.1e-23
+  with a_EFE=1.2e-10                                       5.102e-23  standalonev2 range 5.1-8.3e-23
+  with a_EFE=2.0e-10                                       8.504e-23  standalonev2 range 5.1-8.3e-23
+handbook-style screen on bracket                           4.012e-10  handbook prints 3.88e-10
+====================================================================================================
+8. PSR B1913+16 DRAG FACTOR (paper's Eq.1 drag formula)
+====================================================================================================
+semi-major axis a [m]                                      1.9492e+09  reports: 1.95e9
+g_N(a) [m/s^2], v_rel(a) [km/s]                            98.8, 439  reports: 98.8, 439
+drag factor at a                                           7.585e-10  paper: 7.59e-10
+drag at periastron                                         1.481e-12  v213: 1.5e-12 / 3.5e-8
+drag at apastron                                           3.540e-08  v213: 1.5e-12 / 3.5e-8
+eccentric-orbit time average                               1.154e-08  standalonev2: 1.15e-8 ; v213/benchmark: 1.16e-8
+average / semi-major value                                 15.2  v213: ~15x
+====================================================================================================
+9. SMBH CHAIN (2e8 Msun equal binary)
+====================================================================================================
+r=1.0 pc: g_N, drag factor                                 2.788e-05, 4.013e+06  paper chain: 2.79e-5, 4.02e6 @1pc ; 4.02e-6 @0.01pc
+r=0.01 pc: g_N, drag factor                                2.788e-01, 4.013e-06  paper chain: 2.79e-5, 4.02e6 @1pc ; 4.02e-6 @0.01pc
+r_screen (g_N = g_screen) [pc]                             0.482  paper: 0.482
+Peters t_GW at 1 pc [yr]                                   2.904e+14  v19.5 report: 2.91e14
+t_GW / drag(1pc) [Myr]                                     72.4  paper: 72.4
+====================================================================================================
+10. BULLET CLUSTER MHD — BOTH density conventions
+====================================================================================================
+B=1.0 uG, n_tot = n_e only: p_B/p_gas, beta                0.29 %, 347  
+B=1.0 uG, n_tot = 1.92 n_e (ions+electrons): p_B/p_gas, beta 0.15 %, 666  
+B=3.0 uG, n_tot = n_e only: p_B/p_gas, beta                2.59 %, 39  
+B=3.0 uG, n_tot = 1.92 n_e (ions+electrons): p_B/p_gas, beta 1.35 %, 74  
+v_A (B=1uG, rho = 1.17 m_p n_e) [km/s]                     64  v2: 64 ; series: 69
+v_A (B=1uG, rho = m_p n_e) [km/s]                          69  v2: 64 ; series: 69
+c_s (mu=0.6) [km/s]                                        1514  reports: ~1514
+v_rel for M_ms=2.54 [km/s]                                 3850  v2: 3850-4460
+v_rel for M_ms=2.94 [km/s]                                 4456  v2: 3850-4460
+M_ms vs M at v=4700 km/s                                   3.101 vs 3.104  series: 3.10 vs 3.11
+p_B/p_ram (v=4700, rho=1.17 mp ne)                         9.20e-05  series: 1.1e-4 ; v1: ~9e-5
+====================================================================================================
+11. DWARF MHD ENVELOPE
+====================================================================================================
+envelope min/max [% of a0]                                 0.4 % / 166 %  v1: 4-55% ; v2: 0.4-166%
+series fiducial v_A (B=5uG, n=0.5) [km/s]                  15.4  series: 15.4
+(v_A/50 km/s)^2                                            9.5 %  series: 9.5%
+====================================================================================================
+12. EQUATION 4 RGE — implied coefficients (abstract) and handbook two-stage
+====================================================================================================
+alpha_PS^-1 from g_PS=0.53785                              43.440  v2: 43.440
+ln(M0/Mdis), ln(Mdis/mZ)                                   24.490, 2.995  v2: 24.490, 2.995
+SM-stage contributions                                     [ 1.954 -1.51  -3.337]  v2: (+1.954, -1.510, -3.337)
+required UV+threshold totals                               [ 13.616 -12.36  -31.633]  v2: (+13.616, -12.360, -31.633)
+implied b^UV if Dth=0                                      [ 3.493 -3.171 -8.116]  v2: (3.493, -3.171, -8.116)
+handbook two-stage output                                  [59.008 29.571  8.467]  v213: (59.008, 29.571, 8.467) vs printed (59.01, 29.57, 8.47)
+implied y_nu for m3=0.0500 eV                              0.3605  reports: 0.3605
+====================================================================================================
+13. LEPTOGENESIS: Davidson-Ibarra and the kappa conventions
+====================================================================================================
+eps_CP^max at M1=M0 [DI]                                   3.878e-03  all reports: 3.88e-3
+M1 implied by his 3.88e-6 [GeV]                            7.882e+10  reports: 7.88e10
+kappa needed at eps_max (eta_B = 0.01 eps kappa)           1.58e-05  
+kappa needed at his eps (eta_B = 0.01 eps kappa)           1.58e-02  
+kappa needed at eps_max (eta_B = 0.026 eps kappa)          6.07e-06  
+kappa needed at his eps (eta_B = 0.026 eps kappa)          6.07e-03  
+v213 printed: 6e-6 (at eps_max), 6e-3 (at his) ; v19.5: ~1e-5 ; standalonev2/repair: 1.6e-5   
+eta_B at eps_max, kappa=3e-3, pref 0.01 -> overproduction x 190  repair: ~190x
+====================================================================================================
+14. PROTON DECAY dim-6 at M0
+====================================================================================================
+tau_p ~ M0^4/(alpha_PS^2 m_p^5) [yr]                       2.08e+27  reports: ~2e27 ; Super-K > 2.4e34
+orders below Super-K                                       7.06  
+|C| bound for order-1 operator                             2.95e-04  repair: <2.9e-4
+M0 needed for Super-K [GeV]                                4.59e+15  repair: 4.6e15
+Delta alpha^-1 if M0 -> 4.6e15                             [ 2.31 -2.05 -5.17]  repair: (+2.31, -2.05, -5.17)
+====================================================================================================
+15. BIREFRINGENCE NUMBERS
+====================================================================================================
+g*dpsi needed for beta=0.30 deg [rad]                      0.0105  standalonev2: 0.0105
+repair [R3]: beta = beta3*dphi/2 (canonical) [deg]         0.211  repair: 0.211 / 0.265
+repair [R3]: beta = beta3*dphi/2 (Jordan (implied)) [deg]  0.265  repair: 0.211 / 0.265
+g for beta=0.30, dpsi=0.1338 Mpl [GeV^-1]                  3.21e-20  repair: 3.2e-20
+====================================================================================================
+16. DESI CPL CROSSINGS + his (w0,wa) distances
+====================================================================================================
+crossing z (DESI+CMB)                                      0.50  standalonev2: 0.50/0.35/0.44/0.41
+crossing z (+Pantheon+)                                    0.35  standalonev2: 0.50/0.35/0.44/0.41
+crossing z (+Union3)                                       0.44  standalonev2: 0.50/0.35/0.44/0.41
+crossing z (+DES-Y5)                                       0.41  standalonev2: 0.50/0.35/0.44/0.41
+his w0 distance [sigma]                                    2.3  v213/benchmark: 2.3
+his wa distance [sigma]                                    2.7  v213/benchmark: 2.8
+====================================================================================================
+17. MISCELLANEOUS
+====================================================================================================
+Coma Gaussian exp(-(1500/769)^2)                           0.0223  reports: 0.022 (45x)
+alpha-attractor r = 12*(5/3)/N^2, N=55                     0.00661  handbook: 0.00661/0.00556
+alpha-attractor r = 12*(5/3)/N^2, N=60                     0.00556  handbook: 0.00661/0.00556
+a0/(c*H0,local=72.81)                                      0.1640  reports: 0.1640
+n_dis: 1 + 0.004634*0.997633                               1.004623  abstract prints 1.004623
+n_dis: 1 + 0.00614454*0.997633                             1.006130  handbook prints 1.006130
+1 + Dn0 (no screen)                                        1.004634  standalonev2 wrinkle: 1.004634
+HL-LHC events at 0.041 fb, 3 ab^-1                         123  benchmark: 123
+Run-2 events, 139 fb^-1                                    5.7  benchmark: 5.7
+ZZ->4l events: 31 * (0.0673)^2                             0.14  standalonev2: 0.14
+WW->lnulnu events: 62 * (0.216)^2                          2.9  standalonev2: 2.9
+repair ceiling: 0.041 * 2 (a_sig^2 0.5->1), BR->1          0.082 fb  repair: <=0.082 fb
+portal delta V [GeV^4] and /rho_DE                         1.06e+06, 4.2e+52  repair: 1.1e6 GeV^4, ~4e52 rho_DE
+omega sum: 0.02242+0.11944+0.00054                         0.14240  handbook: 0.14240
+flatness: 0.31347+0.00008+0.68645                          1.00000  handbook: 1.00000
+M_dis in Mpc^-1                                            2.850e+41  v213: 2.85e41
+c_s,A^2 regulator at k=0.2h/Mpc, a=1                       5.6e-86  v213/repair: ~1e-85 (order)
+k_J,reg at z=2.33 [Mpc^-1]                                 1.5e+19  v213: 1.5e19 ; handbook printed ~1e29

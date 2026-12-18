@@ -1,0 +1,61 @@
+=== 1. DIMENSIONAL SCALES & VACUUM PRESSURE LADDER ===
+P0     = 4.633e+113 Pa
+P_gal  = 2.158e-10 Pa -> M_gal = 1.794e-12 GeV (1.794 meV)
+P_crit = 7.752e+24 Pa
+M_dis  = 1850.0 GeV (above ATLAS ~1.2 TeV disformal mono-jet limit)
+
+=== 2. KERR PROGRADE PHOTON SPHERE RINGDOWN ===
+chi = 0.68: r_ph = 2.0502 GM/c^2 -> df/f = 0.29%
+chi = 0.88: r_ph = 1.6151 GM/c^2 -> df/f = 1.25%
+chi = 0.98: r_ph = 1.2395 GM/c^2 -> df/f = 4.48%
+
+=== 3. EXACT X^3 SOLAR SYSTEM SCREENING & DISFORMAL PPN (1 AU) ===
+u_1AU       = 6.251e-25 GeV^2
+K_eff_1AU   = 1.001337
+beta_eff    = 9.871e-09 (explicitly scaled by (1850 GeV / M_dis)^4)
+|gamma-1|_dis = 3.34e-62
+|gamma-1|_5th = 1.95e-16 (Cassini bound: 2.30e-05)
+EARLY run z=1000000.0: phi=0.05000 q=dphi/dN=0.00000 Om_psi=7.547e-21 w=-1.0000
+EARLY run z=1090: phi=0.05000 q=dphi/dN=0.00000 Om_psi=1.319e-09 w=-1.0000
+EARLY run z=3: phi=0.05821 q=dphi/dN=0.02425 Om_psi=3.405e-02 w=-0.9942
+EARLY run z=2: phi=0.06906 q=dphi/dN=0.05506 Om_psi=7.659e-02 w=-0.9865
+EARLY run z=0.5: phi=0.17311 q=dphi/dN=0.29403 Om_psi=3.811e-01 w=-0.9174
+EARLY run z=0: phi=0.34123 q=dphi/dN=0.53813 Om_psi=6.457e-01 w=-0.8302
+early run final w(0)= -0.8301844748431958 phi(0)= 0.34123458106704235
+LATE run initial (z=3): phi=0.05 q=0.04 by construction; final phi(0)= 0.3419095933271784  w(0)= -0.8293877076958418
+idx 0 N -1.3862943611198906 phi 0.05 q 0.04 D_script 1.1234133256950822 cs2_script 0.943131096996176 w -0.9837351751281825
+idx 100 N -0.9241962407465938 phi 0.07844719824896103 q 0.09638929381772186 D_script 1.0831584503774998 cs2_script 0.9948600402916769 w -0.9735023923781576
+idx 200 N -0.4620981203732969 phi 0.15696382109649085 q 0.2668983630740743 D_script 1.0878064245202124 cs2_script 0.9922999479727025 w -0.9251290383569047
+idx 300 N 0.0 phi 0.3419095933271784 q 0.5392694804099375 D_script 1.1147604511470366 cs2_script 0.9650708727931085 w -0.8293877076958418
+w at z=0,0.5,1,2,3: [-0.82938771 -0.91559159 -0.95553848 -0.98074143 -0.98373518]
+CPL fit w0,wa = [-0.83763661 -0.21191616]
+thawing band approx wa in [ -0.4870901821965917 , -0.16236339406553058 ] (Caldwell-Linder w' band converted roughly)
+X3 correction 0.75*1.25*(u/Mg^2)^4 = 0.0013341042336018033
+u without Phi_N factor would be 6.332691723229662e-17
+K_eff if u were M/(4pi Mpl r^2) (no Phi_N): corr= 1.4052226933171607e+29
+r=1.0 AU: u=6.251e-25 corr=1.334e-03 K_eff=1.0013
+r=0.1 AU: u=6.251e-23 corr=1.334e+05 K_eff=133411.4234
+r=0.00465 AU: u=2.891e-20 corr=6.103e+15 K_eff=6103319977582881.0000
+=== 1. DIMENSIONAL SCALES & VACUUM PRESSURE LADDER ===
+P0     = 4.633e+113 Pa
+P_gal  = 2.158e-10 Pa -> M_gal = 1.794e-12 GeV (1.794 meV)
+P_crit = 7.752e+24 Pa
+M_dis  = 1850.0 GeV (above ATLAS ~1.2 TeV disformal mono-jet limit)
+
+=== 2. KERR PROGRADE PHOTON SPHERE RINGDOWN ===
+chi = 0.68: r_ph = 2.0502 GM/c^2 -> df/f = 0.29%
+chi = 0.88: r_ph = 1.6151 GM/c^2 -> df/f = 1.25%
+chi = 0.98: r_ph = 1.2395 GM/c^2 -> df/f = 4.48%
+
+=== 3. EXACT X^3 SOLAR SYSTEM SCREENING & DISFORMAL PPN (1 AU) ===
+u_1AU       = 6.251e-25 GeV^2
+K_eff_1AU   = 1.001337
+beta_eff    = 9.871e-09 (explicitly scaled by (1850 GeV / M_dis)^4)
+|gamma-1|_dis = 3.34e-62
+|gamma-1|_5th = 1.95e-16 (Cassini bound: 2.30e-05)
+LATE z=0: Om_psi(script def rho_phi/(3H2)) = 0.6456688681038546
+=> script-implied Om_m(z=0) = 1 - Om_psi = 0.3543311318961454  (input Om_m0 was 0.30; radiation negligible)
+phi(0)= 0.3419095933271784  q(0)= 0.5392694804099375
+Mercury r=0.387 AU: corr=2.65 K_eff=3.652 gamma_5th=5.337e-17
+Venus r=0.723 AU: corr=0.0179 K_eff=1.018 gamma_5th=1.915e-16
+Earth r=1.0 AU: corr=0.00133 K_eff=1.001 gamma_5th=1.946e-16

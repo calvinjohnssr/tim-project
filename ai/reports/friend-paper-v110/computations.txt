@@ -1,0 +1,52 @@
+==============================================================================
+V11.0 — INDEPENDENT RECOMPUTATIONS
+==============================================================================
+
+--- 1. Corrected kink (audit fix) ---
+M_dis^4 = 2.443e+50 Pa;  DeltaK = 5.568e-20  (paper: 5.568e-20)
+ alpha: 1.256e-05 Hz  (paper: -1.256e-05 / -1.432e-05 / -1.571e-05 with sign convention)
+ beta: 1.432e-05 Hz  (paper: -1.256e-05 / -1.432e-05 / -1.571e-05 with sign convention)
+ gamma: 1.571e-05 Hz  (paper: -1.256e-05 / -1.432e-05 / -1.571e-05 with sign convention)
+MATCHES the independent recomputation in the v10.3 audit exactly. The correction is real.
+Consequence: signal/noise at 0.50 Hz uncertainty = 2.5e-05 — the 1.85 TeV signal is
+~39,809x BELOW the noise floor of the proposed experiment.
+Reach ratio: 1850 GeV / 105.2 GeV = 17.6x — the experiment cannot test the framework's own M_dis.
+
+--- 2. M_gal = (a0 c^2 / G)^(1/4) — dimensional/numerical audit ---
+a0*c^2/G = 1.616e+17 in SI units of kg/m^2 (a SURFACE density, not an energy density).
+As written, (a0 c^2/G)^(1/4) is not an energy. Standard readings:
+ (a) P_gal = a0^2/G = 2.158e-10 Pa -> P_gal^(1/4) = 3.833e-03 Pa^(1/4)
+     1 GeV^4 (natural-unit energy density) = 2.085e+37 Pa
+     P_gal in GeV^4 = 1.035e-47 -> M = 1.794e-12 GeV
+ (b) forcing energy density a0*c^4/G = 1.452e+34 Pa -> ^(1/4) = 1.625e-01 GeV
+Paper claims M_gal ~ 1.81e-29 GeV 'or 2.16e-10 Pa^(1/4)'.
+ 2.16e-10 is P_gal's value in Pa, mislabeled as Pa^(1/4). 1.81e-29 GeV matches NEITHER reading
+ (off by ~17 orders from (a), ~29 from (b)). The G2/G3 suppression scale is numerically undefined.
+
+--- 3. Schwinger critical pressure ---
+u = eps0 E_c^2/2 = 7.749e+24 Pa;  u = B_c^2/(2 mu0) = 7.749e+24 Pa (B_c = 4.41e+09 T)
+Paper: 1.418e24 Pa — a factor ~5.5 below either SI convention.
+
+--- 4. Kerr-Schild S_drag algebra ---
+ chi=0.68: S_drag=0.6157, psi_KS(r+)=0.5770, (1/2)b3*S*psi^2=0.56%, closed form=0.56% — algebra consistent
+ chi=0.88: S_drag=1.4238, psi_KS(r+)=0.6780, (1/2)b3*S*psi^2=1.80%, closed form=1.80% — algebra consistent
+ chi=0.98: S_drag=2.6722, psi_KS(r+)=0.8340, (1/2)b3*S*psi^2=5.11%, closed form=5.11% — algebra consistent
+Caveat (physics, not algebra): eikonal QNM frequencies are set at the photon sphere (light ring),
+not at r_+; psi_KS = GM/(c^2 r) is the SCHWARZSCHILD Kerr-Schild potential used inside a Kerr formula;
+and beta_3 remains a fitted ('phenomenological') number, so the 'prediction' is a 1-parameter family.
+
+--- 5. Verifier script audit ---
+Script runs clean and reproduces every printed number (P_0, P_gal, v_flat, Kerr %, kinks, 105.2 GeV).
+Its 4x4 test uses TOY C_el/N_nuc values (not Sm data): rank printed 2 (<=3), det = 2.3e-24 ~ 0 at
+double precision relative to entries ~1e3 — the rank<=3 => det=0 identity itself is CORRECT linear
+algebra for a 4x4 built as (4x3)(3x4). This genuinely fixes the v10.3 3x3 error IN FORM.
+Remaining gap: the identity holds only if SM shifts are EXACTLY spanned by {1, x, x^2}; the paper
+now concedes nonzero det may be SM higher-order terms — which in Sm are documented at MHz scale,
+i.e. ~2.5e+12x the muHz disformal signal. No error/noise analysis of det(M) is given.
+
+--- 6. Line delta ---
+Section 5C names no level, energy, wavelength or frequency for the 4th transition.
+Without it the 4x4 basis does not exist as specified. (Candidate Sm II 5d levels exist in NIST,
+e.g. 8H_3/2 at 7135.06 cm-1, but the paper does not identify one.)
+
+--- DONE ---

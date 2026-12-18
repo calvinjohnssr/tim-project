@@ -1,0 +1,48 @@
+H0 = 6.893e-11 yr^-1  (1/H0 = 14.51 Gyr)
+
+== Lead 1: R10 drift pricing ==
+ w(0)=-0.848, Omega_phi=0.686: dotphi/Mpl = 2.73e-11 yr^-1
+ w(0)=-0.908, Omega_phi=0.686: dotphi/Mpl = 2.12e-11 yr^-1
+ w(0)=-0.85, Omega_phi=0.7: dotphi/Mpl = 2.74e-11 yr^-1
+ adopted dotphi/Mpl = 2.73e-11 yr^-1
+ beta=1 predicted |dln(mu)/dt| = |dln(m_q/Lambda)/dt| = 2.73e-11 yr^-1
+ beta=1 loop-level |dln alpha/dt| ~ (alpha/pi)*rate = 6.33e-14 yr^-1
+ mu bound (1-sigma width 3e-16): beta < 1.1e-05
+ Oklo integrated (2e-9 / (rate*1.8e9 yr)): beta < 4.1e-08
+ Yb alpha bound at loop level (2.5e-19 / ((alpha/pi)*rate)): beta < 3.9e-06
+ at beta_max=4.1e-08: fifth-force ratio / |gamma-1| at 1 AU = 4.1e-15
+
+== Lead 2: PPN gamma from the repaired action ==
+ Cassini ray, b=1.6 R_sun     r=0.0074 AU: gamma-1 (beta=1) = -1.16e-09 ; (beta=beta_max) = -1.58e-18
+ Mercury orbit                r=0.3870 AU: gamma-1 (beta=1) = -6.48e-07 ; (beta=beta_max) = -8.79e-16
+ 1 AU (ephemeris)             r=1.0000 AU: gamma-1 (beta=1) = -2.96e-06 ; (beta=beta_max) = -4.01e-15
+ Cassini bound |gamma-1| < 2.3e-5 ; 2025 forecast reach (2-5)e-6 per conjunction (phd2-01)
+
+== Lead 3: R3 birefringence protocol ==
+ model band [0.211 0.265] deg ; joint ACT+Planck 0.277 +- 0.057
+ pulls: lower edge 1.16 sigma, upper edge 0.21 sigma, midpoint 0.68 sigma
+ measurement 1-sigma interval [0.220,0.334]; overlap 0.045 deg = 83% of model band
+ chi2 at band midpoint: 0.47
+ beta(z=0.5) at excursion fraction 0.45: 0.095-0.119 deg
+ beta(z=0.5) at excursion fraction 0.55: 0.116-0.146 deg
+ beta(z=0.5) at excursion fraction 0.65: 0.137-0.172 deg
+ POSSUM current: 0.48 +- 0.35 deg (admits both late-roll ~0.10-0.17 and early-origin ~0)
+
+== Lead 5: GDM placement ==
+ a=0.300: w_A = +0.0063 ; rho_A deviation from a^-3 = -0.67%
+ a=0.676: w_A = +0.0291 ; rho_A deviation from a^-3 = -4.93%
+ a=1.000: w_A = +0.0100 ; rho_A deviation from a^-3 = -7.40%
+ c_s,A^2 = 0 (R6 point; regulator correction ~1.2e-85 at k=0.2 h/Mpc) ; c_vis^2 = 0 (pi_A = 0 output of c13=0)
+ Q->0 limit: w_A -> 0 identically, rho_A -> a^-3 : the CDM corner of GDM space
+
+== Lead 6: R1 discrete-gauge sector, proton lifetime scalings ==
+ dim-6 at M0 (forbidden by charge separation): tau ~ 2.1e+27 yr
+ dim-7 (one extra M0 suppression in rate, (mp/M0)^2): tau ~ 1.5e+55 yr
+ Planck-suppressed dim-6 QQQL/Mpl^2: tau ~ 1.9e+45 yr
+ Super-K bound: 2.4e34 yr -> floor is the Planck channel, ~11 orders above the bound
+
+== Lead 7: spectral-action selection counting ==
+ heat-kernel moments available to Tr f(D/Lambda): a0, a2, a4 -> 3 independent combinations
+ D_F moduli: 3 Yukawa matrices (9 complex = 18 real each in full generality) + Majorana matrix;
+ even eigenvalue-only data of D_F: dim H_F = 96 eigenvalues, but the SM point also fixes
+ eigenvectors (CKM/PMNS mixings), which no spectral function of D alone can see.

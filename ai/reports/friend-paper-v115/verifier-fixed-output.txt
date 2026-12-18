@@ -1,0 +1,24 @@
+=== 1. DIMENSIONAL SCALES & VACUUM PRESSURE LADDER ===
+P0     = 4.633e+113 Pa
+P_gal  = 2.158e-10 Pa -> M_gal = 1.794e-12 GeV (1.794 meV)
+P_crit = 7.752e+24 Pa
+M_dis  = 1850.0 GeV (above ATLAS ~1.2 TeV disformal mono-jet limit)
+
+=== 2. KERR PROGRADE PHOTON SPHERE RINGDOWN ===
+chi = 0.68: r_ph = 2.0502 GM/c^2 -> df/f = 0.29%
+chi = 0.88: r_ph = 1.6151 GM/c^2 -> df/f = 1.25%
+chi = 0.98: r_ph = 1.2395 GM/c^2 -> df/f = 4.48%
+
+=== 3. EXACT X^3 SOLAR SYSTEM SCREENING & DISFORMAL PPN (1 AU) ===
+u_1AU       = 6.251e-25 GeV^2
+K_eff_1AU   = 1.001337
+beta_eff    = 9.871e-09 (explicitly scaled by (1850 GeV / M_dis)^4)
+|gamma-1|_dis = 3.34e-62
+|gamma-1|_5th = 1.95e-16 (Cassini bound: 2.30e-05)
+
+=== 4. COSMOLOGY BACKGROUND & 27-POINT STABILITY SCAN ===
+Bridge: S_gal = 1.1848 -> c2 = 1.7548, c3 = 0.0770
+w(z=2.0) = -0.9807, w(z=0.5) = -0.9156, w(z=0) = -0.8294
+Baseline: min(D_kin) = 1.081710, min(c_s^2) = 0.943131
+Early Universe: Om_psi(z=1e6) = 7.55e-21, Om_psi(z_rec=1090) = 1.32e-09
+27-Point Grid: 27/27 pass | worst min(D_kin) = 1.037713 | worst min(c_s^2) = 0.747148

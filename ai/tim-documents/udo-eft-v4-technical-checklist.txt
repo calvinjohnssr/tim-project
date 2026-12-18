@@ -1,0 +1,77 @@
+UDO-EFT V4 — PRIORITIZED TECHNICAL CHECKLIST
+===========================================
+
+PRIORITY 1: FULL BOLTZMANN PERTURBATIONS (GATED D2 PIPELINE)
+-----------------------------------------------------------
+[ ] 1. Lock down covariant perturbation equations for (delta_A, theta_A, delta_psi) and Q^mu:
+       - Derive delta_Q^0 and spatial momentum transfer delta_Q^i from a single action
+         or covariant four-vector decomposition so total conservation
+         nabla_mu (T_A^{mu nu} + T_psi^{mu nu}) = 0 holds identically at first order.
+       - Verify gauge invariance explicitly across Newtonian (Phi, Psi) and synchronous
+         (h, eta) gauges (checking all background prime/double-prime and alpha terms).
+
+[ ] 2. Enforce stability gates across parameter space before running likelihoods:
+       - Confirm ghost freedom (det(K(a)) > 0 and positive kinetic eigenvalues) and
+         gradient stability (c_{s,-}^2(a) >= 0 and c_{s,+}^2(a) >= 0) across redshift
+         from early times to z = 0 over the prior grid.
+       - Check against tachyonic or super-horizon gauge instabilities.
+
+[ ] 3. Implement in a Boltzmann fork (CLASS / CAMB or JAX-based equivalent):
+       - Gate 1 (CDM limit): Verify Q -> 0, w_A = 0 reproduces unmodified Lambda-CDM
+         C_l^{TT, TE, EE, phi-phi} and P(k) to solver precision.
+       - Gate 2 (Exchange + background shooting): Solve consistently for initial densities/
+         parameters so Omega_{tot,0} = 1 and observed H_0, Omega_b h^2, and matter/
+         condensate abundances are satisfied.
+       - Gate 3 (Solver verification): Run convergence tests, constraint-recovery checks,
+         cross-code agreement checks, and initial-condition sensitivity scans.
+
+[ ] 4. Build a surrogate emulator & run joint likelihoods:
+       - Train/validate a fast emulator against the full solver on a held-out grid.
+       - Evaluate chi^2 and information criteria (Delta AIC / Delta BIC) on full CMB
+         spectra + lensing, BAO, supernovae, and f*sigma_8 / lensing data against
+         Lambda-CDM and w_0 w_a CDM.
+
+PRIORITY 2: BIREFRINGENCE SOLVER RECONCILIATION
+----------------------------------------------
+[ ] 1. Unify the background/perturbation solver convention:
+       - Re-run scalar field excursion Delta_psi and polarization rotation beta(z)
+         using the exact same background ODE, metric/time convention, and parameter
+         set used for V4's adopted w(z) trajectory.
+
+[ ] 2. Audit sign, normalization, and units in the psi * F * F_tilde coupling:
+       - Check every factor of 2, pi, M_Pl, and beta_3 from the action through the
+         rotation integral so beta_CMB and beta(z) have no convention mismatches.
+
+[ ] 3. Separate empirical systematics from model predictions:
+       - Explicitly track polarization calibration-angle degeneracies and foreground/
+         dust uncertainties in external data (such as ACT DR6 + Planck PR4).
+       - Keep V4's pre-registered tomographic prediction beta(z) and kill criteria
+         clearly separated from post-hoc tuning.
+
+PRIORITY 3: OWED THEORETICAL CALCULATIONS
+----------------------------------------
+[ ] 1. Preferred-frame PPN parameters (alpha_1, alpha_2) in the aether/vector sector:
+       - Compute alpha_1 and alpha_2 directly from the action's vector/optical
+         structure in the quasi-static Solar-System limit.
+
+[ ] 2. Audit the gamma(r) - 1 screening derivation & exponent scaling:
+       - Trace the radial profile and gamma(r) - 1 scaling step by step from the
+         screened field equation, verifying mass dimensions and powers of r and beta
+         (including the (r/AU)^{8/5} dependence).
+
+[ ] 3. Write out the Phi-sector equations (mass, sound speed, and force law):
+       - Derive explicit equations of motion, effective mass m_Phi, perturbation/phonon
+         speed, and force law for the Phi mode.
+
+[ ] 4. Leptogenesis / seesaw texture & proton-decay remainder checks:
+       - Print a concrete right-handed neutrino / texture realization that lands inside
+         the derived leptogenesis window for eta_B.
+       - Complete the scalar-potential minimization and symmetry checks behind the
+         proton-decay lifetime floor.
+
+SUGGESTED ORDER OF ATTACK
+-------------------------
+1. Reconcile the birefringence calculation on a single trajectory.
+2. Lock down the coupled Q^mu perturbation equations and run the stability sweep.
+3. Implement the Boltzmann solver + emulator + joint likelihood while completing
+   the PPN (alpha_1, alpha_2) and Phi-sector derivations in parallel.

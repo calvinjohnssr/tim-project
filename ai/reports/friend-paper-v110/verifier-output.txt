@@ -1,0 +1,11 @@
+Planck Pressure P_0:      4.633e+113 Pa
+Galactic Pressure P_gal:  2.158e-10 Pa
+BTFR v_flat (5e10 M_sun): 167.98 km/s
+Kerr spin chi=0.68 -> df_220/f_220 = +0.56%
+Kerr spin chi=0.88 -> df_220/f_220 = +1.80%
+Kerr spin chi=0.98 -> df_220/f_220 = +5.11%
+Line alpha: dnu = -1.256e-05 Hz
+Line beta: dnu = -1.432e-05 Hz
+Line gamma: dnu = -1.571e-05 Hz
+Sm+ 3-sigma clock reach (at 0.50 Hz err): M_dis > 105.2 GeV
+4x4 SM Matrix Rank: 2, det(M_SM_4x4): 2.321e-24

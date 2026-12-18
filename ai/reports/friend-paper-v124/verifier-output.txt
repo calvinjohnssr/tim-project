@@ -1,0 +1,10 @@
+lam_V=1.1 M_dis=1849.9 GeV M_gal=1.7894 meV eps_F=0.2344
+Mercury: K_eff = 2.863652 | |gamma_PPN - 1|_5th = 4.54e-16
+Venus  : K_eff = 1.024010 | |gamma_PPN - 1|_5th = 3.64e-16
+Earth  : K_eff = 1.001337 | |gamma_PPN - 1|_5th = 1.95e-16
+RG Check: min lam_H = +0.00985 | m_H(m_Z) = 132.11 GeV
+final y: [0.48364482 0.64049824 1.2133807  0.96090491 0.14394483 0.15990786
+ 0.15060067]
+lamH at M0 (initial): 0.011  min over run and argmin index: 0.00984668489765568 2 of 6
+success True The solver successfully reached the end of the integration interval.
+lamp final 0.15060066592211663 lamHp final 0.15990785815969266
