@@ -8,15 +8,15 @@
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 186,
-  "tim": 25,
-  "Muse": 161,
+  "total": 189,
+  "tim": 26,
+  "Muse": 163,
   "by_area": {
    "models": 16,
    "reference": 58,
-   "reports": 72,
+   "reports": 74,
    "runs": 15,
-   "tim-documents": 25
+   "tim-documents": 26
   }
  },
  "files": [
@@ -2251,6 +2251,42 @@
    "source": "friend-paper-boltzmann/run-record.md",
    "bytes": 4764,
    "sha256": "bbfa017f65d86f929b2de05da7c59f33404094a895617f259fccf5e0020343e3"
+  },
+  {
+   "path": "tim-documents/udo-eft-current-standing-open-questions.txt",
+   "title": "UDO-EFT — Current Model Standing, Open Questions & Test Plan (as received)",
+   "author": "Tim",
+   "date": "2026-12-18",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Tim's standing summary and test plan, received Dec 18, 2026 as the attachment to his 'Equations' email (body: 'Missing proof.'): the drag-retirement bracket, the ISW values and the tangent θ_s carried forward as standing claims, a refit tanh set (dw = 0.527, a_c = 0.739, width = 0.800) claimed 'within 1.91%', a stated .ini fix, and four open questions — Q1 (master coupling from the birefringence β), Q2 (proof or no-go for the single-field crossing), Q3 (full Boltzmann spectra + joint Cobaya chain), Q4 (guardrails: c_γ = c_T and screening). Answered in full the same day under Rule 33 (see reports/friend-paper-open-questions/report.md).",
+   "source": "incoming-2026-12-18-1645/udo-eft-current-standing-open-questions.txt",
+   "bytes": 5043,
+   "sha256": "18e91d47db6ac7586013cf8d64b5714f357aec1e712142cf99bcfff0b8737d5b"
+  },
+  {
+   "path": "reports/friend-paper-open-questions/report.md",
+   "title": "UDO-EFT Standing & Open Questions — Validation and Answers (friend-paper-open-questions)",
+   "author": "Muse",
+   "date": "2026-12-18",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "The 'Equations' document executed under Rule 33 (stock CLASS v3.4.5 + the Boltzmann run's integrator): the standing claims validate exactly (drag-retirement bracket; ISW +0.0088138/−0.0170819; tangent θ_s +0.907%); the refit claim is PARTLY (1.91% is an RMS of 1.89%, max 9.95% at a = 0.1; the tanh family's infimum is the CPL itself; his set gates at Δχ² = −3.14, ΔAIC = +2.86, S₈ = 0.790); the .ini fix is PARTLY (line removal alone leaves Ω_Λ = −0.001492245 as the closure remainder; completed by setting Ω_fld to the remainder — 0.701007755 supplied base, 0.684904779 Planck base — it closes exactly; two-column 100θ_s 1.037168/1.037075 supplied, 1.042064/1.042098 Planck base). Q2: single-field crossing proved NO-GO (Vikman); Q1 inherits it (g ≈ 0.072–0.089, face-value consistent); Q4 conditional pass; Q3's tanh spectra + joint chain registered into D3. Emailed to Tim Dec 18, 2026.",
+   "source": "friend-paper-open-questions/report.md",
+   "bytes": 35913,
+   "sha256": "2d5eb875d950900bc4a91abed66111915980ef6fc15a6dc911a536bfd128b7a6"
+  },
+  {
+   "path": "reports/friend-paper-open-questions/run-record.md",
+   "title": "Open-Questions Validation — Run Record (friend-paper-open-questions)",
+   "author": "Muse",
+   "date": "2026-12-18",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Run record for the open-questions validation: environment (stock CLASS v3.4.5 via classy in the project venv — verified stock, not the growth-run fork; the Boltzmann run's integrator machinery), what ran (the tanh refit and its gates; the closure .ini runs — Tim's stated fix as control, the closure-corrected supplied-base pair, the Planck-anchored pair; the Q1 excursion integrals), the analytic parts (the Q2 Vikman no-go, the Q4 bounds analysis, the Q3 registration into D3 gated on cross-walk P4), failures/notes, and the headline results.",
+   "source": "friend-paper-open-questions/run-record.md",
+   "bytes": 3857,
+   "sha256": "fe5f67d0775a223b2c5b60e6ce2706fd736ccf7f5e5e54d0600fd424b5c10eec"
   }
  ]
 }

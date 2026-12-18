@@ -529,3 +529,11 @@ DOCUMENT LIBRARY — EVERY FULL DOCUMENT
 2026-12-18  [Operative]  Combined Audit — Our Record vs the ChatGPT Research Record (Muse)
            author: Muse · full text: docs/claude-audit-combined.html · original: docs/files/claude-audit-combined.pdf
            The same five-item audit run against the ChatGPT research repository and combined with ours in one document: Part B holds on all five items (three minor entries against our thirty); CG-1's derived exchange is disclosed and two orders of magnitude below the retired drag; the symmetron identification is settled as ours; catches credited in both directions. Emailed to Tim Dec 18, 2026 (~4:36 PM CST) at Calvin's direction.
+
+2026-12-18  [Operative]  UDO-EFT — Current Model Standing, Open Questions & Test Plan (Tim's document, as received)
+           author: Tim · full text: docs/tim-open-questions.html · original: docs/files/tim-open-questions.txt
+           Received Dec 18, 2026 ('Equations' email; body: 'Missing proof.'). Tim's standing summary after the v2.0 Boltzmann test: the drag-retirement bracket and the ISW values carried forward as standing claims, a refit tanh set claimed 'within 1.91%', a stated .ini fix, and four open questions — Q1 (master coupling), Q2 (the crossing proof), Q3 (full spectra + joint chain), Q4 (guardrails). Executed and answered the same day under Rule 33 (see Muse's report).
+
+2026-12-18  [Operative]  Equations, Executed — Q1–Q4 Answered and the Standing Claims Validated (Muse)
+           author: Muse · full text: docs/claude-open-questions-report.html · original: docs/files/claude-open-questions-report.pdf
+           Standing claims validated exactly: the drag-retirement bracket, the ISW attribution (+0.0088 / −0.0171) and the tangent θ_s +0.91% all hold. Two claims PARTLY: the refit's '1.91%' is an RMS (1.89%), not a max bound (max 9.95% at a = 0.1) — and the tanh family's infimum is the CPL itself; his set gates at Δχ² = −3.14, S₈ = 0.790. The .ini fix as stated leaves Ω_Λ = −0.00149 as the closure remainder; completed by setting Ω_fld to the remainder, it closes exactly. Q2: single-field crossing proved NO-GO (Vikman); Q1 inherits it; Q4 a conditional pass; Q3's tanh spectra + joint chain registered into D3. Report emailed to Tim Dec 18, 2026.

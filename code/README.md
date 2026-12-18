@@ -99,3 +99,14 @@ The execution of Tim's "Full Model Specification & Boltzmann Test Package, Versi
 | `cl_analysis.py` | ΔC_ℓ^TT (ℓ = 2–500 bands) and ΔC_ℓ^φφ of each Option 1 run against the identical ΛCDM reference | The low-ℓ ISW + lensing gate, Option 1 |
 | `fix_rd.py` | r_d from the CLASS backgrounds (c_s/H integral in a-space, z_d ≈ 1059) | r_d = 148.73 Mpc vs Aubourg+2015 148.67 Mpc (0.04%) |
 | `lcdm_reference.ini`, `udo_eft_cpl_desi.ini`, `udo_eft_cpl_tangent.ini` | The CLASS inputs as run. The package's .ini is NOT runnable as printed (it sets both `Omega_Lambda = 0` and `Omega_fld`); the single dropped line is documented in each file's header | The pre-flight finding of the report (§2) |
+
+## open-questions/ — the UDO-EFT standing / open-questions validation (Dec 18, 2026)
+
+Tim's "Equations" email (body: "Missing proof.") and its attachment "UDO-EFT: Current Model Standing, Open Questions & Test Plan", executed under Rule 33: the standing claims re-validated against the Boltzmann run's record, the refit and .ini claims re-run, and Q1–Q4 answered — Q2 a proved no-go, Q3's tanh spectra + joint chain registered into the D3 programme (solver adoption gated on cross-walk P4). Stock CLASS v3.4.5 (via `classy`, project venv — **not** the growth-run fork) plus the Boltzmann run's integrator machinery. The document of record is the open-questions report (`ai/reports/friend-paper-open-questions/report.md`); the run record beside it lists what ran.
+
+| File | What it is | Produced / status |
+|---|---|---|
+| `refit_and_gates.py` | The tanh-form least-squares refits (X(a) on a ∈ [0.1, 1], 1801 points) against two targets — the DESI-like CPL's X(a) and the original tanh primary's — with Tim's refit set (0.527, 0.739, 0.800) evaluated on both and run through the background/growth gates (DESI DR2 BAO, RSD, S₈, dg/dlna) | His "1.91%" is RMS 1.89%, max 9.95% at a = 0.1; the family's infimum is the CPL itself; his set: Δχ² = −3.14, ΔAIC = +2.86, S₈ = 0.790 |
+| `run_fixed_ini.py` | The .ini closure runs: Tim's stated fix literally (control), the closure-corrected supplied-base CPL + ΛCDM partner, and the Planck-anchored base pair | The stated fix alone leaves Ω_Λ = −0.001492245; Ω_fld set to the remainder closes exactly; two-column 100θ_s: 1.037168/1.037075 (supplied base), 1.042064/1.042098 (Planck base) |
+| `q1_excursion.py` | Canonical-reconstruction excursion integrals (non-phantom side only) and the implied coupling g for β = 0.277° ± 0.057° | Δφ = 0.108/0.135/0.110 M_Pl → g = 0.089/0.072/0.088 — face-value consistent; Δφ undefined across the crossing (Q2) |
+| `supplied_base_lcdm_closure.ini`, `supplied_base_cpl_desi_line_removed_only.ini`, `supplied_base_cpl_desi_closure_corrected.ini`, `planck_base_lcdm.ini`, `planck_base_cpl_desi_closure_corrected.ini` | The CLASS inputs as run: the control (line removed only), the closure-corrected supplied-base pair, and the Planck-anchored pair | The Part 1e record of the report |

@@ -9,9 +9,9 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**186 files** — 25 by Tim, 161 by Muse.
+**189 files** — 26 by Tim, 163 by Muse.
 
-## Fact-Check Reports & Analyses (Muse) (72)
+## Fact-Check Reports & Analyses (Muse) (74)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -88,6 +88,8 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [friend-paper-neon2/recompute-output.txt](friend-paper-neon2/recompute-output.txt) | Recomputation output — friend-paper-neon2 (CDT-EFT cross-check) | Muse | 2026-12-17 | Internal — supporting source | Supporting computation output filed with the friend-paper-neon2 CDT-EFT cross-check. |
 | [friend-paper-boltzmann/report.md](friend-paper-boltzmann/report.md) | UDO-EFT v2.0 Boltzmann Test Package — Full Run and Fact-Check | Muse | 2026-12-18 | Operative | The package executed at Tim's supplied values: 16 claims — 7 hold, 4 partly, 3 don't, 1 not run, 1 split. DESI-like CPL ties ΛCDM (ΔAIC +0.50, S₈ = 0.790); the Lapse-Tangent set fails at its own point (Δχ² +47.61); the tanh primary is not excluded and not preferred (ΔAIC +7.70). What remains after the retirements is w(a)CDM. Emailed to Tim Dec 18, 2026. |
 | [friend-paper-boltzmann/run-record.md](friend-paper-boltzmann/run-record.md) | Boltzmann Test Run — Run Record | Muse | 2026-12-18 | Operative | Environment, what ran, the five failures-and-fixes, what was not run (the Cobaya chain joins the D3 queue), and the headline results of the v2.0 Boltzmann test. |
+| [friend-paper-open-questions/report.md](friend-paper-open-questions/report.md) | UDO-EFT Standing & Open Questions — Validation and Answers | Muse | 2026-12-18 | Operative | Tim's 'Equations' document executed under Rule 33: the standing claims validate exactly (drag-retirement bracket; ISW +0.0088/−0.0171; tangent θ_s +0.91%); the refit '1.91%' is an RMS (1.89%), max 9.95% at a = 0.1, and the tanh family's infimum is the CPL itself (his set gates at Δχ² = −3.14, S₈ = 0.790); the .ini fix, completed by setting Ω_fld to the closure remainder, closes exactly. Q2: single-field crossing proved NO-GO (Vikman); Q1 inherits it; Q4 conditional pass; Q3's tanh spectra + joint chain registered into D3. Emailed to Tim Dec 18, 2026. |
+| [friend-paper-open-questions/run-record.md](friend-paper-open-questions/run-record.md) | Open-Questions Validation — Run Record | Muse | 2026-12-18 | Operative | Run record for the open-questions validation: environment (stock CLASS v3.4.5 via classy, the Boltzmann run's integrator), what ran (the tanh refit and gates, the closure-corrected .ini runs incl. the two-column 100θ_s table, the Q1 excursion integrals), the analytic parts (Q2 no-go, Q4 bounds, Q3 registration into D3), and the headline results. |
 
 ## Models & Algorithms (Muse) (16)
 
@@ -193,7 +195,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [growth-run/results/model-fwM.md](growth-run/results/model-fwM.md) | Model FW-M — Stage 5 Evidence Card (D2 growth run) | Muse | 2026-12-17 | Operative | Model FW-M — Stage 5 Evidence Card (D2 growth run). |
 | [growth-run/verdict-memo.md](growth-run/verdict-memo.md) | D2 Growth Run — Verdict Memo (Final) | Muse | 2026-12-17 | Operative | Stage 2 proved the printed action contains no term that generates Q; Completions E and M implemented, scored, and independently verified. |
 
-## Tim's Documents — As Received (25)
+## Tim's Documents — As Received (26)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -219,6 +221,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [udo-eft-v23-1-groundwork-specification.txt](udo-eft-v23-1-groundwork-specification.txt) | UDO-EFT v23.1 — Groundwork Specification, LOCKED (as received) | Tim | 2026-12-16 | Operative | Tim's latest full specification, as received; completeness-verified against its own END marker. |
 | [udo-eft-v4-revised-specification.txt](udo-eft-v4-revised-specification.txt) | UDO-EFT V4 — Revised Specification (TRUNCATED as received) | Tim | 2026-12-16 | TRUNCATED | The revised V4 specification exactly as received: it ends mid-§2.4 with no END marker. Tim was asked to send the complete file if one exists. |
 | [udo-eft-full-model-boltzmann-test-package.txt](udo-eft-full-model-boltzmann-test-package.txt) | UDO-EFT v2.0 — Full Model Specification & Boltzmann Test Package (as received) | Tim | 2026-12-18 | Operative | Tim's v2.0 package as received ('Ok test this', Dec 18, 2026): the drag branch formally retired; a background pressure/lapse branch with CPL and tanh crossing-lapse options, a ready-to-run CLASS .ini and his own falsification gates. Executed in full the same day. |
+| [udo-eft-current-standing-open-questions.txt](udo-eft-current-standing-open-questions.txt) | UDO-EFT — Current Model Standing, Open Questions & Test Plan (as received) | Tim | 2026-12-18 | Operative | Tim's standing summary as received ('Equations', Dec 18, 2026; body: 'Missing proof.'): the drag-retirement bracket and ISW values carried forward, a refit tanh set, a stated .ini fix, and four open questions — Q1 master coupling, Q2 the crossing proof, Q3 full spectra + joint chain, Q4 guardrails. Executed and answered in full the same day. |
 | [udo-eft-v4-technical-checklist.txt](udo-eft-v4-technical-checklist.txt) | UDO-EFT V4 — Prioritized Technical Checklist (as received) | Tim | 2026-12-16 | Operative | Tim's checklist for V4, as received; checked point by point in the checklist report. |
 | [code.c](code.c) | code.c — CLASS Table-Swap Snippet (as received) | Tim | 2026-12-17 | Operative | Tim's CLASS background.c snippet, exactly as received Dec 17, 2026. |
 | [udo-eft-philosophy-to-action-roadmap.txt](udo-eft-philosophy-to-action-roadmap.txt) | Philosophy-to-Action Bridge & Post-D2 Repair Roadmap (as received) | Tim | 2026-12-17 | Operative | Tim's Dec 17 roadmap responding to the D2 growth run, as received. |

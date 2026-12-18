@@ -1,0 +1,98 @@
+====================================================================
+UDO-EFT: CURRENT MODEL STANDING, OPEN QUESTIONS & TEST PLAN
+Date: 2026-12-18
+Status: Pure Drag Retired | Background + Optical Parent Action Active
+====================================================================
+
+1. WHERE THE MODEL STANDS RIGHT NOW
+--------------------------------------------------------------------
+What Survived (Active Baseline):
+  - Conservative Matter Sector: xi_drag = 0, mu_0 = 0, Sigma_0 = 0.
+    Preserves equivalence-principle free-fall and Solar-System PPN
+    bounds without over-damping late-time growth (f*sigma8).
+  - Background Expansion / Lapse Sector: Evolving w(a) parameterized
+    either by DESI-like CPL (w0 = -0.838, wa = -0.620) or the smooth
+    2-parameter tanh crossing-lapse curve (dw = 0.527, a_c = 0.739,
+    width = 0.800 when refitted directly to X(a) within 1.91%).
+  - Confirmed ISW Sign-Flip Signature: Relative to LCDM, dg/d(ln a)
+    flips from positive (+0.0088 at z=1.5) to negative (-0.0171 at
+    z=0.30), matching Muse's integrator check.
+  - Parent Action Structure (Notation Unified): One scalar/lapse
+    field phi drives background expansion (L_lapse), Solar-System
+    screening (L_scr), and parity-odd optical effects (L_opt).
+
+What Is Retired / Falsified:
+  - Pure Euler Drag (xi_drag = 0.442): Retired. Over-damps f*sigma8
+    by -5.06% to -5.37% (z=0.51) and -11.51% to -11.98% (z=0).
+  - Fixed-Lambda mu_0 <= -0.3: Retired. Fails joint BAO + growth gate.
+  - Lapse-Tangent CPL (-0.807, -0.354): Dropped. Overshoots X_tanh(a)
+    by up to +23% at a ~ 0.5; shifts theta_s by +0.91% vs reference.
+
+Fixed Technical Details (Ready for CLASS / Cobaya):
+  - Removed "Omega_Lambda = 0" from .ini so stock CLASS v3.4.5
+    closes flatness automatically with the 0.06 eV massive neutrino
+    (eliminating the silent -0.00149 Omega_Lambda residue).
+  - Acoustic scale (100*theta_s) must be split into two columns:
+    (a) relative to the identical LCDM base, and (b) at a
+    Planck-anchored base (h=0.6736, omega_cdm=0.1200).
+
+2. THE OPEN QUESTIONS WE ARE ASKING
+--------------------------------------------------------------------
+Q1. Master Coupling Test (Unification vs. Stitched Modules):
+    Can a single coupling constant (lambda_*) link the background
+    field excursion Delta_phi(z) (which drives w(a) and ISW) to
+    cosmic birefringence (Delta_beta_pol ~ lambda_* * Delta_phi)
+    without breaking GW170817 or screening bounds?
+
+Q2. Background Stability Across w = -1:
+    Can the tanh crossing-lapse curve come from a ghost-free,
+    gradient-stable kinetic sector (Horndeski / kinetic braiding /
+    multi-field), or must it remain an effective PPF fluid closure?
+
+Q3. Full Boltzmann Spectra & Joint Posteriors:
+    Does the tanh primary model hold up in full C_l^TT, C_l^EE,
+    C_l^phi_phi, and C_l^Tg spectra and in a joint Cobaya chain
+    (DESI DR2 BAO + Planck PR4 + Supernovae)?
+
+Q4. Optical / Lensing / GW Speed Survival:
+    Can the optical sector produce measurable polarization or
+    lensing signatures while keeping achromatic |c_gamma - c_T| / c_T
+    <= 10^-15 (GW170817) and Cassini gamma - 1 limits intact?
+
+3. HOW EACH QUESTION CAN BE SOLVED
+--------------------------------------------------------------------
+- To solve Q1 (Master Coupling):
+  Fix one functional form for Delta_phi(z) from the background
+  w(a) fit, substitute it directly into the Chern-Simons coupling
+  Delta_beta_pol = (g_gg / 2) * Delta_phi, and test the resulting
+  value against Planck PR4, ACT, and SPIDER polarization data. If
+  one lambda_* fails to fit both, keep the sectors labeled as
+  separate phenomenological modules.
+
+- To solve Q2 (Stability):
+  Write out the explicit kinetic matrix for L_lapse(phi, X) and
+  check c_s^2 > 0 and Q_s > 0 across a_c = 0.728 - 0.739. If the
+  single-field form develops a ghost across w = -1, either upgrade
+  to a braiding/multi-field action or flag w(a) as an effective
+  PPF parameterization.
+
+- To solve Q3 (Full Spectra & Posteriors):
+  Run hi_class / EFTCAMB (or a w(a)-table CLASS build) for the
+  primary tanh model alongside the fixed v2.1 CPL .ini, then run
+  Cobaya/MontePython with correlated DESI DR2 (D_M/r_d, D_H/r_d),
+  Planck PR4 + lensing, and Pantheon+/Union3/DES Y5.
+
+- To solve Q4 (Optical & GW170817 Guardrails):
+  Set the unscreened disformal tilt beta = 0 in the background
+  tensor/photon metric so c_gamma = c_T by construction, isolate
+  any non-GR optical signal to the parity-odd polarization term
+  L_opt, and enforce screening on AU/galactic scales for Cassini.
+
+4. HONEST BOTTOM LINE
+--------------------------------------------------------------------
+Right now, UDO-EFT is unified in notation (one parent action) and
+cleanly benchmarked at the background/growth level as w(a)CDM, with
+all falsified drag branches retired. Solving Q1 through Q4 is what
+turns it from a competitive dark-energy parameterization into a
+testable, distinct unified field theory.
+====================================================================
