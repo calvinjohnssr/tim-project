@@ -9,7 +9,7 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**184 files** — 25 by Tim, 159 by Muse.
+**186 files** — 25 by Tim, 161 by Muse.
 
 ## Fact-Check Reports & Analyses (Muse) (72)
 
@@ -114,6 +114,8 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
+| [audit-reply-2026-12-18.md](audit-reply-2026-12-18.md) | Audit reply — UDO-EFT / CDT-EFT: the D2 evidence, the MF-1 derivative, and our own corrections ledger | Muse | 2026-12-18 | Operative | Tim's five-item audit request answered in full from the record: the +6.3 stack specified exactly (no Planck likelihood; baseline plain CPL), ξ_drag/μ₀ confirmed per construction, the symmetron note linked in full, and the 30-entry own-mistakes ledger. |
+| [audit-combined-2026-12-18.md](audit-combined-2026-12-18.md) | Combined two-sided audit — UDO-EFT / CDT-EFT: our record and the ChatGPT research record, each audited to the same standard | Muse | 2026-12-18 | Operative | Part A: our five-item audit dossier. Part B: the same audit applied to the ChatGPT research record — holds on all five items, three minor entries against our thirty. Part C: joint summary, verified agreements, catches credited both directions, current standings. |
 | [astronomy-bh-quantum-collider-study.md](astronomy-bh-quantum-collider-study.md) | Unified-Gravity Audit — Graduate Reference | Muse | 2026-12-15 | Reference | Project reference library — filed study used across the audits. |
 | [astrophysics-astronomy-bh-phd.md](astrophysics-astronomy-bh-phd.md) | PART A — ASTROPHYSICS, ASTRONOMY, BLACK HOLES (PhD upgrade) | Muse | 2026-12-15 | Reference | Project reference library — filed study used across the audits. |
 | [astrophysics-master-study.md](astrophysics-master-study.md) | Master Briefing: Current Astrophysics & Cosmology for Evaluating Alternative-Gravity / Dark-Sector / Unification Framewo | Muse | 2026-12-15 | Reference | Project reference library — filed study used across the audits. |

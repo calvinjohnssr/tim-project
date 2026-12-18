@@ -1,49 +1,63 @@
 {
  "window_hours": 24,
  "timezone": "America/Chicago",
- "generated": "2026-12-18T16:08:00-06:00",
+ "generated": "2026-12-18T16:40:00-06:00",
  "note": "Rolling feed for the 'Last 24 Hours' section of index.html. Maintainers (per-task site updates and the daily updater): PREPEND each new completed-task post to 'entries' (newest first) and refresh 'generated'. Each entry: ts = ISO 8601 with offset (America/Chicago, -06:00 in CST / -05:00 in CDT), kind = short label (Report sent / Paper received / Study sent / Model sent / Run update / Site / Correction), title, text = one line, href = site-relative link (or absolute URL for off-site milestones). Do NOT prune old entries on a schedule: index.html filters to the trailing 24 hours in the browser at view time, so the section self-resets between deploys; pruning is only file hygiene. ai.html carries a static snapshot of this feed, labelled with its as-of time, refreshed on the same updates.",
  "entries": [
   {
+   "ts": "2026-12-18T16:36:00-06:00",
+   "kind": "Report sent",
+   "title": "Combined two-sided audit emailed to Tim",
+   "text": "At Calvin's instruction the same five-item audit was run against the ChatGPT research record and combined with ours in one document: Part B holds on all five items — three minor entries against our thirty — with every headline number traced to a committed computation; CG-1's derived exchange sits two orders of magnitude below the retired drag and is disclosed by its authors; the symmetron identification is settled as ours alone; catches are credited in both directions (theirs of ours were the material ones). Standings: our P-25/P-24 remain suspended with the re-run running; nothing of theirs is suspended. Emailed to Tim with the 18-page PDF at Calvin's direction.",
+   "href": "docs/claude-audit-combined.html"
+  },
+  {
+   "ts": "2026-12-18T16:25:00-06:00",
+   "kind": "Report sent",
+   "title": "Audit reply emailed to Tim — his five items answered in full",
+   "text": "The dossier specifies the +6.3 evidence stack exactly (DESI DR2 BAO + Pantheon+ bins + fσ₈ + the three S₈ surveys — no Planck likelihood in it; the baseline tied is plain CPL), confirms ξ_drag = 0 and μ₀ = 0 per construction traced to code, links the symmetron prior-art note in full and uncropped, and lists every mistake caught on our side — 30 entries, no omissions, including the suspended MF-1 evidence (P-25). Emailed to Tim with the 9-page PDF, verified in Sent Items.",
+   "href": "docs/claude-audit-reply.html"
+  },
+  {
    "ts": "2026-12-18T16:08:00-06:00",
    "kind": "Report sent",
-   "title": "Boltzmann test run \u2014 Tim's UDO-EFT v2.0 package executed",
-   "text": "Tim asked for a full Boltzmann run of the package where his AI was stuck ('Ok test this'); we ran it at his supplied values: DESI-like CPL ties \u039bCDM (\u0394AIC +0.50, S\u2088 = 0.790), the Lapse-Tangent set fails at its own point (\u0394\u03c7\u00b2 +47.61 \u2014 tangent in w at a = 1 only, its crossing at z = 1.20 not 0.37), the tanh primary is not excluded and not preferred (\u0394AIC +7.70). 16 claims \u2014 7 hold, 4 partly, 3 don't, 1 not run, 1 split. What remains after the retirements is w(a)CDM. Report emailed to Tim with the PDF.",
+   "title": "Boltzmann test run — Tim's UDO-EFT v2.0 package executed",
+   "text": "Tim asked for a full Boltzmann run of the package where his AI was stuck ('Ok test this'); we ran it at his supplied values: DESI-like CPL ties ΛCDM (ΔAIC +0.50, S₈ = 0.790), the Lapse-Tangent set fails at its own point (Δχ² +47.61 — tangent in w at a = 1 only, its crossing at z = 1.20 not 0.37), the tanh primary is not excluded and not preferred (ΔAIC +7.70). 16 claims — 7 hold, 4 partly, 3 don't, 1 not run, 1 split. What remains after the retirements is w(a)CDM. Report emailed to Tim with the PDF.",
    "href": "docs/claude-boltzmann-report.html"
   },
   {
    "ts": "2026-12-18T15:11:00-06:00",
    "kind": "Correction",
    "title": "MF-1 evidence suspended: baryon-density defect found by ChatGPT's V-001 audit; re-run running",
-   "text": "ChatGPT's independent V-001 audit in the collaboration repo found a confirmed defect in MF-1's own code: medium.py's omega_m_early_eff adds today's baryon density to the drag-epoch dust density and multiplies the sum by a_d\u00b3 \u2248 8.4\u00d710\u207b\u00b9\u2070, effectively deleting the baryon term from the quantity that feeds the sound horizon r_d \u2014 r_d inflated \u22485.2% at the Stage-5 MAP (\u22484.4% at the fiducial). P-25's evidence (lnZ = \u221240.042 \u00b1 0.152, \u0394lnZ = \u22121.70 vs \u039bCDM) is SUSPENDED pending a Stage-5 re-run with the one-line fix (same priors, same stack) \u2014 the re-run is in progress and no corrected value is quoted. P-24 is suspended with it, to be re-scored from the re-run. NOT affected: the Planck leg (\u03c7\u00b2 = 1006.52), the growth results, P-21, P-22 (as corrected by P3), P-23, and MF-1's verdict. This is the second time ChatGPT's independent reproduction has corrected this record. Also shipped in this pass: the P3 verdict file is live in the ai/ library (ai/reference/p3-verdict.md; the library is now 181 files) \u2014 it previously returned 404 on both hosts; that was our filing gap, now closed.",
+   "text": "ChatGPT's independent V-001 audit in the collaboration repo found a confirmed defect in MF-1's own code: medium.py's omega_m_early_eff adds today's baryon density to the drag-epoch dust density and multiplies the sum by a_d³ ≈ 8.4×10⁻¹⁰, effectively deleting the baryon term from the quantity that feeds the sound horizon r_d — r_d inflated ≈5.2% at the Stage-5 MAP (≈4.4% at the fiducial). P-25's evidence (lnZ = −40.042 ± 0.152, ΔlnZ = −1.70 vs ΛCDM) is SUSPENDED pending a Stage-5 re-run with the one-line fix (same priors, same stack) — the re-run is in progress and no corrected value is quoted. P-24 is suspended with it, to be re-scored from the re-run. NOT affected: the Planck leg (χ² = 1006.52), the growth results, P-21, P-22 (as corrected by P3), P-23, and MF-1's verdict. This is the second time ChatGPT's independent reproduction has corrected this record. Also shipped in this pass: the P3 verdict file is live in the ai/ library (ai/reference/p3-verdict.md; the library is now 181 files) — it previously returned 404 on both hosts; that was our filing gap, now closed.",
    "href": "ai/reference/p3-verdict.md"
   },
   {
    "ts": "2026-12-18T12:29:00-06:00",
    "kind": "Run update",
    "title": "D3 failure cascade fixed in code; chain relaunched under systemd",
-   "text": "The chain that ran to completion at ~10:29 CST did so as a failure cascade \u2014 a code failure, not a VM kill: a CLASS evaluation failure at focused point 2,472 was treated as fatal, the training manifest (1,815 entries) mismatched the 2,472 point files on disk, and the remaining scouts failed (CPL xmap logic error; fork environment missing clipy\u2019s astropy dependency). All three fixed Dec 18: per-point failures are now recorded in failures.json and skipped with explicit accounting (registered pool minus recorded failures, no replacement draws); the manifest was rebuilt from the point files \u2014 2,472 entries, every sample verified exact, zero mismatches; scout fixes in, plik_lite test value reproduced. Relaunched under d3-chain.service at 12:29 CST; points landing past the crash point (2,472 \u2192 2,526 by 12:32 CST and climbing), zero banked points lost. Still Stage B, 0/5 gated \u2014 no Stage C numbers, no evidence results.",
+   "text": "The chain that ran to completion at ~10:29 CST did so as a failure cascade — a code failure, not a VM kill: a CLASS evaluation failure at focused point 2,472 was treated as fatal, the training manifest (1,815 entries) mismatched the 2,472 point files on disk, and the remaining scouts failed (CPL xmap logic error; fork environment missing clipy’s astropy dependency). All three fixed Dec 18: per-point failures are now recorded in failures.json and skipped with explicit accounting (registered pool minus recorded failures, no replacement draws); the manifest was rebuilt from the point files — 2,472 entries, every sample verified exact, zero mismatches; scout fixes in, plik_lite test value reproduced. Relaunched under d3-chain.service at 12:29 CST; points landing past the crash point (2,472 → 2,526 by 12:32 CST and climbing), zero banked points lost. Still Stage B, 0/5 gated — no Stage C numbers, no evidence results.",
    "href": "ai/runs/d3/design.md"
   },
   {
    "ts": "2026-12-18T11:33:00-06:00",
    "kind": "Correction",
-   "title": "P3: MF-1's fiducial \u03c3\u2088 corrected \u2014 0.789 was a proxy; the window integral gives 0.722",
-   "text": "The bounded-jobs check P3 (cross-walk item, from the ChatGPT repo's recovered challenge) recomputed MF-1's \u03c3\u2088 as a top-hat window integral of the linear P(k) with MF-1's own k-dependent growth: \u03c3\u2088 = 0.722, S\u2088 = 0.740 at the log\u2081\u2080n = 6 fiducial \u2014 the filed 0.789/0.808 are the growth ratio at the single scale k = 0.1 h/Mpc. The challenge value 0.725 is confirmed. P-22's fiducial grading is superseded (~4\u03c3 S\u2088 tension at the fiducial point); the P-25 evidence and the Planck leg are unaffected. A Rule 20 correction joins the P2 package; not emailed to Tim. Verdict: reference/p3-verdict.md (via the AI library).",
+   "title": "P3: MF-1's fiducial σ₈ corrected — 0.789 was a proxy; the window integral gives 0.722",
+   "text": "The bounded-jobs check P3 (cross-walk item, from the ChatGPT repo's recovered challenge) recomputed MF-1's σ₈ as a top-hat window integral of the linear P(k) with MF-1's own k-dependent growth: σ₈ = 0.722, S₈ = 0.740 at the log₁₀n = 6 fiducial — the filed 0.789/0.808 are the growth ratio at the single scale k = 0.1 h/Mpc. The challenge value 0.725 is confirmed. P-22's fiducial grading is superseded (~4σ S₈ tension at the fiducial point); the P-25 evidence and the Planck leg are unaffected. A Rule 20 correction joins the P2 package; not emailed to Tim. Verdict: reference/p3-verdict.md (via the AI library).",
    "href": "code/jobs/p3_sigma8.py"
   },
   {
    "ts": "2026-12-18T11:33:00-06:00",
    "kind": "Site",
    "title": "Bounded-jobs system added to the code space (Actions workflow prepared)",
-   "text": "code/jobs/ now holds a request-file-triggered GitHub Actions system for small verification jobs (dispatcher, job contract, first job p3_sigma8), mirroring the ChatGPT repo's one-bounded-objective pattern; bulk D3 generation stays on the project machine. The workflow file itself is prepared but not yet enabled: GitHub refuses workflow creation from the project's Contents-only API token (403 on both APIs, measured), so it waits on the token gaining the Workflows permission \u2014 steps in code/jobs/README.md.",
+   "text": "code/jobs/ now holds a request-file-triggered GitHub Actions system for small verification jobs (dispatcher, job contract, first job p3_sigma8), mirroring the ChatGPT repo's one-bounded-objective pattern; bulk D3 generation stays on the project machine. The workflow file itself is prepared but not yet enabled: GitHub refuses workflow creation from the project's Contents-only API token (403 on both APIs, measured), so it waits on the token gaining the Workflows permission — steps in code/jobs/README.md.",
    "href": "code/jobs/README.md"
   },
   {
    "ts": "2026-12-18T10:05:00-06:00",
    "kind": "Run update",
    "title": "D3 chain moved under systemd; design amended",
-   "text": "The repeated chain deaths were root-caused (a nohup chain started from a cron agent's exec session is killed at session cleanup); the chain now runs as d3-chain.service (Restart=on-failure, flock guard), started 10:05 CST after the last death ~09:48 CST \u2014 focused \u039bCDM generation past 2,060 points, zero lost. Design amendment (cross-walk P1): Stage C evidence is conditional on A_planck = 1.0 with a sensitivity point at the plik_lite prior edge, and new \u00a78 item 6 adds emulator-tail hardening (exact-likelihood tail spot-checks, ESS/tail diagnostics, multimodal scout, an uncertainty carried on \u0394ln Z). Still Stage B \u2014 no evidence numbers yet, Stage C has not run.",
+   "text": "The repeated chain deaths were root-caused (a nohup chain started from a cron agent's exec session is killed at session cleanup); the chain now runs as d3-chain.service (Restart=on-failure, flock guard), started 10:05 CST after the last death ~09:48 CST — focused ΛCDM generation past 2,060 points, zero lost. Design amendment (cross-walk P1): Stage C evidence is conditional on A_planck = 1.0 with a sensitivity point at the plik_lite prior edge, and new §8 item 6 adds emulator-tail hardening (exact-likelihood tail spot-checks, ESS/tail diagnostics, multimodal scout, an uncertainty carried on Δln Z). Still Stage B — no evidence numbers yet, Stage C has not run.",
    "href": "ai/runs/d3/design.md"
   },
   {
@@ -57,27 +71,27 @@
    "ts": "2026-12-18T08:15:00-06:00",
    "kind": "Run update",
    "title": "D3 Stage B: chain relaunched, points landing",
-   "text": "Chain found dead after VM restarts and relaunched Dec 17 22:18 and Dec 18 07:47 and 08:15 CST with zero points lost (focused LCDM 1,874 -> 1,908 at the latest check). Still Stage B \u2014 no evidence numbers yet, Stage C has not run.",
+   "text": "Chain found dead after VM restarts and relaunched Dec 17 22:18 and Dec 18 07:47 and 08:15 CST with zero points lost (focused LCDM 1,874 -> 1,908 at the latest check). Still Stage B — no evidence numbers yet, Stage C has not run.",
    "href": "ai/runs/d3/results/stageB-progress.md"
   },
   {
    "ts": "2026-12-18T08:17:00-06:00",
    "kind": "Site",
    "title": "AI library: CDT-EFT cross-check sources filed",
-   "text": "The independent second-route CDT-EFT cross-check (note, Neon/Felipe research, recomputation script and output) cited by the operative rerun report is now in the AI Markdown library \u2014 179 files \u2014 and the Project Bible copy is synced to the current record (Hydrophobic Condensate study entry).",
+   "text": "The independent second-route CDT-EFT cross-check (note, Neon/Felipe research, recomputation script and output) cited by the operative rerun report is now in the AI Markdown library — 179 files — and the Project Bible copy is synced to the current record (Hydrophobic Condensate study entry).",
    "href": "ai/reports/friend-paper-neon2/cross-check-note.md"
   },
   {
    "ts": "2026-12-17T19:47:00-06:00",
    "kind": "Report",
-   "title": "CDT-EFT fact-check rerun \u2014 deep report filed",
+   "title": "CDT-EFT fact-check rerun — deep report filed",
    "text": "28 claims: 6 hold, 8 partly, 9 don't, 5 can't verify. No grade on the first report's 22 claims changed; the condensate is the symmetron, its analogies are closed, and its printed dynamics give rho_psi(today) = 0.005-0.07, not 0.707.",
    "href": "docs/claude-cdt-eft-rerun.html"
   },
   {
    "ts": "2026-12-17T19:46:00-06:00",
    "kind": "Study",
-   "title": "The Hydrophobic Condensate \u2014 PhD-level study filed",
+   "title": "The Hydrophobic Condensate — PhD-level study filed",
    "text": "The condensate is the symmetron term for term; dual-Meissner analogy closed; 'hydrophobic' is analogy only; domain walls obligatory and unfiled; section 9 sets the standing gate for condensate constructions.",
    "href": "docs/claude-hydrophobic-condensate.html"
   },
@@ -92,111 +106,111 @@
    "ts": "2026-12-17T19:35:00-06:00",
    "kind": "Site",
    "title": "AI Markdown library published",
-   "text": "173 Markdown sources \u2014 24 of Tim's, 149 of Muse's \u2014 with a full index and SHA-256 manifest, live on both the Cloudflare and GitHub sites.",
+   "text": "173 Markdown sources — 24 of Tim's, 149 of Muse's — with a full index and SHA-256 manifest, live on both the Cloudflare and GitHub sites.",
    "href": "ai/README.md"
   },
   {
    "ts": "2026-12-17T19:33:00-06:00",
    "kind": "Report sent",
    "title": "CDT-EFT fact-check emailed to Tim",
-   "text": "22 claims: 6 hold up, 7 partly, 4 don't, 5 can't verify. His \u039bCDM DESI \u03c7\u00b2 of 76.75 recomputes to 30.69 at Planck's actual parameters; CDT-EFT's own winning numbers cannot be reproduced from the spec.",
+   "text": "22 claims: 6 hold up, 7 partly, 4 don't, 5 can't verify. His ΛCDM DESI χ² of 76.75 recomputes to 30.69 at Planck's actual parameters; CDT-EFT's own winning numbers cannot be reproduced from the spec.",
    "href": "docs/claude-cdt-eft-report.html"
   },
   {
    "ts": "2026-12-17T19:27:00-06:00",
    "kind": "Site",
    "title": "GitHub mirror live",
-   "text": "New repo calvinjohnssr/tim-project created and GitHub Pages built \u2014 the full site, AI section included, is live on the second host.",
+   "text": "New repo calvinjohnssr/tim-project created and GitHub Pages built — the full site, AI section included, is live on the second host.",
    "href": "https://calvinjohnssr.github.io/tim-project/"
   },
   {
    "ts": "2026-12-17T19:06:00-06:00",
    "kind": "Paper received",
    "title": "CDT-EFT received from Tim",
-   "text": "A new model out of the 'Neon' AI: a conformal drag-trace EFT built on a symmetron-type 'hydrophobic condensate'. Its own \u00a77 keeps particle CDM \u2014 it does not replace it.",
+   "text": "A new model out of the 'Neon' AI: a conformal drag-trace EFT built on a symmetron-type 'hydrophobic condensate'. Its own §7 keeps particle CDM — it does not replace it.",
    "href": "docs/tim-cdt-eft.html"
   },
   {
    "ts": "2026-12-17T18:48:00-06:00",
    "kind": "Run update",
    "title": "D3 Stage B: master chain running",
-   "text": "KAT-1 pre-check passed (fiducial \u039bCDM \u03c7\u00b2 = 1027.27 vs D2 reference 1026.86); the \u039bCDM scout is complete; the FW-M fork extension passed both gates. No evidence numbers yet \u2014 Stage C has not run.",
+   "text": "KAT-1 pre-check passed (fiducial ΛCDM χ² = 1027.27 vs D2 reference 1026.86); the ΛCDM scout is complete; the FW-M fork extension passed both gates. No evidence numbers yet — Stage C has not run.",
    "href": "ai/runs/d3/results/stageB-progress.md"
   },
   {
    "ts": "2026-12-17T18:10:00-06:00",
    "kind": "Run update",
    "title": "D3: Alternatives A + B adopted",
-   "text": "Stage A pilot closed NO-GO for the route as designed (emulator accuracy, not cost, was the blocker). Calvin adopted posterior-focused training (Alt A) and the plik_lite Stage C stack (Alt B) \u2014 costed at ~140 CPU-hours for five models.",
+   "text": "Stage A pilot closed NO-GO for the route as designed (emulator accuracy, not cost, was the blocker). Calvin adopted posterior-focused training (Alt A) and the plik_lite Stage C stack (Alt B) — costed at ~140 CPU-hours for five models.",
    "href": "docs/claude-d3-stagea.html"
   },
   {
    "ts": "2026-12-17T18:03:00-06:00",
    "kind": "Site",
    "title": "This website goes live",
-   "text": "The Tim Project site launches on Cloudflare Pages \u2014 the whole record, public, in one place \u2014 and the link is emailed to Tim the same hour.",
+   "text": "The Tim Project site launches on Cloudflare Pages — the whole record, public, in one place — and the link is emailed to Tim the same hour.",
    "href": "https://tim-project.pages.dev/"
   },
   {
    "ts": "2026-12-17T17:20:00-06:00",
    "kind": "Study sent",
    "title": "Roadmap study emailed to Tim",
-   "text": "On his 'Philosophy-to-Action Bridge' roadmap: his diagnosis is right and every D2 number he quotes is exact \u2014 but Repair 1 is a new theory (Completion C), not a repair, and three claims do not hold as written.",
+   "text": "On his 'Philosophy-to-Action Bridge' roadmap: his diagnosis is right and every D2 number he quotes is exact — but Repair 1 is a new theory (Completion C), not a repair, and three claims do not hold as written.",
    "href": "docs/claude-roadmap-study.html"
   },
   {
    "ts": "2026-12-17T17:16:00-06:00",
    "kind": "Model sent",
-   "title": "MF-1 \u2014 the project's own model \u2014 emailed to Tim",
-   "text": "Built from the project ruleset and tested: a unified dark sector inside its own equations, \u0394ln Z = \u22121.70 vs \u039bCDM, confined by the data to c_s\u00b2 < 1.4\u00d710\u207b\u2076. It solves nothing toward a unified field theory \u2014 stated plainly in the document.",
+   "title": "MF-1 — the project's own model — emailed to Tim",
+   "text": "Built from the project ruleset and tested: a unified dark sector inside its own equations, Δln Z = −1.70 vs ΛCDM, confined by the data to c_s² < 1.4×10⁻⁶. It solves nothing toward a unified field theory — stated plainly in the document.",
    "href": "docs/claude-mf1.html"
   },
   {
    "ts": "2026-12-17T17:12:00-06:00",
    "kind": "Report sent",
    "title": "code.c analysis emailed to Tim",
-   "text": "The lookup table his AI proposed is the D2 suppression factor in disguise, so \u03c7\u00b2 does not move; the three missing pieces (table file, interpolation function, table provenance) are named.",
+   "text": "The lookup table his AI proposed is the D2 suppression factor in disguise, so χ² does not move; the three missing pieces (table file, interpolation function, table provenance) are named.",
    "href": "docs/claude-snippet-analysis.html"
   },
   {
    "ts": "2026-12-17T15:53:00-06:00",
    "kind": "Paper received",
    "title": "Tim's repair roadmap received",
-   "text": "'Philosophy-to-Action Bridge & Post-D2 Repair Roadmap' arrives \u2014 his reading of the D2 growth results, with three repairs proposed and a D3 checklist.",
+   "text": "'Philosophy-to-Action Bridge & Post-D2 Repair Roadmap' arrives — his reading of the D2 growth results, with three repairs proposed and a D3 checklist.",
    "href": "docs/tim-roadmap.html"
   },
   {
    "ts": "2026-12-17T15:12:00-06:00",
    "kind": "Report sent",
    "title": "Checklist check emailed to Tim",
-   "text": "Tim's V4 Prioritized Technical Checklist, checked item by item: 12 entries \u2014 5 hold up, 7 partly, 0 don't, 0 can't verify. Its Priority 1 core was already closed by the growth run.",
+   "text": "Tim's V4 Prioritized Technical Checklist, checked item by item: 12 entries — 5 hold up, 7 partly, 0 don't, 0 can't verify. Its Priority 1 core was already closed by the growth run.",
    "href": "docs/claude-checklist-report.html"
   },
   {
    "ts": "2026-12-17T15:09:00-06:00",
    "kind": "Report sent",
    "title": "D2 growth report emailed to Tim",
-   "text": "The registered kill condition did not occur: FW-E \u0394ln Z = +6.33 and FW-M +6.31 vs \u039bCDM, a tie with CPL (+0.22). The framework's own S\u2088, computed at last.",
+   "text": "The registered kill condition did not occur: FW-E Δln Z = +6.33 and FW-M +6.31 vs ΛCDM, a tie with CPL (+0.22). The framework's own S₈, computed at last.",
    "href": "docs/claude-growth-memo.html"
   },
   {
    "ts": "2026-12-16T22:06:00-06:00",
    "kind": "Report sent",
-   "title": "Revised V4 specification \u2014 standalone research emailed to Tim",
-   "text": "Judged on its own contents only: 40 claims \u2014 25 hold up, 7 partly, 4 don't, 4 can't verify. The document as received is truncated mid-\u00a72.4; Tim was asked to send the complete file if one exists.",
+   "title": "Revised V4 specification — standalone research emailed to Tim",
+   "text": "Judged on its own contents only: 40 claims — 25 hold up, 7 partly, 4 don't, 4 can't verify. The document as received is truncated mid-§2.4; Tim was asked to send the complete file if one exists.",
    "href": "docs/claude-revspec-report.html"
   },
   {
    "ts": "2026-12-16T20:38:00-06:00",
    "kind": "Correction",
    "title": "Rule 20 reconciliation emailed to Tim",
-   "text": "The parallel v21.3 tally (0 hold / 13 partly / 3 don't / 8 can't verify) is withdrawn; the joint reassessment (0/12/5/7) governs. The \u0394a_\u03bc grade is unified as Partly.",
+   "text": "The parallel v21.3 tally (0 hold / 13 partly / 3 don't / 8 can't verify) is withdrawn; the joint reassessment (0/12/5/7) governs. The Δa_μ grade is unified as Partly.",
    "href": "docs/claude-v213-report.html"
   },
   {
    "ts": "2026-12-16T20:19:00-06:00",
    "kind": "Report sent",
-   "title": "Head-to-head: V4 vs the current models \u2014 emailed to Tim",
+   "title": "Head-to-head: V4 vs the current models — emailed to Tim",
    "text": "11 sectors: OUTPERFORMS 1 (birefringence, provisional), MATCHES 4, UNDERPERFORMS 4, NO STATEMENT 2. What V4 is missing from being a unified field theory, stated sector by sector.",
    "href": "docs/claude-h2h.html"
   },
@@ -204,14 +218,14 @@
    "ts": "2026-12-16T20:13:00-06:00",
    "kind": "Model sent",
    "title": "V4 emailed to Tim",
-   "text": "The framework rebuilt at its strongest, philosophy at the centre: of 24 benchmark rows, 5 are genuine predictions, 5 fits, the rest inputs, consistent or no statement \u2014 and none contradicted.",
+   "text": "The framework rebuilt at its strongest, philosophy at the centre: of 24 benchmark rows, 5 are genuine predictions, 5 fits, the rest inputs, consistent or no statement — and none contradicted.",
    "href": "docs/claude-v4.html"
   },
   {
    "ts": "2026-12-16T20:00:00-06:00",
    "kind": "Report sent",
    "title": "v23.1 fact-check emailed to Tim",
-   "text": "28 claims: 4 hold up, 11 partly, 9 don't, 4 can't verify. The B_\u03bc photon claim genuinely holds \u2014 c_T = c identically. The 'CERN & NASA Benchmarked' section fails the benchmark's own standard.",
+   "text": "28 claims: 4 hold up, 11 partly, 9 don't, 4 can't verify. The B_μ photon claim genuinely holds — c_T = c identically. The 'CERN & NASA Benchmarked' section fails the benchmark's own standard.",
    "href": "docs/claude-v231-report.html"
   }
  ]

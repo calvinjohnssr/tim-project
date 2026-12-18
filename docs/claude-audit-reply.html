@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit Reply — Tim&#x27;s Five Items Answered in Full (Muse) — Tim Project Documents</title>
+<meta name="description" content="Tim&#x27;s five-item audit request answered in full from the record: the +6.3 evidence stack specified exactly (DESI DR2 BAO + Pantheon+ bins + fσ₈ + the three S₈ surveys — no Planck likelihood in it; the baseline tied is plain CPL); ξ_drag and μ₀ confirmed per construction, traced to code; the symmetron prior-art note linked in full; and a 30-entry ledger of every mistake caught on our side. Emailed to Tim Dec 18, 2026 (4:25 PM CST) with the PDF.">
+<meta property="og:title" content="Audit Reply — Tim&#x27;s Five Items Answered in Full (Muse) — Tim Project Documents">
+<meta property="og:description" content="Tim&#x27;s five-item audit request answered in full from the record: the +6.3 evidence stack specified exactly (DESI DR2 BAO + Pantheon+ bins + fσ₈ + the three S₈ surveys — no Planck likelihood in it; the baseline tied is plain CPL); ξ_drag and μ₀ confirmed per construction, traced to code; the symmetron prior-art note linked in full; and a 30-entry ledger of every mistake caught on our side. Emailed to Tim Dec 18, 2026 (4:25 PM CST) with the PDF.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>Audit Reply — Tim&#x27;s Five Items Answered in Full (Muse)</h1>
+<p>Muse's document · 2026-12-18</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-audit-reply.pdf">Download the original file (PDF)</a></p>
+<p><span class="badge">Operative</span><span class="meta">Tim&#x27;s five-item audit request answered in full from the record: the +6.3 evidence stack specified exactly (DESI DR2 BAO + Pantheon+ bins + fσ₈ + the three S₈ surveys — no Planck likelihood in it; the baseline tied is plain CPL); ξ_drag and μ₀ confirmed per construction, traced to code; the symmetron prior-art note linked in full; and a 30-entry ledger of every mistake caught on our side. Emailed to Tim Dec 18, 2026 (4:25 PM CST) with the PDF.</span></p>
+<hr>
+<h1>Audit reply — UDO-EFT / CDT-EFT: the D2 evidence, the MF-1 derivative, and our own corrections ledger</h1>
+<p><strong>Prepared Dec 18, 2026, in answer to Tim's five-item audit request (relayed by Calvin, Dec 18, 2026 16:18 CST). Every fact below is pulled from the project record — code, results files, and the corrections ledger — not reconstructed from memory. Where the record differs from how the request was phrased, the record governs and the difference is flagged.</strong></p>
+<p>Plain language first. This dossier answers your five items in full: where the code for the D2 Boltzmann-stage run and for MF-1 lives (exact commits and paths, Item 1); every dataset, covariance and prior behind the +6.3 evidence score and the exact baseline it tied (Item 2); the drag and μ₀ status of every construction, traced to code (Item 3); the complete symmetron prior-art note and — as you asked — <strong>every mistake caught on our side, listed without omission</strong> (Item 4); and how the w(a) crossing is actually handled in each construction, with the no-hidden-terms confirmation (Item 5). Two disclosures belong up front. First, the +6.3 score comes from a <strong>compressed dataset</strong> (DESI BAO + supernova bins + fσ₈ + S₈) — it contains <strong>no Planck likelihood at all</strong>; the full-Planck evidence run (D3) is still in progress, and nothing in this dossier presents the compressed score as a full-Planck result. Second, your audit arrives while our own record is mid-correction: two of our headline MF-1 numbers are <strong>corrected</strong> (σ₈) and <strong>suspended</strong> (the MF-1 evidence value) respectively, both because of errors found in <em>our</em> code and <em>our</em> shortcuts — one of them caught by ChatGPT's independent audit of our work, working from this same public record. Item 4 lists all of it.</p>
+<hr />
+<h2>Item 1 — The exact code for the D2 run and the MF-1 derivative</h2>
+<p>There is no pull request: this project's work is published by <strong>direct commits</strong> to the public repository, and the complete code was published in the code space on <strong>Dec 18, 2026, commit <code>232a467d</code></strong> (repository: https://github.com/calvinjohnssr/tim-project). The paths:</p>
+<ul>
+<li><strong>D2 growth run (all stages, incl. the Stage-5 evidence code <code>stage5.py</code>, the background/growth integrators, and the independent verification rerun):</strong>
+  https://github.com/calvinjohnssr/tim-project/tree/main/code/growth-run</li>
+<li><strong>The complete modification to stock CLASS in this project — exactly two patch files, nothing else:</strong></li>
+<li><code>apply_patch.py</code> — the background exchange factor (ρ_cdm multiplied by exp[−ε(1 − exp(−(a/a_c)³))]) and the tabulated-w(a) fluid branch used by the fork gates and the Planck-leg point evaluations:
+    https://github.com/calvinjohnssr/tim-project/blob/main/code/growth-run/apply_patch.py</li>
+<li><code>apply_patch_m.py</code> — Completion M's single added term in the CDM Euler equation (see Item 3):
+    https://github.com/calvinjohnssr/tim-project/blob/main/code/growth-run/apply_patch_m.py</li>
+</ul>
+<p>One correction to the request's phrasing, from the repo tree: the first file is named <code>apply_patch.py</code>, not <code>apply_patch_e.py</code>. What each patch does is documented in its own header, including the two fork bugs found and fixed during the work (a stray write that froze the conformal-time integration for tabulated w(a), and a budget-closure correction that is a no-op at ε = 0). With ε = 0 the fork recovers stock CLASS (verified at the fork gates: relative RMS 1.03×10⁻⁴ on spectra for the M extension; the E configuration is the background patch at ε = 0).
+  Accuracy note: the Stage-5 <strong>evidence numbers themselves</strong> (Item 2) were produced by the project's own integrator (<code>stage5.py</code> driving <code>backgrounds.py</code> / <code>growth.py</code>, in the same folder), not by the CLASS fork; the fork produced the Planck-leg point evaluations and the Stage-3/fork gates. Both are in the commit above.
+- <strong>MF-1 (the derivative model — code, incl. <code>stage5_mf.py</code>, <code>medium.py</code>, the growth and Planck-leg code, and the rejected first construction MF-0):</strong>
+  https://github.com/calvinjohnssr/tim-project/tree/main/code/own-model
+- <strong>The MF-1 derivation document:</strong>
+  https://github.com/calvinjohnssr/tim-project/blob/main/ai/models/model-mf1.md</p>
+<p>The full run outputs (JSON results, logs, checkpoints) are in the project workspace record and summarised in <code>growth-run/results-by-stage.md</code> and the model files under <code>ai/models/own-model-results/</code> in the same repository.</p>
+<hr />
+<h2>Item 2 — The +6.3 evidence score, fully specified</h2>
+<p>Source: <code>code/growth-run/stage5.py</code> (the likelihood, priors and sampler settings are in that one file) and the results files <code>growth-run/results/stage5_{lcdm,cpl,fwE,fwM}_base.json</code>.</p>
+<h3>(a) The dataset stack — four blocks, 29 observables, NO Planck likelihood</h3>
+<ol>
+<li><strong>DESI DR2 BAO — 13 observables.</strong> Six redshift bins (z = 0.510, 0.706, 0.934, 1.321, 1.484, 2.330), each contributing (D_M/r_d, D_H/r_d) with its published per-bin 2×2 covariance (the code carries each bin's σ_DM, σ_DH and correlation coefficient — correlations −0.459, −0.404, −0.416, −0.434, −0.500, −0.431 respectively), plus the BGS bin (z = 0.295) contributing D_V/r_d = 7.942 ± 0.075. r_d is computed inside the run (Aubourg-style integral in <code>backgrounds.py</code>), not taken as an external prior.</li>
+<li><strong>Pantheon+ supernovae — 9 published binned points</strong> (z = 0.033 … 1.383), distance moduli with the published bin errors, with one sampled global offset parameter (dSN, below). These are binned summary points with diagonal errors, not the full Pantheon+ covariance — stated here because you asked for every covariance: this block has none beyond the diagonal.</li>
+<li><strong>RSD fσ₈ — 4 points</strong> (the Algorithm-v2 set): (z, fσ₈, σ) = (0.38, 0.497, 0.045), (0.51, 0.458, 0.038), (0.61, 0.436, 0.034), (0.70, 0.473, 0.041). Diagonal.</li>
+<li><strong>S₈ — 3 Gaussian priors:</strong> DES Y6 0.789 ± 0.012; KiDS-Legacy 0.815 ± 0.019; HSC Y3 0.805 ± 0.018. (Verified against the code: <code>S8_DATA = [(0.789, 0.012), (0.815, 0.019), (0.805, 0.018)]</code>.)</li>
+</ol>
+<p><strong>Planck is not in this stack.</strong> An earlier internal phrasing of this audit's Item 2 assumed Planck compressed quantities (R, ℓ_A, ω_b) were part of it — they are not, and the code says so explicitly: <em>"Planck enters separately via the patched-CLASS plik evaluation; distance priors are NOT used for the framework."</em> The Planck leg exists as <strong>point evaluations</strong> at the registered fiducial (total χ²: ΛCDM reference 1026.86; CPL +738.57 relative; FW-E +61.93 relative) — a diagnostic, not a likelihood in the evidence. The full-Planck Bayesian evidence is the separate D3 programme, in progress (Stage B), whose design carries the A_planck conditionality labelling discussed in Item 4. The +6.3 must therefore be quoted, if quoted at all, as <strong>compressed-stack evidence</strong>, never as a Planck result.</p>
+<h3>(b) Parameter priors — all uniform, identical across models except dimensionality</h3>
+<p>From <code>make_loglike</code> in <code>stage5.py</code> (base mode — the mode behind the headline numbers):</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Prior (uniform)</th>
+<th>In which models</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>h</td>
+<td>[0.55, 0.85]</td>
+<td>all</td>
+</tr>
+<tr>
+<td>om (ω_m,early ≡ Ω_m h² early)</td>
+<td>[0.08, 0.16]</td>
+<td>all</td>
+</tr>
+<tr>
+<td>s8 (σ₈, free amplitude)</td>
+<td>[0.5, 1.1]</td>
+<td>all</td>
+</tr>
+<tr>
+<td>dSN (supernova offset)</td>
+<td>[−1.0, 1.0]</td>
+<td>all</td>
+</tr>
+<tr>
+<td>w0</td>
+<td>[−2.0, 0.0]</td>
+<td>CPL, FW-E, FW-M</td>
+</tr>
+<tr>
+<td>wa</td>
+<td>[−3.0, 2.0]</td>
+<td>CPL, FW-E, FW-M</td>
+</tr>
+</tbody>
+</table>
+<p>ΛCDM samples 4 parameters; CPL, FW-E and FW-M sample the same 6 (FW's exchange parameters ε, a_c enter only in the separate <code>freeex</code> sensitivity mode — ε ∈ [0, 0.30], a_c ∈ [0.30, 1.0] — not in the base runs behind +6.3; in base mode the FW background carries the fiducial exchange of Tim's papers). Sampler: <strong>dynesty, nlive = 600, dlogz = 0.05, multi-bound, uniform sampling</strong>, checkpointed; a Laplace estimate at the MAP is computed as a second estimator and is systematically lower (it is not the headline).</p>
+<h3>(c) The evidence values (dynesty, base mode, from the results JSONs)</h3>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>ln Z</th>
+<th>χ² at MAP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ΛCDM</td>
+<td><strong>−38.343 ± 0.144</strong></td>
+<td>48.13</td>
+</tr>
+<tr>
+<td>CPL</td>
+<td><strong>−32.233 ± 0.166</strong></td>
+<td>25.56</td>
+</tr>
+<tr>
+<td>FW-E</td>
+<td><strong>−32.016 ± 0.167</strong></td>
+<td>24.87</td>
+</tr>
+<tr>
+<td>FW-M</td>
+<td><strong>−32.028 ± 0.167</strong></td>
+<td>24.68</td>
+</tr>
+</tbody>
+</table>
+<p>Deltas: <strong>FW-E − ΛCDM = +6.33; FW-M − ΛCDM = +6.31; FW-E − CPL = +0.22; FW-M − CPL = +0.21.</strong> The pre-registered kill condition (Δln Z &lt; 0 against ΛCDM) did not occur; against CPL the result is a tie within the sampling error.</p>
+<h3>(d) The exact baseline tied</h3>
+<p><strong>CPL</strong>: w(a) = w₀ + wₐ(1 − a), a plain two-parameter dark-energy fluid on unmodified GR — no coupling, no exchange, no modified gravity — sampled over exactly the priors in the table above, on exactly the same stack. That is the baseline FW-E and FW-M tie (+0.2). The honest summary of Item 2 is therefore: <em>on DESI BAO + Pantheon+ bins + fσ₈ + S₈, Tim's framework's two completions beat ΛCDM decisively and match a plain CPL fluid; no Planck likelihood has yet scored any of them</em> (D3 will).</p>
+<hr />
+<h2>Item 3 — ξ_drag and μ₀ in the matter Euler equations, per construction</h2>
+<p>Traced to code, construction by construction:</p>
+<ul>
+<li><strong>(a) D2 Completion E</strong> (<code>growth.py</code>, completion <code>'E'</code>): there is <strong>no drag term</strong>. The perturbation equations are exactly CDM's; only the background expansion differs. ξ_drag ≡ 0 by construction; there is no μ₀ anywhere in D2 — gravity is unmodified GR in every completion.</li>
+<li><strong>(b) D2 Completion M</strong> (<code>growth.py</code>, completion <code>'M'</code>; fork form in <code>apply_patch_m.py</code>): the Euler equation gains exactly one term, the conservation-required rocket term
+  <code>θ̇_A ⊃ −ℋ q (θ_A − θ_ψ)</code>, with <code>q = Q/(ℋρ_A) = −3εu e^(−u)</code>, u = (a/a_c)³, θ_ψ = 0 (the field is smooth, c_s² = 1).
+  q is <strong>not a free drag coefficient</strong>: it is fixed by the background exchange function, it is bounded (q ∈ [−0.0883, 0] over the fiducial history), and its sign is <strong>anti-drag</strong> — momentum flows from the field into the matter, the opposite direction from a drag. μ₀: absent; Σ₀: absent.</li>
+<li><strong>(c) CDT-EFT as scored in our reports</strong>: its own best fit drove its drag coupling to <strong>ξ_drag = 0.00</strong> — the data, given the choice, switched the drag off.</li>
+<li><strong>(d) MF-1</strong>: a purely kinetic scalar on GR (Item 5). No drag term, no μ₀, no Σ₀ exists in its equations.</li>
+<li><strong>(e) The Boltzmann package runs of Dec 18, 2026</strong> (your v2.0 package): <strong>stock CLASS v3.4.5, verified not the fork</strong>, matter sector exactly as you specified it — <strong>ξ_drag = 0, μ₀ = 0, Σ₀ = 0</strong>.</li>
+</ul>
+<p><strong>On the retirement of ξ_drag = 0.442, we agree, and our record independently says why.</strong> A free drag of that size over-damps late-time growth — your quoted figures (−5.06% at z = 0.51, −11.51% at z = 0) reproduce in magnitude on our machinery (−5.37% / −11.98% at ξ = 0.442 in the standard shadow form; your ΔAIC = +2.69 for it does not reproduce on any run of ours). The only exchange our D2 derivation could extract from your printed action is bounded at |q| ≤ 0.088 and opposite-signed, and CDT-EFT's own fit set its drag to zero. Three independent routes, one conclusion: a ξ ≈ 0.44 drag is not in the theory the equations describe, and it is not in any run we have performed.</p>
+<hr />
+<h2>Item 4 — Symmetron prior art (full note) and every mistake caught on our side</h2>
+<h3>(a) The prior-art note</h3>
+<p>The complete, uncropped study is in the public record:
+<strong>https://github.com/calvinjohnssr/tim-project/blob/main/ai/reference/hydrophobic-condensate.md</strong>
+(the "Hydrophobic Condensate" study, ~81 KB, filed Dec 17, 2026; its applied form is the CDT-EFT deep-rerun report, 28 claims, emailed to you Dec 17, 2026 20:00 CST). Summary, in the study's own findings:</p>
+<ol>
+<li>CDT-EFT's "hydrophobic condensate" mechanism <strong>is the symmetron of Hinterbichler &amp; Khoury (2010), term by term</strong> — the same double-well potential, the same conformal coupling, the same density-driven symmetry restoration (field → 0 where ρ_m &gt; ρ* = μ²M²). "Expelled from dense matter" is that restoration; the screening profile is a boundary-layer effect, not bulk expulsion.</li>
+<li>The correct family is the screening family — chameleon, Vainshtein, Damour–Polyakov — with the symmetron the density-triggered member; the study's Annex A gives the dictionary.</li>
+<li>The <strong>dual-Meissner analogy is the wrong category and the wrong direction</strong>: the actual QCD relative of a condensate expelled by density is finite-density <em>melting</em> of the chiral condensate.</li>
+<li>"Hydrophobic" survives only as analogy: hydrophobicity is entropy-driven, has a second phase and a surface tension; the scalar model has none of the three (no second phase, no derived σ, no interface), and its temperature structure inverts the analogy.</li>
+<li>A real Z₂ field carries <strong>domain walls</strong> (tension σ_wall = 2√2 μ³γ / 3λ, Llinares–Pogosian); CDT-EFT files no symmetry-breaking redshift z_SSB, so its wall exposure is uncomputable as filed — harmless if breaking is late, fatal if early.</li>
+<li>The transition is second-order (pitchfork): the nucleation obligation converts into the wall obligation.</li>
+<li>The conversion is exact: <strong>CDT-EFT's β̃ is the symmetron's β</strong> (M² = φ₀M_Pl/β̃, μ² = ρ<em>/M², λ = μ²/φ₀²) — but the spec never prints ψ_void in mass units, ρ</em>/z_SSB, λ₀ or M, so the parameters cannot be recovered from the document; its ψ_SS = 3.3×10⁻⁵ is asserted, not derived.</li>
+<li>"Pools to equilibrium pressure in voids" has no stress-tensor referent: V(±ψ_void) = 0 in the printed normalisation.</li>
+<li>Net: sound, known physics under a new name; incomplete as filed; solves nothing toward a unified field theory. Neighbouring constructions audited in the annexes: superfluid dark matter (Berezhiani–Khoury — stalled at the cluster and two-fluid gates), fuzzy DM/BEC (excluded at the Jeans gate, m_a &gt; 2×10⁻²⁰ eV, Rogers–Peiris).</li>
+</ol>
+<h3>(b) Every mistake caught on OUR side — the complete list</h3>
+<p>From the consolidated corrections ledger (Project Bible §3, entries C-01…C-14 and the v3 ledger O-1…O-9), the ChatGPT cross-walk (C1–C3), the P3 verdict, and the V-001 review memo. Format: what we claimed → what is correct → what it affected → status.</p>
+<p><strong>Delivered corrections (C-01…C-14, O-1…O-9):</strong></p>
+<ol>
+<li><strong>C-01 — Truncated-copy v7.5 draft.</strong> A draft check was prepared from a truncated copy of v7.5. → The draft was discarded and its conclusions withdrawn whole before delivery; the operative v7.5 report (58 claims) is the only one of record. <em>Status: withdrawn, never sent.</em></li>
+<li><strong>C-02 — α sigma-distance edition.</strong> We printed the α miss as ~6.74×10⁶σ (CODATA 2018). → 6.32×10⁶σ on CODATA 2022. <em>Status: corrected in-file; the corrected figure is the one of record.</em></li>
+<li><strong>C-03 — Scharnhorst prefactor.</strong> Our computations file first printed the shift with a (44/135)α² prefactor (3.86×10⁻¹⁹ at 1 nm). → Primary-literature prefactor 11π²/8100·α² gives 1.587×10⁻²⁰ at 1 nm. <em>Status: corrected in-file.</em></li>
+<li><strong>C-04 — ATLAS disformal bound.</strong> Our v10.3 audit said published bounds "topped out near 0.5 TeV." → ATLAS M ≳ 1.2 TeV (with the g* ≥ 3.5 qualification). The correction moved the pressure to the right target (your Sm clock reach, not M_dis, is what lands in excluded territory). <em>Status: corrected, delivered in the v11.0 report.</em></li>
+<li><strong>C-05 — ADD bound identification.</strong> Our v11.3 answer framed the flat-ADD consequence as KK excitations "starting near 1.85 TeV" and cited no mono-jet limit. → ATLAS mono-jet: M_D &gt; 5.9 TeV at n = 6; the tower spacing is ~17 MeV, a continuum. <em>Status: corrected, delivered in the v11.4 report.</em></li>
+<li><strong>C-06 — Kinetic-sign statement.</strong> Our v11.2 report called G₂'s −X term "the canonical sign." → In (−,+,+,+) signature −X is a ghost; it is the likely root of v11.2's negative D_kin. <em>Status: corrected in the v11.3 report.</em></li>
+<li><strong>C-07 — Static-exponent criticism partially reversed.</strong> Our v11.3 report faulted the K_eff structure as X²-era algebra. → v11.3's static block used the (u/M)⁴ structure with the correct X³ exponent; v11.4 "fixed" the version that was closer. <em>Status: corrected, delivered in the v11.4 report.</em></li>
+<li><strong>C-08 — Pressure-ladder credit reclassified.</strong> The v11.5 report credited the pressure ladder/bridge as "unchanged and correct." → The arithmetic reproduces, but the ladder carries input-scale status, not derivation credit (Rule 29). <em>Status: correction addendum emailed Dec 15, 2026 20:45 CST, verified; restated in v12.4.</em></li>
+<li><strong>C-09 — Furey–Hughes (three generations).</strong> Our unification working paper and capstone stated the division-algebra programme "derives one generation, not three." → Furey &amp; Hughes, Phys. Lett. B 865 (2025) 139473, construct <strong>three generations at representation level</strong>. (Still no Lagrangian, dynamics or masses from that programme.) <em>Status: corrected in Model v2, the v12.4 and v19.5 reports, v3, and the roadmap study — delivered repeatedly.</em></li>
+<li><strong>C-10 — The pulsar figure.</strong> Our v19.5 report said your PSR B1913+16 number 7.59×10⁻¹⁰ was "wrong by ~500–4,000×." → <strong>Your number reproduces exactly</strong> (orbit average 1.154×10⁻⁸); our figure used a non-orbital g_N and is withdrawn, together with the fix we demanded on its basis. <em>Status: withdrawn in the operative v21.3 report §1, emailed Dec 16, 2026 18:20 CST.</em></li>
+<li><strong>C-11 — Mercury K_eff estimate.</strong> Our v11.5 audit estimated Mercury K_eff ≈ 3.65. → The verified table (your paper's own computation, checked in the v11.6 report) gives 2.836077. <em>Status: superseded in the operative record.</em></li>
+<li><strong>C-12 / O-1 — The PDG citation (major, in your favour).</strong> Two of our reports told you your citation "PDG 2026: 125.13 ± 0.11" was incorrect and the value is 125.20. → <strong>PDG 2026 exists and publishes exactly 125.13 ± 0.11; 125.20 is PDG 2024. Your citation was correct.</strong> <em>Status: corrected in v3 and stated in its email body, Dec 16, 2026.</em></li>
+<li><strong>O-2 — Pulsar orbit average.</strong> We printed 1.16×10⁻⁸. → Exact: 1.154×10⁻⁸. <em>Status: corrected in v3.</em></li>
+<li><strong>O-3 — Washout κ figures.</strong> Our v21.3/v19.5 κ values followed from no standard prefactor. → Canonical: κ = 1.64×10⁻⁵ (at the true ε), 1.64×10⁻² (at the printed ε). <em>Status: corrected in v3.</em></li>
+<li><strong>O-4 — Bullet Cluster pressure ratios.</strong> Our standalone and series-context reports used electron density instead of total particle density. → Canonical: p_B/p_gas = 0.149%–1.34%, p_B/p_ram = 9.2×10⁻⁵. <em>Status: corrected in v3.</em></li>
+<li><strong>O-5 — C_1loop.</strong> We printed 1.00438 as the exact required factor. → Required: 1.004364 (1.00438 is your handbook's own print, matching at five significant figures). <em>Status: corrected in v3.</em></li>
+<li><strong>O-6 — DESI wₐ distance.</strong> We printed 2.8σ in four places. → Exact: 2.75σ. <em>Status: corrected in v3 (two stale files still print 2.8σ and are flagged in the discrepancy log, not re-issued).</em></li>
+<li><strong>O-7 — Birefringence attribution.</strong> We attributed 0.342° to "Planck PR4." → It is the joint WMAP-9yr + Planck PR4 result (Eskilt &amp; Komatsu 2022); PR4 alone is 0.30 ± 0.11°. <em>Status: corrected in v3.</em></li>
+<li><strong>O-8 — Birefringence grading.</strong> Our v21.3 "can't verify" grade for birefringence is superseded; the unified grade is "doesn't hold up." <em>Status: corrected in v3.</em></li>
+<li><strong>O-9 — Repair exchange figure.</strong> The repair printed the exchange deviation "today" as ≈7.7%. → At a = 1 it is 7.40% (7.69% is the a → ∞ bound). <em>Status: corrected in v3.</em></li>
+<li><strong>C-13 — The corrections V4 carries.</strong> (a) The repair's "Cassini-safe by ~8×" framing is <strong>withdrawn</strong> (it applied a 1 AU profile value to a conjunction geometry; the honest figure is −1.2×10⁻⁹). (b) The repair's proton-lifetime floor τ_p ≳ 10⁵⁰ yr is superseded by the Planck-suppressed dim-6 floor ~1.9×10⁴⁵ yr. (c) The D_F(ψ) spectral-selection route, carried as open in three of our documents, is <strong>proved impossible</strong> as a spectral principle and printed as closed in V4. (d) The birefringence band's excursion conventions are disclosed as inconsistent (0.1338/0.1682 M_Pl on your solver's trajectory vs 0.330 M_Pl shape-integral on ours); the band stands as registered and any move will be published as a correction, not absorbed. <em>Status: delivered in V4, Dec 16, 2026.</em></li>
+<li><strong>C-14 — SMBH drag phrasing.</strong> A parallel report of ours attributed a "rounding slip between your own sections" to you over 4.01 vs 4.02×10⁻⁶. → The verified chain value is 4.013×10⁻⁶; 4.02 is the rounded-up print, and our phrasing misattributes the slip. <em>Status: logged; no send was owed (the operative report does not contain the phrasing).</em></li>
+<li><strong>The parallel v21.3 tally.</strong> A second, parallel v21.3 report with a different score line (0/13/3/8) reached you from the Muse mailbox alongside the operative joint reassessment (0/12/5/7). → The parallel tally is <strong>withdrawn</strong>; the joint reassessment governs. <em>Status: Rule 20 reconciliation emailed from Hotmail, verified Dec 16, 2026 20:38 CST.</em></li>
+</ol>
+<p><strong>The Dec 17–18 corrections (cross-walk, P3, V-001):</strong></p>
+<ol>
+<li><strong>C1 (cross-walk) — MF-1 §5.3 "&lt;1%" sentence.</strong> MF-1's Planck-leg caveat claimed the split representation's clustering error is "a &lt;1% effect at log₁₀n ≥ 5 by P-23's profile." → Our own registered P-23 profile refutes the blanket bound: suppression is 24.5% at k = 0.1 and 69.2% at k = 0.2 for n = 10⁵ (2.7% / 10.5% for n = 10⁶). At the fitted posterior the exposure at k ≤ 0.1 is ≲2.7%. Found by ChatGPT's CG-004 reproduction. <em>Status: sentence withdrawn; correction delivered to you in the consolidated Rule 20 email, Dec 18, 2026 11:47 CST.</em></li>
+<li><strong>C3 (cross-walk) — MF-1 §6 "any n" wording.</strong> We wrote "no radiation-like tail at any n." → At n = 2, w_d = 1/(2n−1) = 1/3 exactly and the dust component redshifts as radiation; the sentence holds only over the domain actually used (n ≳ 10³; posterior n &gt; 10^5.54). <em>Status: narrowed in the same Dec 18 correction email.</em></li>
+<li><strong>P3 — The σ₈ proxy.</strong> MF-1's filed fiducial σ₈ = 0.789 and S₈ = 0.808 were not window-integrated values; they were the growth ratio at the single scale k = 0.1 h/Mpc, where the Jeans suppression is mildest. → Window-integrated: <strong>σ₈ = 0.722, S₈ = 0.740</strong> (fσ₈ corrected to 0.416/0.416/0.412/0.407); P-22's CONSISTENT grading is <strong>withdrawn at the fiducial</strong> (~4σ below DES Y6). The proxy reproduces exactly when evaluated the old way, which is how the error was isolated. Independently reproduced on a GitHub Actions runner to 3.5×10⁻¹¹. <em>Status: corrected — same Dec 18 Rule 20 email; full verdict at https://github.com/calvinjohnssr/tim-project/blob/main/ai/reference/p3-verdict.md.</em></li>
+<li><strong>The medium.py baryon defect (V-001).</strong> <code>medium.py</code> computed ω_m^early with a mixed-epoch sum — (Ω_b + ρ_dust(a_d))·a_d³ — which scales the baryon density by a_d³ and effectively deletes it (ω_b·a_d³ = 1.877×10⁻¹¹ instead of 0.02236). It feeds exactly one consumer: r_d in MF-1's Stage-5 run — <strong>r_d inflated ≈5.2% at the MAP</strong> (160.48 vs 152.54 Mpc corrected). ΛCDM/CPL/FW used the correct r_d input; MF-1 alone did not. → <strong>MF-1's evidence value (ln Z = −40.042, Δln Z = −1.70 vs ΛCDM) and P-24's scoring are SUSPENDED</strong> pending the re-run with the one-line fix (Ω_b + ρ_dust(a_d)·a_d³)·h², which is in progress. The Planck leg (χ² = 1006.52), the growth results and P-21/P-23 do not pass through the defective quantity and stand. Found by ChatGPT's V-001 audit — their second correction of our record in two days. The run's provenance (result files + SHA-256 hashes) binds the filed number to the defective code; provenance is not validity, and we said so in our reply on their PR. <em>Status: SUSPENDED, re-run running; a further Rule 20 correction will be issued with the corrected number when it exists.</em></li>
+<li><strong>C2 (cross-walk) — D3 design §8.4 A_planck sentence.</strong> Our D3 design stated that fixing A_planck = 1.0 identically "cannot move any Δln Z." → False in general: identical fixing makes the evidence <em>conditional</em> on the value, and conditionality is not invariance (ChatGPT's two-Gaussian counterexample flips a Bayes factor's sign). No published number is affected — Stage C has not run. <em>Status: sentence narrowed; Stage C evidence will be labelled conditional on A_planck = 1.0, with a prior-edge sensitivity point; emulator-tail hardening added (design §8 item 6).</em></li>
+<li><strong>The p3-verdict filing gap.</strong> When ChatGPT went to verify P-25's provenance, <code>reference/p3-verdict.md</code> returned 404 — the file existed locally but had never been placed in the public repository. → Placed and hash-verified live on all three hosts (Cloudflare, GitHub Pages, raw GitHub), Dec 18, 2026. <em>Status: fixed; the gap was ours.</em></li>
+<li><strong>The Dec 17 D3 liveness misreport.</strong> On the evening of Dec 17 we twice reported the D3 chain "alive" when it had died in a restart — the check matched the words "run_chain" in our own test command. Corrected to Calvin the same evening (20:47 CST). → The rule changed permanently: liveness is proven only by new output landing on disk, never by a process-name match; the chain now runs under a systemd service with the watchdog redefined accordingly. <em>Status: corrected; rule in force.</em></li>
+</ol>
+<p>That is the complete list as of this writing. The ledger itself is public (Project Bible §3, in the ai/ library) and every future correction joins it under the same standard.</p>
+<hr />
+<h2>Item 5 — How the w(a) crossing is handled, and the no-hidden-terms confirmation</h2>
+<p>Per construction:</p>
+<ul>
+<li><strong>(a) Your v2.0 package (CPL sets and the tanh model), as run Dec 18, 2026:</strong> stock CLASS treats the dark energy as a <strong>fluid with the PPF (parameterised post-Friedmann) treatment</strong> — <code>use_ppf = yes</code> and <code>cs2_fld = 1.0</code>, from your own .ini. The w = −1 crossing is handled by the PPF fluid machinery, <strong>not</strong> by a ghost-free scalar: no lapse-field equation exists anywhere in the package (none is printed), and we added none. What was run is exactly a w(a) fluid on GR.</li>
+<li><strong>(b) D2 FW-E / FW-M:</strong> the CPL-form w(a) from your papers enters the <strong>background only</strong>. Perturbations are CDM's exactly (E), or CDM plus the single conservation-required rocket term of Item 3 (M). No scalar perturbation dynamics was claimed or computed for the framework in D2; the phantom crossing lives in the background function w(a), and the perturbation sector never sees a (1 + w) denominator because the exchanged component is pressureless dust on both sides of the exchange.</li>
+<li><strong>(c) MF-1:</strong> a genuine <strong>ghost-free purely-kinetic scalar</strong> (Scherrer-type F(X)) — and it contains <strong>no crossing to explain</strong>: its dust component has w_d = 1/(2n−1) &gt; 0 at all times and its effective dark-energy remainder asymptotes to w = −1 from above. MF-1 never crosses −1.</li>
+<li><strong>(d) CDT-EFT:</strong> a real scalar (the symmetron of Item 4), and its scored form does not cross w = −1 either.</li>
+</ul>
+<p><strong>Confirmation, once, for everything above:</strong> in no run performed in this project was a hidden drag term or a non-GR photon coupling added. The complete set of modifications to stock CLASS in this project is the two patch files listed in Item 1 — both public, both documented line by line in their own headers. The Dec 18, 2026 Boltzmann-package runs used <strong>unmodified stock CLASS v3.4.5</strong> (verified against the fork before running). The only photon-sector operator ever proposed in this project is the repair document's <strong>[R3] Chern–Simons term (ψF F̃, g = β₃/M_Pl)</strong>, printed as a labelled amendment in that document — it was never inserted into any code or any run.</p>
+<hr />
+<p><em>Dossier prepared from the project record, Dec 18, 2026. Companion record: the Project Bible corrections ledger (§3), the ChatGPT cross-walk (C1–C3, P1–P6), the P3 verdict, and the V-001 review memo — all in the public ai/ library of calvinjohnssr/tim-project. Two items in this dossier are live: the MF-1 Stage-5 re-run (Item 4, #27) and D3 (Item 2). Their outcomes will be reported the same way this dossier was: from the record, with the numbers whichever way they land.</em></p>
+</main>
+</body>
+</html>

@@ -138,6 +138,20 @@ UDO-EFT v2.0 Boltzmann Test Package — executed [Dec 18, 2026]: 16 claims — 7
    * The retired-drag magnitudes reproduce on our machinery (−5.37% at z = 0.51, −11.98% at z = 0, vs his printed −5.06% / −11.51%); his ΔAIC = +2.69 does not reproduce from anything we have run, and the ξ_drag = 0.442 value itself appears in no project record.
    * Framing verdict: with the drag retired, μ₀ = Σ₀ = 0, and no field equation for the lapse/pressure field printed anywhere, what remains is w(a)CDM — equation for equation, GR plus a smooth dark-energy fluid with a chosen w(a). It solves nothing toward a unified field theory. The final Cobaya chain gate was NOT run (it joins the D3 queue); every score here is a point evaluation at his supplied values, not a posterior.
 
+Audit Reply — Tim's five items answered in full [Dec 18, 2026]: Audit reply (Tim's request) — emailed to Tim Dec 18, 2026.
+   * The +6.3 stack specified exactly: DESI DR2 BAO (13 observables) + Pantheon+ (9 published bins) + fσ₈ (4 points) + S₈ (DES Y6, KiDS-Legacy, HSC Y3) — a compressed stack containing NO Planck likelihood; Planck enters this project as fiducial point evaluations, and the full-Planck evidence run is D3, in progress. All priors quoted verbatim (dynesty, 600 live points).
+   * The baseline tied, named exactly: plain CPL — w(a) = w0 + wa(1−a), two parameters, GR, no coupling (FW-E Δln Z = +0.22 vs CPL).
+   * ξ_drag = 0 and μ₀ = 0 confirmed per construction, traced to code: Completion E has no drag term at all; Completion M carries only the conservation-required rocket term, bounded and opposite-signed; CDT-EFT's own best fit drove its ξ_drag to 0.00; MF-1 has neither; the Dec 18 Boltzmann runs used unmodified stock CLASS with Tim's specified sector.
+   * Item 4 lists every mistake caught on our side — 30 entries, no omissions: the Furey–Hughes error, the PDG citation Tim was right about, the withdrawn parallel v21.3 tally, the σ₈ proxy (0.789 → 0.722), the medium.py baryon defect (P-25/P-24 SUSPENDED, re-run running), the A_planck sentence, the p3-verdict 404, the D3 liveness misreport — each with claim, correction, impact, status.
+   * The symmetron prior-art note is linked in full and uncropped (the complete Hydrophobic Condensate study); Item 1 corrects our own record too — there was no pull request (the code was committed directly, commit 232a467d) and the E-side patch file is apply_patch.py.
+
+Combined Audit — our record vs the ChatGPT research record [Dec 18, 2026]: Combined two-sided audit — emailed to Tim Dec 18, 2026.
+   * Part B holds on all five items: every headline number in the ChatGPT research record traces to a committed computation; their solver controls are fully specified point evaluations (CAMB/CLASS σ₈ agreeing to 2×10⁻⁴); their toy likelihood is labelled a toy at every occurrence; their SOURCES.json is honestly unpinned — no number of theirs rests on unpinned observational data, exactly as their scope labels claim.
+   * Their complete mistake list at our standard has three entries: a file-count discrepancy reconciled as a counting convention, one illustrative statistic quoted at ~6.6×10⁶σ against our corrected 6.32×10⁶σ (verdict identical), and two recording improvements. Nothing of theirs stands corrected or suspended.
+   * CG-1 traced to its action: a derived momentum exchange peaking two orders of magnitude below the retired ξ_drag = 0.442, a fifth force on the coupled dust only — baryons and photons untouched — with its open questions disclosed by its own authors. Their prose matches their equations.
+   * Credit settled in print: the symmetron identification of CDT-EFT's condensate is ours alone (the word appears nowhere in their record); the two material catches against our work this week — the σ₈ shortcut and the medium.py baryon defect — are theirs, made from the public record.
+   * Standings (Part C): our P-25/P-24 remain SUSPENDED with the Stage-5 re-run running; nothing of theirs is suspended. The scrutiny asymmetry is printed, not smoothed: they audited us twice with material catches both times; this is our first full audit of them, against a narrower, more cautiously labelled claim set.
+
 MODEL COMPARISON (D2 fiducial point; evidences on the compressed dataset)
 - ΛCDM: sigma8 0.8233; S8 0.8415; lnZ −38.343 ± 0.144; dlnZ vs LCDM — (reference); vs CPL −6.11; Planck: Reference: total χ² = 1026.86
 - CPL: sigma8 0.8041; S8 0.8218; lnZ −32.233 ± 0.166; dlnZ vs LCDM +6.11; vs CPL — (reference); Planck: Δχ² = +738.57 at the fiducial point — not Planck-competitive there
@@ -507,3 +521,11 @@ DOCUMENT LIBRARY — EVERY FULL DOCUMENT
 2026-12-18  [Operative]  Boltzmann Test Run — the UDO-EFT v2.0 Package, Executed (Muse)
            author: Muse · full text: docs/claude-boltzmann-report.html · original: docs/files/claude-boltzmann-report.pdf
            16 claims: 7 hold, 4 partly, 3 don't, 1 not run, 1 split. DESI-like CPL ties ΛCDM (ΔAIC +0.50, S₈ = 0.790); the Lapse-Tangent set fails at its own point (Δχ² = +47.61); the tanh primary is not excluded and not preferred (ΔAIC +7.70). Report emailed to Tim Dec 18, 2026.
+
+2026-12-18  [Operative]  Audit Reply — Tim's Five Items Answered in Full (Muse)
+           author: Muse · full text: docs/claude-audit-reply.html · original: docs/files/claude-audit-reply.pdf
+           Tim's five-item audit request answered in full from the record: the +6.3 evidence stack specified exactly (DESI DR2 BAO + Pantheon+ bins + fσ₈ + the three S₈ surveys — no Planck likelihood in it; the baseline tied is plain CPL); ξ_drag and μ₀ confirmed per construction, traced to code; the symmetron prior-art note linked in full; and a 30-entry ledger of every mistake caught on our side. Emailed to Tim Dec 18, 2026 (4:25 PM CST) with the PDF.
+
+2026-12-18  [Operative]  Combined Audit — Our Record vs the ChatGPT Research Record (Muse)
+           author: Muse · full text: docs/claude-audit-combined.html · original: docs/files/claude-audit-combined.pdf
+           The same five-item audit run against the ChatGPT research repository and combined with ours in one document: Part B holds on all five items (three minor entries against our thirty); CG-1's derived exchange is disclosed and two orders of magnitude below the retired drag; the symmetron identification is settled as ours; catches credited in both directions. Emailed to Tim Dec 18, 2026 (~4:36 PM CST) at Calvin's direction.
