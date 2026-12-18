@@ -39,6 +39,28 @@ any new files under `code/results/` back to `main`, and uploads the
 results as an artifact. Result commits touch only `code/results/**`,
 which is outside the trigger path — no self-triggering loop.
 
+**Status (Dec 18, 2026): prepared, not yet enabled.** The project's
+fine-grained API token carries Contents + Metadata permissions only,
+and GitHub refuses workflow-file creation from such a token on every
+route (git-trees and contents APIs both answer 403 "Resource not
+accessible by personal access token" — measured, not assumed). The
+canonical workflow file is therefore held outside the site tree at
+`~/workspace/tim-project/github-workflows/bounded-jobs.yml` on the
+project machine (keeping it in the tree would break every
+`push-site` at tree creation). To enable, either:
+
+1. add the **Workflows: Read and write** permission to the
+   "Muse tim-project" fine-grained token (GitHub → Settings →
+   Developer settings → Personal access tokens), then copy the file
+   to `site/.github/workflows/` and `push-site`; or
+2. create `.github/workflows/bounded-jobs.yml` once through the
+   GitHub web UI with the stashed file's contents.
+
+Then push a fresh `*.request` file to trigger the first run. The
+first job (`p3_sigma8`) has already been run and verified locally;
+its Actions run is the remaining step, as a local-vs-runner
+cross-check of a settled result.
+
 ## Adding a job
 
 1. Write `code/jobs/<name>.py` to the contract above. Test it locally

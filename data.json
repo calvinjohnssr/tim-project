@@ -1179,7 +1179,7 @@
    "id": "P-22",
    "name": "MF-1 growth at fixed primordial amplitude",
    "content": "σ₈,0 / S₈ = 0.789 / 0.808 (log₁₀n = 6); 0.612 / 0.627 (log₁₀n = 5); 0.809 / 0.829 (log₁₀n = 7, the ΛCDM corner). fσ₈(0.38/0.51/0.61/0.70) at log₁₀n = 6: 0.454 / 0.454 / 0.450 / 0.444.",
-   "status": "CONSISTENT (scored Dec 17, 2026) — every fiducial point within ~1σ of the data; the stack's own fit lands at S₈ = 0.800"
+   "status": "CORRECTED by P3 (Dec 18, 2026) — the values in the content are the filed single-scale proxy (growth ratio at k = 0.1 h/Mpc), not σ₈/S₈. Window-integrated: σ₈/S₈ = 0.433/0.444 (log₁₀n = 5), 0.722/0.740 (log₁₀n = 6), 0.800/0.819 (log₁₀n = 7); fσ₈ at log₁₀n = 6: 0.416/0.416/0.412/0.407. The CONSISTENT grading is superseded at the fiducial point (~4σ S₈ tension vs DES Y6); the stack fit and the P-25 evidence are unaffected. Verdict: reference/p3-verdict.md"
   },
   {
    "id": "P-23",
@@ -1286,9 +1286,9 @@
    {
     "model": "MF-1 (the project's own model)",
     "what": "One kinetic scalar field — the medium. Rest state = dark energy, motion = clustering dust, closure derived from the action. c_s² = w_d = 1/(2n−1) exactly.",
-    "sigma8": "0.789 (log₁₀n = 6 fiducial)",
-    "s8": "0.808 (fiducial); 0.800 (stack fit)",
-    "fs8": "0.454 / 0.454 / 0.450 / 0.444",
+    "sigma8": "0.722 (window-integrated; P3 correction Dec 18, 2026 — filed proxy was 0.789)",
+    "s8": "0.740 (P3-corrected fiducial); 0.800 (stack fit)",
+    "fs8": "0.416 / 0.416 / 0.412 / 0.407 (P3-corrected)",
     "lnz": "−40.042 ± 0.152",
     "dlnz_lcdm": "−1.70",
     "dlnz_cpl": "−7.81",
@@ -2381,14 +2381,15 @@
  },
  "code_space": {
   "index": "code/README.md",
-  "files": 49,
+  "files": 52,
   "areas": [
    "d3",
    "growth-run",
    "own-model",
    "algorithms",
-   "audits"
+   "audits",
+   "jobs"
   ],
-  "note": "Source only: every script that produced a number in the project record, indexed with what it produced and its status. The CLASS fork itself is not published; its two patches are in code/growth-run/."
+  "note": "Source only: every script that produced a number in the project record, indexed with what it produced and its status. The CLASS fork itself is not published; its two patches are in code/growth-run/. code/jobs/ holds the bounded-jobs system (GitHub Actions, request-file triggered); its first job, p3_sigma8, corrected MF-1's fiducial σ₈ on Dec 18, 2026. The workflow file itself awaits the token's Workflows permission (see code/jobs/README.md)."
  }
 }

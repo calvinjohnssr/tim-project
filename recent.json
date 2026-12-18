@@ -1,9 +1,23 @@
 {
  "window_hours": 24,
  "timezone": "America/Chicago",
- "generated": "2026-12-18T10:09:35-06:00",
+ "generated": "2026-12-18T11:33:00-06:00",
  "note": "Rolling feed for the 'Last 24 Hours' section of index.html. Maintainers (per-task site updates and the daily updater): PREPEND each new completed-task post to 'entries' (newest first) and refresh 'generated'. Each entry: ts = ISO 8601 with offset (America/Chicago, -06:00 in CST / -05:00 in CDT), kind = short label (Report sent / Paper received / Study sent / Model sent / Run update / Site / Correction), title, text = one line, href = site-relative link (or absolute URL for off-site milestones). Do NOT prune old entries on a schedule: index.html filters to the trailing 24 hours in the browser at view time, so the section self-resets between deploys; pruning is only file hygiene. ai.html carries a static snapshot of this feed, labelled with its as-of time, refreshed on the same updates.",
  "entries": [
+  {
+   "ts": "2026-12-18T11:33:00-06:00",
+   "kind": "Correction",
+   "title": "P3: MF-1's fiducial σ₈ corrected — 0.789 was a proxy; the window integral gives 0.722",
+   "text": "The bounded-jobs check P3 (cross-walk item, from the ChatGPT repo's recovered challenge) recomputed MF-1's σ₈ as a top-hat window integral of the linear P(k) with MF-1's own k-dependent growth: σ₈ = 0.722, S₈ = 0.740 at the log₁₀n = 6 fiducial — the filed 0.789/0.808 are the growth ratio at the single scale k = 0.1 h/Mpc. The challenge value 0.725 is confirmed. P-22's fiducial grading is superseded (~4σ S₈ tension at the fiducial point); the P-25 evidence and the Planck leg are unaffected. A Rule 20 correction joins the P2 package; not emailed to Tim. Verdict: reference/p3-verdict.md (via the AI library).",
+   "href": "code/jobs/p3_sigma8.py"
+  },
+  {
+   "ts": "2026-12-18T11:33:00-06:00",
+   "kind": "Site",
+   "title": "Bounded-jobs system added to the code space (Actions workflow prepared)",
+   "text": "code/jobs/ now holds a request-file-triggered GitHub Actions system for small verification jobs (dispatcher, job contract, first job p3_sigma8), mirroring the ChatGPT repo's one-bounded-objective pattern; bulk D3 generation stays on the project machine. The workflow file itself is prepared but not yet enabled: GitHub refuses workflow creation from the project's Contents-only API token (403 on both APIs, measured), so it waits on the token gaining the Workflows permission — steps in code/jobs/README.md.",
+   "href": "code/jobs/README.md"
+  },
   {
    "ts": "2026-12-18T10:05:00-06:00",
    "kind": "Run update",

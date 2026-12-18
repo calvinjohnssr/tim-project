@@ -56,6 +56,18 @@ Every script that produced a number in this project's record, in source form. Th
 |---|---|---|
 | `expansion_algorithm_v2.py` | Algorithm v2: the expansion-history scoring of ΛCDM / CPL / Tim v11.6 / Project Model v2 on the joint stack | Total χ² / AIC: CPL 29.8/35.8 · Model v2 34.7/40.7 · v11.6 35.3/41.3 · ΛCDM 57.0/63.0. (Algorithm v1 was document-only; no script survives separately from v2's lineage.) |
 
+## jobs/ — bounded verification jobs (GitHub Actions)
+
+Small, self-contained checks that run on GitHub Actions — one bounded objective per run, mirroring the independent ChatGPT research repo's pattern. Bulk computation (D3's training generation) does **not** live here; it stays on the project machine's chain. Full documentation: `jobs/README.md`.
+
+| File | What it is | Produced / status |
+|---|---|---|
+| `run_job.py` | The dispatcher: runs the job named by the newest `*.request` file (or `--job <name>`), captures its log, writes `meta.json` | Working; tested locally and in scratch |
+| `p3_sigma8.py` | Cross-walk P3: MF-1's σ₈ — the filed single-scale proxy vs the top-hat window integral of the linear P(k) with MF-1's own k-dependent growth | **Ran locally Dec 18, 2026: the proxy falls** — integrated σ₈ = 0.722, S₈ = 0.740 at log₁₀n = 6 (verdict: `reference/p3-verdict.md`); the Actions cross-check run is pending the workflow enablement below |
+| `<date>-<job>.request` | Trigger files: pushing one to `main` runs the job (the project token can push files but cannot call `workflow_dispatch`) | Convention; first request held with the workflow file |
+
+**Workflow status:** `.github/workflows/bounded-jobs.yml` is written but **not yet in the repo** — GitHub refuses workflow-file creation from this project's Contents-only fine-grained token (403 on both the git-trees and contents APIs, measured Dec 18, 2026). The canonical file is held at `~/workspace/tim-project/github-workflows/` on the project machine; enablement steps are in `jobs/README.md`. Results, when jobs run on Actions, land in `code/results/<job>/<date>/` as bot commits — **sync that folder into the local site tree before any `push-site`**, or the next site push drops them from the tree.
+
 ## audits/ — the per-paper recomputation scripts
 
 Each is the independent recomputation behind one operative report; the report it feeds is named in its header or in the ai/ index.
