@@ -1,16 +1,20 @@
 {
- "last_run": "2026-12-17T18:52:00-06:00",
+ "last_run": "2026-12-17T19:46:43-06:00",
  "site_built_from": "source inventory below, as of this run",
- "deployment_id": "50e8ac3b-d7cb-4d2f-9e74-93e70f467b94",
+ "deployment_id": "e1a919c9-ca7a-4b6b-82e2-9884c8c27a84",
  "deployment_status": "success",
  "verified_live": [
   "https://tim-project.pages.dev/",
   "https://tim-project.pages.dev/ai.html",
   "https://tim-project.pages.dev/docs.html",
-  "https://tim-project.pages.dev/data.json"
+  "https://tim-project.pages.dev/data.json",
+  "https://calvinjohnssr.github.io/tim-project/",
+  "https://calvinjohnssr.github.io/tim-project/ai.html",
+  "https://calvinjohnssr.github.io/tim-project/docs.html",
+  "https://calvinjohnssr.github.io/tim-project/data.json"
  ],
- "notes": "First watermark (file was missing at run start). Inventory excludes tim-project/site (output), growth-run/class-fork and d3/training (build/training artefacts), __pycache__, and .o/.a/.so/.pyc/.npz files. Stage the site EXCLUDING AZURE-RUNBOOK.md and this .last-update.json file.",
- "file_count": 13099,
+ "notes": "First watermark (file was missing at run start). Inventory excludes tim-project/site (output), growth-run/class-fork and d3/training (build/training artefacts), __pycache__, and .o/.a/.so/.pyc/.npz files. Stage the site EXCLUDING AZURE-RUNBOOK.md and this .last-update.json file. CDT-EFT round added manually Dec 17, 2026 evening (Calvin's order, immediate run): Tim's CDT-EFT specification (docs/tim-cdt-eft.html, original tim-cdt-eft.txt) + operative fact-check (docs/claude-cdt-eft-report.html, PDF; 22 claims 6/7/4/5), data.json versions entry 'cdt-eft', ai.html round added. Library now 69 documents (21 Tim, 48 Muse). Cloudflare deployment e1a919c9-ca7a-4b6b-82e2-9884c8c27a84; GitHub commit f4f739c143d6010d361f16f17de249c80ff7232f. All 8 URLs verified 200 on both hosts, new doc pages confirmed serving on both.",
+ "file_count": 13104,
  "files": {
   "tim-project/PROJECT-RULES.md": "88d965ef6f5654c0ea092825bcb780d2633ba1b2dfe2950d619d87e0e095049f",
   "tim-project/correction-furey-hughes-draft.md": "20120b28ea64ce31fcbf093f0e75882fdc92fde59ba2c2691cd5b90dd0b64674",
@@ -13110,6 +13114,11 @@
   "friend-paper-v93/computations-v103.txt": "8a9935cdc7380a20256a9da2d38d6dfc0ef8b8ab9a90ca315e2aee63c04e8d6e",
   "friend-paper-v93/report-v103.md": "7e8e21082ac7090a7f403a635aa7bc46a6e0c08217f89ded825a23844c1de764",
   "friend-paper-v93/fact-check-v103.html": "f6fd32dd0106baa2feb31010c8915c91a8089a0b6bf68cef642db763b246430d",
-  "friend-paper-v93/fact-check-v103.pdf": "85eb532bdcbdf6bde734a7d24b9ca4f2a49e3cdf39c85880b3d37bd2ddf8e5bb"
+  "friend-paper-v93/fact-check-v103.pdf": "85eb532bdcbdf6bde734a7d24b9ca4f2a49e3cdf39c85880b3d37bd2ddf8e5bb",
+  "tim-project/cdt-eft/report.md": "c51dcf11b2e1bc9259183cb92a94d828b2c4a65254b84548cf8cc7eda7cb5d45",
+  "tim-project/cdt-eft/report.html": "76d48e75278291d2492fcf15f3ff42d11a91df3c4a066bb0d28d688a44e4c5f6",
+  "tim-project/cdt-eft/fact-check-cdt-eft.pdf": "3f8664c1f8f2fcc496d6e6d0c7ce0b425014c6f11f46360ee198327a71cffe22",
+  "tim-project/cdt-eft/recompute-cdt.py": "64c394d940d578496fb62d2c20b6fa3152f4ce03e48685a74dc208d4355b8a00",
+  "tim-project/cdt-eft/recompute-cdt-output.txt": "7b7870390e1699968c6b49a08ef0346e317d57550ef6a4effe5af5cc8ba27f91"
  }
 }

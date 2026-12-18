@@ -9,9 +9,9 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**173 files** — 24 by Tim, 149 by Muse.
+**175 files** — 24 by Tim, 151 by Muse.
 
-## Fact-Check Reports & Analyses (Muse) (65)
+## Fact-Check Reports & Analyses (Muse) (66)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -81,6 +81,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [incoming-2026-12-17-1602/ANALYSIS.md](incoming-2026-12-17-1602/ANALYSIS.md) | Working Analysis — code.c Email (Dec 17, 16:02) | Muse | 2026-12-17 | Operative | Working analysis filed with Tim's code.c email; companion to the snippet analysis. |
 | [study-roadmap-2026-12-17.md](study-roadmap-2026-12-17.md) | Study — Tim's Philosophy-to-Action Bridge & Post-D2 Repair Roadmap | Muse | 2026-12-17 | Operative | His diagnosis is right and every D2 number he quotes is exact; the proposed repairs do not hold together as written. |
 
+| [cdt-eft/report-rerun.md](cdt-eft/report-rerun.md) | Fact-Check: CDT-EFT — Rerun (Deep Report) | Muse | 2026-12-17 | Operative | Deep rerun after the Hydrophobic Condensate study: 28 claims — 6 hold, 8 partly, 9 don't, 5 can't verify. No grade on the first report's 22 claims changed; six claims added, incl. the from-the-action result rho_psi(today) = 0.005-0.07. Supersedes the Dec 17 first report as the deep report. |
 ## Models & Algorithms (Muse) (16)
 
 | File | Title | Author | Date | Status | Description |
@@ -102,7 +103,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [predictions-ledger.md](predictions-ledger.md) | MF-1 Predictions Ledger (P-21…P-26) | Muse | 2026-12-17 | Operative | MF-1's registered predictions, frozen before scoring; P-25 confirmed on both clauses. |
 | [roadmap-utilization.md](roadmap-utilization.md) | Roadmap Utilization — MF-1 Working Note | Muse | 2026-12-17 | Operative | How Tim's Dec 17 roadmap was assessed and used in the project's own-model work. |
 
-## Reference Library (Muse) (53)
+## Reference Library (Muse) (54)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -157,6 +158,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [sweep/phd2-11-core-philosophy-mapping.md](sweep/phd2-11-core-philosophy-mapping.md) | PhD-2 Sweep 11 — The Core Philosophy Mapped onto the Academic Literature | Muse | 2026-12-16 | Reference | PhD sweep study, part of the project's reference library. |
 | [sweep/sweep-index.md](sweep/sweep-index.md) | The PhD-2 Sweep — Master Index | Muse | 2026-12-16 | Reference | PhD sweep study, part of the project's reference library. |
 | [hydrophobicity-interfaces.md](hydrophobicity-interfaces.md) | Hydrophobicity & Interfaces — PhD Study | Muse | 2026-12-17 | Operative | Verdict: NO CHANGE to D3. MF-1 provably has no interface sector; sets the standing nucleation-audit gate for future pressure-medium constructions. |
+| [hydrophobic-condensate.md](hydrophobic-condensate.md) | The Hydrophobic Condensate — PhD-Level Study | Muse | 2026-12-17 | Operative | The condensate is the symmetron term for term; dual-Meissner analogy closed; 'hydrophobic' analogy only; domain walls obligatory and unfiled; §9 sets the six-item standing gate for condensate constructions. |
 | [own-model-sources.md](own-model-sources.md) | MF-1 Source Studies | Muse | 2026-12-17 | Operative | Primary sources behind MF-1: Scherrer (2004); Lim–Sawicki–Vikman (2010); Bertacca–Bartolo–Matarrese; Hu (1998); Aubourg (2015). |
 | [project-bible.md](project-bible.md) | The Project Bible | Muse | 2026-12-17 | Operative | Operative-document map, master claim ledger L-01…L-73, corrections ledgers C-01…C-14 and H-1…H-17, registered predictions P-01…P-20, discrepancy log D-01…D-48. |
 

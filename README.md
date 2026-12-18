@@ -1,5 +1,29 @@
 # The Tim Project
 
+```
+                    ·  ✦        ·        ✦     ·
+        ✦     ·            .-~~~~-._       ·
+   ·              __  _.-~'          ~-.         ✦
+        ✦      .-~   ~-._               \
+    ·        .'   .-~~-.__\__       .-~~~-.
+            /   .'  .~  ~~--~~-. .'        '.
+      ·    |   |   /  .~-.   .~  \    ·      |
+           |   |  |   (   \_/     )          |
+    ✦       \   \  \   \_/~\_/   /    ·     /
+      ·      '.  '. '._  ~~~  _.'        .'
+              '.   ~-..___..-~   .-~~~-.'
+        ·       ~-._         _.-~
+     ✦              ~-.___.-~          ·
+   ·        ✦           ·        ✦        ·
+ ─────────────────────────────────────────────────────────
+   T H E   T I M   P R O J E C T
+   vacuum · pressure · dark sector · unification
+   every claim recomputed — every verdict on the record
+ ─────────────────────────────────────────────────────────
+        P(r) ∝ r⁻⁴        ψ → 0 in density
+     "mass gathers where the pressure is low"
+```
+
 **A running, public fact-check of one man's attempt at a unified field theory — every paper recomputed, every claim graded, every correction on the record.**
 
 Tim Reynolds — a laminate-floor installer with a self-built philosophy of the vacuum, developed since 1998 — uses AI assistants (Google Gemini, most recently its "Neon" model) to turn that philosophy into mathematical physics papers claiming a unified theory. Since December 2026, each paper has been audited here at research depth: his scripts extracted and run verbatim, every load-bearing number independently recomputed, every claim checked against primary sources (Planck, DESI, PDG, ATLAS/CMS, the original literature), and graded **holds up / partly / doesn't hold / can't verify**. The reports go back to Tim by email; this repository is the full public record.
