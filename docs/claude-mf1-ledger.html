@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MF-1 — Predictions Ledger P-21…P-26 (Muse) — Tim Project Documents</title>
+<meta name="description" content="Predictions registered before scoring, with outcomes.">
+<meta property="og:title" content="MF-1 — Predictions Ledger P-21…P-26 (Muse) — Tim Project Documents">
+<meta property="og:description" content="Predictions registered before scoring, with outcomes.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>MF-1 — Predictions Ledger P-21…P-26 (Muse)</h1>
+<p>Muse's document · 2026-12-17</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-mf1-ledger.md">Download the original file (MD)</a></p>
+<p><span class="badge">Operative</span><span class="meta">Predictions registered before scoring, with outcomes.</span></p>
+<hr>
+<h1>MF-1 — Registered Predictions (bible §4 format)</h1>
+<p>Registered Dec 17, 2026, BEFORE the Stage-5-stack evidence run and the Planck leg are scored. Continuation of the project bible's ledger numbering (P-01…P-20 are Tim-side / earlier project entries). Fiducial point for P-22…P-24: h = 0.674, ω_m0 = 0.1430, ω_b = 0.02236, primordial amplitude set to Planck ΛCDM σ₈,0 = 0.8111 at a_i = 0.01 (common early amplitude), growth evaluated at k = 0.1 h/Mpc from MF-1's own perturbation equations (<code>code/growth_mf.py</code>, validated: ΛCDM limit D(a) to 0.26%, δρ tracking to 1×10⁻⁴).</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Prediction</th>
+<th>Registered content</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P-21</td>
+<td><strong>Sound-speed identity</strong></td>
+<td>The medium's rest-frame sound speed and its dust-part equation of state are the same number at all times: c_s²(a) = w_d = 1/(2n−1) = const, DERIVED from F(X) = ρ_<em>[−1 + (B/n)(X/ρ_</em>)^n]. Any future measurement that separates them (e.g. w_d ≠ c_s² at &gt;3σ) kills MF-1 specifically, not just its parameters.</td>
+<td>REGISTERED — decidable by Euclid/DESI full-shape + CMB lensing GDM fits</td>
+</tr>
+<tr>
+<td>P-22</td>
+<td><strong>Growth at fixed primordial amplitude</strong></td>
+<td>σ₈,0 / S₈ = 0.789 / 0.808 (log₁₀n = 6); 0.612 / 0.627 (log₁₀n = 5); 0.809 / 0.829 (log₁₀n = 7, the ΛCDM corner). fσ₈(z = 0.38/0.51/0.61/0.70) at log₁₀n = 6: 0.454 / 0.454 / 0.450 / 0.444 (data: 0.497±0.045 / 0.458±0.038 / 0.436±0.034 / 0.473±0.041).</td>
+<td><strong>CONSISTENT (scored Dec 17, 2026)</strong> — every fiducial point within ~1σ of the data; the stack's own fit (free amplitude) lands at S₈ = 0.800, between the log₁₀n = 6 and 7 fiducial values</td>
+</tr>
+<tr>
+<td>P-23</td>
+<td><strong>Jeans suppression profile</strong></td>
+<td>D(k, a=1)/D(k→0, a=1) at log₁₀n = 5: 0.997 (k=0.01), 0.989 (0.02), 0.933 (0.05), 0.755 (0.1), 0.308 (0.2 h/Mpc); at log₁₀n = 6: 0.9997 / 0.9989 / 0.993 / 0.973 / 0.895. A scale-independent growth measurement at these k to ±2% bounds log₁₀n ≳ 6 without any background input.</td>
+<td>REGISTERED — UNSCORED (no full-shape likelihood in this build)</td>
+</tr>
+<tr>
+<td>P-24</td>
+<td><strong>Early-boost identity</strong></td>
+<td>ρ_dust(a_d)a_d³/ρ_dust,0 = exp[3 ln(1060)/(2n−1)]: 1.0105 (log₁₀n=3), 1.00105 (4), 1.00010 (5), 1.00001 (6). I.e. MF-1 predicts ω_m^early/ω_m^today = boost exactly; a Planck-vs-late-time ω_m comparison at 0.1% precision bounds log₁₀n ≳ 5 independently of growth.</td>
+<td><strong>CONSISTENT (scored Dec 17, 2026)</strong> — at the posterior (log₁₀n &gt; 5.54, 95%) the boost is &lt; 1.0002; the r_d fit consumed ω_m,early^eff throughout and the Planck leg shows no penalty</td>
+</tr>
+<tr>
+<td>P-25</td>
+<td><strong>Evidence expectation (self-registered)</strong></td>
+<td>On the Stage-5 stack, MF-1's lnZ lands within [−3, 0] of ΛCDM's −38.343 and at least 4 below CPL's −32.233: the model has no background freedom beyond ΛCDM's (its w_DE ≡ −1 exactly), so it cannot buy CPL's fit gain; it pays only the Occam price of the log₁₀n prior. If the run lands outside this band, the discrepancy is in my machinery or my understanding, and gets reported as such.</td>
+<td><strong>CONFIRMED (scored Dec 17, 2026)</strong> — lnZ = −40.042 ± 0.152 (base): ΔlnZ vs ΛCDM = −1.70 ∈ [−3, 0] ✓; vs CPL = −7.81, at least 4 below ✓. Stiff prior: −39.857 ± 0.151 (Δ = −1.51) — prior-robust</td>
+</tr>
+<tr>
+<td>P-26</td>
+<td><strong>MF-0 (quadratic minimum) gate bound</strong></td>
+<td>The minimum-type medium F = ρ_<em>[−1 + (κ/2)(X/ρ_</em>−1)²] passes the recombination gate (radiation-like tail &lt; 1% of ρ_r at a_d) only for κ ≳ 3×10¹⁰, where c_s²(0) ≲ 3×10⁻¹² (computed: tail/ρ_r = 10.02 @ κ=10⁶; 0.142 @ 10⁹; 1.6×10⁻⁴ @ 10¹²). The minimum route is therefore closed as an empirical matter: it survives only where it is indistinguishable from ΛCDM.</td>
+<td><strong>COMPUTED (Dec 17, 2026)</strong> — <code>code/medium_quad.py</code>; MF-0 rejected on this evidence before MF-1 was adopted</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-mf1-ledger.md">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+</main>
+</body>
+</html>

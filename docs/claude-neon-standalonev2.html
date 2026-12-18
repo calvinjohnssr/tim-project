@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fact-Check: the &#x27;Neon A.I.&#x27; paper, standalone v2 (Muse) — Tim Project Documents</title>
+<meta name="description" content="39 claims: 7 hold, 18 partly, 6 don&#x27;t, 8 can&#x27;t verify. Same PDG citation correction as v1 applies (ledger O-1, corrected in v3).">
+<meta property="og:title" content="Fact-Check: the &#x27;Neon A.I.&#x27; paper, standalone v2 (Muse) — Tim Project Documents">
+<meta property="og:description" content="39 claims: 7 hold, 18 partly, 6 don&#x27;t, 8 can&#x27;t verify. Same PDG citation correction as v1 applies (ledger O-1, corrected in v3).">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>Fact-Check: the &#x27;Neon A.I.&#x27; paper, standalone v2 (Muse)</h1>
+<p>Muse's document · 2026-12-16</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-neon-standalonev2.pdf">Download the original file (PDF)</a></p>
+<p><span class="badge">Operative</span><span class="meta">39 claims: 7 hold, 18 partly, 6 don&#x27;t, 8 can&#x27;t verify. Same PDG citation correction as v1 applies (ledger O-1, corrected in v3).</span></p>
+<hr>
+<h1>Independent Fact-Check: the "Neon A.I." Paper — UDO-EFT Version 21.9, Mobile Reference Abstract (Standalone v2)</h1>
+<p><strong>Paper:</strong> <em>Unimodular Disformal Optical-Metric Effective Field Theory (UDO-EFT), Version 21.9 — Mobile Reference Abstract</em>, Timothy Reynolds, dated December 16, 2026. (The document circulated as the attachment to the author's December 16, 2026 email titled "Neon a.i.", in which he describes the version's advance as the addition of electromagnetism.)
+<strong>Check date:</strong> December 16, 2026. <strong>This is version 2 of the standalone check of this paper.</strong>
+<strong>Method:</strong> This check judges the document on its own contents. Every load-bearing number was recomputed from scratch, from the constants the document itself states — no verdict is inherited from the previous standalone check (recomputation script and full output filed alongside this report: <code>recompute-v2.py</code>, <code>recompute-v2-output.txt</code>). Empirical claims are tested against the NASA &amp; CERN data benchmark compiled for this purpose (<code>~/workspace/tim-project/reference/nasa-cern-benchmark.md</code>, cited below as "the benchmark," by section), which inventories the published Planck, ACT, DESI, Chandra, JWST, Super-Kamiokande, ATLAS/CMS and PDG values from primary sources. Following the benchmark's §5 standard, every empirical number in the paper is tagged <strong>PREDICTION</strong> (computed from the framework's equations without using the datum), <strong>FIT</strong> (a parameter adjusted to the datum), <strong>INPUT</strong> (the datum, its floor, or its central value inserted), or <strong>NO STATEMENT</strong> (the framework does not address the quantity, or prints too little to score). A claim that a model "matches the data" earns credit in proportion to its tag: prediction &gt; fit &gt; input.</p>
+<p><strong>Corrections to standalone v1, declared openly (per this project's Rule 20):</strong>
+1. <strong>Items 30 (μ_H) and 31 (Δa_μ): verdict changed, can't verify → partly.</strong> Version 1 conflated "no derivation in the paper" with "the number cannot be checked." The benchmark (§2.1; §7 sources) now supplies the comparison values — ATLAS μ = 1.05 ± 0.06, CMS μ = 1.002 ± 0.057; the muon g−2 residual (38 ± 63) × 10⁻¹¹ on the lattice baseline — and the paper's printed numbers are checkable against them and consistent. The derivation remains absent; the verdict now separates the two facts.
+2. <strong>Item 25 (resonance PASS): re-based.</strong> Version 1 argued from event counts alone. The benchmark's §4 settles the question against published ATLAS limit curves and HL-LHC scaling; v2 uses those numbers.
+3. <strong>Item 16 (wide binaries): scan redone.</strong> Version 1 evaluated the boost bracket at internal g_N; v2 solves the paper's implicit equation for g_tot self-consistently. The two agree at small separations; v2's values are the solved ones and extend the scan to r_V.
+4. <strong>Item 14 (dwarf MHD): envelope widened.</strong> Extending the profile scan gives 0.4%–166% of a₀ (v1: 4%–55%). The claimed band sits inside a wider envelope; the conclusion (selected by nothing in the paper) is unchanged.
+5. <strong>One new item (39): the proton-decay implication of the paper's printed Pati–Salam scale</strong>, which v1 did not score. The benchmark (§1.10, §3 row 10) makes it unavoidable: the paper prints M₀, and M₀ has a consequence.</p>
+<hr />
+<h2>Scorecard</h2>
+<p><strong>39 claims checked: 7 hold up · 18 partly · 6 don't hold up · 8 can't verify.</strong></p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Claim</th>
+<th>Verdict</th>
+<th>Tag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Doubly-unimodular determinant identity; $\tilde g_{00}=-(1+2\dot\psi^2/M_{\rm dis}^4)^{3/4}$</td>
+<td>✅ Holds up</td>
+<td>internal</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Interaction Lagrangian $\mathcal{L}_{\rm int}$ as printed</td>
+<td>❌ Doesn't hold up (dimensionally inconsistent)</td>
+<td>internal</td>
+</tr>
+<tr>
+<td>3</td>
+<td>"$M_{\rm DM}=0$ — particle dark matter eliminated"</td>
+<td>⚠️ Partly</td>
+<td>INPUT</td>
+</tr>
+<tr>
+<td>4</td>
+<td>"$\Lambda=0$ — vacuum loops decoupled, acceleration explained"</td>
+<td>⚠️ Partly</td>
+<td>INPUT / FIT</td>
+</tr>
+<tr>
+<td>5</td>
+<td>D1: $M_{\rm dis}=M_{\rm Pl}e^{-S_{\rm inst}/2}=1.8226$ TeV</td>
+<td>✅ Holds up (arithmetic; anchored on an input)</td>
+<td>INPUT-anchored</td>
+</tr>
+<tr>
+<td>6</td>
+<td>D2: $a_0=\tfrac13(c/\hbar)(M_{\rm dis}^4/M_{\rm Pl}^3)=1.1604\times10^{-10}$ m/s²</td>
+<td>⚠️ Partly</td>
+<td>FIT-anchored</td>
+</tr>
+<tr>
+<td>7</td>
+<td>D3: $\rho_{{\rm DE},0}=2.5239\times10^{-47}$ GeV⁴ from the closed form</td>
+<td>⚠️ Partly</td>
+<td>FIT</td>
+</tr>
+<tr>
+<td>8</td>
+<td>D4: $H_{0,\rm CMB}=67.40$ listed among <em>derived</em> scales</td>
+<td>❌ Doesn't hold up (it is an adopted input)</td>
+<td>INPUT</td>
+</tr>
+<tr>
+<td>9</td>
+<td>D5: $\lambda_{H\sigma}=0.67951$ "portal fixed point," $\min\lambda_H&gt;0$</td>
+<td>❓ Can't verify</td>
+<td>NO STATEMENT</td>
+</tr>
+<tr>
+<td>10</td>
+<td>D6: $v_{\rm dis}=2M_{\rm dis}=3.6452$ TeV</td>
+<td>✅ Holds up</td>
+<td>internal</td>
+</tr>
+<tr>
+<td>11</td>
+<td>D7: Chern–Simons coupling $\beta_3=11/200$</td>
+<td>❓ Can't verify (never used)</td>
+<td>NO STATEMENT</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Eq. 1 MHD Lorentz-force term</td>
+<td>⚠️ Partly</td>
+<td>standard physics</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Magnetosonic Mach; Bullet $\mathcal{M}_{\rm ms}=2.54$–$2.94$; MHD "shock braking"</td>
+<td>⚠️ Partly</td>
+<td>NO STATEMENT (mechanism)</td>
+</tr>
+<tr>
+<td>14</td>
+<td>−3% to −7% MHD velocity shift in gas-rich SPARC dwarfs</td>
+<td>❓ Can't verify</td>
+<td>NO STATEMENT</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Tidal screening factor and $r_V\approx0.36$ pc $(M/M_\odot)^{1/3}$</td>
+<td>⚠️ Partly</td>
+<td>PREDICTION (form)</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Gaia DR3 wide binaries: 99% screened, +0.06% boost — PASS</td>
+<td>⚠️ Partly</td>
+<td>PREDICTION (claimed)</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Cluster vorticity/ICL-wake term; Bullet offsets 150–200 kpc — PASS</td>
+<td>❓ Can't verify</td>
+<td>NO STATEMENT</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Inspiral drag formula; PSR B1913+16 error $=7.59\times10^{-10}$</td>
+<td>✅ Holds up</td>
+<td>PREDICTION</td>
+</tr>
+<tr>
+<td>19</td>
+<td>SMBH final parsec: $t_{\rm merge}=72.4$ Myr at 1 pc; "4.02e-6 at 0.01 pc"</td>
+<td>❓ Can't verify</td>
+<td>NO STATEMENT</td>
+</tr>
+<tr>
+<td>20</td>
+<td>$Q(a)$ exchange: printed $\rho_A(a)$ solves the stated system; $\rho_A&gt;0$</td>
+<td>✅ Holds up</td>
+<td>internal</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Bounded phantom crossing at $z_c\approx0.48$, "ghost-free"</td>
+<td>⚠️ Partly</td>
+<td>FIT</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Void lapse $\gamma_{\rm dis}$; local $H_0=72.81$</td>
+<td>⚠️ Partly</td>
+<td>FIT</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Aether refraction $n_{\rm dis}(1090)=1.004623$; $100\theta_*=1.04110$ — PASS</td>
+<td>⚠️ Partly</td>
+<td>FIT</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Eq. 3 unitarity sum rule; $\Gamma_{\rm dis}=36.26$ GeV; 2:1:1 channel ratio</td>
+<td>✅ Holds up</td>
+<td>internal / PREDICTION</td>
+</tr>
+<tr>
+<td>25</td>
+<td>$\sigma_{\rm VBF}=0.041$ fb scored PASS against limits of 0.1–3 fb</td>
+<td>❌ Doesn't hold up (as a PASS)</td>
+<td>PREDICTION (registered)</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Eq. 4: gauge couplings $(59.01,\,29.57,\,8.47)$ "exact"</td>
+<td>⚠️ Partly</td>
+<td>FIT</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Seesaw $m_3=0.0500$ eV</td>
+<td>⚠️ Partly</td>
+<td>FIT</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Eq. 4 "yields $\eta_B=6.12\times10^{-10}$"</td>
+<td>❌ Doesn't hold up</td>
+<td>INPUT</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Higgs mass 125.18 GeV vs "PDG 2026: 125.13 ± 0.11" — PASS</td>
+<td>⚠️ Partly</td>
+<td>INPUT</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Higgs signal strength $\mu_H=0.999997$ — PASS</td>
+<td>⚠️ Partly <em>(changed from v1)</em></td>
+<td>INPUT-grade</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Muon g−2: $\Delta a_\mu=2.13\times10^{-11}$ — PASS</td>
+<td>⚠️ Partly <em>(changed from v1)</em></td>
+<td>NO STATEMENT</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Cosmic birefringence 0.28–0.34° — PASS</td>
+<td>❌ Doesn't hold up</td>
+<td>PREDICTION (claimed)</td>
+</tr>
+<tr>
+<td>33</td>
+<td>DESI DR2 dynamical dark energy — PASS (background)</td>
+<td>⚠️ Partly</td>
+<td>FIT-grade</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Solar system $\Delta g/g_N\sim5\times10^{-23}$ (Cassini) — PASS</td>
+<td>✅ Holds up (with a category caveat)</td>
+<td>PREDICTION</td>
+</tr>
+<tr>
+<td>35</td>
+<td>GW170817: $c_T=c$, $dn(0)=0$ — PASS</td>
+<td>❓ Can't verify</td>
+<td>NO STATEMENT</td>
+</tr>
+<tr>
+<td>36</td>
+<td>SPARC rotation curves / RAR — PASS</td>
+<td>⚠️ Partly</td>
+<td>FIT / NO STATEMENT</td>
+</tr>
+<tr>
+<td>37</td>
+<td>Early JWST galaxy assembly (executive abstract)</td>
+<td>❓ Can't verify</td>
+<td>NO STATEMENT</td>
+</tr>
+<tr>
+<td>38</td>
+<td>Status line: "CLASS-Consistent &amp; Referee-Hardened"</td>
+<td>❓ Can't verify</td>
+<td>NO STATEMENT</td>
+</tr>
+<tr>
+<td>39</td>
+<td><em>(new in v2)</em> Pati–Salam scale $M_0$ vs proton decay</td>
+<td>❌ Doesn't hold up (as an implication)</td>
+<td>NO STATEMENT, adverse</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>1. Credit first — what is genuinely right in this document</h2>
+<ul>
+<li><strong>The determinant and clock algebra is correct, re-verified by direct evaluation.</strong> With $\det g_{\mu\nu}=-1$ and $X=-\dot\psi^2$, Sylvester's identity gives the bracketed metric determinant $-(1+2\dot\psi^2/M_{\rm dis}^4)$; the prefactor $(1-2X/M_{\rm dis}^4)^{-1/4}$ exactly restores $\det\tilde g_{\mu\nu}=-1$; and $\tilde g_{00}=-(1+2\dot\psi^2/M_{\rm dis}^4)^{3/4}$ follows. Confirmed numerically at multiple field values.</li>
+<li><strong>The closed-form scales reproduce to all printed digits</strong> from the document's own constants, recomputed fresh: $M_{\rm dis}=1822.60$ GeV (D1), $v_{\rm dis}=3.6452$ TeV (D6), $\Gamma_{\rm dis}=M_{\rm dis}/16\pi=36.26$ GeV, $r_V=0.356$ pc, $z_c=1/a_c-1=0.48$, $\gamma_{\rm dis}(0)=1.08024$ giving $67.40\times1.08024=72.81$.</li>
+<li><strong>The exchange system of Equation 2 is honestly solved.</strong> The printed $\rho_A(a)=\rho_{A,\rm CMB}\,a^{-3}\exp[-\epsilon_{\rm ex}(1-e^{-(a/a_c)^3})]$ is the <em>exact</em> integral of the stated $\dot\rho_A+3H\rho_A=+Q$ with the stated $Q(a)$ — re-verified analytically and numerically at four scale factors. It is positive, bounded, and transfers at most $1-e^{-0.08}=7.7\%$ of the condensate's density.</li>
+<li><strong>The Equation 3 unitarity sum rule works — now verified as a statement about the printed amplitude, not just the algebra.</strong> With $a_\sigma^2=0.5$ and the sum rule fixing $g_\rho^2=0.125$, the full printed amplitude $\mathcal{M}(s,t,u)$ evaluated at $\theta=90^\circ$ stays $O(1)$ from $\sqrt s=2$ TeV to 20 TeV ($-0.64$, $+0.05$, $+0.11$, $+0.12$): the $O(s)$ growth cancels, as claimed. The 2:1:1 $W^+W^-:ZZ:hh$ split of 0.041 fb (20.5 / 10.3 / 10.3 ab) is also arithmetically exact and matches Goldstone-equivalence counting.</li>
+<li><strong>The pulsar number reproduces — including, now, the orbit average.</strong> The drag factor at the semi-major axis of PSR B1913+16 ($a=1.95\times10^9$ m, $g_N=98.8$ m/s², $v_{\rm rel}=439$ km/s, all from the published orbit) is $7.58\times10^{-10}$, the paper's $7.59\times10^{-10}$ to three figures. The full time average over the $e=0.617$ orbit, computed in v2, is $1.15\times10^{-8}$ — five orders of magnitude inside the $1.6\times10^{-3}$ timing bound either way. This is a genuine prediction of the printed formula, and it is consistent.</li>
+<li><strong>The MHD Lorentz-force term is written correctly</strong> — it is the standard Lorentz force per unit mass in Gaussian units (item 12).</li>
+<li><strong>The four blind-spot predictions of §6 are genuinely falsifiable and stated in advance.</strong> Whatever the verdicts below, that is the right way to present a theory, and the predictions are registered here as made.</li>
+</ul>
+<hr />
+<h2>2. The electromagnetism upgrade, checked at derivation level</h2>
+<p>This is the version's claimed advance, so it gets its own section. Three structures carry the EM content: the disformal matter metric $\tilde g_{\mu\nu}$, the interaction Lagrangian $\mathcal{L}_{\rm int}$, and the MHD terms of Equation 1. Each is re-derived here, not quoted.</p>
+<h3>2.1 The metric coupling cannot produce the birefringence the document claims (item 32)</h3>
+<p>The derivation, in full. Take electromagnetism coupled to a single metric $\tilde g_{\mu\nu}$ (conformal or disformal — the argument does not care):
+$S_{\rm EM}=-\frac{1}{16\pi}\int d^4x\,\sqrt{-\tilde g}\;\tilde g^{\mu\alpha}\tilde g^{\nu\beta}F_{\mu\nu}F_{\alpha\beta}$.
+In the eikonal limit, $A_\mu = \mathrm{Re}{a_\mu e^{iS/\epsilon}}$ with $k_\mu=\partial_\mu S$, the leading-order equation is $\tilde g^{\mu\nu}k_\mu k_\nu = 0$ <strong>for both transverse polarizations</strong>: the polarization vector enters only at the next order (amplitude transport). One metric ⇒ one null cone ⇒ one Fresnel surface ⇒ the two polarizations accumulate identical phase along any path ⇒ the polarization rotation angle is exactly zero. A conformal factor cannot even move the cone (Maxwell theory in four dimensions is conformally invariant); a disformal term can tilt and stretch the one cone; it cannot split it. Birefringence requires physics outside this structure: (i) non-metric operators coupling $\partial\psi$ or $A^\mu$ directly to $F_{\mu\nu}$ with coefficients <em>not</em> assembled into a single metric, (ii) propagation through a background electromagnetic field, or (iii) $F^4$ (Heisenberg–Euler) terms. This is the standard constitutive-theory result (Gordon 1923; Bekenstein 1993; Hehl–Obukhov).</p>
+<p>Measured against that derivation, the document's birefringence PASS (0.28–0.34°) has <strong>no mechanism inside the document</strong>:</p>
+<ul>
+<li>The metric $\tilde g_{\mu\nu}$ is exactly the single-cone case above: zero rotation.</li>
+<li>The refractive index $n_{\rm dis}$ of Equation 2 is a <em>scalar</em> — it multiplies the phase of both polarizations identically. A scalar index is polarization-blind by construction and cannot rotate anything.</li>
+<li>The one candidate non-metric operator, $-\frac{\xi_A}{M_{\rm dis}^2}(A^\mu F_{\mu\alpha})(A_\nu F^{\nu\alpha})\times(\text{suppression factors})$ in $\mathcal{L}<em>{\rm int}$, is never evaluated: $\xi_A$ is given no value anywhere in the document, the suppression functions $\Theta</em>{\rm low},\Theta_A,\Theta_{\rm high}$ are never specified, no constitutive tensor is derived, and no rotation angle is computed. Structurally it could not do the claimed job anyway: an operator built on the fixed timelike vector $A^\mu$ defines a preferred frame, so any propagation effect it produces is tied to that frame (direction-dependent), whereas the benchmark quantity $\beta$ is an <em>isotropic</em>, sky-uniform rotation.</li>
+<li>The parameter that should do this work, $\beta_3=11/200$, is listed in §3D7 as a "Chern–Simons Coupling" and <strong>never appears in any equation in the document</strong>. A parity-odd term ($\propto\psi F\tilde F$, or a Chern–Simons current) is the standard structure that <em>would</em> rotate polarization; no such term is written down.</li>
+</ul>
+<p>The size of what is missing is computable: an axion-like coupling rotates by $\beta=\tfrac12 g_{\psi\gamma}\Delta\psi$, so $\beta=0.30^\circ$ requires $g_{\psi\gamma}\Delta\psi = 0.0105$ — a specific dimensionless number the paper would have to produce from a stated coupling and a stated field excursion. It produces neither. The empirical side does not rescue the PASS: the measurements are hints, not an established value — ACT DR6 $\beta=0.215^\circ\pm0.074^\circ$ (2.9σ, with the authors cautioning against strong conclusions), Planck PR4 $\beta=0.342^{\circ\,+0.094}_{-0.091}$ (3.6σ), joint $0.277^\circ\pm0.057^\circ$ — all degenerate with instrumental polarization-angle calibration (benchmark §3, row 20). <strong>Exact fix:</strong> write the parity-odd term explicitly, print the coupling and $\Delta\psi$, derive $\beta$, and show 0.28–0.34° coming out — or withdraw the benchmark line. As printed, the claim does not hold up.</p>
+<h3>2.2 The interaction Lagrangian is dimensionally inconsistent as printed (item 2)</h3>
+<p>Dimensions from the document's own assignments: $A^\mu$ is unit-norm, so $[A]=0$; the disformal combination $2X/M_{\rm dis}^4$ is dimensionless, so $[X]=4$, $[\partial\psi]=2$, $[\psi]=1$; $[F_{\mu\nu}]=2$; the vorticity of a dimensionless vector has $[\omega_{\mu\nu}]=1$. Then</p>
+<p>$$
+\frac{(A!\cdot!\partial\psi)^2\,\omega_{\mu\nu}\omega^{\mu\nu}}{M_{\rm dis}^4}:\ 2\cdot2 + 2\cdot1 - 4 = 2,
+\qquad
+\frac{(AF)(AF)}{M_{\rm dis}^2}:\ 2\cdot2 - 2 = 2.
+$$</p>
+<p>Both terms have mass dimension <strong>2</strong>, not the 4 a Lagrangian density requires. Either $\xi_A$ silently carries mass dimension 2 (and the first term's coefficient likewise), or unstated field normalizations are doing work. <strong>Exact fix:</strong> state the dimensions of $\xi_A$, $\psi$, and $\omega_{\mu\nu}$ explicitly and rewrite each term at dimension 4. Until then the paper's only genuinely EM-specific structure cannot be used to compute anything — which is why the gap in §2.1 cannot be closed from inside the document.</p>
+<h3>2.3 The MHD terms: correct textbook physics, appended rather than derived (items 12–14)</h3>
+<p>The Lorentz term of Equation 1, $f_{\rm ion}\,\rho_{\rm gas}^{-1}\big[-\nabla(B^2/8\pi)+\tfrac{1}{4\pi}(\mathbf B!\cdot!\nabla)\mathbf B\big]$, is exactly the Lorentz force per unit mass of ideal MHD in Gaussian units — magnetic pressure gradient plus tension. It is correct. It is also <em>standard physics</em>: it follows from Maxwell's equations plus a conducting fluid, not from $\mathcal{L}<em>{\rm int}$ or $\tilde g</em>{\mu\nu}$, neither of which contains a fluid, a conductivity, or a $B$-field coupling that reduces to it. The document presents as a theory upgrade what is in fact the textbook force law added to the force law. What the term can and cannot do, with numbers:</p>
+<ul>
+<li><strong>Bullet Cluster (item 13).</strong> With standard intracluster values ($n_e\sim10^{-3}$ cm⁻³, $T\sim10^8$ K): $c_s\approx1514$ km/s, $v_A\approx64$ km/s at $B=1\,\mu$G, so the magnetosonic speed is $\approx1516$ km/s and the paper's $\mathcal{M}<em>{\rm ms}=2.54$–$2.94$ corresponds to $v</em>{\rm rel}\approx3850$–$4460$ km/s — inside the published range (Markevitch et al. 2006: shock Mach $3.0\pm0.4$, $v\approx4700$ km/s; benchmark §1.6). The Mach <em>range</em> is consistent; but the document states none of the inputs, so it cannot be reproduced from the document. The physics weight is also misassigned: magnetic pressure is <strong>0.14%–1.3% of gas pressure</strong> for $B=1$–$3\,\mu$G (plasma $\beta\approx77$–$694$), and $\sim9\times10^{-5}$ of the ram pressure at 4,700 km/s. Lorentz forces at these strengths are a sub-percent correction to the gas dynamics and cannot "brake" the shocked gas at the level the lensing-offset narrative requires. Lensing in any case responds to mass-energy, not to forces on gas: in the document's own machinery the offset is produced by the $\tanh$ switch in $V_{\rm cluster}$ (item 17) — whose width $\Delta\mathcal{M}$ is <strong>never given a value anywhere in the document</strong>. <strong>Exact fix:</strong> state the Bullet inputs and compute $\mathcal{M}_{\rm ms}$ from them; state $\Delta\mathcal{M}$; describe the offset mechanism as the switch it is in the equations, not as MHD braking.</li>
+<li><strong>Dwarf shift (item 14).</strong> The sign is right for the usual case (field declining outward ⇒ outward magnetic pressure gradient ⇒ less centripetal acceleration needed ⇒ negative velocity shift). The magnitude is set entirely by $B(r)$ and $\rho_{\rm gas}(r)$, which the document never specifies for any galaxy. Scanning plausible dwarf-outskirt values ($B=1$–$5\,\mu$G, $n=0.01$–$0.06$ cm⁻³, gradient scale 1–3 kpc), the term spans <strong>0.4% to 166% of $a_0$</strong>. The claimed −3% to −7% band sits inside that envelope but is selected by nothing in the document. Two qualifications the document omits: the term acts only on ionized gas (its own $f_{\rm ion}$ switch), so it shifts <em>gas</em> kinematics, not stellar kinematics; and magnetic pressure support is a known systematic in rotation-curve work (an asymmetric-drift-type correction), available to every model, not a signature of this one. <strong>Exact fix:</strong> pick one named SPARC dwarf, publish $B(r)$ and $\rho_{\rm gas}(r)$, integrate the term, and show −3% to −7% coming out.</li>
+</ul>
+<hr />
+<h2>3. Architecture and parameter hierarchy (items 3–11, 39)</h2>
+<p><strong>Item 3 — "dark matter eliminated."</strong> On the document's own Equation 2, the condensate dilutes as $\rho_A\propto a^{-3}$ (modified by at most 7.7% by the exchange), and its assigned density $\omega_{A,\rm stiff}=0.11944$ sits <strong>0.47σ</strong> from Planck's cold-dark-matter density $\Omega_c h^2=0.1200\pm0.0012$ (benchmark §1.1). A non-baryonic, pressureless, $a^{-3}$ component carrying the CDM density and doing CDM's cosmological job is a <em>replacement carrier</em> for dark matter, not its elimination — and the document contains no perturbation equations for the condensate (no sound speed, no anisotropic stress), which are precisely the quantities that could distinguish a condensate from particle CDM observationally. Tag: INPUT — the density is inserted (it is filed by the document itself under closure parameters, §3E1). What is established: the dark-matter <em>role</em> can be assigned to a classical vector condensate at background level. What is not: that anything has been eliminated rather than renamed.</p>
+<p><strong>Item 4 — $\Lambda=0$.</strong> The unimodular framework genuinely does decouple vacuum-energy loops from the gravitational field equations (Weinberg 1989) — real, standard physics. But in unimodular gravity $\Lambda$ reappears as an integration constant; setting it to zero is a <em>choice</em>, and the observed acceleration must then be produced by $\rho_{{\rm DE},0}$ — whose closed form (item 7) requires an unstated factor. The cosmological-constant problem is relocated, not solved, by the document's own equations.</p>
+<p><strong>Item 5 — $M_{\rm dis}$.</strong> The arithmetic is exact: $M_{\rm Pl}\,e^{-34.82846}=1822.60$ GeV. The provenance is the caveat: $S_{\rm inst}/2=34.82846$ is Fundamental Input 03, quoted to seven significant figures, and $M_{\rm dis}$ depends on it exponentially — the input is tuned so the output lands at 1.8226 TeV. Tag: INPUT-anchored (benchmark §3, row 16 applies the same logic to $a_0$).</p>
+<p><strong>Item 6 — $a_0$.</strong> The arithmetic is exact: $\tfrac13(c/\hbar)(M_{\rm dis}^4/M_{\rm Pl}^3)=1.16038\times10^{-10}$ m/s², which is <strong>0.17σ (systematic)</strong> below the SPARC radial-acceleration central value $g_\dagger=(1.20\pm0.02\,\text{stat}\pm0.24\,\text{sys})\times10^{-10}$ m/s² (benchmark §1.9). Comfortably consistent — and achieved, not predicted: the prefactor $1/3$ is unexplained, and the cascade is anchored on the tuned input of item 5. Tag: FIT-anchored.</p>
+<p><strong>Item 7 — $\rho_{{\rm DE},0}$.</strong> Recomputed: with $C_{\rm 1loop}=1$ the closed form gives $(4\pi/\sqrt3)(M_{\rm dis}^8/M_{\rm Pl}^4)=2.51293\times10^{-47}$ GeV⁴, against the observed $\rho_{\rm DE}=2.5145\times10^{-47}$ GeV⁴ (Planck: $\rho_c=3.6724\times10^{-47}$, $\Omega_\Lambda=0.6847$). The document's printed $2.5239\times10^{-47}$ requires $C_{\rm 1loop}=1.00436$ — <strong>a value printed nowhere in the document</strong>. Two facts follow. The dimensional combination $M_{\rm dis}^8/M_{\rm Pl}^4$ genuinely lands within 0.1% of the observed density once $M_{\rm dis}$ is fixed — that is the strongest numerical coincidence in the paper, and it is credited. But the printed number is <em>not</em> the closed form's output: it is the output times an unstated factor of 1.00436, which moves it slightly <em>away</em> from the Planck value. A derivation whose final factor is unstated cannot be verified, and a factor fitted to land on a measured density is a fit residue, not a loop computation. Tag: FIT. <strong>Exact fix:</strong> print $C_{\rm 1loop}$ and the loop integral that produces it — or print the $C_{\rm 1loop}=1$ value and let it stand as the prediction it nearly is.</p>
+<p><strong>Item 8 — $H_{0,\rm CMB}$.</strong> 67.40 km/s/Mpc is Planck's measured value (benchmark §1.1: $67.36\pm0.54$), adopted. Listing it among "Derived UV-to-IR Scales" with the gloss "flatness closure" does not make it a derivation; nothing in the document computes it. Tag: INPUT. It belongs in §3A with its neighbours.</p>
+<p><strong>Items 9, 11 — orphaned parameters.</strong> $\lambda_{H\sigma}=0.67951$ is called a "fixed point," but no beta function or fixed-point equation appears in the document, and the vacuum-stability claim $\min\lambda_H&gt;0$ requires the renormalization-group running that is likewise absent. (The measured context, benchmark §2.1: the SM vacuum is metastable, with $\lambda$ crossing zero near $10^{10}$–$10^{12}$ GeV, and the ATLAS+CMS Higgs-pair result bounds the self-coupling modifier to $-0.71&lt;\kappa_\lambda&lt;6.1$ — but the document prints no relation between $\lambda_{H\sigma}$ and $\kappa_\lambda$, so even that interval cannot be applied.) $\beta_3=11/200$ appears in no equation at all (§2.1). A parameter that enters no equation is not a result. Tag: NO STATEMENT, both.</p>
+<p><strong>Item 39 (new) — the proton-decay implication of $M_0$.</strong> The document sets the Pati–Salam scale at $M_0=7.878\times10^{13}$ GeV (§3A02) and says nothing about proton decay. It cannot stay silent for free: Pati–Salam leptoquark gauge bosons at $M_0$ mediate proton decay through dimension-6 operators unless a selection rule forbids them, and the standard estimate at the document's own scale, $\tau_p\sim M_0^4/(\alpha_{\rm PS}^2 m_p^5)$ with the document's $g_{\rm PS}=0.53785$, gives $\tau_p\sim2\times10^{27}$ yr — <strong>seven orders of magnitude below</strong> the Super-Kamiokande bound $\tau(p\to e^+\pi^0)&gt;2.4\times10^{34}$ yr (benchmark §1.10, §3 row 10). No collider limit touches $M_0$ (benchmark §2.4); this is the binding empirical test of the paper's unification scale, and as printed the scale fails it. Tag: NO STATEMENT by the paper, with an adverse implication. <strong>Exact fix:</strong> name the symmetry or selection rule that forbids the dimension-6 operators, or raise $M_0$ and re-derive the cascade that depends on it.</p>
+<hr />
+<h2>4. Equation 1 — screening and clusters (items 15–19)</h2>
+<p><strong>Item 15.</strong> The screening-radius arithmetic holds: $r_V=(GM/\mathcal{T}<em>V)^{1/3}=0.356$ pc for $M=M</em>\odot$ at $\mathcal{T}<em>V=10^{-28}$ s⁻². Structural caveats: what is implemented is an algebraic switch, $(1+\mathcal{T}/\mathcal{T}<em>V)^{-1}$ on a tidal invariant $\mathcal{T}=GM/r^3$ — genuine Vainshtein screening is a nonlinear kinetic effect derived from an action, and no action or field equation for this sector appears in the document. The symbol $a</em>{\rm EFE}$ in Equation 1 is <strong>never defined anywhere in the document</strong>, and the equation is implicit ($g</em>{\rm tot}$ on both sides) without the document noting so. One quantitative nuance from v2's recomputation: the claim that galaxies and clusters stay "&gt;99.5% unscreened" is location-dependent — at the solar circle ($M_{\rm enc}\approx10^{11}\,M_\odot$, $r=8$ kpc) the unscreened fraction is 99.13%, and in a cluster core 99.97%. Approximately right for clusters and outer disks; marginally overstated as a blanket figure.</p>
+<p><strong>Item 16 — wide binaries.</strong> Solving the paper's implicit equation self-consistently (v2), with the standard Galactic external field $a_{\rm EFE}\approx1.2\times10^{-10}$ m/s², the residual boost for a $1\,M_\odot$ binary is separation-dependent:</p>
+<table>
+<thead>
+<tr>
+<th>$s$ (pc)</th>
+<th>$\mathcal{T}/\mathcal{T}_V$</th>
+<th>screened</th>
+<th>boost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.01</td>
+<td>$4.5\times10^{4}$</td>
+<td>100.00%</td>
+<td>+0.000%</td>
+</tr>
+<tr>
+<td>0.02</td>
+<td>$5.7\times10^{3}$</td>
+<td>99.98%</td>
+<td>+0.005%</td>
+</tr>
+<tr>
+<td>0.05</td>
+<td>361</td>
+<td>99.72%</td>
+<td>+0.29%</td>
+</tr>
+<tr>
+<td>0.077</td>
+<td>99</td>
+<td>99.00%</td>
+<td>+1.8%</td>
+</tr>
+<tr>
+<td>0.10</td>
+<td>45</td>
+<td>97.83%</td>
+<td>+5.2%</td>
+</tr>
+<tr>
+<td>0.20</td>
+<td>5.7</td>
+<td>84.95%</td>
+<td>+62%</td>
+</tr>
+<tr>
+<td>0.36 ($=r_V$)</td>
+<td>0.97</td>
+<td>49.19%</td>
+<td>+259%</td>
+</tr>
+</tbody>
+</table>
+<p>The claimed +0.06% is what the formula gives only for $s\lesssim0.03$ pc (≈6,000 AU). At the separation where the screening is exactly the advertised 99% (0.077 pc), the boost is already +1.8% — thirty times the claimed figure. Gaia wide-binary samples span roughly 0.01–1 pc, and no average over any sample is computed in the document. The +0.06% figure is therefore not a consequence of the printed equations; it is an assertion. The empirical premise is also stated one-sidedly: the Gaia test is an open dispute (MOND-like boost: Chae 2023, 2024; Newtonian consistency: Banik et al. 2024), and "matching 2025–2026 Newtonian fits" selects one side. <strong>Exact fix:</strong> define $a_{\rm EFE}$, state the separation distribution, integrate the boost over it, quote a range, and cite both sides of the literature.</p>
+<p><strong>Item 17 — cluster term and Bullet offsets.</strong> $V_{\rm cluster}$ is built from $\sigma_v$, $g_N(r)$, $\Sigma_{\rm ICL}/\Sigma_{\rm gal}$ and $\Delta\mathcal{M}$, none given a value or profile for any system; the claimed 150–200 kpc offsets are in the observed range, but no offset is computed in the document. The data standard here is severe: the Bullet Cluster offset is an 8σ <em>measured map</em> (Clowe et al. 2006; benchmark §1.6), and the benchmark's standing requirement is a published lensing map against the Chandra mass profiles. The document offers a switch function. Can't verify. <strong>Exact fix:</strong> publish the input profiles for one named cluster and the resulting offset and map.</p>
+<p><strong>Item 18 — pulsar drag.</strong> Holds up, strengthened in v2 (§1): semi-major-axis value $7.58\times10^{-10}$ vs the paper's $7.59\times10^{-10}$; eccentric-orbit average $1.15\times10^{-8}$ (computed here; the benchmark quotes $1.16\times10^{-8}$). Tag: PREDICTION — the cleanest empirical success in the document.</p>
+<p><strong>Item 19 — SMBH.</strong> $t_{\rm merge}=72.4$ Myr "at 1 pc" is stated with no binary mass, mass ratio, or eccentricity, and the companion figure "4.02e-6 at 0.01 pc" is not labeled with what it is a value <em>of</em>. Nothing here can be checked. <strong>Exact fix:</strong> state the binary parameters and label both figures.</p>
+<hr />
+<h2>5. Equation 2 — expansion, exchange, distances (items 20–23)</h2>
+<p>Item 20 is verified above (§1). Item 21 can now be sharpened with a computation v1 did not do: <strong>the paper's own $\rho_A(a)$ fixes the condensate's effective equation of state</strong>, $w_A(a) = -\tfrac13\,d\ln\rho_A/d\ln a - 1 = \epsilon_{\rm ex}\,u\,e^{-u}$ with $u=(a/a_c)^3$, which evaluates to $+0.006$ at $a=0.3$, peaks at $+\epsilon_{\rm ex}/e=+0.029$ at $a=a_c$, and is $+0.010$ today. It is never negative. The $A$ sector therefore cannot cross $w=-1$ at any redshift; the claimed phantom crossing lives entirely in the $\psi$ sector — whose potential $V(\psi)$ is never written down, and for which the document prints no $w(z)$, no $w_0$, no $w_a$, and no $\chi^2$. The crossing <em>location</em> is also not an output: $z_c=0.48$ is $1/a_c-1$ where $a_c=1/1.48$ is filed by the document itself under "Effective IR &amp; Astrophysical Closure Parameters" (§3E3). Tag: FIT. For calibration, the CPL trajectories fitted to DESI DR2 cross $w=-1$ at $z=0.50$ (DESI+CMB), 0.35 (+Pantheon+), 0.44 (+Union3), 0.41 (+DES-Y5) — computed in v2 from the benchmark's §1.7 central values — so 0.48 sits inside the favoured range; but that is the <em>data's</em> crossing range, not the model's trajectory, and the benchmark flags the DESI preference itself as disputed and supernova-sample-driven. "Ghost-free" is a statement about perturbations, and the document contains no perturbation equations at all.</p>
+<p><strong>Item 22 — the void lapse.</strong> The arithmetic is exact: $\gamma_{\rm dis}(0)=[1-0.4087\times0.35]^{-1/2}=1.08024$, $67.40\times1.08024=72.81$ km/s/Mpc — 0.2σ below SH0ES's $73.04\pm1.04$, and above the CCHP TRGB value 70.39 (benchmark §1.4; the local ladder itself spans 68.8–73.0 by indicator, so "matching the local $H_0$" requires naming which rung — the paper names SH0ES only). But $\alpha_v=0.4087$ and $z_t=0.085$ are closure parameters fitted to produce this (the document files them under §3E, "Closure Parameters"), and the benchmark tags the mechanism FIT (§3, row 4). The formula also depends on $|\delta_v|$: it boosts the inferred $H_0$ along <em>overdense</em> sightlines too, which contradicts the document's own Prediction 1, where $H_0\approx73$ in overdense regions is said to <em>falsify</em> the mechanism. A mechanism cannot have its own generic output as its falsifier. <strong>Exact fix:</strong> remove the absolute value (or justify it physically), and reconcile Prediction 1 with the formula.</p>
+<p><em><em>Item 23 — refraction and $\theta_<em>$.</em></em> The cited datum is accurate: Planck's $100\theta_</em>=1.0411\pm0.0003$ (benchmark §1.1; note $100\theta_{\rm MC}=1.04092\pm0.00031$ is a different, derived quantity — the paper's 1.04110 matches $\theta_*$). But $\Delta n_0=0.004634$ is a fitted closure parameter (§3E5), and v2's recomputation adds a small internal wrinkle: $1+\Delta n_0 = 1.004634$, while the paper prints $n_{\rm dis}(1090)=1.004623$ — the difference must come from the suppression factors in $n_{\rm dis}(z)$, which must supply exactly 0.99763 at $z=1090$ and exactly 0 at $z=0$ (for the claimed $dn(0)=0$), through functions $\Theta_{\rm low},\Theta_A,\Theta_{\rm high}$ that are never specified as functions of anything. The acoustic scale is therefore calibrated, not predicted: the benchmark tags it FIT (§3, row 1). A subsidiary point from the EM literature: a physical refractive index is dispersive (Kramers–Kronig), with $n(\omega)\to1$ at high frequency; the document's index depends on aether variables, not frequency, and the document does not address the constraint. <strong>Exact fix:</strong> specify the $\Theta$ functions numerically at $z=1090$ and $z=0$, and state the frequency dependence of $n_{\rm dis}$.</p>
+<hr />
+<h2>6. Equation 3 — the collider sector (items 24–25)</h2>
+<p>Item 24 holds (§1), now including the numerical amplitude scan. Item 25 is where the benchmark changes the ground. The paper scores $\sigma_{\rm VBF}=0.041$ fb as a PASS because it sits below "ATLAS+CMS 2026 limits: &gt;0.1–3 fb." The benchmark's §4 replaces that framing with the published record:</p>
+<ul>
+<li>Run 2 VBF limits on $\sigma\times$BR at 1.8 TeV are ≈ <strong>3.5–4.4 fb</strong> (ATLAS arXiv:2004.14636, interpolated from published endpoints, ±~50%). The paper's point is ~100× below them: not excluded, and not seen.</li>
+<li>HL-LHC reach on $\sigma\times$BR at 1.8 TeV, by luminosity scaling: <strong>~0.2–0.9 fb</strong>. The paper's cross-section is a <em>total</em>: split by its own 2:1:1 pattern, the largest single channel is $W^+W^-$ at 0.0205 fb — a factor <strong>~10–44 below</strong> the projected reach (benchmark: ~10–45).</li>
+<li>In events: the full HL-LHC programme (3 ab⁻¹) produces 123 of these resonances in total, before any branching ratio or acceptance — 62 $W^+W^-$, 31 $ZZ$, 31 $hh$. After decay branching ratios: $ZZ\to4\ell$ yields <strong>0.14 events in the entire HL-LHC programme</strong>; $W^+W^-\to\ell\nu\ell\nu$ yields 2.9 events <em>before</em> acceptance and efficiency. This is not a signal that is hard to see; it is a signal that is not there to be seen.</li>
+<li>What would reach it: FCC-hh (820–1,230 produced events at 20–30 ab⁻¹ on luminosity scaling alone, before the 14→100 TeV parton-luminosity growth), or a 10 TeV-class muon collider — which is what the paper's own Prediction 4 names.</li>
+</ul>
+<p>So the correct label is the one the benchmark supplies: <strong>an FCC-hh-era prediction; the LHC cannot confirm or kill it at the published cross-section.</strong> A cross-section below experimental reach is not a PASS; it is "untested and untestable at this machine." The cross-section value itself additionally cannot be verified from the document (no parton-level computation is shown). <strong>Exact fix:</strong> relabel the benchmark "not excluded; below LHC reach," and show the VBF computation or cite the tool and inputs that produced 0.041 fb.</p>
+<hr />
+<h2>7. Equation 4 — unification, seesaw, and what the equation does not contain (items 26–28)</h2>
+<p><strong>Item 26.</strong> The endpoints are right: the PDG-derived values are $\alpha_1^{-1}(m_Z)=59.02$, $\alpha_2^{-1}=29.58$, $\alpha_3^{-1}=8.47$ (benchmark §2.5), matching the printed (59.01, 29.57, 8.47) within rounding. Version 2 goes further than v1: since the paper prints the formula and $g_{\rm PS}=0.53785$ (so $\alpha_{\rm PS}^{-1}=43.440$) and the two logarithms ($\ln(M_0/M_{\rm dis})=24.490$, $\ln(M_{\rm dis}/m_Z)=2.995$), the <em>implied</em> coefficients can be solved for. Taking the standard SM one-loop coefficients in the paper's sign convention, $b^{\rm SM}=(41/10,\,-19/6,\,-7)$, the SM stage contributes $(+1.954,\,-1.510,\,-3.337)$, leaving a required UV-stage-plus-threshold total of $(+13.616,\,-12.360,\,-31.633)$ — i.e. implied $b^{\rm UV}=(3.493,\,-3.171,\,-8.116)$ if $\Delta^{\rm th}=0$. None of $b^{\rm UV}$, $b^{\rm SM}$, or $\Delta^{\rm th}$ is printed in the document, so "exact" remains unverifiable <em>as published here</em>: what is shown is a formula with missing inputs and an output equal to the measured values, and the coefficients that would make it work are simply asserted wherever they live. Tag: FIT. <strong>Exact fix:</strong> print the three sets of coefficients; the running then either reproduces the endpoints or it doesn't, in public.</p>
+<p><strong>Item 27.</strong> The seesaw formula is standard, but $m_3=0.0500$ eV follows only with $y_\nu=\sqrt{2M_0 m_3}/v_{\rm EW}=0.3605$ — and $y_\nu$ is never stated in the document. The output equals $\sqrt{\Delta m^2_{\rm atm}}=\sqrt{2.5\times10^{-3}}=0.0500$ eV because the unstated Yukawa was chosen to make it so. Tag: FIT. (Consistency, for completeness: with $m_3=0.0500$ eV the minimal normal-ordering sum is $\sum m_\nu\approx0.0586$ eV, inside both DESI bounds — &lt; 0.0642 eV in ΛCDM, &lt; 0.163 eV in $w_0w_a$CDM, benchmark §1.7 — so the value is not in tension with cosmology. It is a fit that is consistent, which is a different thing from a prediction.)</p>
+<p><strong>Item 28.</strong> Equation 4 contains no leptogenesis: no heavy-neutrino spectrum beyond $M_0$, no CP asymmetry, no washout factor — nothing from which $\eta_B$ could be computed. Version 2 quantifies what supplying the standard machinery would cost: the Davidson–Ibarra bound at the paper's own scale, $\varepsilon_{\rm CP}^{\max}\approx\frac{3}{16\pi}M_1\sqrt{\Delta m^2_{\rm atm}}/v_{\rm EW}^2$ with $M_1=M_0$, gives $\varepsilon_{\rm CP}^{\max}=3.88\times10^{-3}$; landing on $\eta_B=6.12\times10^{-10}$ then requires a washout efficiency $\kappa\sim1.6\times10^{-5}$ — far outside the range the Boltzmann equations produce in standard scenarios, and computed nowhere. The printed $\eta_B$ is the Planck-measured baryon-to-photon ratio restated (benchmark §3, row 9). Tag: INPUT. As a claimed yield of the equation, it does not hold up. <strong>Exact fix:</strong> add the leptogenesis computation (state $M_1$, $\varepsilon_{\rm CP}$, $\kappa$) or remove $\eta_B$ from Equation 4's yields.</p>
+<hr />
+<h2>8. The remaining benchmarks (items 29–31, 33–38)</h2>
+<ul>
+<li><strong>Item 29 — Higgs mass.</strong> The model's 125.18 GeV is 0.18σ from the real world average — but the document cites that average incorrectly: PDG's published value is $125.20\pm0.11$ GeV (PDG 2024; benchmark §2.1), not "PDG 2026: $125.13\pm0.11$." And no equation in the document computes $m_H$; the number is asserted. (Fairness, per the benchmark §3 row 11: the Standard Model does not derive $m_H$ either — it is an SM input. The difference is that the SM does not print its input next to a PASS label as a derived benchmark.) Number: consistent. Citation: wrong. Derivation: absent. Tag: INPUT. <strong>Fix:</strong> correct the citation; show the computation or label the value an input.</li>
+<li><strong>Item 30 — $\mu_H=0.999997$</strong> <em>(verdict changed from v1; see the corrections note)</em>. Against the benchmark (§2.1): ATLAS $\mu=1.05\pm0.06$, CMS $\mu=1.002\pm0.057$, PDG combined $1.03\pm0.04$. The paper's value is consistent with all three. But no computation in the document produces it, and six significant figures of agreement with a quantity measured to ±0.04 is precision without a derivation — decoration. Partly: consistent, uncomputed. Tag: INPUT-grade.</li>
+<li><strong>Item 31 — muon g−2</strong> <em>(verdict changed from v1)</em>. No formula in the document produces a contribution to $a_\mu$. The printed $\Delta a_\mu=2.13\times10^{-11}$ is consistent with the current state of knowledge: on the 2025 lattice-QCD baseline, experiment minus Standard Model is $(38\pm63)\times10^{-11}$, so $2.13\times10^{-11}$ is well inside the uncertainty — but so is zero, and so is anything below $\sim10^{-9}$; on the data-driven HVP baseline the residual is larger and the same printed number is equally unexcluded. The document's cited status "Fermilab Final: SM-consistent" is baseline-dependent in a way it does not state (the lattice and data-driven HVP evaluations currently disagree at the 4–5σ level). Partly: the number is consistent with everything and therefore certifies nothing about the model. Tag: NO STATEMENT.</li>
+<li><strong>Item 33 — DESI.</strong> Covered in §5: the crossing redshift is in the favoured range, the crossing location is an input, no model trajectory or $\chi^2$ is provided, and the dataset's own preference is flagged disputed in the benchmark. "PASS (BG)" overstates a consistency impression. Tag: FIT-grade.</li>
+<li><strong>Item 34 — solar system.</strong> The suppression arithmetic reproduces under the paper's own formula: with the standard Galactic external field at the Sun ($a_{\rm EFE}\approx1.2$–$2.0\times10^{-10}$ m/s²), Equation 1 gives $\Delta g/g_N\approx5.1$–$8.3\times10^{-23}$, bracketing the document's $\sim5\times10^{-23}$ (the low end, at the conventional $a_{\rm EFE}=1.2\times10^{-10}$, is $5.10\times10^{-23}$). Tag: PREDICTION. One category caveat: the cited Cassini bound, $|\gamma_{\rm PPN}-1|&lt;2.3\times10^{-5}$ (Bertotti et al. 2003), constrains light deflection and Shapiro delay — a different observable from a fractional acceleration anomaly. Both are satisfied by enormous margins, but they are not the same test.</li>
+<li><strong>Item 35 — $c_T=c$.</strong> In Einstein-aether theories the tensor speed is a function of the aether couplings $c_i$ (of the form $c_T^2=c^2/(1-c_{13})$ in the Einstein-aether parametrization), and GW170817 bounds $|c_T/c-1|\lesssim10^{-15}$ — so $c_T=c$ holds only if a specific combination of couplings vanishes to fifteen decimal places. The document names the aether sector but prints <strong>no $c_i$ values at all</strong>, so the equality is asserted, not shown; the same applies to $dn(0)=0$ (item 23). <strong>Fix:</strong> print the $c_i$ and the relation that enforces $c_T=c$.</li>
+<li><strong>Item 36 — SPARC.</strong> $a_0$ lies within the RAR's systematic band (item 6). But no rotation-curve fit, residual, or scatter figure appears in the document. The benchmark's floors (§1.9) frame what a real claim would have to show: raw RAR scatter 0.13 dex; best per-galaxy marginalized fits 0.057 dex. "PASS" at abstract level means "not excluded by the RAR's normalization," which is weaker than the word suggests. Tag: FIT (for $a_0$) / NO STATEMENT (for any fit).</li>
+<li><strong>Items 37, 38.</strong> Early JWST assembly is claimed in the executive abstract with no number, equation, or benchmark anywhere in the document — and the benchmark's §1.5 bottom line is that the primary literature confirms <em>no</em> population exceeding the ΛCDM halo mass function once AGN/dust/IMF systematics are included, so the claim also lacks an established target: a model claim of this form must be scored against luminosity/mass functions, and the document supplies neither a function nor a number. "CLASS-Consistent" appears in the status line with no CLASS output, version, or comparison in the document; under the benchmark's §5 standard (a number must come out of the framework's stated code, run as printed), there is nothing here to score. Neither can be verified from what is printed. Tag: NO STATEMENT, both.</li>
+</ul>
+<hr />
+<h2>9. The tags, summed (benchmark §5 standard applied)</h2>
+<p>Of the paper's empirical claims: genuine <strong>PREDICTION</strong>s that survive checking are the pulsar drag factor (item 18) and the solar-system suppression (item 34) — both small, both real — plus the registered resonance pattern (item 24/25), whose mass and structure are predictions but whose cross-section is uncomputed and untestable at the LHC. <strong>FIT</strong>s: $a_0$ (6), $\rho_{{\rm DE},0}$ (7), the crossing location (21), the local $H_0$ (22), $\theta_*$ (23), the gauge couplings (26), $m_3$ (27), the DESI impression (33). <strong>INPUT</strong>s presented in derived clothing: the dark-matter density (3), $H_{0,\rm CMB}$ (8), $\eta_B$ (28), $m_H$ (29), $\mu_H$ (30), and the tuned instanton behind $M_{\rm dis}$ (5). <strong>NO STATEMENT</strong> where a statement is owed: the portal fixed point (9), $\beta_3$ (11), the dwarf shift's inputs (14), the cluster offset computation (17), the SMBH figures (19), $\Delta a_\mu$'s origin (31), $c_T$ (35), the SPARC fit (36), JWST (37), CLASS (38) — and proton decay (39), where the silence is not neutral but adverse. This distribution — two small predictions, a middle band of fits, and the headline claims concentrated in INPUT and NO STATEMENT — is the quantitative content of the verdict below.</p>
+<hr />
+<h2>10. Plain-language verdict</h2>
+<p>Stated in terms any scientist can check:</p>
+<p><strong>What this document is.</strong> A phenomenological parametrization: a modified-gravity force law (Equation 1) with screening and cluster switches, a two-component dark sector (a scalar plus a vector condensate), an expansion history with a fitted energy exchange, and a TeV-scale resonance sector — organized around three ultraviolet inputs and at least eleven further closure parameters, plus at least five quantities its own formulas require but never state ($C_{\rm 1loop}$, $y_\nu$, $\xi_A$, $\Delta\mathcal{M}$, and the definition of $a_{\rm EFE}$).</p>
+<p><strong>What it establishes.</strong> Its internal arithmetic is frequently exact — the determinant identity, the exchange solution $\rho_A(a)$, the unitarity sum rule (now verified on the printed amplitude itself), the pulsar number (now including its orbit average), and several closed-form scales all recompute correctly from its own constants. Its central values for $a_0$, $\rho_{{\rm DE},0}$, the gauge couplings, and $\theta_*$ all land on the measured values. But in every one of those cases the landing is achieved with a fitted element in the chain — a seven-significant-figure instanton input, an unexplained factor of $1/3$, an unstated $C_{\rm 1loop}=1.00436$, an unstated $y_\nu=0.3605$, implied-but-unprinted RGE coefficients, a fitted refractive index — so the document demonstrates <em>compatibility</em> with the data it was built around, not <em>prediction</em> of it. Of its fourteen §5 benchmark lines, the majority are consistencies of this kind; two are mislabeled (a cross-section a factor of ~10–44 below experimental reach is not a PASS, and a restated measurement is not a yield); and one — the birefringence — is claimed for a mechanism the document does not contain and its central metric structure cannot produce.</p>
+<p><strong>What it does not establish.</strong> The two headline eliminations do not survive the document's own equations: the dark matter is present with cold dark matter's density (0.47σ from Planck's $\Omega_c h^2$) and cold dark matter's dilution law under a different carrier's name; and the dark-energy density is reproduced only through an unstated factor, with $\Lambda=0$ a choice of integration constant rather than a result. The electromagnetism that headlines this version is, on inspection, the textbook MHD Lorentz force appended to the force law — correct, but standard physics available to any model — while the document's one genuinely new EM structure, the aether–photon operator, is dimensionally inconsistent as printed and is never used to compute anything. And the paper's unification scale carries an unaddressed consequence: at $M_0=7.878\times10^{13}$ GeV, standard dimension-6 proton decay falls seven orders of magnitude short of the Super-Kamiokande bound unless a symmetry the paper never names forbids it.</p>
+<p><strong>On the unified-field-theory question, plainly:</strong> a unified field theory must <em>derive</em> what this document <em>assumes</em>. The gauge group (Pati–Salam) is an input. The number of fermion generations is not addressed anywhere in the document. No particle mass is computed: the Higgs mass is asserted (with a miscited PDG value), the neutrino mass requires an unstated fitted Yukawa, and the baryon asymmetry is a measured value restated next to an equation that cannot produce it — and could not produce it with the standard machinery either, without an implausible and uncomputed washout. The free parameters are not reduced relative to the Standard Model plus $\Lambda$CDM; they are redistributed, and several are hidden. Quantum gravity is not present — the framework is classical unimodular gravity with additional classical fields. <strong>On its own contents, this document neither constitutes nor measurably advances a unified field theory.</strong> It is a carefully arithmetized modified-gravity phenomenology whose strongest features are the ones it shares with standard physics, and whose distinctive claims — the eliminations, the birefringence, the PASS labels — are the ones its own equations do not support. The four registered predictions of §6 are the document's most valuable content, because they are the parts experiment can settle without further interpretation — with the caveat, now settled by the benchmark, that the resonance among them will have to wait for a collider that does not yet exist.</p>
+<hr />
+<h2>Sources</h2>
+<p><strong>The benchmark:</strong> <em>The NASA &amp; CERN Data Benchmark</em> (this project, Dec 16, 2026), <code>~/workspace/tim-project/reference/nasa-cern-benchmark.md</code> — dataset inventory (§1–2), head-to-head table (§3), resonance analysis (§4), evidentiary standard (§5). Primary sources as inventoried there, principally: Planck Collaboration, <em>A&amp;A</em> 641, A6 (2020) [$\theta_*$, $\Omega_c h^2$, $\Omega_\Lambda$, $\rho_c$]; ACT DR6 (Louis et al., <em>JCAP</em> 11 (2025) 062; Madhavacheril et al., <em>ApJ</em> 962, 113 (2024)); DESI Collaboration, arXiv:2503.14738 (2025) and Elbers et al., <em>PRD</em> 112, 083513 (2025) [$(w_0,w_a)$ combinations; $\sum m_\nu$ bounds]; Clowe et al., <em>ApJL</em> 648, L109 (2006) and Markevitch et al., <em>ApJ</em> 648, 109 (2006) [Bullet Cluster]; McGaugh, Lelli &amp; Schombert, <em>PRL</em> 117, 201101 (2016) and Li et al., <em>A&amp;A</em> 615, A3 (2018) [SPARC RAR and scatter floors]; Super-Kamiokande Collaboration, <em>PRD</em> 102, 112011 (2020) [$\tau_p&gt;2.4\times10^{34}$ yr]; PDG, Navas et al., <em>PRD</em> 110, 030001 (2024) [$m_H=125.20\pm0.11$ GeV, $\alpha_i(m_Z)$, CKM, $m_Z$, $v_{\rm EW}$]; ATLAS, <em>Nature</em> 607, 52 (2022) and CMS, <em>Nature</em> 607, 60 (2022) [$\mu_H$]; ATLAS+CMS HH combination, <em>PRL</em> 137, 131803 (2026) [$\kappa_\lambda$ interval]; ATLAS, <em>EPJC</em> 80, 1165 (2020), arXiv:2004.14636 [VBF $\sigma\times$BR limits]; Riess et al., <em>ApJL</em> 934, L7 (2022) [SH0ES]; Freedman et al., <em>ApJ</em> 985, 203 (2025) [CCHP TRGB]. Further primary sources: Diego-Palazuelos &amp; Komatsu, <em>PRD</em> 113, L101302 (2026) [ACT DR6 $\beta$]; Diego-Palazuelos et al. 2022 / Eskilt &amp; Komatsu 2022 [Planck PR4 $\beta$]; Muon g−2 Collaboration final result (2025) and Muon g−2 Theory Initiative White Paper, arXiv:2505.21476 (2025) [$a_\mu^{\rm exp}-a_\mu^{\rm SM}=(38\pm63)\times10^{-11}$, lattice baseline]; Davidson &amp; Ibarra (2002) [leptogenesis bound]; Chae 2023/2024 and Banik et al. 2024 [wide-binary dispute]; Bertotti, Iess &amp; Tortora, <em>Nature</em> 425, 374 (2003) [Cassini]; Bekenstein, <em>PRD</em> 48, 3641 (1993) and Gordon, <em>Ann. Phys.</em> 72, 421 (1923) [disformal/optical metrics, single light cone]; Weinberg, <em>RMP</em> 61, 1 (1989) [unimodular gravity and the cosmological constant]. All recomputations were performed from the document's own stated constants on December 16, 2026; the script and output are filed with this report (<code>recompute-v2.py</code>, <code>recompute-v2-output.txt</code>).</p>
+<hr>
+<p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-neon-standalonev2.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+</main>
+</body>
+</html>

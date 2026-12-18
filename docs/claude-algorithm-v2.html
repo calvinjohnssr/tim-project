@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expansion Algorithm v2 (Muse) — Tim Project Documents</title>
+<meta name="description" content="The joint 28-point scoring instrument used by Model v2 and the head-to-head.">
+<meta property="og:title" content="Expansion Algorithm v2 (Muse) — Tim Project Documents">
+<meta property="og:description" content="The joint 28-point scoring instrument used by Model v2 and the head-to-head.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>Expansion Algorithm v2 (Muse)</h1>
+<p>Muse's document · 2026-12-15</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-algorithm-v2.pdf">Download the original file (PDF)</a></p>
+<p><span class="badge">Operative</span><span class="meta">The joint 28-point scoring instrument used by Model v2 and the head-to-head.</span></p>
+<hr>
+<h1>Algorithm v2 — The Empirical Expansion-History Test, Extended</h1>
+<p><strong>Muse, for Calvin Lee Johns Sr. · December 15, 2026 · Companion to Model v2 (<code>~/workspace/friend-paper-unification/model-v2.md</code>)</strong></p>
+<p><strong>What this is.</strong> Algorithm v1 (Dec 15, 2026) scored dark-energy models against DESI DR2 BAO distances alone, with each model's Ω_m fixed at its published value. V2 is the same instrument grown to the size the project now needs: four datasets, Ω_m floating, solver verification to the PhD standard, an information-criterion penalty with stated parameter counts, and — per Rule 31 — a unified-dark-sector comparator scored by the same machinery. Every number below was produced by <code>expansion_algorithm_v2.py</code> in this folder; the full run output is <code>expansion_test_results_v2.txt</code>. Method rule (Calvin, Dec 15, 2026): validated empirical data is the judge, regardless of how good any model's explanation sounds; predictions are registered in advance (§7) and scored when data arrives.</p>
+<p><strong>Upgrades over v1, in one list.</strong> (1) Data: DESI DR2 BAO (as v1) <strong>+ Planck CMB distance priors + Pantheon+ supernovae (published binned representation) + the four fσ₈ points of the model build</strong>. (2) Ω_m <strong>floats</strong> per model (v1 fixed it). (3) The fitted sound-horizon scale s is now fitted <strong>jointly to BAO+CMB</strong>. (4) Every E(z) is computed <strong>two independent ways</strong> and the agreement reported (§4). (5) AIC/BIC with the parameter counts stated (§5). (6) A generalized Chaplygin gas comparator (§6). Fixed conventions, stated not fitted: <strong>H₀ = 67.4 km s⁻¹ Mpc⁻¹ everywhere</strong>; ω_b h² = 0.02236 inside the early-universe machinery; Ω_r0 = 9.0×10⁻⁵.</p>
+<hr />
+<h2>1. Data — exactly what representation, exactly what source</h2>
+<p><strong>BAO (13 points).</strong> DESI DR2, Table IV (arXiv:2503.14738): six (D_M/r_d, D_H/r_d) pairs with published errors and correlations — (z, D_M/r_d ± σ, D_H/r_d ± σ, r): (0.510, 13.588 ± 0.167, 21.863 ± 0.425, −0.459), (0.706, 17.351 ± 0.177, 19.455 ± 0.330, −0.404), (0.934, 21.576 ± 0.152, 17.641 ± 0.193, −0.416), (1.321, 27.601 ± 0.318, 14.176 ± 0.221, −0.434), (1.484, 30.512 ± 0.760, 12.817 ± 0.516, −0.500), (2.330, 38.988 ± 0.531, 8.632 ± 0.101, −0.431) — plus BGS D_V/r_d = 7.942 ± 0.075 at z = 0.295. Identical to v1; the 2×2 covariances are used as published.</p>
+<p><strong>CMB (2 points).</strong> The Planck 2018 distance priors of Chen, Huang &amp; Wang 2019 (arXiv:1808.05724), Table I (TT,TE,EE+lowE, base ΛCDM): <strong>R = 1.7502 ± 0.0046, l_A = 301.471 ± 0.090, corr(R, l_A) = 0.46</strong>, scored as a 2×2 Gaussian block. Two honesty notes. First, the reference library's headline 100θ* = 1.0411 ± 0.0003 is Planck's θ_MC; the l_A used here corresponds to 100θ = 1.0421 — a definitional 0.1% distinction between the recombination sound horizon conventions, stated so nobody "discovers" it later as a discrepancy. Second, ω_b h² = 0.02236 ± 0.00015 from the same table is used <strong>only</strong> as an input to the early-universe machinery (z*, κ), not scored as a third point. Distance priors are a compression: they are exact for ΛCDM-like early physics, which §2 verifies is the case for every model scored (the scalar is a 10⁻⁹ spectator at recombination).</p>
+<p><strong>Supernovae (9 points).</strong> Pantheon+ (Brout et al. 2022; 1701 SNe) in the <strong>published 9-bin compression of Nguyen 2026 (arXiv:2608.00806), Table D.1 (pre-ABC = Pantheon+ as released)</strong>: bins of ⟨Δμ⟩, the mean distance-modulus residual relative to an Einstein–de Sitter fiducial at H₀ = 73, with μ_obs = μ_EdS(⟨z⟩; 73) + ⟨Δμ⟩. Bins (⟨z⟩, ⟨Δμ⟩, σ_μ, N): (0.033, 0.048, 0.006, 741), (0.158, 0.140, 0.009, 207), (0.247, 0.206, 0.009, 259), (0.340, 0.291, 0.010, 186), (0.443, 0.341, 0.014, 98), (0.545, 0.356, 0.018, 81), (0.645, 0.423, 0.024, 54), (0.762, 0.432, 0.025, 50), (1.383, 0.723, 0.045, 25). SNe are used for <strong>shape only</strong>: a constant offset Δ (absorbing M_B and calibration) is profiled analytically per model. <strong>Stated limit:</strong> the binning used inverse-variance weights from the covariance diagonal; bin-to-bin covariance is not in the published table and is not in this score — SN χ² values are therefore somewhat optimistic in absolute terms, identically for every model.</p>
+<p><strong>Growth (4 points).</strong> The model build's fσ₈ compilation: BOSS DR12 consensus (0.38, 0.497 ± 0.045), (0.51, 0.458 ± 0.038), (0.61, 0.436 ± 0.034); eBOSS DR16 LRG (0.70, 0.473 ± 0.041). Growth is integrated from z = 3 with the model's own μ_QS(z) where it has one, under the project anchoring: σ₈ normalized so flat ΛCDM at Ω_m = 0.315 (Planck) has σ₈(0) = 0.811, all models sharing the z = 3 anchor (D = 1, D′ = 0.98).</p>
+<p><strong>Total: N = 28 points</strong> for the four main models; N = 24 for the background-only comparator (§6).</p>
+<h2>2. The early-universe machinery — calibrated, cross-checked, and with its systematic stated</h2>
+<p>The CMB block needs r_s(z*)/r_d ≡ κ(Ω_m), because BAO measures distances in units of r_d while l_A measures the distance to last scattering in units of r_s(z*). All scored models share standard pre-recombination physics (Model v2 §2.6: Ω_ψ(z_rec) ~ 10⁻⁹), so one κ machinery serves all of them. It is built two independent ways and the routes are compared, not trusted:</p>
+<ul>
+<li><strong>Route A (used):</strong> r_s(z*) by direct integration of the baryon–photon sound speed c_s(a) = c/√(3(1+R_b a)) over the standard radiation+matter E(z), with z* from the Hu–Sugiyama (1996) fit — then <strong>one multiplicative calibration</strong> at the Planck point (the raw integral runs 0.14% high: 144.63 vs. 144.43 Mpc), applied at all Ω_m under the stated assumption that the integral's fractional error is Ω_m-independent at this precision. r_d from the <strong>CAMB-calibrated fit of Aubourg et al. 2015</strong> (146.88 Mpc at the Planck point vs. Planck's 147.09 ± 0.26).</li>
+<li><strong>Route B (cross-check):</strong> r_d by direct integration to the Eisenstein &amp; Hu (1998) drag redshift, Planck-point calibrated (κ(0.315) = 144.43/147.09 = 0.98191 exactly).</li>
+</ul>
+<p>The two routes agree to <strong>≤ 0.297%</strong> across Ω_m ∈ [0.22, 0.40] (full table in the run output), i.e. an l_A machinery systematic of <strong>~0.9 units</strong>. Two consequences, stated plainly: (i) the shift parameter R — which needs only the model's own D_C(z*) and z*, no κ — is machinery-clean and is the CMB block's sharp edge; (ii) χ²_CMB <em>differences</em> between models at similar Ω_m are far better than 0.9 l_A units (the κ error is a smooth, mostly common-mode function of Ω_m), but absolute χ²_CMB values carry that floor. <strong>Process note, per project rules:</strong> the first v2 run was destroyed by a sign error in this machinery (the EH98 baryon factor coded as ω_b^(−b₂) instead of ω_b^(+b₂), putting z_drag at ~1735 and every joint χ² in the thousands). It was caught by the calibration anchors — ΛCDM at Planck parameters must reproduce R = 1.7502, l_A = 301.471, and it did not — fixed, and the fixed machinery reproduces both priors at the Planck point (R = 1.7497 in pre-flight; the scored ΛCDM best fit lands at R = 1.7440, l_A = 301.40, χ²_CMB = 1.87). The broken run's output was discarded whole; nothing in this document uses it.</p>
+<h2>3. Models scored</h2>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>E(z) source</th>
+<th>Scored parameters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ΛCDM</td>
+<td>analytic</td>
+<td>Ω_m (grid, step 0.005), s, Δ → <strong>k = 3</strong></td>
+</tr>
+<tr>
+<td>DESI CPL</td>
+<td>analytic, w₀ = −0.838, w_a = −0.62 <strong>fixed at DESI DR2 centrals</strong></td>
+<td>Ω_m, s, Δ → <strong>k = 3</strong> (w₀, w_a are externally fixed inputs, not fitted here — counted in the note below)</td>
+</tr>
+<tr>
+<td>Tim v11.6</td>
+<td>his verifier's functions, run verbatim; his w(z) tabulated; his E(z) recovered from his Ω_m-fraction array; V₀ closure-fit by him (v₀ = 2.817791, a definition-level fit to E(0) = 1, not a fit to scored data); growth μ_QS from the project solver's α-functions at Ω_m = 0.30 (same action, same c₃; the v11.6 audit verified his α-functions land on this lineage — an approximation, flagged)</td>
+<td>Ω_m, s, Δ → <strong>k = 3</strong></td>
+</tr>
+<tr>
+<td>Project model v2</td>
+<td>the validated KGB solver (<code>model-computations.py</code>), <strong>fully re-solved at each Ω_m</strong> with V₀ re-fit to closure by bisection (V₀* = 2.7066 at its best Ω_m = 0.32; 2.8189 at Ω_m = 0.30)</td>
+<td>Ω_m, s, Δ → <strong>k = 3</strong></td>
+</tr>
+<tr>
+<td>gCG comparator (§6)</td>
+<td>analytic background</td>
+<td>A_s, α, s, Δ → <strong>k = 4</strong>, N = 24 (no growth)</td>
+</tr>
+</tbody>
+</table>
+<p>AIC = χ² + 2k; BIC = χ² + k ln N. The k = 3 headline count treats every model identically — one expansion parameter (Ω_m), one scale (s), one SN offset (Δ) — which is the fair comparison for <em>these</em> fits; it does not credit CPL for having two more dark-energy parameters fixed from outside, nor charge the scalar models for their action-level inputs (α₂, α₃, λ_V, M_gal), which are fixed, not fitted to this data. Both directions of that simplification are stated so the AIC/BIC gaps are read at the right strength: they rank <em>these parametrizations on this data</em>, nothing more.</p>
+<h2>4. Verification — the PhD standard, applied</h2>
+<p>Per the project's solver-verification standard (convergence, cross-code agreement, limiting cases), every E(z) entering the score was computed two independent ways — ODE-solver output vs. direct quadrature of the model's w(z) — on z ∈ [0.25, 3]:</p>
+<ul>
+<li><strong>ΛCDM:</strong> analytic vs. w = −1 quadrature through the same machinery: max |ΔE/E| = <strong>0.00×10⁰</strong> (validates the quadrature machinery itself).</li>
+<li><strong>Tim v11.6:</strong> his solver's E(z) vs. quadrature of his w(z): max |ΔE/E| = <strong>5.70×10⁻⁴</strong> (his printed output precision — agreement at the level his numbers carry).</li>
+<li><strong>Project model:</strong> solver E(z) vs. quadrature of its w(z): max |ΔE/E| = <strong>5.51×10⁻⁷</strong>.</li>
+</ul>
+<p><strong>v1 continuity (limiting case):</strong> BAO-only, fitted s, published fixed Ω_m — ΛCDM (0.315): χ² = 14.7 (v1: 14.6); CPL (0.310): 9.8 (v1: 9.9); Tim v11.6 trajectory (0.30): 9.3 (v1's Tim v11.4: 9.3). The v2 instrument contains v1 as a special case and reproduces it.</p>
+<h2>5. Results — the headline scores</h2>
+<p>Best-fit Ω_m per model (grids: step 0.005 for ΛCDM/CPL/v11.6; step 0.01 with full re-solve for the project model), s fitted jointly to BAO+CMB, Δ profiled:</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Ω_m</th>
+<th>s</th>
+<th>implied r_d</th>
+<th>BAO (13)</th>
+<th>CMB (2)</th>
+<th>SN (9)</th>
+<th>fσ₈ (4)</th>
+<th><strong>Total (28)</strong></th>
+<th>AIC</th>
+<th>BIC</th>
+<th>S₈</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DESI CPL</td>
+<td>0.310</td>
+<td>30.072</td>
+<td>147.9</td>
+<td>10.7</td>
+<td>0.52</td>
+<td>17.2</td>
+<td>1.3</td>
+<td><strong>29.8</strong></td>
+<td>35.8</td>
+<td>39.8</td>
+<td>0.820</td>
+</tr>
+<tr>
+<td>Project model v2</td>
+<td>0.320</td>
+<td>30.696</td>
+<td>144.9</td>
+<td>12.1</td>
+<td>6.89</td>
+<td>14.3</td>
+<td>1.4</td>
+<td><strong>34.7</strong></td>
+<td>40.7</td>
+<td>44.7</td>
+<td>0.825</td>
+</tr>
+<tr>
+<td>Tim v11.6</td>
+<td>0.320</td>
+<td>30.710</td>
+<td>144.8</td>
+<td>11.6</td>
+<td>7.82</td>
+<td>14.4</td>
+<td>1.4</td>
+<td><strong>35.3</strong></td>
+<td>41.3</td>
+<td>45.3</td>
+<td>0.824</td>
+</tr>
+<tr>
+<td>ΛCDM</td>
+<td>0.305</td>
+<td>29.875</td>
+<td>148.9</td>
+<td>16.4</td>
+<td>1.87</td>
+<td>37.5</td>
+<td>1.3</td>
+<td><strong>57.0</strong></td>
+<td>63.0</td>
+<td>67.0</td>
+<td>0.812</td>
+</tr>
+</tbody>
+</table>
+<p>(Standard-physics r_d at the scalar models' Ω_m = 0.320 is 146.3 Mpc; Planck: 147.09 ± 0.26.)</p>
+<p><strong>Reading the table, dataset by dataset:</strong></p>
+<ul>
+<li><strong>BAO:</strong> the v1 ordering survives the Ω_m float — CPL 10.7, v11.6 11.6, project 12.1, ΛCDM 16.4. The scalar models' BAO edge over ΛCDM is real but no longer dramatic once Ω_m is free.</li>
+<li><strong>CMB:</strong> CPL (0.52) and ΛCDM (1.87) are clean. The scalar models pay 6.9–7.8, and the diagnostic is specific: their l_A is fine (301.36 / 301.35 vs. 301.471) — <strong>the deficit is in R</strong> (1.7381 / 1.7373 vs. 1.7502 ± 0.0046, ~2.6σ each): at their BAO+SN-preferred Ω_m = 0.320, their distance to last scattering is ~0.7% short. R is the machinery-clean number (§2), so this deficit is the score's most trustworthy single feature. It is also what drags their implied r_d to 144.8–144.9 Mpc, ~1.5% under the standard-physics value — the joint fit buys BAO+SN shape at the price of the acoustic distance.</li>
+<li><strong>Supernovae:</strong> the scalar models post the best shape scores (14.3, 14.4), CPL next (17.2), and <strong>ΛCDM is the outlier at 37.5 on 9 points</strong> — at fixed H₀ = 67.4 with Ω_m floating, the binned Pantheon+ shape is the single largest anti-ΛCDM term in this instrument. (Caveat §1: no bin-to-bin covariance; read the gap's existence, not its third significant figure.)</li>
+<li><strong>Growth:</strong> all four models score 1.2–1.4 on the four fσ₈ points — growth does not separate them at current RSD precision, exactly as Model v2's μ_QS analysis said it wouldn't (the scalar fifth force is a 0.03% effect; the differences are background-driven). Floating-Ω_m S₈ values cluster at 0.812–0.825.</li>
+<li><strong>Totals:</strong> CPL leads at 29.8. The project model (34.7) and Tim v11.6 (35.3) are <strong>indistinguishable from each other</strong> (Δχ² = 0.6 — expected: at background level they are nearly the same trajectory, and v2 confirms the v11.6 solver convergence independently) and sit <strong>Δχ² ≈ 5 behind CPL</strong>, a gap carried almost entirely by the CMB R term. ΛCDM trails at 57.0 (ΔAIC vs. CPL: +27.2). On this instrument, with these stated limits, the ranking is: <strong>CPL &gt; project model ≈ Tim v11.6 &gt; ΛCDM</strong> — with the scalar pair's standing limited by one named, checkable quantity (R at Ω_m = 0.32), not by a diffuse badness.</li>
+</ul>
+<h2>6. Rule 31 comparator — the generalized Chaplygin gas, scored and caveated</h2>
+<p>Per Rule 31, the literature's canonical unified dark sector is tested by the same instrument: gCG background, E²(z) = Ω_b(1+z)³ + Ω_r(1+z)⁴ + Ω_u [A_s + (1−A_s)(1+z)^{3(1+α)}]^{1/(1+α)}, Ω_b = 0.04923, Ω_u = 1 − Ω_b − Ω_r, grid over A_s ∈ [0.55, 0.95] and α ∈ {0, 0.1, …, 1.0}; CMB block evaluated with the unified component's matter-like fraction, Ω_m^eff(z*) = Ω_b + Ω_u(1−A_s)^{1/(1+α)} = 0.311 at the best point. <strong>Background only (N = 24): no fσ₈ score is quoted, because the model's linear perturbations are its known failure</strong> — for α ≳ 10⁻² the adiabatic sound speed c_s² = −αw grows through the clustering era and the matter power spectrum oscillates/blows up (Sandvik, Tegmark, Zaldarriaga &amp; Waga 2004). Any total below is therefore an <strong>upper bound</strong> on the model's standing.</p>
+<p><strong>Result: best fit at A_s = 0.725, α = 0.0 — the boundary where the gCG is exactly a Λ + dust mixture, i.e. where it stops being a unified model at all.</strong> χ² (24 pts): BAO 24.6, CMB 0.52 (R = 1.7473, l_A = 301.42), SN 33.8, <strong>total 58.9</strong>; AIC = 66.9, BIC = 71.6 (k = 4). Even granted its background-only pass, it does not compete: on the 24 background points the four main models score 28.5 (CPL), 33.3 (project), 33.9 (v11.6), 55.7 (ΛCDM) by subtraction of their fσ₈ terms. And the direction of its best fit is the STZW verdict reproduced by this instrument independently: <strong>the data push the unified parameter α to the corner where unification does nothing.</strong> Ledger values for the comparator: D_C(5)/(c/H₀) = 1.794, H(5)/H₀ = 8.24, implied r_d = 147.8 Mpc. (Model v2 §3.3 gives the derivation-level treatment, including the evasions — engineered c_eff² = 0 scalars, mimetic gravity — and the proof that this project's own action contains no unified regime: its kinetic function w ∈ [1/5, 1] has no dust branch, its potential supplies only w ≈ −1, and its sound speed is O(1) wherever the field matters.)</p>
+<h2>7. Prediction ledger — registered, carried, sharpened</h2>
+<p><strong>V1 rows, carried verbatim</strong> (registered Dec 15, 2026; BAO-only fits at published Ω_m): ΛCDM — D_C(5)/(c/H₀) = 1.786, age = 13.79 Gyr, H(5)/H₀ = 8.29. CPL — 1.795, 13.80, 8.20. Tim v11.4 — 1.801, 13.86, 8.10.</p>
+<p><strong>V2 rows</strong> (at each model's v2 best-fit Ω_m, H₀ = 67.4):</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Ω_m</th>
+<th>D_C(5)/(c/H₀)</th>
+<th>age (Gyr)</th>
+<th>H(5)/H₀</th>
+<th>S₈</th>
+<th>fσ₈(0.70)</th>
+<th>implied r_d (Mpc)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ΛCDM</td>
+<td>0.305</td>
+<td>1.805</td>
+<td>13.96</td>
+<td>8.17</td>
+<td>0.812</td>
+<td>0.457</td>
+<td>148.9</td>
+</tr>
+<tr>
+<td>DESI CPL</td>
+<td>0.310</td>
+<td>1.795</td>
+<td>13.85</td>
+<td>8.21</td>
+<td>0.820</td>
+<td>0.458</td>
+<td>147.9</td>
+</tr>
+<tr>
+<td>Tim v11.6</td>
+<td>0.320</td>
+<td>1.750</td>
+<td>13.55</td>
+<td>8.37</td>
+<td>0.824</td>
+<td>0.446</td>
+<td>144.8</td>
+</tr>
+<tr>
+<td>Project model v2</td>
+<td>0.320</td>
+<td>1.751</td>
+<td>13.56</td>
+<td>8.37</td>
+<td>0.825</td>
+<td>0.447</td>
+<td>144.9</td>
+</tr>
+<tr>
+<td>gCG (α = 0 best)</td>
+<td>Ω_m^eff 0.311</td>
+<td>1.794</td>
+<td>—</td>
+<td>8.24</td>
+<td>—</td>
+<td>—</td>
+<td>147.8</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sharpened discriminators the combined data now supports</strong> (registered for scoring against future data):</p>
+<ol>
+<li><strong>D_C(z = 5) and H(z = 5) now separate the scalar pair from ΛCDM/CPL by ~3% and ~2.4% respectively</strong> (1.750–1.751 and 8.37, vs. 1.795–1.805 and 8.17–8.21) — a consequence of the scalars' floating-Ω_m landing at 0.320. High-z expansion measurements (DESI full-survey Lyα, Euclid, future high-z BAO/standard candles) at the ~1% level at z ~ 2–5 discriminate directly. In v1 (fixed Ω_m) this spread was ≤ 0.8%; floating Ω_m is what sharpened it, and the ledger records both vintages so the change of method can't be mistaken for a change of prediction.</li>
+<li><strong>The R-parameter tension is the scalar models' named exposure:</strong> if future CMB data (ACT/SPT full releases, CMB-S4) hold R at 1.7502 ± 0.0046-class precision while BAO+SN continue to prefer the scalars' shape, the ~2.6σ R deficit hardens; if R drifts down ~0.7%, the deficit evaporates. Either way it is one number, already registered.</li>
+<li><strong>w(z) at z = 0.3–1 and the crossing question</strong> (carried from v1): CPL crosses −1 at z ≈ 0.4; the scalar models never cross; ΛCDM is constant. The DESI joint-fit crossing preference is currently DISPUTED (SN-sample driven; Model v2 §2.5) — the discriminator stands, its current reading is "unresolved," and that word is the accurate one.</li>
+<li><strong>Implied r_d:</strong> the scalar pair's 144.8–144.9 Mpc vs. the standard-physics 146.3–147.1 is a ~1.5% statement that early-universe r_d determinations (and any future independent r_d anchor) will score without any late-time modeling at all.</li>
+</ol>
+<h2>8. What v2 still cannot do — the honest boundary</h2>
+<ul>
+<li><strong>No full CMB likelihood.</strong> Two distance priors compress Planck's acoustic information; the peak-height ratios, damping tail, ISW, and lensing likelihoods are not evaluated. A model could pass (R, l_A) and fail the full spectrum; nothing here excludes that. (For the scalar models, no early-DE signature is <em>expected</em> — Ω_ψ(z_rec) ~ 10⁻⁹ — but expected is not computed.)</li>
+<li><strong>No full SN covariance.</strong> The published 9-bin compression carries diagonal errors only; absolute SN χ² values are optimistic, uniformly across models. Rankings are safer than levels.</li>
+<li><strong>No Boltzmann perturbations.</strong> Growth is quasi-static α-formalism with a z = 3 anchor, not a CAMB/CLASS run: no scale-dependent growth, no CMB lensing potential, no exact μ/Σ(k, z). fσ₈ at the four compilation points is the growth statement, and it does not separate the models — finer growth data (DESI/Euclid RSD + lensing tomographies) would need the Boltzmann treatment this instrument doesn't have.</li>
+<li><strong>Fixed H₀ = 67.4 and fixed early physics.</strong> The H₀ dispute (67.4 vs. 68.43 ± 0.27 ACT+DR2 vs. 73.49 SH0ES/JWST) is bracketed, not adjudicated; models are compared at one H₀, and r_d is fitted per model rather than imposed — a deliberate v1 design choice, retained, whose consequence (the scalar pair's low implied r_d) is reported rather than hidden.</li>
+<li><strong>Distance priors assume ΛCDM-like early physics</strong> — verified for these models (§2), but the compression would silently mis-score a model with genuine early-universe structure. Any future candidate with Ω_ψ(z_rec) ≳ 10⁻³ must be scored against full likelihoods, not this instrument.</li>
+</ul>
+<h2>9. Reproducibility</h2>
+<p>Script: <code>expansion_algorithm_v2.py</code> (this folder) — deterministic; data tables embedded with sources in comments; Tim's trajectory from his own verifier file (<code>~/workspace/friend-paper-v116/pv_v11_6_verifier.py</code>, functions executed verbatim, truncated before his print block); the project model from the validated solver (<code>~/workspace/friend-paper-unification/model-computations.py</code>, functions executed verbatim, truncated before its print block). Full output: <code>expansion_test_results_v2.txt</code> (this folder), including the verification block, the κ cross-check table, the v1-continuity block, the project-model Ω_m grid (V₀* at every grid point: 3.1859 at Ω_m = 0.24 → 2.2935 at 0.40), the comparator block, and the ledger block. Runtime ~7 minutes, dominated by the project model's per-Ω_m re-solves.</p>
+<hr>
+<p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-algorithm-v2.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+</main>
+</body>
+</html>

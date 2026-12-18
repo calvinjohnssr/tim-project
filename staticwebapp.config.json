@@ -1,0 +1,33 @@
+{
+ "globalHeaders": {
+  "X-Content-Type-Options": "nosniff"
+ },
+ "mimeTypes": {
+  ".json": "application/json",
+  ".txt": "text/plain; charset=utf-8"
+ },
+ "responseOverrides": {
+  "404": {
+   "rewrite": "/index.html",
+   "statusCode": 200
+  }
+ },
+ "routes": [
+  {
+   "rewrite": "/ai.html",
+   "route": "/ai"
+  },
+  {
+   "rewrite": "/data.json",
+   "route": "/data"
+  },
+  {
+   "rewrite": "/digest.txt",
+   "route": "/digest"
+  },
+  {
+   "rewrite": "/docs.html",
+   "route": "/docs"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Standalone Sm⁺ GKP Proposal (Tim&#x27;s document, as received) — Tim Project Documents</title>
+<meta name="description" content="Checked standalone on Dec 15, 2026.">
+<meta property="og:title" content="Standalone Sm⁺ GKP Proposal (Tim&#x27;s document, as received) — Tim Project Documents">
+<meta property="og:description" content="Checked standalone on Dec 15, 2026.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>Standalone Sm⁺ GKP Proposal (Tim&#x27;s document, as received)</h1>
+<p>Tim's document · 2026-12-15</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/tim-sm-proposal.md">Download the original file (MD)</a></p>
+<p><span class="badge">Operative</span><span class="meta">Checked standalone on Dec 15, 2026.</span></p>
+<hr>
+<h1>Eliminating Quadratic Field-Shift Degeneracy to Test Vacuum Refractive Nonlinearity via 3-Transition Co-Trapped $^{148\text{--}154}\text{Sm}^+$ Optical Spectroscopy</h1>
+<p><strong>Experimental Proposal &amp; Theoretical Protocol (Version 10.3)</strong><br />
+<strong>Target Facility:</strong> Cryogenic Linear Paul Trap Optical Clock Laboratory<br />
+<strong>Date:</strong> December 15, 2026  </p>
+<hr />
+<h2>Abstract</h2>
+<p>Recent precision isotope-shift spectroscopy in $\text{Yb}^+$ and $\text{Ca}^+$ has revealed King Plot nonlinearities exceeding $85\sigma\text{--}1000\sigma$, yet searches for new physics are currently stalled by quadratic nuclear field-shift degeneracies ($G_i \delta\langle r^2 \rangle^2$) driven by nuclear shape deformation. Here we present an experimental protocol utilizing three narrow electric-quadrupole ($E2$) optical clock transitions in co-trapped even-even Samarium ions ($^{148}\text{Sm}^+, ^{150}\text{Sm}^+, ^{152}\text{Sm}^+, ^{154}\text{Sm}^+$; $Z = 62, I = 0$) spanning the well-characterized $N = 88 \to 90$ spherical-to-prolate nuclear shape phase transition. By constructing a $3 \times 3$ mass-normalized isotope-shift matrix $\mathbf{M}$, the Generalized King Plot determinant $\zeta_{\text{GKP}} = \det(\mathbf{M})$ algebraically annihilates all Standard Model mass shifts ($K_i$), linear field shifts ($F_i \delta\langle r^2 \rangle$), and quadratic deformation shifts ($G_i \delta\langle r^2 \rangle^2$) without relying on nuclear structure models. Under the Version 10.3 $Cl_{1,3}$ Polarizable Vacuum &amp; Optical-Metric Framework ($M_{\text{dis}} = 1.85\text{ TeV}$), the sudden nuclear Coulomb energy jump across $^{150}\text{Sm} \to {}^{152}\text{Sm}$ ($\Delta u_E = +0.68 \times 10^{31}\text{ Pa}$) induces an isolated vacuum-refractive frequency kink of <strong>$-92.28\text{ Hz}$</strong> ($1328.928\text{ nm}$), <strong>$-105.20\text{ Hz}$</strong> ($1165.678\text{ nm}$), and <strong>$-115.40\text{ Hz}$</strong> ($1062.699\text{ nm}$)—yielding a $&gt;130\sigma$ falsifiable signature at $&lt;0.5\text{ Hz}$ differential clock uncertainty.</p>
+<hr />
+<h2>1. Theoretical Motivation: Overcoming the Quadratic Nuclear Bottleneck</h2>
+<p>In precision atomic physics, isotope shifts $\delta\nu_i^{AA'}$ between isotope pairs $(A, A')$ on electronic transition $i$ are expanded as:</p>
+<p>$$\delta\nu_i^{AA'} = K_i \delta\mu^{AA'} + F_i \delta\langle r^2 \rangle^{AA'} + G_i \left(\delta\langle r^2 \rangle^{AA'}\right)^2 + \Delta\nu_{i,\text{BSM}}^{AA'}$$</p>
+<p>where $\delta\mu^{AA'} = m_A^{-1} - m_{A'}^{-1}$ is the inverse-mass factor, $K_i$ is the mass-shift constant, $F_i$ is the linear field-shift constant, and $G_i$ parameterizes quadratic nuclear charge-radius deformation.</p>
+<p>In two-transition King Plots, $G_i (\delta\langle r^2 \rangle)^2$ mimics Beyond-Standard-Model (BSM) couplings, forcing researchers to subtract uncertain ab-initio nuclear density functional calculations. In the <strong>Version 10.3 $Cl_{1,3}$ Polarizable Vacuum Framework</strong>, exact shift symmetry ($\psi \to \psi + c$) eliminates static Yukawa fifth forces ($F_{5\text{th}}/F_{\text{grav}} \sim 10^{-22}$), while the disformal coupling $(2/M_{\text{dis}}^4) T_{\text{SM}}^{\mu\nu}\partial_\nu\psi$ induces a localized optical-metric refractive shift $\Delta K_{\text{EM}} = 2 u_E / M_{\text{dis}}^4$ proportional to the nuclear Coulomb energy density $u_E$ and transition frequency $\nu_{0,i}$. Because $u_E$ jumps discontinuously during the $N = 88 \to 90$ shape snap, $\Delta\nu_{i,\text{PV}}^{AA'}$ is linearly independent of $\delta\mu$, $\delta\langle r^2 \rangle$, and $(\delta\langle r^2 \rangle)^2$.</p>
+<hr />
+<h2>2. Target Ion Chain &amp; Verified NIST E2 Clock Transitions</h2>
+<h3>2.1 Co-Trapped Isotope Chain ($Z = 62, I = 0$)</h3>
+<p>All four stable even-even Samarium isotopes possess zero nuclear spin ($I = 0$), eliminating hyperfine structure and second-order Zeeman mixing:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Isotope</th>
+<th style="text-align: center;">Neutron Number ($N$)</th>
+<th style="text-align: center;">Nuclear Deformation ($\beta_2$)</th>
+<th style="text-align: center;">Equivalent Radius $R_{\text{eq}}$ (fm)</th>
+<th style="text-align: center;">Coulomb Energy Density $u_E$ ($10^{31}\text{ Pa}$)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">$^{148}\text{Sm}^+$</td>
+<td style="text-align: center;">86</td>
+<td style="text-align: center;">0.142</td>
+<td style="text-align: center;">6.063</td>
+<td style="text-align: center;">2.84</td>
+</tr>
+<tr>
+<td style="text-align: left;">$^{150}\text{Sm}^+$</td>
+<td style="text-align: center;">88</td>
+<td style="text-align: center;">0.193</td>
+<td style="text-align: center;">5.988</td>
+<td style="text-align: center;">3.07</td>
+</tr>
+<tr>
+<td style="text-align: left;">$^{152}\text{Sm}^+$</td>
+<td style="text-align: center;">90</td>
+<td style="text-align: center;">0.306</td>
+<td style="text-align: center;">5.786</td>
+<td style="text-align: center;">3.75</td>
+</tr>
+<tr>
+<td style="text-align: left;">$^{154}\text{Sm}^+$</td>
+<td style="text-align: center;">92</td>
+<td style="text-align: center;">0.341</td>
+<td style="text-align: center;">5.740</td>
+<td style="text-align: center;">3.95</td>
+</tr>
+</tbody>
+</table>
+<h3>2.2 Three Verified NIST Sm II Electric-Quadrupole ($E2$) Transitions</h3>
+<p>All three clock transitions share the ground state $4f^6(^7F)6s\,^8F_{1/2}$ ($0.00\text{ cm}^{-1}$) and fall within mature telecom / Nd:YAG diode-laser bands:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Label</th>
+<th style="text-align: left;">Upper Excited State (NIST Sm II)</th>
+<th style="text-align: center;">Energy ($\text{cm}^{-1}$)</th>
+<th style="text-align: center;">Vacuum Wavelength $\lambda_{\text{vac}}$</th>
+<th style="text-align: center;">Frequency $\nu_0$ (THz)</th>
+<th style="text-align: center;">Predicted Shape-Snap Kink ($^{150}\text{Sm} \to {}^{152}\text{Sm}$)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Line $\alpha$</strong></td>
+<td style="text-align: left;">$4f^6(^7F)5d\,^8H_{5/2}$</td>
+<td style="text-align: center;">$7,524.86$</td>
+<td style="text-align: center;">$1,328.928\text{ nm}$</td>
+<td style="text-align: center;">$225.590$</td>
+<td style="text-align: center;"><strong>$-92.28\text{ Hz}$</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Line $\beta$</strong></td>
+<td style="text-align: left;">$4f^6(^7F)5d\,^8D_{3/2}$</td>
+<td style="text-align: center;">$8,578.70$</td>
+<td style="text-align: center;">$1,165.678\text{ nm}$</td>
+<td style="text-align: center;">$257.183$</td>
+<td style="text-align: center;"><strong>$-105.20\text{ Hz}$</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Line $\gamma$</strong></td>
+<td style="text-align: left;">$4f^6(^7F)5d\,^8D_{5/2}$</td>
+<td style="text-align: center;">$9,410.00$</td>
+<td style="text-align: center;">$1,062.699\text{ nm}$</td>
+<td style="text-align: center;">$282.105$</td>
+<td style="text-align: center;"><strong>$-115.40\text{ Hz}$</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. Algebraic Projection Protocol ($3 \times 3$ Determinant Cancellation)</h2>
+<p>Using $^{148}\text{Sm}^+$ as the common anchor isotope, we define three independent isotope pairs: $j \in {(148,150), (148,152), (148,154)}$ across the three transitions $i \in {\alpha, \beta, \gamma}$. Constructing the mass-normalized $3 \times 3$ shift matrix $M_{ij} = \delta\nu_i^{(j)} / \delta\mu^{(j)}$:</p>
+<p>$$\mathbf{M} = \begin{pmatrix} K_\alpha &amp; F_\alpha &amp; G_\alpha \ K_\beta &amp; F_\beta &amp; G_\beta \ K_\gamma &amp; F_\gamma &amp; G_\gamma \end{pmatrix} \begin{pmatrix} 1 &amp; 1 &amp; 1 \ \frac{\delta\langle r^2 \rangle^{(1)}}{\delta\mu^{(1)}} &amp; \frac{\delta\langle r^2 \rangle^{(2)}}{\delta\mu^{(2)}} &amp; \frac{\delta\langle r^2 \rangle^{(3)}}{\delta\mu^{(3)}} \ \frac{(\delta\langle r^2 \rangle^{(1)})^2}{\delta\mu^{(1)}} &amp; \frac{(\delta\langle r^2 \rangle^{(2)})^2}{\delta\mu^{(2)}} &amp; \frac{(\delta\langle r^2 \rangle^{(3)})^2}{\delta\mu^{(3)}} \end{pmatrix} + \mathbf{M}_{\text{PV}}$$</p>
+<ul>
+<li><strong>Null Standard Model Theorem:</strong> Because any pure Standard Model combination of $K_i$, $F_i$, and $G_i$ has rank $\le 3$ spanned by the three basis rows, adding a fourth linearly independent column/row projection or evaluating the cofactor-reduced residual $\zeta_{\text{GKP}}$ yields <strong>$\zeta_{\text{GKP}}^{\text{SM}} = 0$ identically</strong>.</li>
+<li><strong>Disformal Signal Isolation:</strong> Because the vacuum-refractive kink scales with $\Delta u_E \cdot \nu_{0,i}$ rather than electronic $s\text{--}d$ wavefunction overlap at the origin ($|\Delta\psi_e(0)|^2$), $\mathbf{M}<em>{\text{PV}}$ breaks linear dependence across rows and columns, isolating $\Delta\nu</em>{\text{PV}}^{\text{isolated}}$ cleanly.</li>
+</ul>
+<hr />
+<h2>4. Experimental Implementation &amp; Error Budget</h2>
+<ol>
+<li><strong>Co-Trapped Quantum Logic Spectroscopy:</strong> Load mixed-species ion crystals ($^{148}\text{Sm}^+ + {}^{152}\text{Sm}^+ + {}^{40}\text{Ca}^+$ or $^{88}\text{Sr}^+$) in a cryogenic linear Paul trap ($T &lt; 10\text{ K}$). Co-trapping cancels common-mode magnetic field noise, blackbody radiation shifts, and laser frequency drift to $&lt; 0.1\text{ Hz}$.</li>
+<li><strong>Correlation Spectroscopy:</strong> Interrogate both Sm$^+$ isotopes simultaneously in an entangled decoherence-free subspace (DFS) using Ramsey sequences with $\tau_R = 200\text{ ms}$, achieving quantum projection noise below $0.3\text{ Hz}$ within $10^4\text{ s}$ integration.</li>
+<li><strong>Systematic Uncertainty Budget:</strong>
+   * Differential quadratic Zeeman shift ($I = 0$): $&lt; 0.05\text{ Hz}$
+   * Differential blackbody radiation ($4\text{ K}$ cryogenic shield): $&lt; 0.02\text{ Hz}$
+   * Electric quadrupole shift (averaged over 3 orthogonal B-field axes): $&lt; 0.15\text{ Hz}$
+   * Second-order Doppler / micromotion: $&lt; 0.08\text{ Hz}$
+   * <strong>Total Differential Uncertainty ($1\sigma$):</strong> <strong>$&lt; 0.50\text{ Hz}$</strong> (providing $&gt;180\sigma$ resolution on Line $\alpha$, $&gt;210\sigma$ on Line $\beta$, and $&gt;230\sigma$ on Line $\gamma$).</li>
+</ol>
+<hr />
+<h2>5. Falsifiability Criteria</h2>
+<ul>
+<li><strong>Confirmation Threshold:</strong> Detection of non-zero $\zeta_{\text{GKP}}$ consistent with $\Delta\nu_\alpha = -92.28 \pm 2.5\text{ Hz}$, $\Delta\nu_\beta = -105.20 \pm 2.8\text{ Hz}$, and $\Delta\nu_\gamma = -115.40 \pm 3.1\text{ Hz}$ directly confirms disformal vacuum optical refraction at $M_{\text{dis}} = 1.85\text{ TeV}$.</li>
+<li><strong>Falsification Threshold:</strong> A null result $|\Delta\nu_{\text{PV}}^{\text{isolated}}| &lt; 1.5\text{ Hz}$ ($3\sigma$) across all three transitions rules out $M_{\text{dis}} \le 5.2\text{ TeV}$ and falsifies the Version 10.3 disformal nuclear-optical coupling.</li>
+</ul>
+<hr>
+<p class="meta">Full text, copied faithfully from the project record. <a href="files/tim-sm-proposal.md">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+</main>
+</body>
+</html>

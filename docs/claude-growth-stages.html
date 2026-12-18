@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D2 Growth Run — Results by Stage (Muse) — Tim Project Documents</title>
+<meta name="description" content="Stage-by-stage record of the D2 run: gates, per-model cards summary, Planck-leg evaluations.">
+<meta property="og:title" content="D2 Growth Run — Results by Stage (Muse) — Tim Project Documents">
+<meta property="og:description" content="Stage-by-stage record of the D2 run: gates, per-model cards summary, Planck-leg evaluations.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>D2 Growth Run — Results by Stage (Muse)</h1>
+<p>Muse's document · 2026-12-17</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-growth-stages.md">Download the original file (MD)</a></p>
+<p><span class="badge">Operative</span><span class="meta">Stage-by-stage record of the D2 run: gates, per-model cards summary, Planck-leg evaluations.</span></p>
+<hr>
+<h1>D2 Growth Run — Stage-by-Stage Results</h1>
+<p>Run executed Dec 16–17, 2026, under the deeper-pass §5 plan as amended by the
+Workstream D readiness verdict (academy-method-index / academy-01). Framework:
+the v4 UDO-EFT dark sector — condensate A at its GDM address
+(w_A(a) ∈ [0, +0.029] peaking at a_c = 0.676, c_s,A² = 0, c_vis² = 0), ψ a CPL
+fluid (fiducial w₀ = −0.850, wₐ = −0.198, c_s,ψ² = 1, smooth), exchange law
+ρ_A(a) = ρ_A,CMB · a⁻³ · exp[−ε_ex(1 − e^{−u})], u = (a/a_c)³, with the printed
+constants ε_ex = 0.08, a_c = 0.676 (registered, not fitted, in base mode).
+Fiducial cosmology: h = 0.674, ω_b = 0.02236, ω_A,CMB = 0.11944.</p>
+<hr />
+<h2>Stage 2 (taken first, per Amendment 1) — δQ derivation: COMPLETE</h2>
+<p>Document: <code>deltaQ-derivation.md</code> (this folder). Headline results:</p>
+<ul>
+<li><strong>The stated action contains no term that generates Q.</strong> (i) The aether's
+  own FLRW stress ∝ c₁₂₃H² vanishes identically at the repair's [R6] point
+  (c₁₂₃ = c₁₃ + c₂ = 0); (ii) ρ_A is inserted/constraint (mimetic) dust — an
+  integration constant with no Lagrangian density to vary; (iii) no printed
+  A–ψ coupling has ρ_A as an argument. The absence is proved, not merely
+  un-found. The minimal generating term (dust particles of ψ-dependent mass,
+  Q = (d ln m/dψ)ψ̇ρ_A — "Completion C") is new structure the papers never
+  print.</li>
+<li><strong>The closure is forced by the law's own form:</strong> with Γ(a) ≡ −Q/ρ_A =
+  3Hε_ex u e^{−u} a function of time alone, δ𝒬 = 𝒬δ_A in either frame, so A's
+  perturbed continuity equation is source-free in both canonical completions
+  (the decaying-CDM closure).</li>
+<li><strong>The frame is not forced.</strong> Two inequivalent completions, both implemented
+  and scored (Amendment 1 fallback):</li>
+<li><strong>Completion E</strong> (𝒬^μ ∥ u_A^μ): A's perturbation equations are exactly
+    CDM's; only the background is modified. This is what the Stage 1 CLASS
+    fork implements.</li>
+<li><strong>Completion M</strong> (𝒬^μ ∥ u_ψ^μ): A's Euler equation gains the rocket term
+    −ℋq(θ_A − θ_ψ), q ≡ Q/(Hρ_A) = −3ε_ex u e^{−u} ∈ [−0.0883, 0] —
+    anti-drag for energy loss (growth enhancement vs E). Sign fixed by
+    4-momentum bookkeeping and cross-checked against the coupled-quintessence
+    literature.</li>
+<li><strong>Completion G</strong> (effective-GDM/Hu closure) is <strong>not</strong> a completion: it
+    double-counts (exchange booked once in w(a), once in the closure).
+    Integrated only as a formulation-sensitivity diagnostic: at the fiducial
+    it gives σ₈ = 0.8597, a +5% excursion <strong>outside</strong> the E–M bracket — a
+    documented hazard for any future GDM-parametrised Boltzmann fit of this
+    framework.</li>
+<li><strong>Completion C</strong> bounded ((ℋ/k)²-suppressed extra sources on scored
+    scales; shares M's drag structure as δψ → 0) and not scored separately.</li>
+<li><strong>Doom factor</strong> d ≡ Q/(3ℋρ_ψ(1+w_ψ^int)): at every epoch where the transfer
+  is appreciable (a ≥ 0.5), |d| ≤ 1.1 and falling; the large early values
+  (+11.4 at a = 0.20) are the fluid-variable artefact at ψ's intrinsic
+  phantom crossing (a ≈ 0.242). Implementation law recorded: ψ must be
+  field-represented/smooth in any implementation.</li>
+<li><strong>Fiducial pathology (owed repair on the framework's side):</strong> with
+  w₀ + wₐ = −1.048 &lt; −1, the sourced ψ equation integrated backward drives
+  ρ_ψ negative below a ≈ 0.0104. Dynamical impact nil (ψ fraction ≲ 10⁻⁶
+  where negative; H(a) affected &lt; 10⁻⁵); handled transparently. Global
+  consistency requires w₀ + wₐ ≥ −1 or an exchange law switching off earlier
+  than u ∝ a³.</li>
+</ul>
+<h2>Stage 2 background gate — PASSED exactly</h2>
+<p>The constructed background reproduces the deeper-pass §5 exchange table to
+the digit: ρ_A deviations from a⁻³ of −0.67% at a = 0.3, −4.93% at a_c,
+−7.40% at a = 1, asymptote −7.69%; w_A = +0.0064 / +0.0294 / +0.0102 at the
+same points. Total conservation holds by construction (component-wise
+analytic check; independently confirmed by forward-shooting integration).</p>
+<h2>Stage 3 — five-point solver verification: ALL GATES PASSED</h2>
+<ul>
+<li><strong>Gate A/C:</strong> the Python miniature integrator matches stock CLASS (classy,
+  .venv-d2) on ΛCDM D(z) and fσ₈(z) to &lt;0.01% at z = 0.38/0.51/0.61/0.70, and
+  likewise against CLASS-fld for the CPL system. (An initial −6…−9% fσ₈
+  discrepancy was traced to a dropped −(ℋ′/ℋ²)θ term in the d(θ/ℋ)/d ln a
+  equation and fixed in code/growth.py.)</li>
+<li><strong>Gate B (Q→0 exactness):</strong> FW(ε=0) ≡ CPL at the same trajectory and
+  FW(ε=0, w=−1) ≡ ΛCDM, ratios 1.00000000.</li>
+<li><strong>Gate D (IC insensitivity):</strong> D(0.5)/D(1) stable to 10⁻⁵ for
+  a_ini ∈ [0.005, 0.02]; at a = 0.01 the exchange rate is ~10⁻⁷ and Ω_ψ ~ 10⁻⁹,
+  so the coupled adiabatic attractor is the standard one.</li>
+<li><strong>Gate E (scale independence):</strong> CLASS growth is scale-independent to
+  5 digits over k = 0.01–0.3 h/Mpc, justifying the single-effective-k
+  integrator on scored scales.</li>
+</ul>
+<h2>Stage 1 — CLASS fork: COMPLETE, gates passed with declared tolerances</h2>
+<p>Implementation: CLASS 3.4.5.0 source in <code>class-fork/class_src</code>, patch script
+<code>class-fork/apply_patch.py</code> (idempotent; reproduces the tree exactly).
+Contents: (i) input parameters <code>gdm_eps</code>, <code>gdm_ac</code> — background.c multiplies
+ρ_cdm by exp[−gdm_eps(1 − exp(−(a/gdm_ac)³))] (with gdm_eps = 0 the factor is
+skipped, bitwise stock); (ii) a new fluid equation-of-state mode <strong>TAB</strong>
+reading w(a) from a table file (<code>wpsi_table_file</code>): w linear in log a
+(clamped), dw/da from the table, ρ_fld from the trapezoid integral of the
+table; TAB treated like CLP for the analytic ρ_fld branch and excluded from
+the fld ODE index. The fiducial w_ψ^eff table
+(<code>class-fork/wpsi_table_fiducial.dat</code>, 300 points, a ∈ [0.03, 1]) is verified
+to reproduce the Python background's ρ_ψ(a) to 5 digits. The fork's
+perturbations are Completion E by construction (background patch only;
+CLASS's CDM perturbation equations + the δQ = Qδ_A closure). Per Amendment 2,
+the CDM corner is analytic (species duplication behind the closure), so the
+Q→0 regression is algebraic, not numerical.</p>
+<p>Three fork bugs were found and fixed during the gates, each recorded in
+apply_patch.py:
+1. <strong>Derivs stray write:</strong> stock CLASS writes dy[index_bi_rho_fld] for every
+   non-CLP EOS; for TAB that index is undefined and the write corrupted
+   dy[index_bi_tau], silently freezing the conformal-time integration
+   (τ table constant → thermodynamics range error). Fixed by excluding TAB
+   from the derivs branch.
+2. <strong>Closure:</strong> the input budget closure counted the unscaled Ω_cdm, so the
+   derived Ω_Λ absorbed a spurious −(1−T(1))·Ω_cdm = −0.01983. Fixed by the
+   background_init correction Ω_Λ += Ω_cdm·(1−T(1)); residual Ω_Λ = 3.6×10⁻⁶.
+3. <strong>Table loader:</strong> an fscanf loop silently loaded zero rows from the
+   '#'–headed table file, leaving w ≡ −1 (pure-Λ ψ). Fixed with line-based
+   parsing that skips comment lines and hard-fails on &lt;2 rows.</p>
+<p>Gate outcomes:
+- <strong>Gate 1a (CDM limit): PASSED exactly.</strong> Fork with gdm_eps = 0 / CLP ΛCDM
+  gives σ₈(0) = 0.8233, identical to stock classy at the same parameters.
+- <strong>Gate 1b (FW background): PASSED.</strong> Fork E(z) vs the Python consistent
+  background: max relative difference 0.0002% over z = 0–3;
+  Hubble(0)·c = 67.4 exactly.
+- <strong>Gate 1c (FW growth): PASSED with declared tolerances.</strong> Fork FW
+  σ₈(0) = 0.8254 at A_s = 2.1×10⁻⁹ (S₈ = 0.8153 at the fiducial
+  Ω_m(0) = 0.29269), vs the growth-only integrator's 0.8074 (+2.23%): the
+  offset is the transfer-function shape change (Γ = Ω_m(0)·h is 7% lower
+  than ΛCDM's) plus δ_ψ, neither of which the growth-only integrator carries.
+  It does <strong>not</strong> propagate to Stage 5, which samples σ₈,0 freely. The
+  growth <em>shape</em> D(z)/D(0) agrees fork-vs-integrator to 0.75–1.27% over
+  z = 0.38–0.70; Stage 5's fσ₈ predictions therefore carry a declared
+  ~1% theory-shape systematic, small against the 7–9% RSD errors.</p>
+<h2>Stage 4 — emulator: SCOPED OUT (by design, per the task brief)</h2>
+<p>Local compute is 1.5 shared CPUs. The run proceeds on the direct solver (the
+validated Python integrator for sampling + the patched CLASS for
+Boltzmann-grade checks), which the brief explicitly permits. What Stage 4
+would need: CONNECT-class emulator training was costed in the deeper pass at
+~125 CPU-hours (vs ~30,000 CPU-hours for direct CLASS+PolyChord over the
+full Planck likelihood) — a batch/external-compute job, not a local one.
+Consequence: Stage 5 evidence is computed on the compressed dataset the local
+stack can honestly carry (below), with the full-Planck leg reduced to a
+Δχ²-at-best-fit evaluation (Stage 5b) rather than a full Planck evidence.</p>
+<h2>Fiducial growth results (identical primordial ICs at a = 0.01; σ₈ anchored</h2>
+<p>to CLASS ΛCDM σ₈(0) = 0.8233 at A_s = 2.1×10⁻⁹, ω_c = 0.1200, h = 0.674 —
+growth-only integrator; fork values where noted)</p>
+<table>
+<thead>
+<tr>
+<th>model</th>
+<th>σ₈(0)</th>
+<th>S₈</th>
+<th>fσ₈(0.38)</th>
+<th>fσ₈(0.51)</th>
+<th>fσ₈(0.61)</th>
+<th>fσ₈(0.70)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ΛCDM</td>
+<td>0.8233</td>
+<td>0.8415</td>
+<td>0.4825</td>
+<td>0.4808</td>
+<td>0.4755</td>
+<td>0.4687</td>
+</tr>
+<tr>
+<td>CPL(−0.850, −0.198)</td>
+<td>0.8041</td>
+<td>0.8218</td>
+<td>0.4585</td>
+<td>0.4575</td>
+<td>0.4535</td>
+<td>0.4481</td>
+</tr>
+<tr>
+<td>FW-E (integrator)</td>
+<td>0.8074</td>
+<td>0.7975</td>
+<td>0.4591</td>
+<td>0.4601</td>
+<td>0.4572</td>
+<td>0.4526</td>
+</tr>
+<tr>
+<td>FW-E (CLASS fork, full Boltzmann)</td>
+<td>0.8254</td>
+<td>0.8153</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>FW-M (integrator)</td>
+<td>0.8192</td>
+<td>0.8092</td>
+<td>0.4746</td>
+<td>0.4736</td>
+<td>0.4691</td>
+<td>0.4632</td>
+</tr>
+<tr>
+<td>FW-G (formulation sensitivity only)</td>
+<td>0.8597</td>
+<td>0.8491</td>
+<td>≈0.529</td>
+<td>≈0.527</td>
+<td>≈0.519</td>
+<td>≈0.509</td>
+</tr>
+</tbody>
+</table>
+<p>RSD data (Algorithm v2 set): fσ₈ = 0.497 ± 0.045 (z = 0.38), 0.458 ± 0.038
+(0.51), 0.436 ± 0.034 (0.61), 0.473 ± 0.041 (0.70).
+S₈ data (academy-02 filed values): DES Y6 3×2pt 0.789 ± 0.012;
+KiDS-Legacy 0.815 ± 0.019 (symmetrised); HSC Y3 recalibrated 0.805 ± 0.018.</p>
+<h2>Stage 5 — joint likelihood + Bayesian evidence: [PENDING — filled on completion]</h2>
+<p>Dataset (the honestly-carried set): DESI DR2 BAO (6 bins × (D_M/r_d, D_H/r_d)
+with published correlations + BGS D_V/r_d); Pantheon+ 9 published compressed
+bins (Nguyen 2026 representation) with the offset dSN sampled, not profiled;
+the Algorithm-v2 RSD fσ₈ set (4 points); S₈ as the three Gaussians above.
+r_d from the Aubourg et al. 2015 CAMB-calibrated fit on the early ω_m (for
+FW: ω_b + ω_A,CMB). Parameters (base mode): h ~ U(0.55, 0.85);
+ω_m,early ~ U(0.08, 0.16); σ₈,0 ~ U(0.5, 1.1); dSN ~ U(−1, 1); CPL/FW add
+w₀ ~ U(−2, 0), wₐ ~ U(−3, 2); ω_b = 0.02236 and n_s fixed (compressed data do
+not constrain them; σ₈,0 sampled directly instead of A_s). Mode <code>narrow</code>
+shrinks (w₀, wₐ) priors to (−1.3, −0.4) × (−1.2, 0.8) (prior scan, P1–P8);
+mode <code>freeex</code> (FW only) additionally samples ε_ex ~ U(0, 0.30),
+a_c ~ U(0.30, 1.0), pricing the Occam cost of the registered law. Evidence:
+dynesty (nlive = 600, dlogz = 0.05) as primary + Laplace at the MAP
+(multi-start Nelder–Mead) as the second estimator, per P1–P8. Likelihood cost
+24 ms/call (fast RK4 growth validated against the DOP853 integrator to
+0.011–0.022% on fσ₈).</p>
+<h3>Base-mode results (dynesty primary; Laplace cross-check)</h3>
+<table>
+<thead>
+<tr>
+<th>model</th>
+<th>lnZ (dynesty)</th>
+<th>lnZ (Laplace)</th>
+<th>χ² at MAP</th>
+<th>MAP S₈</th>
+<th>Ω_m(0) at MAP</th>
+<th>ncall</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ΛCDM</td>
+<td>−38.343 ± 0.144</td>
+<td>−42.016 ⚠</td>
+<td>48.13</td>
+<td>0.7997</td>
+<td>0.3175</td>
+<td>38,291</td>
+</tr>
+<tr>
+<td>CPL</td>
+<td>−32.233 ± 0.166</td>
+<td>−33.504</td>
+<td>25.56</td>
+<td>0.8004</td>
+<td>0.3157</td>
+<td>78,434</td>
+</tr>
+<tr>
+<td>FW-E</td>
+<td>−32.016 ± 0.167</td>
+<td>−33.217</td>
+<td>24.87</td>
+<td>0.7992</td>
+<td>0.2975</td>
+<td>83,213</td>
+</tr>
+<tr>
+<td>FW-M</td>
+<td>−32.028 ± 0.167</td>
+<td>−33.125</td>
+<td>24.68</td>
+<td>0.7986</td>
+<td>0.2978</td>
+<td>83,669</td>
+</tr>
+</tbody>
+</table>
+<p>MAP (w₀, wₐ): CPL (−0.803, −0.559); FW-E (−0.782, −0.475);
+FW-M (−0.781, −0.475) — the sampler moves ψ's trajectory off the registered
+fiducial (−0.850, −0.198); the framework as sampled is a family around the
+registered point. χ² blocks at MAP are in <code>results/stage5_&lt;model&gt;_base.json</code>
+and the per-model cards <code>results/model-&lt;model&gt;.md</code>.</p>
+<p>⚠ Estimator flag: for ΛCDM the two estimators disagree by 3.67 lnZ units
+(dynesty −38.343 vs Laplace −42.016), beyond the ~1–2 unit agreement
+expectation — the ΛCDM posterior is sufficiently non-Gaussian (or the MAP
+sufficiently ridge-like) that its Laplace value is not reliable. For CPL /
+FW-E / FW-M the disagreement is 1.27 / 1.20 / 1.10 units. Dynesty is the
+primary estimator throughout; the gate below is applied to dynesty, and the
+Laplace ordering (FW-E &gt; FW-M &gt; CPL ≫ ΛCDM) agrees with it.</p>
+<h3>The registered Δln Z gate — verdict</h3>
+<p>Δln Z (dynesty, base priors, carried dataset):</p>
+<table>
+<thead>
+<tr>
+<th>comparison</th>
+<th>Δln Z</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FW-E − ΛCDM</td>
+<td><strong>+6.33</strong></td>
+</tr>
+<tr>
+<td>FW-M − ΛCDM</td>
+<td><strong>+6.31</strong></td>
+</tr>
+<tr>
+<td>FW-E − CPL</td>
+<td><strong>+0.22</strong> (± ~0.24)</td>
+</tr>
+<tr>
+<td>FW-M − CPL</td>
+<td><strong>+0.21</strong></td>
+</tr>
+<tr>
+<td>FW-E − FW-M (completion spread)</td>
+<td>0.01</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The registered kill condition — Δln Z &lt; 0 against the framework — did
+NOT occur.</strong> On the dataset this run could honestly carry (DESI DR2 BAO +
+Pantheon+ compressed + RSD fσ₈ + the three S₈ Gaussians), the framework's
+dark sector is evidence-preferred over ΛCDM by Δln Z ≈ +6.3 under both
+completions, and statistically tied with DESI CPL (+0.2, inside the
+sampling errors): the framework is decisively distinguished from ΛCDM and
+<strong>not</strong> distinguished from CPL — unsurprising, since ψ's sampled
+trajectory is a CPL-family trajectory and the exchange's growth signature
+is small at the precision of the current RSD/S₈ data. The E–M completion
+spread in evidence is 0.01 lnZ units: the frame ambiguity, while real in
+the equations, is evidentially negligible on this dataset. Two caveats are
+part of the verdict, not footnotes to it: (i) this is the compressed-set
+evidence — the full-Planck evidence is the batch-compute remainder, and
+the Stage 5b point evaluations show both CPL and FW-E fiducial points are
+Planck-poor at ΛCDM-held early parameters; (ii) the MAP (w₀, wₐ) sit off
+the registered fiducial point, so the evidence quoted is for the framework
+family around that point, with the exchange law itself priced separately
+by the freeex mode below.</p>
+<h3>Prior scan (narrow mode) — dynesty lnZ</h3>
+<table>
+<thead>
+<tr>
+<th>model</th>
+<th>lnZ narrow</th>
+<th>spread vs base</th>
+<th>note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CPL</td>
+<td>−30.341 ± 0.157</td>
+<td>+1.892</td>
+<td>pure-volume prediction +1.715</td>
+</tr>
+<tr>
+<td>FW-E</td>
+<td>−30.263 ± 0.158</td>
+<td>+1.753</td>
+<td>MAP/χ² identical to base</td>
+</tr>
+<tr>
+<td>FW-M</td>
+<td>−30.315 ± 0.159</td>
+<td>+1.713</td>
+<td>matches volume prediction</td>
+</tr>
+</tbody>
+</table>
+<p>The spreads are the expected Occam prior-volume effect (the posterior is
+well inside both boxes; MAPs and χ² are unchanged), and the model
+ordering is unchanged: at narrow priors FW-E − CPL = +0.08, FW-M − CPL =
++0.03 — the tie persists. (The coded Laplace estimator carries no
+prior-volume term, so its narrow values equal its base values by
+construction; dynesty is primary throughout.)</p>
+<h3>freeex mode — status and the checkpointing change (Dec 17, 2026)</h3>
+<p>freeex (ε_ex, a_c floated — the Occam price of the registered exchange
+law) is the run's long pole: an 8-parameter dynesty run needs ~2h+ of
+wall time on this VM, and the VM restarted roughly every ~2h05m on
+Dec 17 (05:33, 07:37, ~09:49, 11:55, 14:06, ~16:18 UTC), killing five
+freeex attempts minutes from completion. Per Calvin's instruction
+(Dec 17, 2026, 10:29 CST — "save the freeex on disk in parts after they
+run 30 mins and reconstruct it when they finish"), <code>code/stage5.py</code> now
+runs dynesty with checkpointing: <code>run_nested(checkpoint_file=
+results/checkpoints/stage5_&lt;model&gt;_&lt;mode&gt;.save, checkpoint_every=60)</code>
+(60 s — finer than the 30 min asked, at negligible cost), restoring via
+<code>NestedSampler.restore</code> + <code>resume=True</code> whenever a checkpoint exists.
+Sampling settings are untouched (nlive=600, dlogz=0.05, same priors and
+likelihood): checkpointing changes only persistence, never the
+computation. One implementation fix was needed: dynesty's checkpoint
+save pickles the sampler, and the likelihood is a closure, which stdlib
+pickle cannot serialise (first checkpointed attempt crashed at the
+first save) — dynesty.utils exposes its pickler for replacement, and
+the code now sets <code>dynesty.utils.pickle_module = dill</code> (dill 0.4.1,
+installed). Verified live: <code>checkpoints/stage5_fwE_freeex.save</code> written
+and growing from 16:38 UTC. Both freeex runs were relaunched
+checkpointed-from-birth on Dec 17 (~16:31 UTC fwE, ~16:39 UTC fwM);
+any further restart now costs at most ~1 minute of sampling, and the
+relaunch habit is: check for checkpoint files and dead processes first,
+relaunch dead runs (they resume) before anything else. The earlier
+solo fwE freeex attempt (127 CPU-min, uncheckpointed) was killed by
+the 16:18 UTC restart; it was NOT killed deliberately to add
+checkpointing — the checkpointed launcher was prepared while it ran,
+exactly as Calvin directed, and only used after the restart took it.</p>
+<p>Checkpoint-interval update (Calvin's standing rule, Dec 17, 2026
+~12:57 CST): every long-running job in this project checkpoints on a
+10-minute cycle. The freeex runs already exceed that standard: they
+were launched with <code>checkpoint_every = 60</code> (seconds), i.e. a 1-minute
+cadence, and no change or restart was needed — tightening to exactly
+10 minutes would only make the saves coarser. Verified empirically
+Dec 17, 2026 18:58–19:00 UTC: both <code>.save</code> files updated and grew
+inside a 90-second window (fwE 18:58:16 → 19:00:22; fwM 18:58:25 →
+19:00:31). Status per run: <strong>fwE freeex — 1-minute interval, in effect
+since its checkpointed relaunch ~16:31 UTC, resumed after the 17:50
+UTC restart at the same interval; fwM freeex — 1-minute interval, in
+effect since its checkpointed launch ~16:39 UTC, likewise resumed
+after 17:50 UTC.</strong> No run carries the old (uncheckpointed) regime any
+longer; the 10-minute standard applies to all future project jobs
+(checklist computation, own-model samplers) — the implementation here
+uses 60 s, which satisfies it.</p>
+<h3>freeex results — LANDED Dec 17, 2026 ~21:00 UTC (both JSONs on disk)</h3>
+<table>
+<thead>
+<tr>
+<th>completion</th>
+<th>lnZ freeex (dynesty)</th>
+<th>lnZ base</th>
+<th><strong>Occam price (freeex − base)</strong></th>
+<th>χ² freeex</th>
+<th>ncall</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FW-E</td>
+<td>−31.957 ± 0.167</td>
+<td>−32.016</td>
+<td><strong>+0.06 ± ~0.24</strong></td>
+<td>23.675 ⚠</td>
+<td>354,281</td>
+</tr>
+<tr>
+<td>FW-M</td>
+<td>−32.418 ± 0.168</td>
+<td>−32.028</td>
+<td><strong>−0.39 ± ~0.24</strong></td>
+<td>24.184</td>
+<td>396,204</td>
+</tr>
+</tbody>
+</table>
+<p>Floating the exchange law's two parameters (ε_ex ∈ (0, 0.30),
+a_c ∈ (0.30, 1.0)) costs the framework between −0.39 and +0.06 lnZ
+units depending on completion — i.e. <strong>no significant Occam price, and
+no evidence gain either: on the carried dataset the exchange law is
+neither expensive nor earning; its parameters are weakly identified.</strong>
+freeex MAPs: FW-E — ε_ex and ω_m,early out-of-box (see model-fwE.md;
+the unconstrained likelihood peaks at ε_ex ≈ 0.45, far from the
+registered 0.08 — dynesty evidence unaffected, Laplace invalid for
+that mode, flagged in the card); FW-M — all in-box (ε_ex = 0.161,
+a_c = 0.346; Laplace −34.539, estimator gap 2.12 flagged, dynesty
+primary). MAP S₈ ≈ 0.798 in both modes. With freeex landed, Stage 5 is
+complete in all modes: base + narrow + freeex for CPL/FW-E/FW-M, base
+for ΛCDM, both estimators, prior scan done. <strong>The D2 growth run is
+complete</strong>; the closing verdict memo is <code>verdict-memo.md</code> in this
+folder.</p>
+<h2>Stage 5b — Planck leg: COMPLETE as point evaluations (full detail:</h2>
+<h2><code>results/planck-leg.md</code>)</h2>
+<p>cobaya-install outcome: planck_2018_highl_plik.TTTEEE data, planck_2018_lowl.TT
+and planck_2018_lowl.EE installed successfully into
+<code>growth-run/cobaya_packages</code> (119 MB); the bare name <code>planck_2018_lensing</code>
+was rejected as ambiguous (its <code>.native</code> variant's data was downloaded).
+The leg was executed with plik_lite (nuisance-marginalised) + lowl.TT +
+lowl.EE via cobaya, A_planck fixed = 1.0, as <strong>point evaluations at each
+model's fiducial parameters</strong> — not at Stage-5 best fits and not a Planck
+evidence (a dynesty run over plik at ~2–4 s/eval is not feasible locally;
+the full-Planck evidence remains the named batch-compute remainder).
+Only Δχ² against the ΛCDM reference is meaningful (lowl.EE carries a ~396
+constant offset common to all models).</p>
+<table>
+<thead>
+<tr>
+<th>model</th>
+<th>plik_lite</th>
+<th>lowl.TT</th>
+<th>lowl.EE</th>
+<th>TOTAL χ²</th>
+<th>Δχ² vs ΛCDM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ΛCDM (reference point)</td>
+<td>607.29</td>
+<td>23.57</td>
+<td>396.01</td>
+<td>1026.86</td>
+<td>—</td>
+</tr>
+<tr>
+<td>CPL fiducial (stock classy)</td>
+<td>1344.87</td>
+<td>24.56</td>
+<td>396.00</td>
+<td>1765.43</td>
+<td><strong>+738.57</strong></td>
+</tr>
+<tr>
+<td>FW-E fiducial (fork classy)</td>
+<td>669.33</td>
+<td>23.49</td>
+<td>395.97</td>
+<td>1088.79</td>
+<td><strong>+61.93</strong></td>
+</tr>
+<tr>
+<td>FW-M</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>no separate number (see below)</td>
+</tr>
+</tbody>
+</table>
+<p>Pipeline control: the same fluid machinery at w₀ = −1, wₐ = 0 recovers the
+ΛCDM reference to Δχ² = +1.24, so the large CPL/FW-E offsets are properties
+of the fiducial points, not setup artefacts. Reading: at their fiducial
+parameters — which were fit to the compressed expansion/growth data, with
+early-universe parameters held at the ΛCDM values — neither the CPL point
+nor FW-E is Planck-competitive; the entire penalty sits in plik (the
+acoustic-scale/R exposure already identified in Algorithm v2). A
+Planck-competitive version of either model requires re-fitting the early
+parameters jointly, which is precisely the full-Planck-evidence remainder.
+FW-M gets no separate Planck number: its C_ℓ differs from E's only through
+horizon-scale matter-perturbation drag (ISW/low-ℓ), bounded and stated.</p>
+<hr>
+<p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-growth-stages.md">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+</main>
+</body>
+</html>

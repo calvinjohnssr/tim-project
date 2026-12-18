@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expansion Algorithm v1 (Muse) — Tim Project Documents</title>
+<meta name="description" content="DESI DR2 BAO scoring instrument, first version; prediction ledger registered Dec 15, 2026.">
+<meta property="og:title" content="Expansion Algorithm v1 (Muse) — Tim Project Documents">
+<meta property="og:description" content="DESI DR2 BAO scoring instrument, first version; prediction ledger registered Dec 15, 2026.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>Expansion Algorithm v1 (Muse)</h1>
+<p>Muse's document · 2026-12-15</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-algorithm-v1.pdf">Download the original file (PDF)</a></p>
+<p><span class="badge">Operative</span><span class="meta">DESI DR2 BAO scoring instrument, first version; prediction ledger registered Dec 15, 2026.</span></p>
+<hr>
+<h1>Algorithm v1 — Empirical Expansion-History Test</h1>
+<p><strong>Built:</strong> December 15, 2026, under Calvin's method: <em>validated empirical data is the judge, despite the explanation.</em> An equation earns its place by surviving measured data and by predicting where there is no data yet.</p>
+<h2>The algorithm</h2>
+<p>For any candidate expansion model giving E(z) = H(z)/H₀ (from a theory, a parametrization, or a numerical solver):</p>
+<ol>
+<li><strong>Distances.</strong> D_H(z) = (c/H₀)/E(z); D_C(z) = (c/H₀)∫₀^z dz′/E(z′); D_M = D_C (flat); D_V = [z·D_C²·D_H]^(1/3).</li>
+<li><strong>One honest scale.</strong> BAO measures distances in units of the sound horizon r_d. Each model gets exactly one fitted scale, s = (c/H₀)/r_d — no other freedom.</li>
+<li><strong>Score against the data as published.</strong> χ² against DESI DR2 Table IV (arXiv:2503.14738): six (D_M/r_d, D_H/r_d) pairs with their published correlations r_M,H, plus the BGS D_V/r_d point — 13 measurements, systematics included in the published errors.</li>
+<li><strong>Extrapolate and register predictions.</strong> Where models disagree outside the data, write the predictions down <em>before</em> the data arrives (ledger below).</li>
+</ol>
+<h2>The test — three models, same data, same rules</h2>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>E(z) source</th>
+<th>χ² (13 pts)</th>
+<th>implied r_d (H₀ = 67.4)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ΛCDM</td>
+<td>Planck Ω_m = 0.315, w = −1</td>
+<td>14.6</td>
+<td>148.8 Mpc</td>
+</tr>
+<tr>
+<td>DESI CPL best fit</td>
+<td>w₀ = −0.838, wₐ = −0.62, Ω_m = 0.310</td>
+<td>9.9</td>
+<td>148.3 Mpc</td>
+</tr>
+<tr>
+<td>Tim v11.4 thawing</td>
+<td><strong>his own solver's w(z)</strong>, Ω_m = 0.30</td>
+<td><strong>9.3</strong></td>
+<td>148.8 Mpc</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Result, data despite the explanation:</strong> DESI DR2 BAO distances <em>alone</em> do not exclude Tim's thawing trajectory — they fit it marginally better than DESI's own CPL centrals and clearly better than ΛCDM. The case against his trajectory comes only from <em>joint</em> fits (CMB + supernovae), where the DESI paper's CPL preference reaches 2.8–4.2σ. Any honest statement of his model's status must carry both halves. (Caveats: BAO-only, Ω_m fixed per model as published/stated, no CMB acoustic-scale or supernova likelihood — those are v2 of this algorithm.)</p>
+<h2>Prediction ledger (registered Dec 15, 2026 — to be scored when data arrives)</h2>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>ΛCDM</th>
+<th>DESI CPL</th>
+<th>Tim v11.4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D_C(z = 5)/(c/H₀)</td>
+<td>1.786</td>
+<td>1.795</td>
+<td>1.801</td>
+</tr>
+<tr>
+<td>Age of universe</td>
+<td>13.79 Gyr</td>
+<td>13.80 Gyr</td>
+<td>13.86 Gyr</td>
+</tr>
+<tr>
+<td>H(z = 5)/H₀</td>
+<td>8.29</td>
+<td>8.20</td>
+<td>8.10</td>
+</tr>
+<tr>
+<td>w(z ≈ 0.4)</td>
+<td>−1</td>
+<td>crosses −1</td>
+<td>≈ −0.97, never crosses</td>
+</tr>
+</tbody>
+</table>
+<p>The models differ by &lt;1% in high-z distances and &lt;0.1 Gyr in age — the sharp discriminators are w(z) at z = 0.3–1 (crossing vs never) and sub-% H(z) at z ~ 2–3: DESI full-survey and Euclid territory. When those land, this ledger gets scored, in public, whichever way it falls.</p>
+<p><em>Files: <code>expansion_test_results.txt</code> (full run output). Data: DESI DR2 Table IV, arXiv:2503.14738. Tim's w(z): extracted from pv_v11_4_verifier.py, run verbatim.</em></p>
+<hr>
+<p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-algorithm-v1.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+</main>
+</body>
+</html>

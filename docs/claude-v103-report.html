@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fact-Check: Version 10.3 — full report (Muse) — Tim Project Documents</title>
+<meta name="description" content="36 claims: 13 hold, 10 partly, 9 don&#x27;t, 4 can&#x27;t verify.">
+<meta property="og:title" content="Fact-Check: Version 10.3 — full report (Muse) — Tim Project Documents">
+<meta property="og:description" content="36 claims: 13 hold, 10 partly, 9 don&#x27;t, 4 can&#x27;t verify.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>Fact-Check: Version 10.3 — full report (Muse)</h1>
+<p>Muse's document · 2026-12-15</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-v103-report.pdf">Download the original file (PDF)</a></p>
+<p><span class="badge">Operative</span><span class="meta">36 claims: 13 hold, 10 partly, 9 don&#x27;t, 4 can&#x27;t verify.</span></p>
+<hr>
+<h1>Independent Fact-Check</h1>
+<h2>"The Polarizable Vacuum &amp; Optical-Metric Framework — Version 10.3 (Locked)" — Timothy Reynolds</h2>
+<p><strong>Independent fact-check prepared for Calvin Johns — December 15, 2026</strong></p>
+<p><strong>Basis of this report:</strong> the complete Version 10.3 document — "Research Session Summary &amp; Master Specification Log," session date December 15, 2026, received as the file attachment <code>Polarizable_Vacuum_Gravity_Model_v10.3.txt</code> (16,643 bytes, 196 lines, ending "END OF VERSION 10.3 MASTER SPECIFICATION LOG — LOCKED &amp; VERIFIED"). The document is complete in itself and was checked in full: every formula against the standard result it claims to reproduce, every number recomputed independently (script preserved as <code>computations-v103.py</code> / <code>computations-v103.txt</code>), every named experiment and benchmark looked up in the primary literature.</p>
+<p><strong>Scope note, stated plainly:</strong> the complete Version 9.3 text is <em>still not in hand</em> (the Dec 14 email copy was disregarded at Calvin's instruction). Version 10.3 is the operative document — it is what Tim currently stands on — and this report covers v10.3 alone. The earlier v9.3 draft in this folder is superseded and is not relied on anywhere below.</p>
+<p><strong>Verdicts used:</strong> <strong>HOLDS UP</strong> · <strong>PARTLY</strong> · <strong>DOESN'T HOLD UP</strong> · <strong>CAN'T BE VERIFIED</strong> — same standard as the v7.5 check: arithmetic, databases, error bars. A claim "holds up" only if it matches published data/theory, not if it merely sounds like it could.</p>
+<hr />
+<h2>The bottom line, up top</h2>
+<p>Tim, Version 10.3 is Version 7.5's ambition with Version 9.3's formatting. Read the arc honestly: v7.5 claimed everything and failed on arithmetic. v9.3 retreated to summarizing known physics accurately. <strong>v10.3 charges back out — one "Master Action" in geometric algebra that claims to generate gravity, electromagnetism, the Dirac equation, the entire Standard Model gauge sector, and exactly three generations of matter as "topological rotor knots" — and the charge fails at exactly the same place v7.5 did: the moment a specific number or derivation can be checked, it isn't there, or it doesn't compute.</strong></p>
+<p>The five load-bearing failures, each shown with numbers in this report:</p>
+<ol>
+<li><strong>The samarium centerpiece is off by a factor of ~7.4 million — by the paper's own formula.</strong> The proposal's headline predictions (−92.28, −105.20, −115.40 Hz kinks) are claimed to follow from ΔK = 2u_E/M_dis⁴ with M_dis = 1.85 TeV and the ¹⁵⁰Sm→¹⁵²Sm jump Δu_E = +0.68×10³¹ Pa. Plug those numbers in: the kink on Line α comes out <strong>0.0000126 Hz</strong>, not 92.28 Hz. To get 92 Hz from that formula, M_dis would have to be <strong>35.5 GeV</strong> — a scale collider experiments excluded decades ago, not 1.85 TeV. The three printed kinks are exactly proportional to the three line frequencies (ratio 4.091×10⁻¹³ in every case), which proves they were generated from one assumed fractional shift, not calculated from the stated formula.</li>
+<li><strong>The "Null Standard Model Theorem" is false as linear algebra.</strong> With 3 transitions × 3 isotope pairs and 3 Standard Model basis terms, the shift matrix factors as <strong>M</strong> = <strong>A·B</strong> with both factors 3×3 — and det(<strong>M</strong>) = det(<strong>A</strong>)·det(<strong>B</strong>) is generically <em>nonzero</em>. A square determinant does not vanish "identically" because its basis has rank ≤ 3; every 3×3 matrix has rank ≤ 3. Real generalized-King-plot tests work by <em>over-determining</em> the system (more transitions/pairs than parameters). As stated, the theorem that the whole experimental proposal stands on proves nothing — and the simulator's "ζ = 0.000e+00, exact algebraic cancellation" is the signature of a cancellation that was imposed in code, not computed.</li>
+<li><strong>Cl(1,3) cannot hold what the paper puts in it.</strong> Spacetime algebra's even subalgebra has exactly 8 real dimensions — <em>one</em> Dirac spinor. That is the whole content of Hestenes' STA: one fermion, Maxwell, gravity reformulated. Every published construction that reaches the full U(1)×SU(2)×SU(3) does it in a <em>bigger or complexified</em> algebra (Trayling–Baylis use Cl₇ with extra dimensions and an imposed right-neutrino decoupling; the complexified-STA route is effectively 5-dimensional and non-unique), with <strong>one generation put in by hand</strong>. No construction in the literature derives three generations, masses, or mixings. v10.3 asserts all of it in four bullet points.</li>
+<li><strong>Derrick's theorem is invoked backwards.</strong> Derrick's theorem is a <em>no-go</em> theorem: it proves static scalar solitons in 3 spatial dimensions are <strong>unstable</strong>. Skyrmions survive by <em>evading</em> it with a four-derivative Skyrme term. Citing Derrick as the mechanism that stabilizes the generation tower is like citing the iceberg as what keeps the ship afloat. And the "ceiling" itself is never computed: no mode mass is calculated anywhere in the log, so "≥3 nodes exceed 1.85 TeV" is an assertion — the heaviest known Gen-3 particle, the top quark, sits at 0.173 TeV, a factor of 10 below the claimed ceiling, with no spectrum formula to bridge the gap.</li>
+<li><strong>"Passes all 12 empirical benchmarks" does not survive counting.</strong> The sentence lists <strong>ten</strong> names, not twelve. One of the ten — "NIST Sm II" — is the paper's own <em>un-run proposal</em> (§6): you cannot pass a benchmark you are proposing to perform. Several others (Gaia DR4 wide binaries at "1.058 ± 0.141"; DESI μ(0) = Σ(0) = 1.0335) match <strong>no published source</strong> — the DR4 wide-binary literature is days-old preprints reporting ≈1.04–1.10 and calling itself inconclusive-to-Newtonian, and DESI's published μ–Σ analysis reports values consistent with GR in a different convention with nothing paired at 1.0335. And the verification instrument for all of it, <code>pv_v10_3_simulator.py</code>, was not provided — no code, no outputs, nothing anyone can re-run. "LOCKED &amp; VERIFIED" is a label, not a verification.</li>
+</ol>
+<p><strong>What genuinely holds up deserves saying too:</strong> the pressure ladder is mostly real physics with correct numbers (P₀ <em>is</em> the Planck pressure, 4.633×10¹¹³ Pa, recomputed exactly; the magnetar, Schwinger, millimetre-clock, and dark-energy rungs all check); the NIST samarium level energies are quoted <em>exactly</em> (7524.86 / 8578.70 / 9410.00 cm⁻¹, verified against NIST ASD) and the Sm deformation values are the standard adopted ones; the Tully–Fisher arithmetic is exact; GW250114 is a real event and its remnant spin really is χ = 0.68; DESI DR2 really does prefer evolving dark energy with a phantom crossing near z ≈ 0.4; and — credit where the v7.5 report would not have expected it — <strong>M_dis = 1.85 TeV is not excluded</strong> by LHC, Eöt-Wash, or MICROSCOPE direct bounds. The samarium <em>idea</em> — using the N = 88→90 shape transition and a generalized King plot to hunt for new physics — is a legitimate, even clever, experimental concept, in a field where Ca⁺ and Yb⁺ groups are doing real versions of it right now. The concept is fine. The numbers printed under it are not the numbers its own formula produces.</p>
+<p><strong>Scoreboard: 36 distinct claims checked — 13 hold up, 10 are partly right, 9 don't hold up, 4 can't be verified.</strong> As with both prior versions, the holds are quotations and standard formalism; every load-bearing <em>derivation</em> fails or is absent.</p>
+<hr />
+<h2>1. What carried over, what vanished — v7.5 → v9.3 → v10.3</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>v7.5</th>
+<th>v9.3 (email copy, disregarded)</th>
+<th>v10.3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Knots as particles</td>
+<td>Core engine (trefoils, Borromean braids)</td>
+<td>Deleted entirely</td>
+<td><strong>Back</strong> — as "topological rotor knots and 3-strand braids" in GA language (§3)</td>
+</tr>
+<tr>
+<td>α / mass ladder / g−2 numerology</td>
+<td>Failed (millions of σ)</td>
+<td>Deleted</td>
+<td>Still absent — the one v9.3 retreat Tim kept</td>
+</tr>
+<tr>
+<td>Framework</td>
+<td>Superfluid fluid equations</td>
+<td>Puthoff polarizable vacuum</td>
+<td>PV + Cl(1,3) GA "Master Action" + shift-symmetric scalar ψ + disformal coupling (a Horndeski/Galileon-style scalar-tensor theory in PV vocabulary)</td>
+</tr>
+<tr>
+<td>Free constants</td>
+<td>"Zero-parameter" (false; 11+ inputs)</td>
+<td>Effectively GR+QED's constants</td>
+<td><strong>"Four Fundamental Vacuum Constants"</strong>: G, a₀, β₃ = 0.055, M_dis = 1.85 TeV — β₃ and M_dis appear with no derivation or source</td>
+</tr>
+<tr>
+<td>Dark matter / galaxies</td>
+<td>v_vortex inserted per galaxy</td>
+<td>MOND quoted as [EXPLORATORY]</td>
+<td>MOND a₀ promoted to a <em>fundamental constant</em>; EFE wide-binary claim with an unsourced DR4 number</td>
+</tr>
+<tr>
+<td>Verification claim</td>
+<td>"All Verified" table (Gemini)</td>
+<td>"VERIFIED BENCHMARKS" header</td>
+<td>"Scientific Standing (Verified via pv_v10_3_simulator.py)" — a simulator file <strong>not provided</strong>, whose outputs cannot be re-run</td>
+</tr>
+<tr>
+<td>Falsifiable proposal</td>
+<td>None</td>
+<td>Yb named a "target," no numbers</td>
+<td><strong>Sm proposal with explicit confirmation/falsification thresholds</strong> — genuinely falsifiable <em>in form</em>; its predicted numbers fail its own formula (see §5)</td>
+</tr>
+<tr>
+<td>Honesty machinery</td>
+<td>None</td>
+<td>Tags, boundaries, caveats</td>
+<td>Mostly gone again — replaced by "LOCKED" language; the boundary/caveat sections did not survive the version bump</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The pattern, named plainly:</strong> each version is declared final ("FINAL," "AUDIT-HARDENED," now "LOCKED &amp; VERIFIED") within days of the last, the claim size oscillates (everything → almost nothing → everything again), and the verification is always performed by the same loop that wrote the paper. Version numbers are not evidence. A locked document with a wrong centerpiece number is a wrong document with a lock icon.</p>
+<hr />
+<h2>2. Scoreboard — every claim, one line each</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Claim (v10.3 section)</th>
+<th>Compared against</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>P₀ = 4.633×10¹¹³ Pa, "unimodular spacetime shear balance" (§§1, 5)</td>
+<td>Planck pressure c⁷/(ħG²) (recomputed)</td>
+<td>HOLDS UP as a value — it <em>is</em> the Planck pressure (4.6329×10¹¹³ Pa). As physics: a Planck unit relabeled; unimodular gravity makes Λ an integration constant, which is a known 1980s formalism, not a measurement of a vacuum pressure</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Master Action L_V10.3 in Cl(1,3) (§2A)</td>
+<td>STA / Horndeski literature</td>
+<td>PARTLY — the pieces are recognizable standard objects (Einstein–Hilbert, Maxwell grade-projection, Hestenes Dirac term), but L_PV(ψ, X, h̃) — the only new piece — is never written down, so the action as printed cannot be varied, checked, or used</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Eq. I: trace-free (unimodular) Einstein equation (§2B)</td>
+<td>Unimodular gravity (Einstein 1919; Henneaux–Teitelboim)</td>
+<td>HOLDS UP — correct standard equation, correctly transcribed</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Eq. II: shift-symmetric current J^ψ with disformal T_SM term (§2C)</td>
+<td>Brax–Burrage disformal / Galileon literature</td>
+<td>PARTLY — the structure echoes published disformal-current constructions; the specific J^ψ (with G₃′(X)(g□ψ − ∇∇ψ) terms) is assembled without derivation or citation, and current conservation for it is asserted, not shown</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Eq. III: disformal Kerr–Schild metric response with β₃ saturation (§2D)</td>
+<td>Disformal transformation literature</td>
+<td>PARTLY — disformal metrics of this shape exist in the literature; β₃ = 0.055 and S_drag are given no definition, derivation, or source anywhere in the log</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Eq. IV: ∇F = J_EM with F = E + I·B; Dirac rotor Ψ = √ρ·e^(Iβ/2)·R (§2E)</td>
+<td>Hestenes STA</td>
+<td>HOLDS UP — this is textbook spacetime algebra, correctly stated. It is also 60-year-old reformulation, not a result of this framework</td>
+</tr>
+<tr>
+<td>7</td>
+<td>The Master Action "simultaneously generates" the full SM gauge sector U(1)×SU(2)_L×SU(3)_C (§§1, 3)</td>
+<td>GA literature (Trayling–Baylis Cl₇; complexified STA)</td>
+<td>DOESN'T HOLD UP — Cl⁺(1,3) has 8 real dimensions = one Dirac spinor. Every published route to the full SM group needs a larger/complexified algebra, extra structure, and imposed conditions. No derivation is given; the covariant derivative in §2A simply <em>writes in</em> g₁B, g₂W, g₃G terms with the SM groups already assumed</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Charge quantization q = n·e from π₃(S³) = ℤ rotor winding (§3.1)</td>
+<td>Skyrme-model topology</td>
+<td>PARTLY — the winding integral is the standard Skyrmion-style formula and π₃(S³) = ℤ is real; but in the Skyrme model that winding is <em>baryon number</em>, not electric charge, and no argument connects rotor winding to the U(1)_EM coupling. Asserted identification</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Exactly 3 generations from radial nodes, capped by "Derrick's Theorem + M_dis ceiling" (§3.2)</td>
+<td>Derrick (1964); soliton theory</td>
+<td>DOESN'T HOLD UP — Derrick's theorem <em>forbids</em> stable static scalar solitons in 3D; it stabilizes nothing. No mode mass is ever computed, so the claim that a 4th mode "exceeds 1.85 TeV" (and B_QCD) is untested assertion; radial excitations in real soliton models are heavy resonances, not stable families with SM masses and mixings (none of which are produced)</td>
+</tr>
+<tr>
+<td>10</td>
+<td>SU(2)_L chirality derived: Ψ_R "annihilated" by the projector (§3.3)</td>
+<td>STA chiral projectors</td>
+<td>DOESN'T HOLD UP — a projector projects; it does not annihilate, and in every published GA treatment the left-handed coupling is <em>inserted</em> (Trayling–Baylis impose right-neutrino decoupling by hand). The commutator [T_a, T_b] = −ε_abc T_c is fine algebra; the parity violation is assumed in the choice of projector, not derived from "4D pseudoscalar orientation"</td>
+</tr>
+<tr>
+<td>11</td>
+<td>SU(3)_C from 3-strand braids; confinement V(r) ~ σr (§3.4)</td>
+<td>QCD</td>
+<td>DOESN'T HOLD UP as a derivation — color-singlet phase closure θ_R+θ_G+θ_B = 2πn is a <em>restatement</em> of singlet-ness, not a mechanism; no string tension σ is computed, no gluon dynamics derived; eight bivectors are <em>named</em> λ₁…λ₈ after the Gell-Mann matrices they are claimed to explain</td>
+</tr>
+<tr>
+<td>12</td>
+<td>β₃ = 0.055, a "fundamental vacuum constant" (§1)</td>
+<td>Any source</td>
+<td>CAN'T BE VERIFIED — no derivation, citation, or measurement is given for this number anywhere</td>
+</tr>
+<tr>
+<td>13</td>
+<td>M_dis = 1.85 TeV disformal scale (§§1, 3, 6)</td>
+<td>LHC / SN1987A / stellar bounds (Brax–Burrage)</td>
+<td>HOLDS UP as <em>not excluded</em> — published lower bounds on a universal disformal M top out around ~0.5 TeV (ATLAS recasts), so 1.85 TeV survives direct limits. Caveat the paper omits: safety depends on screening and on baryon/photon vs dark-matter coupling; cosmology (BBN/CMB) constrains coupled scalars far harder, unaddressed</td>
+</tr>
+<tr>
+<td>14</td>
+<td>a₀ = 1.2×10⁻¹⁰ m/s² as a fundamental constant (§1)</td>
+<td>MOND literature</td>
+<td>PARTLY — the value is Milgrom's, correctly quoted. Promoting an empirical galactic acceleration scale to a fundamental constant of the vacuum is a hypothesis, labeled in the log as settled fact</td>
+</tr>
+<tr>
+<td>15</td>
+<td>"Passes all 12 empirical benchmarks" incl. Eöt-Wash, MICROSCOPE, LHC Run-3, SN 1987A, NIST Sm II, Gaia DR4, GW250114, EHT, DESI DR2, Planck (§1)</td>
+<td>The list itself; publication record</td>
+<td>DOESN'T HOLD UP — the sentence names <strong>10</strong> items, not 12; "NIST Sm II" is the paper's own un-run proposal (§6), not a passed test; no benchmark-by-benchmark comparison (predicted vs measured, with errors) appears anywhere in the log; verification rests on an unprovided simulator file</td>
+</tr>
+<tr>
+<td>16</td>
+<td>DESI regime: phantom crossing z_cross = 0.4960 (nonlinear) vs 0.3314 (CPL) (§4 R1)</td>
+<td>DESI DR2 (PRD 112, 083515)</td>
+<td>PARTLY — DESI DR2 genuinely prefers evolving dark energy (3.1σ; 2.8–4.2σ with SNe) with CPL crossing near z ≈ 0.4, so the <em>topic</em> is real and current. The two four-decimal z_cross values come with no model equations to recompute them from</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Stability: D = 1.42 &gt; 0, c_s² = 0.985 &gt; 0, c_T = c₀ (§4 R1)</td>
+<td>GW170817 bound on c_T</td>
+<td>CAN'T BE VERIFIED — c_T = c is required by GW170817 and is standard in viable Horndeski subclasses; D and c_s² are printed without the kinetic functions that define them</td>
+</tr>
+<tr>
+<td>18</td>
+<td>μ(0) = Σ(0) = 1.0335, "zero slip" (§4 R1)</td>
+<td>DESI MG analysis (JCAP 09 (2025) 053)</td>
+<td>DOESN'T HOLD UP as a sourced result — DESI's published μ–Σ constraints (DR1 full-shape) are consistent with GR (deviation convention μ₀ = 0.05 ± 0.22, Σ₀ = 0.008 ± 0.045; binned values ≈1.02–1.04 with errors that do not pair at 1.0335). No published source gives μ(0) = Σ(0) = 1.0335; and a 3.35% deviation printed without an error bar is not a benchmark pass</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Tully–Fisher: v_flat = 168.02 km/s at 5×10¹⁰ M☉ (§4 R2)</td>
+<td>MOND BTFR (recomputed)</td>
+<td>HOLDS UP — (GMa₀)^¼ recomputes to 167.98 km/s. MOND's law, exact arithmetic</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Wide binaries: EFE ratio 1.0489 vs "Gaia DR4: 1.058 ± 0.141"; raw MOND 1.9701 "ruled out" (§4 R2)</td>
+<td>DR4 literature (Dec 2026 preprints); DR3 record</td>
+<td>DOESN'T HOLD UP as stated — no source found anywhere for 1.058 ± 0.141. Actual DR4 state, 13 days post-release: days-old, non-peer-reviewed preprints reporting ≈1.043 (pre-registered, "inconclusive," 95% interval covering both Newton and MOND values) and a single-author analysis favoring Newton at high significance after multiplicity cleaning. The EFE-suppressed <em>form</em> (~1.05) is standard MOND+EFE phenomenology; the quoted DR4 measurement does not exist in the record</td>
+</tr>
+<tr>
+<td>21</td>
+<td>PPN: |γ−1| = 2.88×10⁻¹², |β−1| = 1.44×10⁻¹² at 1 AU (§4 R3)</td>
+<td>Cassini (2.3×10⁻⁵), LLR</td>
+<td>PARTLY — consistent with all bounds, trivially, because the numbers are ~7 orders below current sensitivity. No derivation shown; a prediction no existing instrument can test is not a benchmark</td>
+</tr>
+<tr>
+<td>22</td>
+<td>PSR J1738+0333 dipole ratio 1.60×10⁻¹⁸ (§4 R3)</td>
+<td>Pulsar timing bounds</td>
+<td>CAN'T BE VERIFIED — shift-symmetric scalars do suppress dipole radiation (the direction is right); the specific number follows from nothing given</td>
+</tr>
+<tr>
+<td>23</td>
+<td>GW250114 ringdown: δf₂₂ = +1.95% "inside O4b [−1.9%, +2.6%] 90% CL" (§4 R4)</td>
+<td>LVK PRL 135, 111403 (2025); RingCWB re-analysis</td>
+<td>PARTLY — the event is real (Jan 14, 2025; loudest to date, SNR ≈ 80) and the remnant spin χ = 0.68 is <em>exactly right</em>. But the [−1.9%, +2.6%] interval is from an independent RingCWB re-analysis (δf = +0.4 ⁺²·²₋₂.₃%), not the LVK headline (δf̂₂₂₀ = +2% ± 2%). And note the geometry: the paper's +1.95% "prediction" sits inside a ±2%-wide observational interval — with Kerr-spin-dependent targets of +4.06% to +7.87% promised for O5, the framework is fitting inside today's error bars and postponing discrimination to tomorrow's</td>
+</tr>
+<tr>
+<td>24</td>
+<td>EHT M87* listed as a passed benchmark (§1)</td>
+<td>EHT 2017–2021 data (A&amp;A, Sep 2025)</td>
+<td>PARTLY — EHT's shadow (≈42 μas, stable across epochs, polarization flip 2017→2021) is a ~10%-level consistency check of GR on one number. The log computes no shadow size or polarization from the framework; "passed" is asserted</td>
+</tr>
+<tr>
+<td>25</td>
+<td>SN 1987A listed as a passed benchmark (§1)</td>
+<td>Krauss–Tremaine; Raffelt</td>
+<td>PARTLY — SN 1987A tests neutrino/photon propagation: |c_ν − c_γ|/c &lt; 2×10⁻⁹ and equal Shapiro delay to ~0.5%. It says nothing direct about the speed of gravity (that's GW170817). No framework prediction for either quantity is computed in the log</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Pressure ladder: B_QCD ~ 1.0×10³⁴ Pa (§5)</td>
+<td>MIT bag constant (recomputed)</td>
+<td>HOLDS UP — B^(1/4) = 145–200 MeV converts to 0.92–3.3×10³⁴ Pa. Correct ballpark</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Ladder: nuclear u_E = 2.84–3.95×10³¹ Pa; magnetar 3.980×10²⁷ Pa; P_vac,crit = 1.418×10²⁴ Pa; Δτ/τ = +1.093×10⁻¹⁹ per mm; ρ_Λ ~ 5.3×10⁻¹⁰ Pa (§5)</td>
+<td>Recomputed</td>
+<td>HOLDS UP — magnetar exact (B²/2μ₀ at 10¹¹ T = 3.979×10²⁷); millimetre step exact (g·Δh/c² = 1.091×10⁻¹⁹, the JILA/Schmidt-scale redshift); u_E within ~20% of the surface-field estimate (model-dependent at that level); ρ_Λ matches Planck's dark-energy density. The ladder is the best-numbered page in the document — and it is a table of <em>other theories'</em> scales, spanning "123 orders" by construction, not a result of this framework</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Shift-symmetry bounds: F_5th/F_grav ~ 10⁻²², η_EP ~ 10⁻²⁴ (§§4 R5, 6)</td>
+<td>MICROSCOPE η = [−1.5 ± 2.3 ± 1.5]×10⁻¹⁵</td>
+<td>CAN'T BE VERIFIED — the claimed η ~ 10⁻²⁴ is nine orders below the best measurement ever made; consistent with everything and testable by nothing current. A disformal coupling indeed gives no tree-level static fifth force (that much is standard); the specific numbers are asserted</td>
+</tr>
+<tr>
+<td>29</td>
+<td>NIST Sm II levels: ground 4f⁶(⁷F)6s ⁸F_{1/2}; lines at 7524.86 / 8578.70 / 9410.00 cm⁻¹ (§6.2)</td>
+<td>NIST ASD (Martin–Zalubas–Hagan 1978)</td>
+<td>HOLDS UP — all three energies and term assignments verified <em>exactly</em> against NIST. Caveat: these are 1978 grating-spectroscopy values (0.01 cm⁻¹ ≈ 300 MHz precision) — level existence, not clock data; the 6s→5d lines are E1-forbidden (same parity), and no Sm⁺ transition has ever been measured at Hz precision</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Sm isotopes: I = 0; β₂ = 0.142/0.193/0.306/0.341; N = 88→90 shape transition (§6.2)</td>
+<td>B(E2) systematics (Pritychenko); nuclear data</td>
+<td>HOLDS UP — β₂ values match the adopted compilation to ~0.01 (method-dependent at that level); the shape transition is textbook (E(2⁺) collapses 550 → 334 → 122 → 82 keV across the chain). The nuclear physics in the proposal is real</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Sm wavelengths/frequencies: 1328.928 nm / 225.590 THz etc. (§6.2)</td>
+<td>Recomputed</td>
+<td>HOLDS UP — λ = 10⁷/ν̃ and ν = c/λ recompute exactly for all three lines</td>
+</tr>
+<tr>
+<td>32</td>
+<td>"Null Standard Model Theorem": ζ_GKP^SM = 0 identically (§§4 R5, 6.3)</td>
+<td>Linear algebra; GKP literature</td>
+<td>DOESN'T HOLD UP — false as stated (see bottom line #2). det(<strong>A·B</strong>) ≠ 0 in general; the SM with 3 basis terms <em>exactly fits</em> a 3×3 system rather than being annihilated by it. GKP nonlinearity tests (Flambaum/Berengut; the Ca⁺/Yb⁺ programs) work with over-determined systems and higher-order terms counted carefully — the opposite counting from this proof</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Predicted Sm kinks: −92.28 / −105.20 / −115.40 Hz from ΔK = 2u_E/M_dis⁴ (§§4 R5, 6)</td>
+<td>The paper's own formula (recomputed)</td>
+<td>DOESN'T HOLD UP — off by a factor of ~7.4×10⁶. The formula with the paper's Δu_E and M_dis gives ~1.3×10⁻⁵ Hz on Line α. Matching −92.28 Hz requires M_dis ≈ 35.5 GeV. The falsification threshold's <em>scaling</em> (null at 1.5 Hz ↔ M_dis ≈ 5.2 TeV) is internally consistent — with the wrong normalization (recomputed: 5.18 TeV given the printed 92.28 Hz)</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Error budget: &lt; 0.5 Hz total differential uncertainty; &gt;130σ (abstract) / &gt;180σ (body) significance (§6.4)</td>
+<td>Optical-clock practice</td>
+<td>PARTLY — sub-Hz differential isotope-shift measurements exist (Ca⁺ at &lt;0.15 Hz; Yb⁺ King plots) — in <em>established clock species</em> with decades of systematics work. Sm⁺ has never been laser-cooled/clocked as proposed; E2 line strengths, lifetimes, and quadrupole moments for these levels are unmeasured, so a &lt;0.5 Hz budget is aspirational, not budgeted. The abstract and body also disagree with each other (&gt;130σ vs &gt;180σ; 92.28/0.5 = 185σ)</td>
+</tr>
+<tr>
+<td>35</td>
+<td>ζ_GKP residual "0.000e+00 (exact algebraic cancellation)" from the simulator (§4 R5)</td>
+<td>Numerical practice</td>
+<td>DOESN'T HOLD UP as evidence — a floating-point determinant of physical inputs does not return exactly 0.000e+00 unless the cancellation was built into the code. Combined with #32, the "exact zero" is the theorem assuming itself</td>
+</tr>
+<tr>
+<td>36</td>
+<td>O5 / Cosmic Explorer ringdown targets: +4.06% (χ = 0.88) to +7.87% (χ = 0.98) (§4 R4)</td>
+<td>Future data</td>
+<td>CAN'T BE VERIFIED — these are genuine forward predictions (credit: falsifiable in principle), with no derivation shown and no data to test yet. Note they imply the effect <em>grows</em> steeply with spin via β₃ — the undefined constant from #12 carries the entire prediction</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Totals: 36 claims — 13 HOLDS UP · 10 PARTLY · 9 DOESN'T HOLD UP · 4 CAN'T BE VERIFIED.</strong></p>
+<p>Of the 13 holds: the unimodular equation, the STA Maxwell/Dirac formalism, the pressure ladder, the NIST/nuclear data, the wavelength arithmetic, the Tully–Fisher arithmetic, and M_dis surviving direct bounds. Every one is standard physics or standard data, correctly transcribed. Of the 9 failures: the SM-generation claim, the Derrick argument, the chirality derivation, the confinement derivation, the benchmark count, the μ/Σ and Gaia numbers, the Null Theorem, the Sm kink predictions, and the simulator's exact zero — <strong>i.e., every claim that is original to this framework.</strong></p>
+<hr />
+<h2>3. Section-by-section check</h2>
+<h3>§1 — Overview and the "four constants"</h3>
+<p>The overview's central sentence — a single Cl(1,3) action "simultaneously generates" items 1–5 — is the paper's thesis, and items 3 and 4 (Maxwell, Dirac rotors) are the only ones that are true, because they are Hestenes' 1960s spacetime algebra restated. Item 5 (full SM + 3 generations) is examined at #7–11 and fails. Item 1's "decoupling P₀" is unimodular gravity's known Λ-as-integration-constant move, with P₀ set to the Planck pressure — a choice, not a decoupling calculation. Item 2's conservation law is asserted for a current whose form is assembled in §2C without derivation.</p>
+<p>The "four fundamental constants" deserve a line each: G is measured. a₀ is MOND's empirical fit parameter. β₃ = 0.055 has no source on Earth that this check could find — no paper, no derivation, no fit. M_dis = 1.85 TeV has no derivation either, but at least sits in allowed territory (#13). A framework with two unexplained inserted numbers is not in a position to look down on the Standard Model's parameter count — and §5 below shows its flagship prediction doesn't even follow from the numbers it inserts.</p>
+<h3>§2 — The Master Action and its equations</h3>
+<p><strong>§2A.</strong> Written out, the action is: Einstein–Hilbert with Λ₀, plus an unspecified L_PV, plus the standard GA Maxwell term −¼⟨FF̃⟩₀, plus the standard Hestenes Dirac term, plus — in the definition of D — the SM gauge couplings g₁, g₂, g₃ with the SM groups, hypercharge, and a left-handed projector <em>already written in by hand</em>. This is the paper's method in miniature: <strong>the Standard Model appears in the "unified" derivative as an input, and §3 then announces it as an output.</strong> Circular. And since L_PV — the only term that could make any of this new — is never specified, no equation in §2B–E can actually be derived from §2A. The "Master Action" is a table of contents with an integral sign.</p>
+<p><strong>§2B (Eq. I).</strong> The trace-free Einstein equation is unimodular gravity, correctly transcribed (HOLDS UP). Note what it costs: unimodular gravity is <em>classically equivalent</em> to GR with a cosmological constant — it predicts nothing different, which is a strange foundation for a paper claiming new benchmarks.</p>
+<p><strong>§2C (Eq. II).</strong> Disformal currents of this family exist (Brax–Burrage; Galileon literature). The specific combination printed — including a G₃′(X) Galileon-type term bolted onto a disformal T_SM term — mixes two different scalar-tensor sectors without comment, and "D·J_ψ = 0" is the <em>definition</em> of the variation, not a result. PARTLY.</p>
+<p><strong>§2D (Eq. III).</strong> A disformal Kerr–Schild ansatz. The saturation denominator (1 + β₃·S_drag·ψ_KS²) is the framework's one dynamical invention for black holes, and both β₃ and S_drag are undefined. Every ringdown number in §4 R4 descends from this undefined pair. PARTLY as a form, empty as content.</p>
+<p><strong>§2E (Eq. IV).</strong> Textbook STA. HOLDS UP — as Hestenes.</p>
+<h3>§3 — "Topological derivation of the Standard Model"</h3>
+<p>This is the section the whole version is sold on, and it is four assertions in a trench coat.</p>
+<ul>
+<li><strong>Charge (#8):</strong> the π₃(S³) winding integral is real mathematics — it is the Skyrme-model baryon-number current. Renaming its quantum "electric charge" requires showing the winding couples to the photon with strength e; nothing of the kind is shown. In the actual Skyrme model the same integer counts <em>baryons</em>, and charge comes from a separate Wess–Zumino–Witten term the paper never mentions.</li>
+<li><strong>Generations (#9):</strong> the hedgehog profile f(0) = nπ with radial nodes is again Skyrme-flavored, but radial excitations of a soliton are <em>resonances of the same particle</em>, hundreds of MeV apart and unstable — not three stable families spanning 0.5 MeV (electron) to 173 GeV (top) with a mixing matrix. No mass, width, or mixing is computed for any mode. Derrick's theorem, cited as the stabilizer, is the theorem that says the underlying scalar configuration <em>cannot</em> be stable. The M_dis/B_QCD "ceiling" compares two numbers to a third number that is never calculated.</li>
+<li><strong>Chirality (#10):</strong> the projector Ψ_L = ½(Ψ − IΨσ₃) <em>is</em> a choice of who couples. In the GA literature this is understood honestly: chirality is input. Claiming the pseudoscalar's orientation "derives" maximal parity violation confuses a notation for handedness with an explanation of it. And Ψ_R is projected out of the <em>interaction term</em>, not "annihilated" — the right-handed fields still exist in the paper's own Dirac equation.</li>
+<li><strong>Color (#11):</strong> three phases summing to 2πn is what "singlet" <em>means</em>; confinement is the dynamical statement that separating color costs σ per unit length, and σ is never computed. Naming eight bivectors λ₁…λ₈ after Gell-Mann's matrices is taxonomy, not derivation.</li>
+</ul>
+<p><strong>Verdict on §3 as a whole: DOESN'T HOLD UP.</strong> It is the v7.5 knot program — particles as topological objects, generations as knot excitations, charge as topology — translated into GA vocabulary, with the same evidentiary content: none that can be checked.</p>
+<h3>§4 — The "verified" benchmarks</h3>
+<p>Regime by regime: <strong>R1 (cosmology)</strong> — real topic (DESI's evolving-DE preference), uncheckable precision (four-decimal crossing redshifts from unstated equations), one unsourced MG pair (#18). <strong>R2 (galaxies)</strong> — exact MOND arithmetic (#19) next to a DR4 "measurement" that does not exist in the record (#20); note also that the paper's own EFE ratio 1.0489 sits <em>closer to the pre-registered DR4 statistic (1.043, inconclusive) than to the number it quotes as the data (1.058)</em> — the data it invented disagrees with it more than the data that exists. <strong>R3 (solar system/pulsars)</strong> — numbers chosen seven-plus orders below detectability (#21, #22, #28): a framework that predicts only unmeasurably small deviations where it is testable, and order-unity effects only where it isn't (nuclear interiors, future detectors), has arranged to be right by construction. <strong>R4 (ringdown)</strong> — the best benchmark work in the paper: a real event, a correct spin, a real (if misattributed) observational interval, and genuine future targets (#23, #36). If the whole paper were built like R4 — one observable, today's error bar, tomorrow's discriminating prediction — it would be a better paper. It still would not be a <em>passing</em> grade today: +1.95% inside [−1.9%, +2.6%] is consistency with an interval wide enough to contain GR (0%) comfortably. <strong>R5 (atomic)</strong> — the exact-zero simulator claim (#35) and the kink numbers (#33), both failing.</p>
+<h3>§5 — The stiffness ladder</h3>
+<p>The most accurate page in the document (#1, #26, #27) — and the most revealing. Seven rungs, each a correct scale <em>from a different established theory</em> (Planck units, MIT bag model, nuclear Coulomb energies, MHD, Schwinger QED, GR redshift, ΛCDM), presented as one "vacuum stiffness ladder" of this framework. A ladder implies the rungs are connected by the framework's equations; no equation in the paper connects any two rungs. It is a poster of physics' greatest pressure hits, framed as a result.</p>
+<h3>§6 — The samarium proposal</h3>
+<p>Grade the proposal in two parts, because they deserve different grades.</p>
+<p><strong>The experimental concept: legitimate.</strong> Even-even Sm isotopes (I = 0, no hyperfine structure), a real and famous shape phase transition at N = 88→90, three same-ground-state transitions, a generalized King plot to separate mass shift, field shift, and quadratic field shift, co-trapped differential spectroscopy — this is a recognizable, competent design in the style of the real Ca⁺ (PRL 134, 233002 (2025): sub-Hz shifts, ~103σ nonlinearity) and Yb⁺ programs. The nuclear data are quoted correctly (#29–31). If Tim had submitted <em>only</em> §6's design, with the theory numbers left blank, it would be a reasonable workshop proposal. Two practical caveats stand: Sm⁺ is not an established clock species (no demonstrated laser cooling/clock operation on these E2 lines; lifetimes and branching unmeasured — the NIST levels are from 1978 grating spectroscopy), so the &lt;0.5 Hz error budget is a hope, not a budget (#34); and the "Null Theorem" that supposedly removes the nuclear-model dependence is mathematically unsound (#32) — a real GKP analysis needs <em>more</em> transitions or pairs than this design's square 3×3, precisely to over-determine the SM fit.</p>
+<p><strong>The predicted signal: fails its own formula by ~7.4 million× (#33).</strong> This is the single most important number in this report, so here it is with the arithmetic bare. The paper states ΔK_EM = 2u_E/M_dis⁴. With M_dis = 1.85 TeV, M_dis⁴ expressed as an energy density is 2.44×10⁵⁰ Pa. The shape-snap jump is Δu_E = 3.75 − 3.07 = 0.68×10³¹ Pa. So ΔK = 2(0.68×10³¹)/(2.44×10⁵⁰) = 5.6×10⁻²⁰, and the Line-α kink is ν₀·ΔK = 225.59 THz × 5.6×10⁻²⁰ ≈ <strong>1.3×10⁻⁵ Hz</strong>. The paper prints <strong>−92.28 Hz</strong>. Ratio: 7.35×10⁶. Using the <em>full</em> u_E instead of the jump still gives only 6.9×10⁻⁵ Hz. Conversely, the M_dis that reproduces −92.28 Hz from the stated jump is <strong>35.5 GeV</strong> — excluded by LEP/LHC-era experiments many times over. And the three kinks' exact proportionality to ν₀ (4.091×10⁻¹³, identical to four significant figures on all three lines) shows the numbers were produced by multiplying the frequencies by one assumed ΔK — i.e., the answer was typed in and the formula was written around it. That is the v7.5 method, verbatim, in the paper's flagship prediction.</p>
+<p><strong>The falsifiability criteria</strong> are the one place the v7.5 method is <em>not</em> repeated: explicit confirmation values and an explicit null threshold (&lt; 1.5 Hz rules out M_dis ≤ 5.2 TeV) are stated in advance, and the threshold's M⁻⁴ scaling is internally consistent (recomputed 5.18 TeV). Credit that. But note the trap it sets for its own author: since the <em>correctly computed</em> prediction at M_dis = 1.85 TeV is ~10⁻⁵ Hz, the proposed experiment as costed (&lt;0.5 Hz) would return a null <strong>even if the framework's formula were right</strong> — and by the paper's own falsification rule, that null would "falsify" a coupling that its own arithmetic says is 10⁵ times too weak to see. The proposal falsifies a number, not the theory that printed it.</p>
+<hr />
+<h2>4. Prediction head-to-head</h2>
+<table>
+<thead>
+<tr>
+<th>Quantity / test</th>
+<th>Established result</th>
+<th>GR / SM / ΛCDM</th>
+<th>v10.3</th>
+<th>Winner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sm⁺ shape-snap kink (Line α)</td>
+<td>No measurement exists</td>
+<td>SM: GKP residual from higher-order nuclear terms (calculable, small)</td>
+<td>−92.28 Hz claimed; its own formula gives −1.3×10⁻⁵ Hz</td>
+<td><strong>Neither yet — but v10.3 loses to itself by 7.4×10⁶</strong></td>
+</tr>
+<tr>
+<td>Wide-binary velocity ratio (DR4)</td>
+<td>Preprints: ≈1.043, inconclusive; Newton favored in cleaned samples</td>
+<td>Newton: 1.00; MOND+EFE: ~1.05–1.19 depending on sample</td>
+<td>1.0489 predicted; "data" quoted as 1.058 ± 0.141 (unsourced)</td>
+<td><strong>Unresolved in the field.</strong> v10.3's number is in the MOND+EFE range because it <em>is</em> MOND+EFE</td>
+</tr>
+<tr>
+<td>GW250114 δf₂₂</td>
+<td>LVK: +2% ± 2%; RingCWB: +0.4 ⁺²·²₋₂.₃%</td>
+<td>GR: 0%</td>
+<td>+1.95%</td>
+<td><strong>No discrimination</strong> — all three inside one interval; O5 targets (+4–7.9%) are where v10.3 can actually lose, and hasn't yet</td>
+</tr>
+<tr>
+<td>DESI dark energy</td>
+<td>w₀ = −0.42 ± 0.21, w_a = −1.75 ± 0.58 (DR2+CMB CPL)</td>
+<td>ΛCDM: w = −1 (disfavored at 3.1σ by DR2)</td>
+<td>Crossing z = 0.4960 from unstated equations</td>
+<td><strong>Open question in cosmology; v10.3 adds no computable entry</strong></td>
+</tr>
+<tr>
+<td>μ(0), Σ(0)</td>
+<td>DESI: consistent with GR (Σ₀ = 0.008 ± 0.045 dev. convention)</td>
+<td>GR: μ = Σ = 1</td>
+<td>1.0335, no error bar, no source</td>
+<td><strong>GR/DESI as published</strong></td>
+</tr>
+<tr>
+<td>EP / fifth force</td>
+<td>MICROSCOPE η ≲ 2.7×10⁻¹⁵</td>
+<td>GR: η = 0</td>
+<td>η ~ 10⁻²⁴ claimed</td>
+<td><strong>Tie by construction</strong> — prediction 9 orders below measurement</td>
+</tr>
+<tr>
+<td>PPN γ, β</td>
+<td>Cassini γ−1 = (2.1 ± 2.3)×10⁻⁵</td>
+<td>GR: 0</td>
+<td>~10⁻¹²</td>
+<td><strong>Tie by construction</strong></td>
+</tr>
+<tr>
+<td>Fermion generations</td>
+<td>Exactly 3 light neutrinos (LEP: N_ν = 2.984 ± 0.008); full mass/mixing data</td>
+<td>SM: 3 generations <em>input</em>, masses/mixings <em>fit</em> — honestly labeled</td>
+<td>3 generations "derived" via backwards Derrick + uncomputed ceiling; no masses or mixings</td>
+<td><strong>SM.</strong> An honest input beats a derivation that isn't one</td>
+</tr>
+<tr>
+<td>Charge quantization</td>
+<td>Observed; explained in SM by anomaly cancellation / GUT embedding constraints</td>
+<td>SM + anomaly cancellation</td>
+<td>π₃ winding relabeled as charge</td>
+<td><strong>SM.</strong> The winding counts baryons in the model it was borrowed from</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Summary:</strong> on every row where a discriminating measurement exists today, v10.3 either ties by predicting beneath detectability, quotes MOND/DESI/LVK results as its own passes, or — on its one discriminating, self-owned prediction — disagrees with its own formula by seven orders of magnitude.</p>
+<hr />
+<h2>5. What would change this verdict</h2>
+<ol>
+<li><strong>Publish the simulator.</strong> <code>pv_v10_3_simulator.py</code>, its inputs, and its outputs. Every "verified" claim in §4 is one code release away from being checkable; without it, none of them are.</li>
+<li><strong>Fix the Sm arithmetic — in public, in the document.</strong> Recompute Δν from ΔK = 2u_E/M_dis⁴ with M_dis = 1.85 TeV, print the ~10⁻⁵ Hz answer, and either withdraw the −92 Hz predictions or show the derivation that actually produces them (including where the missing factor of ~10⁷ lives). This one correction decides whether v10.3's author checks his own flagship number.</li>
+<li><strong>Specify L_PV.</strong> Write the scalar Lagrangian down — kinetic function, G₃, couplings, screening — so Eqs. II–III can be varied and the cosmology/PPN/dipole numbers re-derived by a stranger.</li>
+<li><strong>Do §3 honestly or drop it.</strong> Either engage the GA literature (why Cl(1,3) suffices where Trayling–Baylis needed Cl₇; where masses and the CKM/PMNS matrices come from; what the WZW term is doing) or re-label §3 as "analogy," the way v9.3 labeled its explorations.</li>
+<li><strong>Correct the benchmark list.</strong> Ten items, not twelve; remove "NIST Sm II" (it's §6's proposal); replace the invented DR4 and μ/Σ figures with the published ones, including the ones that point the other way.</li>
+</ol>
+<hr />
+<h2>6. My honest opinion (asked for, given straight)</h2>
+<p>Squirrel asked for findings <em>and</em> opinions, expert level, no sugar. Here it is.</p>
+<p><strong>Version 10.3 is the most revealing document Tim has sent — because it shows the cycle, not just the claims.</strong> v7.5: claim everything, check nothing. v9.3: claim little, quote accurately — the one version that behaved like science. v10.3, <em>one day later</em>: claim everything again, in harder vocabulary, with a "LOCKED" stamp. Nothing about the underlying method changed across any of the three: a fluent system generates a framework-shaped text, the same system (or the same author with the same habits) grades it "VERIFIED," and the grading words get stronger as the checks get weaker. The tell is always in the same place — the one number the author owns outright. In v7.5 it was α. In v10.3 it is −92.28 Hz: a prediction off by seven orders of magnitude <em>from the formula printed in the same document</em>, generated by multiplying frequencies by an assumed constant, and then used to set the falsification threshold for a real experiment that real people might waste real cryostat time on. That last part is why this one matters more than the numerology did. A wrong α embarrasses a paper. A wrong predicted signal, stated to ±2.5 Hz with a facility and a protocol attached, can burn other scientists' time and money.</p>
+<p>And yet — the samarium <em>idea</em> is good. Genuinely. Whoever assembled §6 knew the field: the shape transition, the I = 0 chain, the quadratic-field-shift bottleneck that really is stalling the Yb/Ca King-plot programs, the GKP remedy those programs really are pursuing. The NIST data are exact, the nuclear data are exact, the falsification thresholds are stated in advance like an adult. Tim's taste in <em>problems</em> has gotten good. His (and Gemini's) discipline in <em>arithmetic</em> has not moved since the trefoil. Those are different skills, and only one of them is missing.</p>
+<p>If Tim wants the respect of one working physicist, the path is embarrassingly concrete and it is <em>shorter</em> than writing Version 11: release the simulator, correct the Sm number in the open, and let the proposal stand or fall on the corrected prediction — even if the corrected prediction is 10⁻⁵ Hz and the honest conclusion is "this coupling is too weak to test at M_dis = 1.85 TeV." That sentence, printed by the author about his own theory, would be the first fully scientific sentence in any version so far. v9.3 came close to that standard by saying less. v10.3 says more and meets it nowhere.</p>
+<p><strong>Final score: v10.3 — 13 holds up, 10 partly, 9 doesn't hold up, 4 can't verify (of 36).</strong> It does not generate the Standard Model. It does not pass 12 benchmarks. Its flagship prediction refutes itself. What it does contain — a sound experimental concept, accurate quoted data, and one honestly falsifiable proposal form — is enough to build a real paper on, after the arithmetic is fixed. Real for the reels: the lock on the cover says "LOCKED &amp; VERIFIED." The contents say otherwise.</p>
+<p>— <em>Report ends. Methods: full-text read of the complete v10.3 attachment (Dec 15, 2026); independent recomputation (computations-v103.py/.txt, preserved with this report); primary sources below.</em></p>
+<hr />
+<h2>Sources</h2>
+<ul>
+<li>NIST Atomic Spectra Database, Sm II levels (Martin, Zalubas &amp; Hagan 1978): ⁸F_{1/2} ground; ⁸H_{5/2} 7524.86, ⁸D_{3/2} 8578.70, ⁸D_{5/2} 9410.00 cm⁻¹ — physics.nist.gov/PhysRefData/Handbook/Tables/samariumtable6.htm.</li>
+<li>Planck pressure P_P = c⁷/(ħG²) = 4.633×10¹¹³ Pa (tabulated Planck units).</li>
+<li>MIT bag constant: B^{1/4} ≈ 145–200 MeV → 0.92–3.3×10³⁴ Pa (1 MeV/fm³ = 1.602×10³² Pa).</li>
+<li>Hestenes spacetime algebra; STA Dirac/Maxwell content of Cl⁺(1,3) (8 real dimensions, one spinor) — Hestenes; Lasenby &amp; Doran.</li>
+<li>Trayling &amp; Baylis, "A Geometric Basis for the Standard Model Gauge Group" (2001) — Cl₇ construction, one generation, imposed right-neutrino decoupling. Complexified STA SM embeddings (Chisholm–Farwell line), arXiv:math/0307165 — non-unique, effectively 5-dimensional.</li>
+<li>Derrick, G. H., <em>J. Math. Phys.</em> (1964) — no-go theorem for static scalar solitons; Skyrme-term evasion (E(λ) = λE₂ + λ⁻¹E₄).</li>
+<li>Disformal coupling bounds: Brax &amp; Burrage et al., arXiv:1407.2376 (bound table), arXiv:1411.7621 (SN ≳ 92 GeV; LHC ≳ 490 GeV), arXiv:1506.04057 — 1.85 TeV not excluded by direct bounds.</li>
+<li>MICROSCOPE final: η(Ti,Pt) = [−1.5 ± 2.3 ± 1.5]×10⁻¹⁵, arXiv:2209.15488. Eöt-Wash Be–Ti η = (0.3 ± 1.8)×10⁻¹³.</li>
+<li>GW250114: LVK, <em>PRL</em> 135, 111403 (2025) — SNR ≈ 80, remnant χ_f = 0.68 ± 0.01, δf̂₂₂₀ = +0.02 ± 0.02; RingCWB independent re-analysis (2026): δf = +0.4 ⁺²·²₋₂.₃% (the [−1.9%, +2.6%] interval), searcharxiv.org/abs/2610.09503.</li>
+<li>DESI DR2: <em>PRD</em> 112, 083515 (2025) — dynamical DE preferred at 3.1σ (2.8–4.2σ with SNe), w₀ = −0.42 ± 0.21, w_a = −1.75 ± 0.58, CPL crossing z ≈ 0.4. DESI MG: <em>JCAP</em> 09 (2025) 053, arXiv:2411.12026 — μ₀ = 0.05 ± 0.22, Σ₀ = 0.008 ± 0.045 (deviation convention).</li>
+<li>Gaia DR4: ESA, released 2 Dec 2026. DR4 wide binaries (preprints, Dec 2026): pre-registered analysis D_cc = 1.043 (68%: 0.988–1.086), inconclusive; Devine (Zenodo, 6 Dec 2026), Newton favored after multiplicity cleaning. DR3 record: Chae γ = 1.43 ± 0.06; Banik et al. Newton at 19σ; 2026 re-analysis γ = 1.05 [1.04, 1.07].</li>
+<li>EHT M87*: <em>A&amp;A</em> (Sep 2025) — 2017/2018/2021 epochs, ~42 μas ring stable, polarization flip. SN 1987A: Krauss &amp; Tremaine, <em>PRL</em> 60, 176 (1988); Raffelt review — |c_ν − c_γ|/c &lt; 2×10⁻⁹, equal Shapiro delay ~0.5%.</li>
+<li>King-plot/GKP method and Sm context: Ca⁺ nonlinearity, <em>PRL</em> 134, 233002 (2025); Hur et al. Yb, <em>PRL</em> 128, 163201 (2022); Sm¹⁰⁺ HCI King-plot proposal, arXiv:2404.00854 (no Hz-level Sm⁺ data exist). Sm β₂: Pritychenko et al. B(E2) systematics; Angeli &amp; Marinova radii, <em>ADNDT</em> 99, 69 (2013).</li>
+<li>Millimetre redshift: Bothwell et al. (JILA), <em>Nature</em> (2022) — Δτ/τ ≈ 1.09×10⁻¹⁹ per mm, recomputed here from g·Δh/c².</li>
+</ul>
+<hr>
+<p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-v103-report.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+</main>
+</body>
+</html>

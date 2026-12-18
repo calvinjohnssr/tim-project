@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fact-Check: UDO-EFT v19.5 — full report (Muse) — Tim Project Documents</title>
+<meta name="description" content="24 points: 0 hold fully as derivations, 10 partly, 5 don&#x27;t, 9 can&#x27;t verify. §7 lists the nine exact fixes for v19.6.">
+<meta property="og:title" content="Fact-Check: UDO-EFT v19.5 — full report (Muse) — Tim Project Documents">
+<meta property="og:description" content="24 points: 0 hold fully as derivations, 10 partly, 5 don&#x27;t, 9 can&#x27;t verify. §7 lists the nine exact fixes for v19.6.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>Fact-Check: UDO-EFT v19.5 — full report (Muse)</h1>
+<p>Muse's document · 2026-12-16</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-v195-report.pdf">Download the original file (PDF)</a></p>
+<p><span class="badge">Operative</span><span class="meta">24 points: 0 hold fully as derivations, 10 partly, 5 don&#x27;t, 9 can&#x27;t verify. §7 lists the nine exact fixes for v19.6.</span></p>
+<hr>
+<h1>Fact-Check Report — UDO-EFT Version 19.5 (Master Handbook + Papers I &amp; II)</h1>
+<p><strong>Author of work checked:</strong> Timothy Reynolds (nerpnerrp@gmail.com), sent Dec 16, 2026
+<strong>Checked:</strong> Dec 16, 2026, against PDG values, Planck 2018, DESI DR2 (arXiv:2503.14738), SH0ES, SPARC/RAR literature (McGaugh, Lelli &amp; Schombert 2016; Li et al. 2018), Super-Kamiokande proton-decay limits, and independent recomputation of every load-bearing number.
+<strong>Documents:</strong> Handbook (complete, ends with the CLASS/hi_class patch), Paper I (Particle Physics/CERN, complete LaTeX), Paper II (Galactic Astrophysics, complete LaTeX). No embedded runnable scripts in this version — the CLASS code is fragments with the key closures set by hand (see §4).</p>
+<h2>Score line</h2>
+<p><strong>24-point scorecard: 0 fully hold up as derivations · 10 partly · 5 don't hold up · 9 can't verify.</strong>
+The internal arithmetic is the cleanest of any version so far — most spot-checked chains reproduce to the digit (§2). But the load-bearing claims are inputs renamed, fitted functions, or assertions, and three claims fail outright on recomputation (§3). Under the Unification Benchmark, v19.5 derives none of the required items: the gauge group is assumed, three generations are not addressed, and "zero dark matter / zero dark energy" is a relabeling — a cold, pressureless a^-3 component and a dark-energy density both enter as inputs (§5).</p>
+<h2>1. Correction owed from my side (Furey–Hughes)</h2>
+<p>My earlier unification paper and capstone model sent to Tim stated the division-algebra program derives one generation, not three. That is outdated: Furey &amp; Hughes, Phys. Lett. B 865 (2025) 139473 (arXiv:2409.17948), construct three generations at representation level via triality + Cartan factorization. Still no Lagrangian, dynamics, or masses from that program, and the V-sector identification is emerging/disputed — but the "one generation only" statement no longer stands and is corrected here, in the open, per project Rule 20.</p>
+<h2>2. What reproduces — credit where due</h2>
+<p>Recomputed independently from the handbook's own constants, these chains are arithmetically exact:
+- <strong>Transmutation cascade:</strong> M_dis = M_Pl · exp(−34.8285) = 1.8225 TeV (claimed 1.8226). a₀ = (1/3)(c/ħ)(M_dis⁴/M_Pl³) = 1.16×10⁻¹⁰ m/s² (claimed 1.1604×10⁻¹⁰).
+- <strong>Matter budget sum:</strong> 0.02242 + 0.11944 + 0.00054 = 0.14240, exact (but see §5 — the sum is constructed, not predicted).
+- <strong>Hubble boost:</strong> γ_dis(0) = (1 − 0.14306)^(−1/2) = 1.08025; 67.40 × 1.08025 = 72.81 km/s/Mpc, as claimed.
+- <strong>Higgs off-shell ratio:</strong> |M(125.18)|²/|M(1822.6)|² = 1.98×10⁻¹³ from his own amplitude, as claimed.
+- <strong>SMBH inspiral chain:</strong> g_N = 2.79×10⁻⁵ m/s² at 1 pc for a 2×10⁸ M☉ binary, r_screen = 0.482 pc, drag factor 4.02×10⁶, 2.91×10¹⁴ yr → 72.4 Myr — every step reproduces under his Equation 1/3 formula. The formula itself is asserted, not derived (§4), but the arithmetic is honest.
+- <strong>Black-hole core radii:</strong> saturation at ρ ~ M_dis⁴ gives 12.3 cm (10 M☉) and 106 m (M87*), as claimed.
+- <strong>a₀/(cH₀) = 0.1640</strong>, as claimed — though 1/(2π) = 0.1592, so the "~1/(2π)" framing is a 3% coincidence, not an identity.
+- The four blind-spot predictions (shock-gas lensing toggle, anisotropic wide-binary EFE, hadrophobic 2:1:1 VBF peak, GW–EM refractive lag) are genuinely falsifiable and stated in advance. That is the right way to do this, and they are registered here as predictions.</p>
+<h2>3. What fails on recomputation</h2>
+<ol>
+<li><strong>Gauge couplings (Scorecard #03) — DOESN'T HOLD.</strong> Running his own RGE, 1/g_i²(μ) = 1/g_PS² + (b_i^eff/8π²)·ln(M₀/m_Z), with ln(M₀/m_Z) = 27.485 and his b^eff = (+3.4933, −3.1712, −8.1159), gives α⁻¹(m_Z) = (<strong>58.72</strong>, <strong>29.57</strong>, <strong>7.94</strong>), not the claimed (59.01, 29.57, 8.47). Only α₂ reproduces. α₃ is off by 0.53 in α⁻¹ — i.e. α_s(m_Z) ≈ 0.126 instead of 0.118, a ~6% miss on the best-measured strong coupling. Getting 8.47 requires b₃ = −7.994, not −8.1159. The "PASS (exact)" is false as written. Fix: correct b₃^eff (and b₁, which needs 3.5595, not 3.4933), or show the threshold corrections that supply the difference.</li>
+<li><strong>Leptogenesis (Scorecard #05) — DOESN'T HOLD.</strong> The Davidson–Ibarra maximum CP asymmetry at M₁ = M₀ = 7.878×10¹³ GeV and m₃ = 0.05 eV is ε_CP^max ≈ 3.88×10⁻³, not 3.88×10⁻⁶. The claimed value is exactly 1,000× smaller and corresponds to M₁ = 7.88×10¹⁰ GeV — contradicting the paper's own M_N ~ M₀. With ε ~ 10⁻³, η_B = 6.12×10⁻¹⁰ then requires a washout efficiency ~10⁻⁵ that is nowhere computed. As written, the chain that "predicts" the baryon asymmetry is broken at the first link. Fix: state M₁ explicitly, recompute ε, and show the efficiency factor κ from the Boltzmann equations.</li>
+<li><strong>Pulsar number (Scorecard #23) — NUMBER WRONG, CONCLUSION SURVIVES.</strong> The quoted PSR B1913+16 correction 7.59×10⁻¹⁰ implies, under his own drag formula, v_orb ≈ 9,515 km/s (0.032c). The actual orbital velocities are ~150–440 km/s, which give a correction of 3.6×10⁻⁷ to 3.1×10⁻⁶. That is still well inside the 1.6×10⁻³ timing bound, so "pulsar-safe" stands — but the printed number is off by ~500–4,000× and must be corrected.</li>
+<li><strong>Proton lifetime — DOESN'T HOLD AS STATED.</strong> A dimension-6 estimate at the stated unification scale, τ_p ~ M₀⁴/(α_PS² m_p⁵), gives ~10²⁷ years (order of magnitude), nine orders below the claimed τ_p &gt; 10³⁶ yr and seven orders below Super-Kamiokande's τ(p→e⁺π⁰) &gt; 2.4×10³⁴ yr. Pati–Salam leptoquark gauge bosons at 7.878×10¹³ GeV mediate proton decay unless an additional symmetry forbids it. None is stated. Fix: name the symmetry/selection rule that kills the dimension-6 operators, or raise M₀.</li>
+<li><strong>SPARC scatter (Scorecard #17) — DOESN'T HOLD AS STATED.</strong> Claimed RMS 0.017 dex over 2,693 points with zero free parameters is below every published floor: the raw RAR scatter is 0.13 dex (McGaugh, Lelli &amp; Schombert 2016), and the best per-galaxy fits — with mass-to-light ratio, distance, and inclination all marginalized per galaxy — reach 0.057 dex (Li et al. 2018). Distance and inclination errors alone exceed 0.017 dex. No fit output, residuals, or code are supplied. Fix: publish the per-point residuals and the exact statistic used.</li>
+<li><strong>DESI DR2 (Scorecard #13) — DOESN'T HOLD AS CLAIMED.</strong> DESI DR2 + CMB prefers (w₀, wₐ) = (−0.42 ± 0.21, −1.75 ± 0.58) (DESI Collab., PRD 112, 083515). v19.5's (−0.9083, −0.1553) sits ~2.7σ away in wₐ from that preferred point, the handbook's DE term (1+z_sat)^0.22 is not the CPL form DESI constrains, and the quoted χ² = 11.76 comes with no per-bin table or code. "Tracks DESI DR2" is not established.</li>
+<li><strong>Coma outer boost (Scorecard #19) — INTERNAL TENSION, UNRESOLVED.</strong> The Gaussian core factor at r = 1.5 Mpc with r_core = 769 kpc is exp(−(1500/769)²) = 0.022 — the vorticity term is suppressed by ~45× exactly where an 11.07× boost is claimed. The boost would have to be carried entirely by the (r/15 kpc)^0.86 · σ_v²/(g_N r) prefactor with a falling g_N, but no M_bary(r) profile for Coma is given, so the number cannot be reproduced. The Bullet Cluster mechanism has the same structure: V_cluster = 0 in shocked gas is asserted ("thermal isotropization erases coherent vector curl"), with no field-equation derivation that the A^μ curl switches off in the gas while surviving on the galaxies. That assertion is the entire lensing-offset mechanism — and the cluster residual-mass problem is precisely where MOND-class theories have historically needed extra mass. It cannot be carried by assertion.</li>
+</ol>
+<h2>4. Asserted, not derived (the pattern behind most "partly" verdicts)</h2>
+<ul>
+<li><strong>c_s,A² = 0 and π_A = 0</strong> are typed into perturbations.c by hand. For K(Y) = −Y + Y²/M_dis⁴ the sound speed of A^μ perturbations must be computed from K and its derivatives; generic unit-norm vector (Einstein-aether-class) theories do not give exactly zero sound speed and zero anisotropic stress simultaneously. The closure that "safeguards the 3rd CMB peak" is an input to the code, not an output of the action.</li>
+<li><strong>γ_dis(z)</strong> is a two-parameter fitted function (0.14306, z_t = 0.085) reverse-engineered to turn 67.40 into 72.81. No void-percolation calculation produces those numbers, and a ~14% low-z step in H(z) would imprint on the SNe/BAO distance ladder at z &lt; 0.15 — no such test is shown.</li>
+<li><strong>n_dis = 1.00613</strong> is chosen so 100θ_* lands on Planck's central value; θ_* is then "predicted" to 0.00σ. Fitting a parameter to a datum and reporting the datum as a pass is circular.</li>
+<li><strong>m₃ = 0.0500 eV</strong> follows from the seesaw formula only with y_ν = 0.360, a free Yukawa input. The formula is right; the number is fitted, not predicted. Same status for λ_Hσ = 0.67951 (a large portal coupling, chosen; the vacuum-stability claim needs the multi-loop RGE running that is not shown) and for the Higgs mass 125.18 GeV, which is nowhere computed from the action.</li>
+<li><strong>Pressure-system status (Rule 29):</strong> the framework is built on "optical pressure," and a₀ comes from a dimensional cascade M_dis⁴/M_Pl³ with an unexplained factor 1/3, where M_dis itself is exp(−S_inst/2) of input #03 (S_inst/2 = 34.8285). Dimensional bookkeeping reproduces (see §2), but per the standing rule it carries input-scale status, not derivation credit.</li>
+</ul>
+<h2>5. The Unification Benchmark (Rule 30) and the dark sector (Rule 31)</h2>
+<p>Against what a true unified theory must supply:
+- Gauge group SU(3)×SU(2)×U(1)/ℤ₆: <strong>input</strong> — Pati–Salam is assumed at M₀, not derived.
+- Three chiral generations: <strong>not touched</strong> — v19.5 contains no generation mechanism or discussion.
+- Yukawa/mass spectrum with fewer free parameters: <strong>input</strong> — y_ν fitted; no other masses computed. The parameter count is not reduced; the handbook lists 4 UV inputs but the working equations add g_screen, r_core's 0.86 exponent, γ_dis's two parameters, n_dis, λ_Hσ, α_ψ, β₃, and the fitted b_i^eff — well over a dozen effective dials against the "zero arbitrary dials" claim.
+- Higgs sector / EW breaking: <strong>assumed</strong>, not derived.
+- Cosmological constant / dark energy: <strong>input</strong> — Ω_DE,0 = 0.6847 is Fundamental Input #04 (an integration constant). Unimodular gravity reclassifies Λ; it does not predict its value, and the handbook does not claim a computation of 0.6847.
+- Dark matter: <strong>renamed, not eliminated</strong> — ω_A,stiff = 0.11944 is a non-baryonic, a⁻³, c_s = 0, π = 0 density inserted in background.c. Functionally that is cold dark matter in every observable the handbook cites (CMB peaks, P(k), lensing potentials). "M_DM = 0" is true only of the particle line in the .ini file (ω_cdm = 10⁻¹²), while the same density re-enters under a vector label.
+- Quantum gravity: <strong>asserted</strong> — the asymptotic-safety fixed point g_* = 0.864 is quoted, no dynamics shown.
+- Unified dark sector (Rule 31): v19.5 does <strong>not</strong> contain a unified DM–DE regime — A^μ does the DM job and ψ/Ω_DE does the DE job as separate, independently-input components. The unified-gravity equations coupling the two sectors are not examined. By the project's standing rule, that examination is required before any "unified" assessment, and it is absent here.</p>
+<p><strong>Plain answer on unification: v19.5 does not solve, or measurably advance, a unified field theory.</strong> It is a MOND-class modified-gravity phenomenology with a CDM-equivalent vector component and an input dark-energy constant, wrapped around a TeV resonance prediction. The resonance prediction is its strongest piece of science, because HL-LHC can kill it.</p>
+<h2>6. Scorecard — all 24 points</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Item</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>Higgs mass 125.18 GeV</td>
+<td>Can't verify — not computed from the action</td>
+</tr>
+<tr>
+<td>02</td>
+<td>μ_H = 0.999997</td>
+<td>Partly — ratio arithmetic exact; μ_H does not follow from it alone</td>
+</tr>
+<tr>
+<td>03</td>
+<td>EW couplings at m_Z</td>
+<td><strong>Doesn't hold</strong> — α₃ (and α₁) fail his own RGE</td>
+</tr>
+<tr>
+<td>04</td>
+<td>m₃ = 0.0500 eV</td>
+<td>Partly — formula right, y_ν = 0.360 fitted</td>
+</tr>
+<tr>
+<td>05</td>
+<td>η_B = 6.12×10⁻¹⁰</td>
+<td><strong>Doesn't hold</strong> — ε_CP off by 1,000× at M₁ = M₀</td>
+</tr>
+<tr>
+<td>06</td>
+<td>1.8226 TeV VBF resonance</td>
+<td>Can't verify — legitimate HL-LHC target, untested</td>
+</tr>
+<tr>
+<td>07</td>
+<td>m_ββ = 1.8–3.9 meV</td>
+<td>Can't verify — future test; inputs not shown</td>
+</tr>
+<tr>
+<td>08</td>
+<td>100θ_* = 1.04110</td>
+<td>Partly — n_dis fitted to the datum it "predicts"</td>
+</tr>
+<tr>
+<td>09</td>
+<td>Birefringence 0.28–0.34°</td>
+<td>Can't verify — range stated, no calculation</td>
+</tr>
+<tr>
+<td>10</td>
+<td>r = 0.0055–0.0065</td>
+<td>Can't verify — consistent with BK18 bound, not derived</td>
+</tr>
+<tr>
+<td>11</td>
+<td>ω_m,eff = 0.14240</td>
+<td>Partly — sum exact; component is CDM renamed (§5)</td>
+</tr>
+<tr>
+<td>12</td>
+<td>H₀ = 72.81</td>
+<td>Partly — γ arithmetic exact; γ is a fitted function</td>
+</tr>
+<tr>
+<td>13</td>
+<td>DESI DR2 tracking</td>
+<td><strong>Doesn't hold</strong> — (w₀,wₐ) ~2.7σ off DESI's preferred point; χ² unverifiable</td>
+</tr>
+<tr>
+<td>14</td>
+<td>S₈ range</td>
+<td>Can't verify — no P(k)/growth output shown</td>
+</tr>
+<tr>
+<td>15</td>
+<td>BBN ΔH/H = 0</td>
+<td>Partly — decoupling asserted, coupling not derived</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Void B fields</td>
+<td>Can't verify — range stated, no calculation</td>
+</tr>
+<tr>
+<td>17</td>
+<td>SPARC RMS 0.017 dex</td>
+<td><strong>Doesn't hold as stated</strong> — below published floors; no residuals/code</td>
+</tr>
+<tr>
+<td>18</td>
+<td>DF2 vs DF44</td>
+<td>Can't verify — numbers stated, no calculation shown</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Bullet + Coma boosts</td>
+<td><strong>Doesn't hold as stated</strong> — shutoff asserted; Gaussian suppresses Coma point by 45×</td>
+</tr>
+<tr>
+<td>20</td>
+<td>JWST collapse 223.1 Myr</td>
+<td>Partly — 1.21× ratio arithmetic consistent; collapse calc not shown</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Wide binaries +6.18%</td>
+<td>Can't verify — contested literature, no calculation</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Cassini / EHT</td>
+<td>Partly — 1 AU screening follows the formula; M87* number not shown</td>
+</tr>
+<tr>
+<td>23</td>
+<td>c_T = c; pulsar</td>
+<td>Partly — pulsar number wrong ~500–4,000×; safety conclusion survives</td>
+</tr>
+<tr>
+<td>24</td>
+<td>SMBH 72.4 Myr; Δa_μ</td>
+<td>Partly — SMBH chain reproduces exactly under his formula; formula underived; g−2 unverifiable</td>
+</tr>
+</tbody>
+</table>
+<h2>7. Exact fixes requested for v19.6</h2>
+<ol>
+<li>Correct b₃^eff to −7.994 (and b₁^eff to 3.5595), or publish the threshold corrections that bridge 7.94 → 8.47.</li>
+<li>State M₁, recompute ε_CP (3.88×10⁻³ at M₁ = M₀), and show the washout efficiency κ that lands η_B on 6.12×10⁻¹⁰.</li>
+<li>Correct the B1913+16 correction to the 10⁻⁷–10⁻⁶ range his formula actually gives at real orbital velocities.</li>
+<li>Name the symmetry that forbids dimension-6 proton decay at M₀ = 7.878×10¹³ GeV, or withdraw τ_p &gt; 10³⁶ yr.</li>
+<li>Publish SPARC per-point residuals and the scatter statistic, or revise 0.017 dex.</li>
+<li>Derive c_s,A² and π_A from K(Y), or label the CLASS closure as an assumption wherever the CMB claims are made.</li>
+<li>Give Coma's M_bary(r) profile and show the 11.07× at 1.5 Mpc surviving the exp(−(r/r_core)²) = 0.022 factor; derive the V_cluster = 0 shock shutoff from the A^μ field equations.</li>
+<li>Relabel ω_A,stiff honestly: a CDM-equivalent component is a dark-matter sector, whatever its carrier — or show one observable where it differs from CDM and register that as a prediction.</li>
+<li>Show the DESI per-bin χ² table for the handbook's actual H(z), not a CPL stand-in.</li>
+</ol>
+<h2>Sources</h2>
+<p>Planck Collaboration 2018 (A&amp;A 641, A6); DESI Collaboration, DR2 Results II, PRD 112, 083515 (arXiv:2503.14738); McGaugh, Lelli &amp; Schombert 2016, PRL 117, 201101; Li et al. 2018, A&amp;A 615, A3; Riess et al. (SH0ES) 2022; Super-Kamiokande proton-decay limits; Davidson &amp; Ibarra 2002; PDG 2024/2025 values for α_s(m_Z), m_H, gauge couplings. All recomputations in §2–§3 were run from the handbook's own constants on Dec 16, 2026.</p>
+<hr>
+<p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-v195-report.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+</main>
+</body>
+</html>

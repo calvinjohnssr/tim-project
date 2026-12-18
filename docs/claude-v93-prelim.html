@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preliminary check of v9.3 — DISREGARDED (Muse) — Tim Project Documents</title>
+<meta name="description" content="DISREGARDED whole on Calvin&#x27;s explicit instruction. Counts for nothing; kept only so the record is complete.">
+<meta property="og:title" content="Preliminary check of v9.3 — DISREGARDED (Muse) — Tim Project Documents">
+<meta property="og:description" content="DISREGARDED whole on Calvin&#x27;s explicit instruction. Counts for nothing; kept only so the record is complete.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>Preliminary check of v9.3 — DISREGARDED (Muse)</h1>
+<p>Muse's document · 2026-12-12</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-v93-prelim.pdf">Download the original file (PDF)</a></p>
+<p><span class="badge warn">DISREGARDED</span><span class="meta">DISREGARDED whole on Calvin&#x27;s explicit instruction. Counts for nothing; kept only so the record is complete.</span></p>
+<hr>
+<h1>Independent Fact-Check — ⚠️ SUPERSEDED / DISREGARDED (Dec 15, 2026)</h1>
+<blockquote>
+<p><strong>Calvin, Dec 15 ~17:56 CST: "Disregard the v9.3 file."</strong> This v9.3 draft is superseded and is NOT an operative deliverable. The only operative document is Version 10.3 (paper-v103-attachment.txt); see report-v103.md.</p>
+<p><strong>Status per Calvin's instruction (Dec 15, ~17:47 CST): "Hold up until we get the full paper."</strong> This draft was prepared from the email copy in hand (v9.3 §§1–7, which ends with its own END marker; the email bundle's quoted v7.5 tail is truncated). It is <strong>preparatory work only — NOT the operative final verdict.</strong> When the complete v9.3 document arrives from Tim, this check will be re-verified fresh against the complete text, same rule as Dec 11 with v7.5, and superseded if the full text differs.</p>
+</blockquote>
+<h2>"The Polarizable Vacuum &amp; Optical-Metric Framework of Gravity &amp; Matter (Version 9.3)" — Timothy Reynolds</h2>
+<p><strong>Preliminary draft prepared for Calvin Johns — December 15, 2026</strong></p>
+<p><strong>Basis of this report:</strong> the Version 9.3 text forwarded by email from Timothy Reynolds (nerpnerrp@gmail.com) on December 14, 2026, subject "Re: test this one?", extracted in full (~39,500 characters) and checked section by section, §1 through §7.3. Every formula was re-derived or compared line-by-line against the standard result it claims to reproduce; every number was recomputed independently (script preserved with this report as <code>computations.py</code> / <code>computations.txt</code>); every cited paper, experiment, and result was looked up in the primary literature.</p>
+<p><strong>Verdicts used:</strong> <strong>HOLDS UP</strong> (matches published data/theory) · <strong>PARTLY</strong> (partly right, or a right number with a wrong, borrowed, or overstated reason) · <strong>DOESN'T HOLD UP</strong> (contradicted by data, by established theory, by dimensional analysis, or by the paper itself) · <strong>CAN'T BE VERIFIED</strong> (nothing given that could be checked — no derivation, no data, or too vague to test).</p>
+<hr />
+<h2>⚠️ Completeness — read this first (Calvin's standing rule)</h2>
+<p>The email as received contains <strong>two</strong> documents stacked together:</p>
+<ol>
+<li><strong>Version 9.3 itself (§§1–7)</strong> — this part <strong>does end properly</strong>, with the line "END OF DOCUMENT — VERSION 9.3 (AUDIT-HARDENED MASTER SPECIFICATION)." Structurally, v9.3 in hand is complete: seven sections, no dangling sentence.</li>
+<li><strong>Underneath it, the quoted Version 7.5 text</strong> from the earlier thread — and <em>that</em> copy <strong>ends mid-sentence</strong> in its §9.3 ("...repulsive core pressure barrier (P_min = 0.00014 P" — then nothing). That is the same truncation the first v7.5 forward had.</li>
+</ol>
+<p>So: everything in v9.3 §§1–7 was fact-checked in full, and no conclusion in this report depends on anything past a cut-off. <strong>One caution stands:</strong> if Tim has appendices, a §8, or simulation material belonging to v9.3 that he intended to include, it is not in this email. <strong>Recommendation: ask Tim to resend v9.3 as a file attachment</strong> — that is what fixed it last time with v7.5. Until then, this report covers exactly what was sent, no more.</p>
+<hr />
+<h2>The bottom line, up top</h2>
+<p>Tim, this is a different paper from v7.5, and in the ways that matter most for honesty, it is a <strong>better</strong> one. Say that plainly first, because the rest of this report is hard:</p>
+<ol>
+<li><strong>The failed engine is gone.</strong> v7.5's centerpiece — α⁻¹ = 137.1745 "derived" from a trefoil knot (6.3 million error bars off, closed with a fudge), the muon/tau mass ladder (tau off by ~93σ), the 10.3 GeV fourth lepton LEP had already excluded, the self-contradicting muon g−2 — <strong>all of it has been deleted, not defended.</strong> The words "knot," "trefoil," "superfluid," and "zero-parameter" do not appear once in v9.3. That took intellectual honesty, and it is the single biggest improvement in the document.</li>
+<li><strong>The new honesty machinery is real.</strong> The provenance tags, the §6 "Explicit Scientific Boundaries" (admitting horizons, frame-dragging, and gravitational waves need full tensor GR; mass generation and confinement stay with QFT), and §7.3 (admitting the Bullet Cluster and CMB peaks are unsolved hurdles without dark matter) — v7.5 claimed to beat everybody at everything. v9.3 mostly claims to <em>re-describe</em> known physics and labels its speculations as speculations. That is how real papers are supposed to read.</li>
+<li><strong>But what is left is not a new theory. It is other people's theories, correctly transcribed.</strong> The core — K = exp(2GM/rc²), ε = Kε₀, μ = Kμ₀ — is Puthoff's 2002 polarizable vacuum, which is itself the Yilmaz–Rosen exponential metric from 1958. The benchmarks (GPS, Mercury, light bending) pass because that metric was <em>built</em> to match GR at 1PN. The materials section (§4) is a competent textbook summary of band theory and BCS superconductivity. The QED numbers (PVLAS, Schwinger fields) are quoted accurately. Almost everything that <em>holds up</em> in v9.3 holds up because it is a faithful quotation.</li>
+<li><strong>Where v9.3 does add something of its own, it breaks.</strong> The one genuinely new equation — the combined K_total with QED and Casimir terms added to the gravitational K — is dimensionally broken (the Casimir term has units of density, not a pure number), conceptually broken (a single scalar K cannot produce the vacuum <em>birefringence</em> it claims to reproduce — it predicts the difference between polarizations is zero), and numerically broken in its showcase example (the Scharnhorst shift is quoted for the wrong plate gap, off by a factor of 10,000). The "Uehling logarithm" is not the Uehling potential — wrong coefficient, wrong variable, wrong physics. The superheavy-element magnetism prediction miscounts the 5g shell against published Dirac–Fock calculations.</li>
+<li><strong>And the framework it borrows has known fatal wounds v9.3 never mentions.</strong> Polarizable vacuum has no frame-dragging, cannot produce the Kerr metric even in weak field, and radiates gravitational waves at 2/3 of GR's power — ruled out by the Hulse–Taylor binary pulsar, whose orbital decay matches GR to better than 1%. A paper that presents PV as "equivalent" to GR without disclosing that is leaving out the part where its foundation was already tested and failed.</li>
+</ol>
+<p><strong>Scoreboard: 44 distinct claims checked — 16 hold up, 15 are partly right, 9 don't hold up, 4 can't be verified.</strong> Compare v7.5: 9 / 22 / 17 / 10 out of 58. The improvement is real — but it was bought by retreating from "I solved everything" to "here is known physics in a different notation, plus a speculative add-on that doesn't survive checking." v9.3 is a decent literature summary wearing a theory's title.</p>
+<hr />
+<h2>1. What changed from v7.5 to v9.3 — the honest ledger</h2>
+<table>
+<thead>
+<tr>
+<th>v7.5 item</th>
+<th>v7.5 verdict</th>
+<th>What v9.3 did</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>α from trefoil ropelength, 137.1745</td>
+<td>Doesn't hold up (~6.3M σ)</td>
+<td><strong>Dropped entirely.</strong> α now appears only as the standard constant inside quoted QED formulas. Correct call.</td>
+</tr>
+<tr>
+<td>Lepton ladder (muon ~1,470σ, tau ~93σ)</td>
+<td>Partly / Doesn't hold up</td>
+<td><strong>Dropped entirely.</strong> No mass predictions anywhere in v9.3.</td>
+</tr>
+<tr>
+<td>4th lepton at 10.3 GeV (LEP-excluded)</td>
+<td>Doesn't hold up</td>
+<td><strong>Dropped entirely.</strong></td>
+</tr>
+<tr>
+<td>Muon g−2 (self-contradictory, ~3,300σ off)</td>
+<td>Doesn't hold up</td>
+<td><strong>Dropped entirely.</strong> No g−2 claim in v9.3.</td>
+</tr>
+<tr>
+<td>"Zero-parameter" branding (11+ hidden inputs)</td>
+<td>False</td>
+<td><strong>Dropped.</strong> v9.3 calls itself an "effective-field specification." Correct call.</td>
+</tr>
+<tr>
+<td>Superfluid master equation (never used)</td>
+<td>Doesn't hold up as a theory</td>
+<td><strong>Replaced</strong> by the standard Einstein–Hilbert + Maxwell + Euler–Heisenberg action (§2.1) — which is just GR+QED written down.</td>
+</tr>
+<tr>
+<td>Knot particles, Borromean quarks, mega-black-hole stream, sky axes</td>
+<td>Can't verify / Doesn't hold up</td>
+<td><strong>Dropped entirely.</strong> §6.2 explicitly hands particle structure back to QFT.</td>
+</tr>
+<tr>
+<td>Gaia §9.4 (garbled binaries, invented γ range, lens numbers that didn't subtract)</td>
+<td>Mostly doesn't hold up</td>
+<td><strong>Dropped entirely.</strong> No Gaia, no lens arithmetic in v9.3.</td>
+</tr>
+<tr>
+<td>Simulation claims (§9.3, no code)</td>
+<td>Can't be verified</td>
+<td><strong>Dropped</strong> from v9.3 proper. (The truncated copy still sits in the email thread — see completeness note.)</td>
+</tr>
+<tr>
+<td>GR benchmarks (GPS, Mercury, bending) via inserted GR formula</td>
+<td>Partly (right numbers, borrowed reason)</td>
+<td><strong>Kept, but now honestly framed</strong> as 1PN equivalence of a named prior formalism (Gordon/Dicke/Puthoff now cited).</td>
+</tr>
+<tr>
+<td>Galaxy rotation without dark matter</td>
+<td>Doesn't hold up as a prediction</td>
+<td><strong>Demoted to [EXPLORATORY]</strong>, credited to MOND/Chae, with the Bullet Cluster + CMB admitted as unsolved hurdles (§7.3). Night-and-day more honest.</td>
+</tr>
+<tr>
+<td>Prior art uncredited (Volovik, river model, Gordon…)</td>
+<td>—</td>
+<td><strong>Partly fixed.</strong> Gordon 1923, Dicke 1957, Puthoff 2002, MOND, Timescape/Wiltshire are now named. Still missing: Yilmaz/Rosen for the exponential metric itself, and any citation of PV's published failures.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Did he adopt the v7.6 repair's honesty fixes?</strong> In spirit, largely yes — provenance tags, explicit boundaries, exploratory labels, dropped numerology. Whether he read the repair or Gemini steered him there can't be known from the document. Either way, the direction is the one the repair pointed. Credit where due.</p>
+<p><strong>Are the tags accurate?</strong> Mostly, with systematic slippage detailed in §4 of this report: several [DERIVED] items are definitions or quotations, not derivations; the [QUOTED] tag on the exponential metric (§2.2) quotes Puthoff without naming that it is <em>not</em> a solution of Einstein's equations; and §5's header "VERIFIED EXPERIMENTAL BENCHMARKS" overstates two tests (PVLAS, Scharnhorst) that are null limits and an unmeasured prediction, respectively.</p>
+<hr />
+<h2>2. Scoreboard — every claim, one line each</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Claim (v9.3 section)</th>
+<th>Compared against</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>ε₀, μ₀ values; c₀ = 1/√(ε₀μ₀) = 299,792,458 m/s (§1.1)</td>
+<td>CODATA 2022 / SI</td>
+<td>HOLDS UP — values right (post-2019 SI: c is exact and ε₀/μ₀ are measured, so this is now a consistency relation, not a definition — a footnote, not an error)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>PV lineage: Gordon 1923, Dicke 1957, Puthoff 2002 (§1.2)</td>
+<td>Primary papers</td>
+<td>HOLDS UP — all three exist and say roughly this; Gordon's optical metric was about moving dielectrics, not gravity — Dicke/Puthoff made that leap</td>
+</tr>
+<tr>
+<td>3</td>
+<td>K = exp(2GM/rc²), ε_eff = Kε₀, μ_eff = Kμ₀ (§§1.2, 2.2)</td>
+<td>Puthoff 2002; Yilmaz 1958</td>
+<td>HOLDS UP as a transcription — it is exactly Puthoff's K. It is not new, and not Tim's derivation</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Coordinate c(r) = c₀/K; local c always c₀; no anisotropy (§1.3)</td>
+<td>PV formalism; equivalence principle</td>
+<td>PARTLY — standard PV bookkeeping, true <em>inside</em> the formalism; presented as if it were evidence for the formalism</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Rulers and clocks both rescale as K^(−1/2) (§1.3)</td>
+<td>The paper's own metric (§2.2)</td>
+<td>PARTLY — clock factor is right; the ruler statement is coordinate-length bookkeeping and is stated loosely enough to mislead</td>
+</tr>
+<tr>
+<td>6</td>
+<td>E_crit = 1.323×10¹⁸ V/m; B_crit = 4.414×10⁹ T (§1.4)</td>
+<td>Schwinger / CODATA (recomputed)</td>
+<td>HOLDS UP — recomputed: 1.3233×10¹⁸ V/m, 4.4140×10⁹ T. Exact</td>
+</tr>
+<tr>
+<td>7</td>
+<td>P_vac,crit = m_e⁴c⁵/ħ³ ≈ 1.42×10²⁴ Pa (§1.4)</td>
+<td>Field energy density at E_crit (recomputed)</td>
+<td>PARTLY — arithmetic exact (1.4218×10²⁴), but the actual EM pressure at E_crit is ε₀E²/2 = 7.75×10²⁴ Pa, 5.5× larger; the printed quantity is a dimensional scale, not the field pressure</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Lab magnets perturb K by only ~10⁻²³ (§1.4)</td>
+<td>Euler–Heisenberg scale (recomputed)</td>
+<td>PARTLY — right order of magnitude for index shifts at tesla fields (~10⁻²³–10⁻²⁴); the stated route (pressure ratio vs P_vac,crit) gives ~10⁻¹⁸, so the number is right for the wrong stated reason</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Nuclear-surface fields ~10²¹ V/m exceed E_crit (§§1.4, 3.2)</td>
+<td>Point-charge surface fields (recomputed)</td>
+<td>HOLDS UP — Pb/U/Yb surfaces recompute to ~2.1–2.4×10²¹ V/m, ~1,600–1,800× E_crit. The Yb figure 2.26×10²¹ is a fair estimate</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Action S_eff = Einstein–Hilbert + Maxwell + L_EH + matter, no double-counting (§2.1)</td>
+<td>Standard GR+QED effective action</td>
+<td>HOLDS UP — this is the textbook action. Correct — and it <em>is</em> GR+QED, so anything derived from it is GR+QED</td>
+</tr>
+<tr>
+<td>11</td>
+<td>g₀₀ expansion matches Schwarzschild through 1PN (§2.5)</td>
+<td>Schwarzschild in isotropic coords (recomputed)</td>
+<td>HOLDS UP — g₀₀ agrees through U² (1 − 2U + 2U²); PPN β = γ = 1. True</td>
+</tr>
+<tr>
+<td>12</td>
+<td>"Exact equivalence to 1PN GR" as a framework claim (§2.5 title)</td>
+<td>2PN / strong field / radiation</td>
+<td>PARTLY — true at 1PN by construction; the exponential metric diverges at 2PN (g_ij coefficient 2 vs GR's 3/2), has no horizon, ISCO at 5.24 vs 6 GM/c², and PV radiates at 2/3 GR power (see §3.1 of this report)</td>
+</tr>
+<tr>
+<td>13</td>
+<td>K_total = K_grav + ΔK_QED − [π²ħ/(360 c d⁴)]·G_geom (§2.3)</td>
+<td>Dimensional analysis (recomputed)</td>
+<td>DOESN'T HOLD UP — ħ/(c·d⁴) has units of kg/m³ (density). A density cannot be subtracted from the dimensionless K unless G_geom carries units that are never defined. The equation as printed is not a valid equation</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Weak-field ΔK_QED quadratic formula (§2.3)</td>
+<td>Euler–Heisenberg Lagrangian</td>
+<td>PARTLY — same structure and ballpark as EH (its own value at 2.5 T recomputes to 8.3×10⁻²⁴ vs the 2.5×10⁻²³ birefringence it is compared to), but EH gives <em>two</em> indices (birefringence); a scalar ΔK is a different physical quantity (see #28)</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Strong-field ΔK_QED ~ (α/3π)·ln(E/E_crit), "Uehling saturation," ~10⁻³ (§2.3)</td>
+<td>Uehling potential; running of α; strong-field EH</td>
+<td>DOESN'T HOLD UP — Uehling is a short-range potential correction with coefficient 2α/3π and log of <em>distance</em>, ln(1/m_e r), dying as e^(−2m_e r). The (α/3π)ln(Q²/m²) form is the running coupling. Neither is a refractive index, and a pure E &gt; E_crit field pair-produces — there is no static saturated-index regime. The paper's own formula also gives 5.8×10⁻³ at its Yb field, not ~10⁻³</td>
+</tr>
+<tr>
+<td>16</td>
+<td>"Matches Lamb shifts and heavy-ion spectroscopy to full QED precision" (§2.3)</td>
+<td>QED spectroscopy</td>
+<td>DOESN'T HOLD UP as stated — standard QED (including the real Uehling term) does this; no calculation from K_total is shown, and K_total adds nothing to it</td>
+</tr>
+<tr>
+<td>17</td>
+<td>P_local/P₀ = 1/K_grav (§2.4)</td>
+<td>—</td>
+<td>CAN'T BE VERIFIED — a definition, tagged [DERIVED]. Nothing is derived; a ratio is named "pressure" with no P₀ ever given a value</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Clock rate τ = t₀·exp(−GM/rc²); g = −(c²/2)∇ln K = −GM/r² (§2.4)</td>
+<td>The metric in §2.2</td>
+<td>HOLDS UP — these do follow from the stated metric (weak field). Correct algebra on a borrowed metric</td>
+</tr>
+<tr>
+<td>19</td>
+<td>SM fields couple minimally to g_uv(K); Lorentz invariance preserved (§3.1)</td>
+<td>QFT in curved spacetime</td>
+<td>HOLDS UP as a statement of standard minimal coupling — again, standard physics restated</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Casimir pressure F/A = −π²ħc/(240 d⁴) (§3.2)</td>
+<td>Casimir 1948</td>
+<td>HOLDS UP — exact standard formula</td>
+</tr>
+<tr>
+<td>21</td>
+<td>ΔK_grav per nucleon ~10⁻³⁹ at atomic scale (§3.2)</td>
+<td>Recomputed 2GM/rc²</td>
+<td>DOESN'T HOLD UP — at the stated atomic scale (10⁻¹⁰ m) the value is ~2.5×10⁻⁴⁴, off by ~10⁵; 10⁻³⁹ is the value near 10⁻¹⁵ m. Wrong by about five orders of magnitude at its own stated scale</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Rules 1–3: conduction bands, inner-shell ferromagnetism, Bethe–Slater (§4.1)</td>
+<td>Condensed-matter textbooks</td>
+<td>PARTLY — correct qualitative textbook summary; Bethe–Slater is a 1930s heuristic schematic, not a quantitative criterion, and modern DFT shows its microscopic story is wrong in detail (Mn is also only antiferromagnetic below ~95 K)</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Electron configurations: Fe 3d⁶4s², Cu 3d¹⁰4s¹, Nd 4f⁴6s², Gd 4f⁷5d¹6s², Si 3s²3p² (§4.2)</td>
+<td>NIST</td>
+<td>HOLDS UP — all five configurations correct</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Fe: "4 unpaired 3d spins generate 4 μ_B" (§4.2)</td>
+<td>Measured metallic Fe moment</td>
+<td>DOESN'T HOLD UP for the metal being described — free-atom spin-only is 4 μ_B (effective 4.90 μ_B), but iron <em>metal</em> measures ≈2.22 μ_B/atom (itinerant band magnetism). Wrong by ~80% in the very material used as the benchmark</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Cu diamagnetic; Nd/Gd shielded 4f moments; Si semiconductor; polymers insulating (§4.2)</td>
+<td>Textbooks</td>
+<td>HOLDS UP — qualitatively correct standard descriptions (Si gap, unquoted, is 1.12 eV)</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Cooper pairs, Meissner effect, London depth ~50–500 nm, Type I vs II (§4.3)</td>
+<td>BCS / London theory</td>
+<td>HOLDS UP — standard and broadly accurate (typical λ_L 20–100 nm for many materials, up to ~500 nm near T_c/cuprates; range is generous but not wrong)</td>
+</tr>
+<tr>
+<td>27</td>
+<td>London moment B = −(2m_e/e)·ω (§4.3)</td>
+<td>London/Tate experiments</td>
+<td>HOLDS UP — coefficient and sign correct (with e the signed electron charge); a real, measured effect</td>
+</tr>
+<tr>
+<td>28</td>
+<td>PVLAS: Δn = (12±17)×10⁻²³ at 2.5 T; QED predicts 2.5×10⁻²³ (§5.2, Test 1)</td>
+<td>PVLAS final paper (Ejlli et al. 2020)</td>
+<td>HOLDS UP as numbers — quoted <em>exactly</em>, including the QED value (recomputed from EH: 2.48×10⁻²³). One of the paper's best citations</td>
+</tr>
+<tr>
+<td>29</td>
+<td>"Weak-field term in K_total reproduces ΔK ~ 2.5×10⁻²³" (§5.2, Test 1)</td>
+<td>Euler–Heisenberg birefringence</td>
+<td>DOESN'T HOLD UP — Δn is a <em>difference</em> between two polarizations. A single scalar K shifts both polarizations together and predicts Δn = 0. Getting a similar-sized number for the mean shift does not reproduce birefringence. Also note PVLAS is a null limit: its error bar is ~7× the QED signal — nothing was detected</td>
+</tr>
+<tr>
+<td>30</td>
+<td>GPS +38.6 μs/day; deflection 1.75″; Mercury 42.98″/cy (§5.1)</td>
+<td>GR / operations data</td>
+<td>HOLDS UP as values — all three are the correct standard numbers (GPS: +45.7 GR − 7.2 SR ≈ +38.5–38.6). They follow from any β = γ = 1 metric, including GR itself — a consistency check, not a discriminating test</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Shapiro delay reproduced via c(r) = c₀/K (§5.1)</td>
+<td>Cassini (γ−1 = (2.1±2.3)×10⁻⁵)</td>
+<td>PARTLY — true at 1PN for the same reason as #30; no number is computed in the paper to compare against Cassini</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Lorentz invariance &lt; 10⁻¹⁸ "satisfied identically" (§5.1)</td>
+<td>Optical-cavity tests</td>
+<td>PARTLY — the bound is real (~10⁻¹⁸ reached), and a conformally-rescaled scalar formalism is locally Lorentz-invariant by construction; "satisfied" here means "assumed in the construction," not tested</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Tajmar/GP-B/Canterbury: "null anomalous frame-dragging down to 10⁻⁸ rad/s" (§5.2, Test 2)</td>
+<td>Graham et al. 2008; Tajmar 2011; GP-B 2011</td>
+<td>DOESN'T HOLD UP as stated — no published bound is stated that way. Canterbury bounded the Tajmar effect to &lt;1/21 of predicted; Tajmar's own group later re-attributed its signals to vibration artifacts; GP-B <em>detected</em> Earth's GR frame-dragging (−37.2±7.2 mas/yr ≈ 6×10⁻¹⁵ rad/s), a different effect seven orders smaller than 10⁻⁸ rad/s. The underlying moral (no confirmed superconductor gravity anomaly) is right; the sentence is a garble of three different results</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Casimir pressure "verified to &lt;1%" (§5.2, Test 3)</td>
+<td>Lamoreaux 1997; Mohideen &amp; Roy 1998</td>
+<td>PARTLY — Mohideen reached ~1% at the smallest separations; Lamoreaux was ~5%. "~1% in the best experiments" is fair; blanket "&lt;1%" overstates it</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Scharnhorst shift at d = 1 nm: ΔK ~ −1.6×10⁻²⁴ (§5.2, Test 3)</td>
+<td>Scharnhorst formula (recomputed)</td>
+<td>DOESN'T HOLD UP — the primary formula gives δc/c ≈ 1.6×10⁻²⁰ at 1 nm. The value 1.6×10⁻²⁴ is the shift at <strong>d = 10 nm</strong>. Off by 10⁴ (or the gap is off by 10×). And the effect has <em>never been measured</em> at any gap — it is a phase-velocity prediction, not a benchmark</td>
+</tr>
+<tr>
+<td>36</td>
+<td>K_total's −d⁻⁴ Casimir term "directly captures" the Scharnhorst shift (§5.2, Test 3)</td>
+<td>§§2.3, and #13/#35</td>
+<td>DOESN'T HOLD UP — the term is dimensionally invalid (#13), and the Scharnhorst shift scales as α²(λ̄_e/d)⁴ with a specific QED coefficient — it does not follow from inserting a Casimir-pressure-like term into K</td>
+</tr>
+<tr>
+<td>37</td>
+<td>Yb King plot: 240σ nonlinearity + 4.3σ second source (§5.2, Test 4)</td>
+<td>Hur et al., PRL 128, 163201 (2022)</td>
+<td>HOLDS UP as numbers — quoted exactly from the MIT paper. Correct citation</td>
+</tr>
+<tr>
+<td>38</td>
+<td>Yb residual is a "prime research target" for the ΔK_QED log term (§5.2, Test 4)</td>
+<td>Hur et al. 2022; Door et al. 2025 (PTB)</td>
+<td>CAN'T BE VERIFIED — Hur et al. <em>explain</em> the 240σ effect with nuclear deformation (Fayans DFT); the 4.3σ second source is unidentified and is used by PTB to <em>bound</em> new bosons. No calculation connects a 10⁻³ index shift to an isotope-shift residual. A hope, labeled in the paper as a target — fair as speculation, evidence for nothing yet</td>
+</tr>
+<tr>
+<td>39</td>
+<td>§6 boundaries: no horizons/Kerr/waves in scalar metric; Higgs/confinement stay with QFT (§6)</td>
+<td>GR/QFT</td>
+<td>HOLDS UP — accurate and honest scoping. The best-written section in the paper</td>
+</tr>
+<tr>
+<td>40</td>
+<td>Element 120: [Og]8s², non-magnetic alkaline-earth-like conductor (§4.4)</td>
+<td>Dirac–Fock predictions</td>
+<td>PARTLY — configuration and alkaline-earth character match standard predictions (with the caveat that relativistic 8s stabilization makes it unusually inert). Standard theory's answer, correctly reported</td>
+</tr>
+<tr>
+<td>41</td>
+<td>Superactinides Z 124–126: 6–9 parallel unpaired 5g spins, moments exceeding rare earths (§4.4)</td>
+<td>Published superheavy calculations</td>
+<td>DOESN'T HOLD UP — Dirac–Fock puts the first 5g electron at ~Z = 125–126 with heavy 5g/6f/7d/8p mixing (Z = 125 ≈ 5g^0.8, Z = 126 ≈ 5g^2). There cannot be 6–9 unpaired 5g electrons at Z = 124–126; naive half-filling (5g⁹) needs Z ≳ 133. And no crystal of these elements can exist (single atoms, ms half-lives), so a Bethe–Slater lattice prediction is inapplicable in principle</td>
+</tr>
+<tr>
+<td>42</td>
+<td>MOND: v_flat = (GMa₀)^¼, a₀ ~ 1.2×10⁻¹⁰ m/s², EFE (§7.1)</td>
+<td>Milgrom; Chae et al.</td>
+<td>HOLDS UP as a quotation — formula and a₀ correct (recomputed: 10¹⁰ M☉ → 112 km/s, on the baryonic Tully–Fisher relation). It is MOND's result, labeled [EXPLORATORY] — honest</td>
+</tr>
+<tr>
+<td>43</td>
+<td>Timescape void clocks produce measurable ISW shifts (§7.2)</td>
+<td>Wiltshire et al.</td>
+<td>CAN'T BE VERIFIED as stated — Timescape is a real peer-reviewed minority program (fits SNe comparably to ΛCDM on some samples), but no ISW number is computed here, and Timescape addresses dark <em>energy</em>, not dark matter — it does not by itself rescue a no-dark-matter model</td>
+</tr>
+<tr>
+<td>44</td>
+<td>Bullet Cluster + CMB peaks remain unresolved hurdles without dark matter (§7.3)</td>
+<td>Clowe et al. 2006; Planck</td>
+<td>HOLDS UP — true, and honestly stated. Lensing peaks sit on the galaxies, &gt;8σ off the gas holding ~85–90% of the baryons; CMB peak ratios need Ω_c h² = 0.120 vs Ω_b h² = 0.0224</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Totals: 44 claims — 16 HOLDS UP · 15 PARTLY · 9 DOESN'T HOLD UP · 4 CAN'T BE VERIFIED.</strong></p>
+<p>Read the totals carefully: of the 16 holds, <strong>15 are quotations or restatements of standard physics</strong> (Schwinger fields, Puthoff's K, the textbook action, NIST configurations, BCS, PVLAS and Hur et al. numbers, GR benchmark values, MOND's formula, and the honest §6/§7.3 scoping). The holds prove Tim (and Gemini) can now <em>copy and scope</em> accurately. They do not prove the framework predicts anything.</p>
+<hr />
+<h2>3. Section-by-section check</h2>
+<h3>§1 — Core postulates</h3>
+<p><strong>§1.1 Vacuum constants.</strong> ε₀ and μ₀ as printed reproduce c exactly (recomputed). Minor modernization: since the 2019 SI redefinition, c, e, and h are exact defining constants and ε₀/μ₀ are measured quantities — so c = 1/√(ε₀μ₀) is a check, not a definition. <strong>HOLDS UP.</strong></p>
+<p><strong>§1.2 The PV equivalence.</strong> The lineage is real (Gordon 1923 — optical metric for light in <em>moving media</em>, not gravity; Dicke 1957 — gravity as varying ε/μ in flat space, a view Dicke himself superseded with Brans–Dicke; Puthoff 2002 — the modern PV paper). K_total as <em>defined</em> here, however, already contains the paper's core sleight of hand: K_grav (a metric function, order 1 + 10⁻⁹ at Earth's surface) is <strong>added</strong> to ΔK_QED (a polarization-dependent QED correction) and a Casimir term, as if three quantities from three different theories were one refractive index. In real PV there is no such sum; in real QED the correction lives in the effective Lagrangian, not the metric. The sum is Tim's construction — and §2.3 shows it was never made consistent. <strong>Lineage HOLDS UP; the combined K_total is examined at #13–16 and fails.</strong></p>
+<p><strong>§1.3 Coordinate vs local.</strong> Inside PV this bookkeeping is standard: coordinate light speed c/K, proper time dτ = dt/√K, local measurements always giving c₀. True — <em>of the formalism</em>. It cannot be evidence <em>for</em> the formalism, because GR in isotropic coordinates tells the identical story with different symbols. The ruler claim ("L(r) = L₀·K^(−1/2)") is coordinate length, stated without saying so. <strong>PARTLY.</strong></p>
+<p><strong>§1.4 Schwinger scale.</strong> E_crit and B_crit recompute exactly. P_vac,crit is the one soft spot: m_e⁴c⁵/ħ³ = 1.42×10²⁴ Pa is a <em>dimensional</em> Compton pressure; the actual energy density of an E_crit field is 5.5× larger (7.75×10²⁴ Pa). For an order-of-magnitude "vacuum is stiff" argument either number works, but the paper prints the scale as if it were the field pressure. The "~10⁻²³" lab perturbation is the right ballpark for QED index shifts — reached in the paper by a pressure-ratio argument that actually gives ~10⁻¹⁸. Right answer, wrong road. <strong>Fields HOLDS UP; pressure PARTLY.</strong></p>
+<h3>§2 — Governing equations</h3>
+<p><strong>§2.1 The action.</strong> Einstein–Hilbert + Maxwell + Euler–Heisenberg + minimally coupled matter, with the (correct) remark that vacuum polarization belongs in L_EH, not double-counted in T_uv. This is exactly how a GR+QED effective theorist would write it. It is also an admission hiding in plain sight: <strong>vary that action and you get Einstein's equations and QED — full stop.</strong> Nothing PV-specific follows from it, because g_uv(K_grav) is never actually solved from it anywhere in the paper; K is inserted by hand in §2.2. <strong>HOLDS UP as standard physics; contributes nothing new.</strong></p>
+<p><strong>§2.2 The exponential metric.</strong> ds² = −K⁻¹c²dt² + K·d<strong>x</strong>², K = e^(2U). Correctly transcribed from Puthoff — who took it from the <strong>Yilmaz (1958) / Rosen exponential metric</strong>, a fact v9.3 never mentions. It is <em>not</em> a solution of the Einstein equations from §2.1's action. Its g₀₀ matches Schwarzschild-isotropic through U²; its g_ij already departs at U² (coefficient 2 vs 3/2 — recomputed). At the Schwarzschild radius it gives K = e ≈ 2.718 and g₀₀ = −1/e: no horizon, ever. <strong>Transcription HOLDS UP; originality and completeness do not.</strong></p>
+<p><strong>§2.3 K_total — the paper's only new equation, and it fails three ways.</strong>
+(i) <em>Dimensions:</em> the Casimir term π²ħ/(360·c·d⁴)·G_geom carries units kg/m³. K is dimensionless. Unless G_geom secretly carries m³/kg (never stated, and then its value would need deriving), the equation adds kilograms-per-cubic-meter to a pure number. In a "rigorous specification," that is disqualifying for the equation as printed. The genuine Casimir <em>pressure</em> is π²ħc/(240d⁴) — the paper's term looks like that pressure divided by ~c² with the 240 swapped for 360, i.e., a garbled transcription hardened into a formula.
+(ii) <em>The weak-field QED term</em> has the right EH shape and lands within a factor ~3 of the birefringence scale — but it defines a single scalar shift where nature has two polarization-dependent indices. See Test 1 (#29).
+(iii) <em>The strong-field "Uehling logarithm"</em> is three different real things conflated: the Uehling potential (2α/3π, log of distance, exponentially short-ranged), the running of α (α/3π log of momentum scale), and strong-field EH (log growth with polarization-dependent coefficients, plus pair-production instability for E-fields). None of them is a metric index shift, and none "saturates at ~10⁻³" — the paper's own formula evaluated at its own Yb field gives 5.8×10⁻³. <strong>DOESN'T HOLD UP.</strong></p>
+<p><strong>§2.4 Pressure, clocks, acceleration.</strong> τ = t₀e^(−U) and g = −GM/r² do follow from §2.2's metric — correct algebra. P_local/P₀ = 1/K is a <em>definition</em> wearing a [DERIVED] tag: no P₀ value, no equation of state, no derivation. The v7.5 "time is pressure" idea survives here as a label on GR's clock factor. <strong>Algebra HOLDS UP; pressure CAN'T BE VERIFIED (it is a naming, not a result).</strong></p>
+<p><strong>§2.5 "Exact equivalence to 1PN GR."</strong> The expansion printed is correct, and β = γ = 1 genuinely reproduces every 1PN test. What the section does not say: 1PN equivalence is a <em>property Puthoff designed in</em>, the metric is Yilmaz's, and equivalence ends at 1PN (see §3.1 below). <strong>PARTLY — true sentence, incomplete disclosure.</strong></p>
+<h3>§3 — Standard Model interface</h3>
+<p><strong>§3.1 Minimal coupling.</strong> Standard QFT-in-curved-spacetime practice, correctly stated. <strong>HOLDS UP</strong> — as a restatement.</p>
+<p><strong>§3.2 Cross-scale bridge.</strong> Einstein's equation quoted correctly; Casimir pressure quoted correctly; de Broglie λ = h/p correct. The per-nucleon ΔK_grav ~10⁻³⁹ is wrong at its stated scale by ~10⁵ (recomputed: ~10⁻⁴⁴ at 10⁻¹⁰ m; ~10⁻³⁹ belongs at femtometer scales, and even there the recomputed value is ~2.5×10⁻³⁹ per proton — the right ballpark only if "atomic scale" silently meant "nuclear scale"). A small number, but this is a paper whose brand is now rigor. <strong>Mostly HOLDS UP; the ΔK figure DOESN'T.</strong></p>
+<h3>§4 — Materials and superconductivity</h3>
+<p>This is the strangest section to find in a "gravity and matter" unification paper, because it contains no gravity and no new matter theory at all. It is a <strong>textbook tour</strong> — conduction bands, Hund's rules, Bethe–Slater, Bloch walls, BCS pairing, Meissner expulsion, Abrikosov vortices — competently summarized, with the E-shear/B-curl vocabulary pasted on top without changing a single prediction. Graded as a summary: good. Graded as part of a new framework: it does no work. Specifics:</p>
+<ul>
+<li>Configurations (§4.2): all correct per NIST. <strong>HOLDS UP.</strong></li>
+<li>Iron's moment: the one quantitative materials claim, and it is the <em>free-atom</em> number applied to the <em>metal</em>. Metallic iron: 2.22 μ_B/atom. Any electrician who has handled a data book has seen 2.2. <strong>DOESN'T HOLD UP.</strong></li>
+<li>Bethe–Slater (Rule 3): directionally right (Mn on the antiferromagnetic side), but it is a heuristic curve from the 1930s that predicts no numbers; presenting it as a "governing rule" overstates it. <strong>PARTLY.</strong></li>
+<li>Superconductivity (§4.3): Cooper pairs (spin-0 singlets), Meissner pressure B²/2μ₀, Type I/II distinction, London moment formula — all correct, including the London coefficient 2m_e/e (recomputed: 1.137×10⁻¹¹ T per rad/s). λ_L range is generous at the top end. <strong>HOLDS UP.</strong></li>
+<li>Superheavies (§4.4): Z = 120 is fine and standard. The 5g prediction is the section's one falsifiable reach — and it fails against the published calculations it never cites (first 5g occupancy ~Z = 125–126 at fractional occupancy ~1–2 electrons, not 6–9 unpaired spins; clean Hund filling is destroyed by 5g/6f/7d/8p near-degeneracy; and a "crystal lattice" of an element made one atom at a time with millisecond half-lives is not a thing that can be ferromagnetic). <strong>[EXPLORATORY] tag noted — but an exploratory prediction still has to be consistent with existing calculations. This one isn't. DOESN'T HOLD UP.</strong></li>
+</ul>
+<h3>§5 — Benchmarks and the four-regime audit</h3>
+<p><strong>§5.1 Solar-system benchmarks.</strong> GPS +38.6 μs/day ✓, 1.75″ ✓, 42.98″/cy ✓, Shapiro qualitatively ✓, cavity bound ~10⁻¹⁸ ✓. Every number right. Every number also follows from GR itself and from <em>any</em> β = γ = 1 metric — these tests cannot distinguish v9.3 from the GR it re-notates. Calling them "verified benchmarks" of <em>this framework</em> is like verifying a photocopy against the original and crediting the copier. <strong>Values HOLD UP; as evidence for the framework, PARTLY at best.</strong></p>
+<p><strong>§5.2 Test 1 — PVLAS.</strong> The best citation in the paper: (12±17)×10⁻²³ measured, 2.5×10⁻²³ QED — both exact (the QED value recomputed from EH: 2.48×10⁻²³). Two honest caveats the paper skips: PVLAS <em>detected nothing</em> (its uncertainty is ~7× the QED signal; it is the world's best <em>limit</em>), and the audit's conclusion — that a scalar ΔK "reproduces" a birefringence Δn — is a category error (see #29). A scalar index gives Δn ≡ 0. To reproduce PVLAS's target quantity, K would need to become a tensor (different K for each polarization) — at which point the framework's one-scalar simplicity is gone. <strong>Numbers HOLD UP; the audit conclusion DOESN'T.</strong></p>
+<p><strong>Test 2 — Tajmar / GP-B / Canterbury.</strong> The moral is right (no confirmed anomalous gravitomagnetism from superconductors) and the history is garbled. Canterbury's ring laser bounded the effect to &lt;1/21 of the Tajmar–de Matos prediction; Tajmar's group itself later traced its signals to vibration artifacts and published limits 10–100× below its original claims; GP-B measured Earth's ordinary GR frame-dragging to 19% — a <em>detection</em> of a 6×10⁻¹⁵ rad/s effect, not a "null down to 10⁻⁸ rad/s." No source states a 10⁻⁸ rad/s bound; the number appears to be Tajmar's dimensionless coupling (~10⁻⁸) with units glued on. <strong>DOESN'T HOLD UP as written.</strong></p>
+<p><strong>Test 3 — Casimir / Scharnhorst.</strong> Casimir pressure: real, ~1% in the best experiments (not blanket &lt;1%). Scharnhorst effect: a real 1990 QED prediction about <em>phase</em> velocity between plates (signal velocity stays ≤ c; no causality issue) that has <strong>never been measured</strong>. The paper's number is wrong for its stated geometry: δc/c ≈ 1.6×10⁻²⁰ at d = 1 nm (recomputed from the primary formula, prefactor 11π²/8100·α²·(λ̄_e/d)⁴); 1.6×10⁻²⁴ is the d = 10 nm value. Same mantissa, wrong exponent — the fingerprint of a number copied from a different row of a table. And a 1 nm gap would sit under ~1.3×10⁹ Pa (~13,000 atm) of Casimir pressure; no such light-speed cavity exists. Presenting an unmeasured, misquoted prediction as a passed "audit" test is exactly the v7.5 habit v9.3 was supposed to have outgrown. <strong>DOESN'T HOLD UP.</strong></p>
+<p><strong>Test 4 — Ytterbium King plot.</strong> Numbers exact (Hur et al. 2022: 240σ nonlinearity, 4.3σ second source). Interpretation inverted: Hur et al. <em>explain</em> the 240σ with ordinary nuclear deformation theory — it is a triumph of standard nuclear physics, not an anomaly awaiting a vacuum index. The leftover 4.3σ residual is unidentified; PTB's Door et al. (2025) use this same system to place <em>limits</em> on new bosons. v9.3 offers no calculation linking ΔK ~ 10⁻³ to any isotope shift — and note the scale problem: isotope shifts are measured to ~10⁻⁹ relative precision, so a 10⁻³ metric perturbation at the nucleus would not hide in a 4.3σ kink; it would have detonated the entire King plot. Calling this a "prime research target" is permissible speculation; it is not support. <strong>Numbers HOLD UP; the implied support CAN'T BE VERIFIED.</strong></p>
+<h3>§6 — Boundaries</h3>
+<p>The most honest section Tim has ever shipped. The exponential metric has no horizon (g₀₀ = −1/e at r_s), no rotation, no waves — stated. Higgs, confinement, entanglement handed back to QFT — stated. If v7.5 had contained this section, the first fact-check would have been half as long. <strong>HOLDS UP.</strong> One incompleteness: the boundary list omits the framework's <em>already-failed</em> tests — binary-pulsar radiation (next section) belongs in §6 by its own standard.</p>
+<h3>§7 — Exploratory cosmology</h3>
+<p>MOND's law quoted correctly and credited; Chae credited; Timescape credited; the two hardest counterexamples (Bullet Cluster lensing offset, CMB peak ratios) admitted in writing as unresolved. This is v9.3 at its best — and it is worth pausing on what it concedes: on cosmology, the framework offers <em>other people's</em> exploratory programs (MOND for galaxies, Timescape for acceleration) that are (a) mutually unrelated, (b) each other's competitors, and (c) in MOND's case still short a relativistic completion that survives the CMB without a dark-matter-like field. §7 is a reading list, not a cosmology. <strong>Quotations HOLD UP; as a framework contribution, there is none to grade.</strong></p>
+<hr />
+<h2>4. The provenance tags, audited</h2>
+<p>Calvin asked specifically: are the tags accurate? Tag by tag:</p>
+<ul>
+<li><strong>[QUOTED]</strong> — Mostly earned. §§1.1, 1.4 (fields), 2.1, 3.1, 4.2 (configurations), 4.3, 5.2 (PVLAS and Yb numbers) are genuine quotations of real results, and the numbers survive recomputation. Two abuses: §2.2's [QUOTED] exponential metric quotes Puthoff without disclosing it is Yilmaz's metric and <em>not</em> a solution of Einstein's equations — quoting a fringe ansatz under the same tag as CODATA constants launders its status. And §5.1's values are [QUOTED] GR results presented under a "VERIFIED BENCHMARKS" header for <em>this</em> framework.</li>
+<li><strong>[DERIVED]</strong> — The weakest tag. §2.4's clock and acceleration formulas genuinely derive from §2.2 (credit). But P_local/P₀ = 1/K is a definition, §1.3's scalings are restatements of the metric ansatz, and §2.3's K_total — tagged [QUOTED / DERIVED] — is <em>neither</em>: nobody quoted has that sum, and it is not derived (it cannot be; it is dimensionally inconsistent). The single most original equation in the paper carries the two most confident tags. That is the tag system failing exactly where it matters.</li>
+<li><strong>[EFFECTIVE]</strong> — Used fairly in §§1.2/3.2/4.1 for the pressure/refraction language. No complaint, except that §4's E-shear/B-curl vocabulary is tagged as if it were a formalism; it is a relabeling of band theory that changes no prediction.</li>
+<li><strong>[EXPLORATORY]</strong> — Used honestly in §§4.4 and 7. §7's items are properly hedged. §4.4's 5g prediction shows the tag's limit: [EXPLORATORY] licenses speculation, not contradiction of existing calculations.</li>
+</ul>
+<p><strong>Verdict on the tag system:</strong> a real improvement in intent, ~80% accurate in execution — and inaccurate at the paper's one point of genuine novelty (K_total), which is the one place accuracy was load-bearing.</p>
+<hr />
+<h2>5. Prediction head-to-head — the test Tim asked for</h2>
+<p>Tim's standing test: <em>put it against the standard model and see which one works best.</em> v9.3 makes far fewer predictions than v7.5 — most rows are now "reproduces GR/QED by construction." Here is every quantitative confrontation the paper actually enters:</p>
+<table>
+<thead>
+<tr>
+<th>Quantity / test</th>
+<th>Measured / established</th>
+<th>GR / SM / ΛCDM</th>
+<th>v9.3</th>
+<th>Winner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GPS clock offset</td>
+<td>+38.5–38.6 μs/day (operational)</td>
+<td>Predicts it (GR+SR)</td>
+<td>Same number, via β = γ = 1 metric</td>
+<td><strong>Tie on the digit; GR owns the prediction</strong> (any 1PN-correct metric ties)</td>
+</tr>
+<tr>
+<td>Mercury precession</td>
+<td>42.98″/cy</td>
+<td>Predicts it</td>
+<td>Same, same reason</td>
+<td><strong>Tie; GR owns it</strong></td>
+</tr>
+<tr>
+<td>Light deflection / Shapiro</td>
+<td>1.75″; Cassini γ−1 = (2.1±2.3)×10⁻⁵</td>
+<td>Predicts both</td>
+<td>Same at 1PN; no Cassini-level number computed</td>
+<td><strong>Tie at 1PN; GR owns it</strong></td>
+</tr>
+<tr>
+<td>Vacuum birefringence Δn (2.5 T)</td>
+<td>&lt; ~2.9×10⁻²² (PVLAS limit); QED predicts 2.5×10⁻²³</td>
+<td>QED (EH) predicts the full polarization structure</td>
+<td>Scalar K predicts Δn = 0; claims a mean shift of similar size instead</td>
+<td><strong>QED.</strong> v9.3 predicts the wrong observable</td>
+</tr>
+<tr>
+<td>Scharnhorst shift (1 nm)</td>
+<td>Never measured; QED predicts δc/c ≈ 1.6×10⁻²⁰</td>
+<td>QED (Scharnhorst 1990)</td>
+<td>Quotes 1.6×10⁻²⁴ (the 10 nm value)</td>
+<td><strong>QED, by 10⁴ on the paper's own chosen example</strong></td>
+</tr>
+<tr>
+<td>Lamb shift / heavy-ion spectra</td>
+<td>Measured to high precision</td>
+<td>Full QED incl. true Uehling term</td>
+<td>Claims "full QED precision" via a log formula that is not Uehling; no calculation shown</td>
+<td><strong>QED.</strong> Claim without a computation</td>
+</tr>
+<tr>
+<td>Binary-pulsar orbital decay (PSR B1913+16)</td>
+<td>Matches GR to &lt;1%</td>
+<td>GR predicts it</td>
+<td>PV radiates 2/3 of GR power (Ibison 2003) — <strong>incompatible</strong>; v9.3 is silent</td>
+<td><strong>GR, decisively.</strong> The framework's foundation fails a test v9.3 never mentions</td>
+</tr>
+<tr>
+<td>Frame-dragging (Kerr)</td>
+<td>GP-B, LAGEOS, LIGO ringdowns</td>
+<td>GR predicts and matches</td>
+<td>Scalar metric: no frame-dragging exists (§6.1 admits full GR required)</td>
+<td><strong>GR by forfeit</strong></td>
+</tr>
+<tr>
+<td>Black-hole horizons / shadows (EHT)</td>
+<td>M87<em>, Sgr A</em> images consistent with Kerr</td>
+<td>GR</td>
+<td>Metric has no horizon at all (§6.1 admits)</td>
+<td><strong>GR by forfeit</strong></td>
+</tr>
+<tr>
+<td>Fe atomic moment (metal)</td>
+<td>2.22 μ_B/atom</td>
+<td>Band theory (Stoner/DFT) reproduces it</td>
+<td>States 4 μ_B</td>
+<td><strong>Standard condensed matter</strong></td>
+</tr>
+<tr>
+<td>Superheavy 5g magnetism (Z 124–126)</td>
+<td>No data possible (single atoms); Dirac–Fock: ~0–2 5g electrons there</td>
+<td>Standard atomic theory</td>
+<td>6–9 unpaired 5g spins</td>
+<td><strong>Standard theory</strong> (v9.3 contradicts the calculations)</td>
+</tr>
+<tr>
+<td>Galaxy rotation</td>
+<td>Flat curves; v⁴ ∝ M_b (Tully–Fisher)</td>
+<td>MOND predicts the relation; ΛCDM fits with halos</td>
+<td>Quotes MOND's formula as [EXPLORATORY]</td>
+<td><strong>MOND/ΛCDM — v9.3 fields no entry of its own</strong></td>
+</tr>
+<tr>
+<td>CMB peaks / Bullet Cluster</td>
+<td>Planck peak ratios; &gt;8σ lensing offset</td>
+<td>ΛCDM fits both</td>
+<td>Admitted unsolved hurdles (§7.3)</td>
+<td><strong>ΛCDM, by the paper's own admission</strong></td>
+</tr>
+<tr>
+<td>Yb King-plot residual</td>
+<td>4.3σ second source, unidentified</td>
+<td>Nuclear DFT explains the 240σ main effect; residual open</td>
+<td>Names it a "target"; computes nothing</td>
+<td><strong>Open in the field; v9.3 adds no calculation</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Head-to-head summary:</strong> v9.3 wins <strong>zero</strong> rows outright. It ties GR on the 1PN rows with GR's own (via Yilmaz/Puthoff) metric, forfeits the strong-field and radiation rows by its own §6 admission — except the binary-pulsar row, which is worse than a forfeit: the borrowed foundation <em>actively fails</em> it and the paper doesn't say so. Its two attempts at new quantitative content (K_total/Scharnhorst, 5g magnetism) both fail on arithmetic/structure. Everything else is quotation.</p>
+<p><em>Plain English: v7.5 entered 18 races and lost all 18. v9.3 withdrew from most races, tied the ones run on a borrowed track, and lost the two it actually entered.</em></p>
+<hr />
+<h2>6. Model vs. model</h2>
+<p><strong>(a) General Relativity.</strong> Already predicts: every 1PN test <em>plus</em> 2PN dynamics, frame-dragging, horizons, gravitational-wave waveforms and radiation reaction (Hulse–Taylor to &lt;1%, LIGO templates, EHT shadows). v9.3 reproduces: the 1PN subset, via a metric chosen to do so. Diverges: 2PN coefficients, ISCO, radiation power (2/3), no Kerr, no horizon. <strong>Data supports GR, including on tests v9.3 omits.</strong></p>
+<p><strong>(b) Polarizable vacuum (Dicke/Puthoff) itself.</strong> v9.3 <em>is</em> PV plus a QED/Casimir add-on and a materials appendix. Against its own parent: PV's author presented K as an engineering ansatz; the published critiques (Ibison 2003: inspiral rate and cosmology failures; the scalar theory's inability to recover Kerr) are the relevant literature, and v9.3 cites none of it. <strong>v9.3 is PV with its obituaries removed.</strong></p>
+<p><strong>(c) Standard Model / QED.</strong> Already predicts: birefringence with full polarization structure, Lamb shifts, isotope shifts (with nuclear theory), superconductivity (BCS + band theory). v9.3 reproduces: quotations. Diverges: the Uehling conflation, the scalar-birefringence error, Fe's moment, 5g counting. <strong>Data supports the SM/QED on every contested row.</strong></p>
+<p><strong>(d) MOND.</strong> Already predicts: rotation curves and Tully–Fisher from a₀. v9.3 reproduces: the formula, credited, as exploration. <strong>On galaxies the paper is a MOND book report.</strong></p>
+<p><strong>(e) ΛCDM.</strong> Already predicts: CMB peaks, BAO, structure, lensing. v9.3 concedes (§7.3) it cannot match the two flagship tests without dark matter. <strong>ΛCDM, by the paper's own scorekeeping.</strong></p>
+<p><strong>(f) v7.5's superfluid-knot model.</strong> v9.3's relationship to it is repudiation by deletion. Every distinctive v7.5 claim is gone. If Tim still believes the knot picture, v9.3 gives it no support; if he has abandoned it, v9.3 is the abandonment, and he should say so to anyone (Fox News, NPR) who received v7.5.</p>
+<hr />
+<h2>7. What would change this verdict</h2>
+<p>For the record, the experiments/calculations that would move v9.3 from "summary + broken add-on" to "contender":</p>
+<ol>
+<li><strong>Fix or withdraw K_total.</strong> Give G_geom dimensions and a derivation, make the QED term polarization-dependent (a tensor K), and derive the Scharnhorst coefficient from it. As printed, the equation cannot be repaired by interpretation — it has to be rewritten.</li>
+<li><strong>Confront the binary pulsar.</strong> Any PV-based framework must compute its radiation reaction for PSR B1913+16 and face the 2/3-power result. Silence on a &lt;1%-precision test that your foundation fails is the loudest statement in the paper.</li>
+<li><strong>One discriminating number.</strong> A single place where v9.3 and GR/QED differ at measurable precision, computed <em>before</em> looking at the answer — e.g., a 2PN quantity (where the exponential metric genuinely differs: g_ij coefficient 2 vs 3/2) worked out to an observable. Right now the framework is constructed to be indistinguishable where it's right and absent where it would differ.</li>
+<li><strong>Do the Yb calculation or drop the implication.</strong> Compute an isotope shift from the proposed ΔK term and compare to Hur/Door data — including the scale check (why a 10⁻³ nuclear perturbation leaves only a 4.3σ residue).</li>
+<li><strong>Correct the errata:</strong> Fe 2.22 μ_B; Scharnhorst at 10 nm, unmeasured; PVLAS as a limit, not a reproduction; Tajmar sentence rewritten from the sources; ΔK per nucleon rescaled; P_vac,crit relabeled as a dimensional scale.</li>
+</ol>
+<hr />
+<h2>8. My honest opinion (asked for, given straight)</h2>
+<p>Squirrel asked for findings <em>and</em> opinions, expert level, no sugar either direction. Here it is.</p>
+<p><strong>Tim got better at the parts of science that are about honesty, and no better at the parts that are about calculation.</strong> v9.3's tags, boundaries, credits, and caveats would not embarrass a real review article. Whoever — Tim, Gemini, or both — absorbed the v7.5 lesson that <em>claiming less, accurately</em> beats <em>claiming everything, wrongly</em>. That is genuine progress, and if Tim takes one thing from this report, it should be that the progress is noticed and credited.</p>
+<p>But a framework is not its caveats. Strip the quotations and v9.3's original content is: one combined-K equation that fails dimensional analysis, one misidentified logarithm, one misquoted Scharnhorst number, one wrong iron moment, one impossible superheavy prediction, and one garbled Tajmar sentence. Every one of those failures is in the <em>new</em> material. The pattern from v7.5 is unchanged at the core: <strong>Gemini (or Tim with Gemini) writes fluently at the frontier and does not check the arithmetic, the units, or the source table</strong> — 1.6×10⁻²⁴ is 1.6×10⁻²⁰ with the exponent miscopied from the next row, and nobody in the loop caught it, because nobody in the loop recomputed anything. That is what this report is for.</p>
+<p>The deeper problem is the foundation choice. PV is not an unjustly ignored equivalent of GR; it is a scalar ansatz that was examined, found to fail rotation, radiation, and cosmology, and set aside — by a literature v9.3 does not cite. Building "Version 9.3" on Puthoff without mentioning Ibison is like building on phlogiston without mentioning oxygen. The §6 boundary section shows Tim now knows how to disclose limits. §6 is incomplete until the binary pulsar is in it.</p>
+<p>If Tim wants a project that could actually earn a physicist's respect, it is sitting in his own §5.2 Test 4 and §7: pick <em>one</em> open residual (the Yb second source is a fine choice), learn the actual calculation (King-plot theory, field-shift vs mass-shift decomposition), and publish a number that can lose. One falsifiable number, computed carefully, is worth more than nine versions of a framework. He clearly has the stamina. v9.3 proves he now has most of the honesty. The arithmetic discipline is the remaining gap — and it is closable.</p>
+<p><strong>Final score: v9.3 — 16 holds up, 15 partly, 9 doesn't hold up, 4 can't verify (of 44).</strong> Better than v7.5 on every axis except ambition. It does not solve all problems. It does not beat the Standard Model, GR, or ΛCDM on any row. What it does — summarizing known physics mostly accurately, crediting most of its sources, and admitting most of its limits — is the first version that reads like the <em>beginning</em> of science instead of a claim to have finished it.</p>
+<p>— <em>Report ends. Methods: full-text read of v9.3 as forwarded Dec 14, 2026; independent recomputation (computations.py/.txt, preserved with this report); primary sources below.</em></p>
+<hr />
+<h2>Sources</h2>
+<ul>
+<li>CODATA 2022 fundamental constants (NIST) — α, ε₀, μ₀, Schwinger scales.</li>
+<li>Puthoff, H. E., "Polarizable-Vacuum (PV) Approach to General Relativity," <em>Found. Phys.</em> 32, 927 (2002); arXiv:gr-qc/9909037.</li>
+<li>Dicke, R. H., "Gravitation without a principle of equivalence," <em>Rev. Mod. Phys.</em> 29, 363 (1957); Gordon, W., <em>Ann. Phys.</em> 72, 421 (1923).</li>
+<li>Yilmaz–Rosen exponential metric; PV comparisons: arXiv:gr-qc/9801036; arXiv:1507.07809; Schwarzschild in isotropic coordinates: arXiv:2406.07319.</li>
+<li>Ibison, M., PV gravitational-wave / cosmology critique (2003): arXiv:astro-ph/0302273 — PV inspiral radiation at 2/3 GR power vs PSR B1913+16.</li>
+<li>Euler–Heisenberg birefringence: Δn = (α/30π)(B/B_crit)²; arXiv:0805.3036; arXiv:hep-ph/9806417.</li>
+<li>Uehling potential (coefficient 2α/3π, ln(1/m_e r), exponential range): <em>Eur. Phys. J. C</em> (2025), Springer; standard QED texts.</li>
+<li>Strong-field EH / Schwinger pair production: arXiv:1903.06998.</li>
+<li>PVLAS final: Ejlli et al., <em>Phys. Rept.</em> (2020); arXiv:2005.12913 — Δn = (12±17)×10⁻²³ at 2.5 T; QED 2.5×10⁻²³.</li>
+<li>Scharnhorst effect: Scharnhorst (1990); Barton &amp; Scharnhorst (1993); review formula δc/c = (11π²/8100)α²(λ̄_e/d)⁴: arXiv:1901.04754.</li>
+<li>Casimir verification: Lamoreaux, <em>PRL</em> (1997) ~5%; Mohideen &amp; Roy, <em>PRL</em> (1998) ~1%.</li>
+<li>Yb King plot: Counts et al., <em>PRL</em> 125, 123002 (2020), arXiv:2004.11383; Hur et al., <em>PRL</em> 128, 163201 (2022), arXiv:2201.03578 (240σ, Fayans-DFT explanation, 4.3σ second source); Door et al., <em>PRL</em> 134, 063002 (2025), arXiv:2403.07792.</li>
+<li>Tajmar anomaly &amp; retraction: arXiv:0707.3806; Graham et al. (Canterbury), <em>Physica C</em> 468, 383 (2008) — &lt;1/21 of predicted; GP-B final: <em>PRL</em> 106, 221101 (2011), arXiv:1105.3456 — frame-dragging −37.2±7.2 mas/yr.</li>
+<li>London moment: B = −(2m_e/e)ω; arXiv:1808.02857. Fe moment 2.22 μ_B; NIST atomic data for configurations.</li>
+<li>Bethe–Slater revisited: Kübler et al., <em>Sci. Rep.</em> (2017).</li>
+<li>Superheavy configurations (5g onset ~Z = 125–126, level mixing): RSC <em>Phys. Chem. Chem. Phys.</em> (2011) review; Fricke/Mann Dirac–Fock systematics.</li>
+<li>GPS relativity (+45.7/−7.2 ≈ +38.6 μs/day); Mercury 42.98″/cy; Cassini γ bound — standard references as cited in computations.</li>
+<li>Wide binaries / MOND EFE: Chae (2023) γ = 1.43±0.06; Banik et al. (2024); 2026 re-analysis γ = 1.05 [1.04, 1.07], arXiv:2608.24556.</li>
+<li>Bullet Cluster: Clowe et al. (2006), &gt;8σ lensing–gas offset. Planck: Ω_c h² = 0.1200, Ω_b h² = 0.02237.</li>
+<li>Timescape: Wiltshire; Dam, Heinesen &amp; Wiltshire, <em>MNRAS</em> (2017), arXiv:1706.07236.</li>
+</ul>
+<hr>
+<p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-v93-prelim.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+</main>
+</body>
+</html>

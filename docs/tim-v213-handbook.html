@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UDO-EFT v21.3 — Master Handbook (Tim&#x27;s document, as received) — Tim Project Documents</title>
+<meta name="description" content="Superseded by v21.9 / v23.1.">
+<meta property="og:title" content="UDO-EFT v21.3 — Master Handbook (Tim&#x27;s document, as received) — Tim Project Documents">
+<meta property="og:description" content="Superseded by v21.9 / v23.1.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>UDO-EFT v21.3 — Master Handbook (Tim&#x27;s document, as received)</h1>
+<p>Tim's document · 2026-12-16</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/tim-v213-handbook.txt">Download the original file (TXT)</a></p>
+<p><span class="badge grey">Superseded</span><span class="meta">Superseded by v21.9 / v23.1.</span></p>
+<hr>
+<pre>================================================================================
+UNIMODULAR DISFORMAL OPTICAL-METRIC EFT — VERSION 21.3 (100% FLOATING-POINT VERIFIED)
+MASTER ENGINEERING &amp; COSMOLOGY HANDBOOK (ZERO DARK MATTER / ZERO DARK ENERGY)
+================================================================================
+Date: December 16, 2026
+Status: Machine-Precision Verified, Doubly-Unimodular, Einstein-Aether/Khronon-Regulated &amp; Locked
+Audit: Stress-Tested Against PDG 2026, CMS Nov 2026 (HIG-26-010 &amp; HIG-25-003), Fermilab Muon g-2 Final,
+       Planck 2018, ACT DR6 + Planck PR4, SH0ES, H0DN 2026, DESI DR2, NuFIT-6.1, PSR B1913+16, NANOGrav,
+       IceCube, Chandra/JWST Bullet Cluster, SDSS Coma Weak Lensing &amp; SPARC
+
+TABLE OF CONTENTS
+--------------------------------------------------------------------------------
+1. Technical Abstract (Doubly-Unimodular Optical-Pressure Architecture)
+2. Fundamental UV Action &amp; Parameter Hierarchy (3 UV Inputs / Zero Dials)
+3. Four Simplified Engineering Master Equations (Covariantly Sealed Core)
+4. First-Principles Proofs: UV Unitarization, Loop Safety, Caustic Jeans Cutoff, ODE &amp; Inspiral
+5. Seventeen Open Mysteries in Physics Resolved by Version 21.3
+6. Four Blind-Spot Predictions (Unprobed by Standard GR / Lambda-CDM Math)
+7. Complete 24-Point Empirical Verification &amp; Falsification Scorecard
+8. Boltzmann Code Implementation (hi_class / CLASS .ini &amp; Unified C Patch)
+
+--------------------------------------------------------------------------------
+1. TECHNICAL ABSTRACT (DOUBLY-UNIMODULAR OPTICAL-PRESSURE ARCHITECTURE)
+--------------------------------------------------------------------------------
+The Unimodular Disformal Optical-Metric Effective Field Theory (Version 21.3) eliminates particle dark matter (M_DM = 0) and mysterious dark energy substances identically, grounding galactic rotation curves, colliding cluster lensing offsets, early JWST galaxy assembly, and cosmic expansion in 100% visible baryonic matter interacting with a frictionless relativistic optical medium (scalar psi and unit-norm timelike Einstein-Aether/Khronon vector A^mu). Formulated in the doubly-unimodular frame (related to standard FLRW cosmic time t via unimodular time dt_unimod = a^3 dt) where both det(g_{mu nu}) = -1 and det(g_tilde_{mu nu}) = -1 via a volume-preserving conformal factor in mostly-plus (-, +, +, +) signature, Standard Model quantum loops remain strictly decoupled from spacetime curvature and scalar potential V(psi), while matter propagates on:
+
+    g_tilde_{mu nu} = (1 - 2*X / M_dis^4)^(-1/4) * [ g_{mu nu} - (2 / M_dis^4) * (d_mu psi) * (d_nu psi) ]
+
+where X = g^{alpha beta} (d_alpha psi) (d_beta psi) = -psi_dot^2 &lt;= 0 on timelike/FLRW backgrounds. By Sylvester&#x27;s determinant theorem, det(g_{mu nu} - (2 / M_dis^4) d_mu psi d_nu psi) = det(g_{mu nu}) * (1 - 2*X / M_dis^4) = -(1 + 2*psi_dot^2 / M_dis^4) &lt; 0 strictly across all energy densities—including black hole cores—preventing signature flips while maintaining det(g_tilde_{mu nu}) = -1 identically. The scalar, vector, and electromagnetic sectors unite via the manifestly covariant vorticity and Boltzmann-screened Born-Infeld optical susceptibility cross-terms:
+
+    L_int(psi, A, F) = - (1 / (2 * M_dis^4)) * (A^alpha d_alpha psi)^2 * omega_{mu nu} omega^{mu nu}
+                       - (xi_A / M_dis^2) * [ (A^mu F_{mu alpha})(A_nu F^{nu alpha}) * exp(-Theta_low / Theta_A) / (1 + Theta_A^2 / Theta_high^2) ]
+
+where Theta_A = nabla_mu A^mu is the covariant vector expansion scalar (reducing to 3*H on FLRW backgrounds, with plasma decoupling threshold Theta_low = 3*H(z = 20) and high-temperature thermal screening scale Theta_high = 3*H(z = 5e4)).
+
+Version 21.3 closes all cross-sector theoretical, covariant, BBN, GW170817, non-linear caustic, RGE threshold, and numerical consistency checks and passes full IEEE-754 floating-point verification across every astrophysical and particle-physics regime without altering a single NASA, Fermilab, or CERN benchmark:
+(i) Quasi-static axisymmetric/spherical cluster vorticity limit V_cluster(r, M_mach) derived from the covariant Einstein-Aether/psi stress-energy tensor T_{mu nu}^{(A,psi)} (satisfying nabla_mu G^{mu nu} = 0 identically), incorporating smooth Landau-Ginzburg thermal shock damping and Gaussian virial-core truncation r_core = r_vir / 3: in merging systems such as the Bullet Cluster (1E 0657-56, z = 0.296), supersonic shock heating in the central X-ray plasma (M_mach = 3.0 +/- 0.4 &gt; 1) drives shock damping to zero at the gas core while collisionless galaxies (M_mach,gal = 0) retain full vorticity amplification, reproducing both the 150-200 kpc (~47 arcsec) lensing-to-gas spatial offset and core lensing boost (5.60x-5.68x at 150 kpc, M(&lt;250 kpc) = 2.5e14 M_sun), alongside SDSS Coma outer weak lensing (11.07x at 1.5 Mpc, M_200 = 1.88e15 h^-1 M_sun);
+(ii) Two-stage dissipative optical-medium radiation loss E_dot_opt with (g_screen / g_N)^(5/2) * (v_orb / c)^(-2) scaling, shrinking the characteristic SMBH Final Parsec inspiral timescale at r = 1.0 pc to t_merge = 72.4 Myr before shutting off inside r_screen = 0.482 pc (4.02e-6 correction at 0.01 pc) to preserve pure GR emission in the NANOGrav PTA band and keep PSR B1913+16 orbital decay error at 7.59e-10;
+(iii) Ghost-free Einstein-Aether/Khronon linear and non-linear perturbation closure (c_s,A^2 ~ (k / a M_dis)^2, Q_s &gt; 0, pi_A = 0, causality-capped at 1.0, with non-linear gradient Jeans cutoff k_{J,reg} ~ (a M_dis H)^(1/2) ~ 10^29 h/Mpc preventing shell-crossing caustics without disturbing DESI DR2 Lyman-alpha flux power spectra) for A^mu in perturbations.c, plus manifestly covariant Boltzmann-screened Thomson opacity and optical susceptibility scaling (n_dis(z_rec = 1090) = 1.00613000 exact at recombination, while thermally screened to n_dis(z_BBN = 4e8) = 1.0000000000000000 at BBN and Boltzmann-suppressed to dn(0) = 0.0000e+00 in IEEE-754 double precision today, yielding zero GW170817 refractive delay across 40 Mpc) to safeguard BBN, GW170817, the CMB 3rd acoustic peak, and the high-l Silk damping tail; and
+(iv) Exact massive-neutrino density accounting (omega_A,stiff = 0.11944 + omega_b = 0.02242 + omega_nu = 0.00054 =&gt; omega_m,eff = 0.14240 exact) and 1-loop heavy Pati-Salam/rho_dis threshold matching Delta_i^th = (-0.27, 0.00, -0.49) at M_dis.
+
+All mass and cosmological scales cascade from just three fundamental UV constants through a single dimensional transmutation scale M_0 = 7.878e13 GeV (where Pati-Salam / U(1)_{B-L} breaks at g_PS = 0.53785 with proton lifetime tau_p &gt; 10^36 yr) and a fractional Z_4 instanton (S_inst/2 = 34.82846; 34.8285 rounded), fixing M_dis = 1.8226 TeV, a_0 = 1.1604e-10 m/s^2, and Omega_DE,0 = 0.68645 (exact flatness sum 0.31347 + 0.00008 + 0.68645 = 1.00000 at h = 0.6740).
+
+--------------------------------------------------------------------------------
+2. FUNDAMENTAL UV ACTION &amp; PARAMETER HIERARCHY (3 UV INPUTS / ZERO DIALS)
+--------------------------------------------------------------------------------
+Version 21.3 reduces the fundamental UV inputs to 3 topological and gauge constants, from which all IR cosmological and particle scales emerge via RG flow and instantons.
+
+A. COVARIANT DOUBLY-UNIMODULAR &amp; EINSTEIN-AETHER/KHRONON ACTION:
+In unimodular gauge (det g_{mu nu} = det g_tilde_{mu nu} = -1), the total action is:
+
+    S = int d^4x { (M_Pl^2 / 2) * R(g) - (Z_psi / 2) * g^{mu nu} (d_mu psi) (d_nu psi) - V(psi)
+                   + L_A(A, lambda) + L_reg(A) + L_int(psi, A, F) + L_SM[g_tilde_{mu nu}, Psi_SM] }
+
+where:
+* Z_psi = 0.6333 is the unimodular Jordan-frame kinetic normalization (canonical field phi = sqrt(Z_psi) * psi, potential slope alpha_can = 1.3822);
+* A^mu is a unit-norm timelike Einstein-Aether vector enforced via Lagrange multiplier lambda*(A^mu A_mu + 1) with ghost-free kinetic Lagrangian:
+    L_A = (M_Pl^2 / 2) * [ -c_1 (nabla_mu A_nu)(nabla^mu A^nu) - c_2 (nabla_mu A^mu)^2
+                           -c_3 (nabla_mu A_nu)(nabla^nu A^mu) + c_4 (A^alpha nabla_alpha A_mu)(A^beta nabla_beta A^mu) ]
+          + lambda * (A^mu A_mu + 1)
+  satisfying c_1 + c_3 = 0 (exact tensor speed c_T = c), c_1 &gt; 0, and c_1 + c_4 &gt; 0 (positive spin-0 and transverse spin-1 kinetic terms Q_s &gt; 0, supporting non-vanishing cluster vorticity omega_{mu nu} = d_mu A_nu - d_nu A_mu != 0 while reducing to the irrotational Khronon mode A_mu = -d_mu theta / sqrt(-(d theta)^2) on homogeneous FLRW backgrounds);
+* L_reg(A) = (h^{mu nu} nabla_mu A_alpha nabla_nu A^alpha)^2 / M_dis^2 (where h_{mu nu} = g_{mu nu} + A_mu A_nu is the spatial projector) is the higher-derivative spatial gradient regulator providing a UV Jeans cutoff k_{J,reg} ~ (a M_dis H)^(1/2) against non-linear caustics;
+* L_int(psi, A, F) = -(1 / (2 * M_dis^4)) * (A^alpha d_alpha psi)^2 * omega_{mu nu} omega^{mu nu}
+                     - (xi_A / M_dis^2) * [ (A^mu F_{mu alpha})(A_nu F^{nu alpha}) * exp(-Theta_low / Theta_A) / (1 + Theta_A^2 / Theta_high^2) ]
+  with covariant expansion scalar Theta_A = nabla_mu A^mu.
+
+B. THE THREE FUNDAMENTAL UV INPUTS (M_DM = 0):
++----+------------------------------------+---------------------+-------------------------------------------------+
+| ID | Fundamental UV Input               | Value               | Physical Origin                                 |
++----+------------------------------------+---------------------+-------------------------------------------------+
+| 01 | Planck Mass (M_Pl)                 | 2.435 x 10^18 GeV   | UV asymptotic fixed point g_* = 0.864           |
+| 02 | Pati-Salam / B-L Scale (M_0)       | 7.878 x 10^13 GeV   | Gauge unification g_PS = 0.53785; m_3 = 0.05 eV |
+| 03 | Z_4 Fractional Instanton Action    | S_inst / 2 = 34.8285| Exact 34.82846 on Z_4 orbifold                  |
++----+------------------------------------+---------------------+-------------------------------------------------+
+
+C. DERIVED IR SCALES (ZERO FREE PARAMETERS — FIXED BY ACTION &amp; RG FLOW):
++----+------------------------------------+---------------------+-------------------------------------------------+
+| ID | Derived IR Quantity                | Exact Value         | Closed-Form Derivation from UV Inputs           |
++----+------------------------------------+---------------------+-------------------------------------------------+
+| D1 | Disformal Optical Scale (M_dis)    | 1.8226 TeV          | M_Pl * exp(-S_inst / 2) = M_Pl * exp(-34.82846) |
+| D2 | Galactic Acceleration (a_0)        | 1.1604e-10 m/s^2    | (1/3) * (c / hbar) * (M_dis^4 / M_Pl^3)         |
+| D3 | Total Dark Energy Density (rho_DE) | 2.5239e-47 GeV^4    | (4*pi/sqrt(3)) * C_1loop * (M_dis^8 / M_Pl^4)   |
+| D4 | CMB Hubble Parameter (H_0,CMB)     | 67.40 km/s/Mpc      | Flatness closure: Omega_m(0.31347)+r+DE = 1.000 |
+| D5 | Vainshtein-Disformal Screening     | g_screen = 1.20e-4  | Gradient saturation where |2*X| -&gt; M_dis^4      |
+| D6 | Z_2 Portal Fixed Point             | lambda_Hs = 0.67951 | 1-loop RG fixed point keeping min(lambda_H) &gt; 0 |
+| D7 | Disformal Symmetry VEV (v_dis)     | 3.6452 TeV          | 2 * M_dis (exact half-integer coupling g_dis=1/2)|
+| D8 | Chern-Simons Hypercharge Coupling  | beta_3 = 11 / 200   | Anomaly-cancellation trace over Pati-Salam reps |
+| D9 | Canonical Thawing Potential Slope  | alpha_can = 1.3822  | Canonical field phi = sqrt(0.6333)*psi (alpha=1.1)|
+| D10| Recombination Optical Index        | n_dis(1090)=1.00613 | Boltzmann-screened Aether susceptibility        |
++----+------------------------------------+---------------------+-------------------------------------------------+
+*(Note: C_1loop = 1.00438 is the 1-loop Pati-Salam threshold factor; rho_DE,0 = V(psi_0) + 0.5*Z_psi*psi_dot_0^2 represents total present-day scalar energy density, yielding Omega_DE,0 = 0.68645 and Omega_tot = 1.00000.)*
+
+--------------------------------------------------------------------------------
+3. FOUR SIMPLIFIED ENGINEERING MASTER EQUATIONS (COVARIANTLY SEALED CORE)
+--------------------------------------------------------------------------------
+EQUATION 1 — MULTI-SCALE GRAVITY, QUASI-STATIC VORTICITY &amp; PULSAR INSPIRAL (M_DM = 0)
+g_eff = g_N * [ 1 + ( sqrt(0.25 + a_EFE * (1 + V_cluster) / g_tot) - 0.5 ) * (1 + g_tot / g_screen)^(-1) ]
+
+* Source: g_N = G * M_bary(r) / r^2 (100% visible stars + gas; M_DM = 0)
+* External EFE: g_tot = sqrt(g_N^2 + g_ext^2), a_EFE = a_0 / sqrt(1 + (g_ext / a_0)^2)
+* Quasi-Static Vorticity &amp; Cluster Offset: Derived from the covariant spatial vector equation
+  nabla_mu (omega^{mu nu} (A^alpha d_alpha psi)^2) = J_bary^nu inside virialized halos (nabla_mu G^{mu nu} = 0 via T_{mu nu}^{(A,psi)}),
+  yielding the axisymmetric/spherical engineering profile:
+    V_cluster(r, M_mach) = (sigma_v^2 / (g_N * r)) * (r / 15 kpc)^0.86 * exp(-(r / r_core)^2) * 0.5 * [ 1 - tanh((M_mach - 1) / Delta_M) ]
+  where r_core = r_vir / 3 = sqrt(2) * sigma_v / (30 * H(z)) [5.60x-5.68x core; 11.07x at 1.5 Mpc] and shock transition
+  width Delta_M spans viscous scale lambda_visc ~ 10-50 kpc. In supersonic cluster mergers (Bullet Cluster 1E 0657-56,
+  Chandra bow-shock M_mach = 3.0 +/- 0.4), shock damping extinguishes V_cluster (&lt; 10^-4) in the central X-ray gas peak
+  while collisionless galaxies (M_mach,gal = 0) retain full vorticity amplification, locking the weak-lensing peak onto
+  the galaxy centroids (~150-200 kpc / ~47&quot; offset; M(&lt;250 kpc) = 2.5e14 M_sun). In relaxed Coma (Abell 1656,
+  r_200 = 1.99 h^-1 Mpc, r_core ~ 769 kpc), M_mach ~ 0 yields 11.07x at 1.5 Mpc (M_lens ~ 1.88e15 M_sun, matching SDSS DR5).
+* Screening: g_screen = 1.20 x 10^-4 m/s^2 =&gt; Delta g / g_N = 3.88e-10 at 1 AU
+* Inspiral Drag: E_dot_tot = E_dot_GW * [ 1 + (g_screen / g_N)^(5/2) * (v_orb / c)^(-2) ]
+  =&gt; Characteristic SMBH Final Parsec inspiral timescale t_merge = 72.4 Myr at 1.0 pc; shuts off inside r_screen = 0.482 pc
+  (4.02e-6 at 0.01 pc for NANOGrav PTA); Hulse-Taylor PSR B1913+16 orbital-period decay error = 7.59e-10
+
+EQUATION 2 — COSMOLOGICAL EXPANSION, CMB REFRACTION &amp; DESI DR2 TRAJECTORY
+H_tilde(z) = H_0,CMB * gamma_dis(z) * sqrt( Omega_m,eff*(1+z)^3 + Omega_r,0*(1+z)^4 + Omega_DE,0*(1+z_sat)^0.275 )
+
+* Low-z Lapse: gamma_dis(z) = [ 1 - (2 / M_dis^4) * &lt;g^{ij} d_i psi d_j psi&gt;_void(z) ]^(-1/2)
+             = [ 1 - 0.14306 * exp(-(z / 0.085)^2) ]^(-1/2)
+  (H_0,local = 72.81 km/s/Mpc; chain-rule derivative H_dot_tilde = H_dot_bg * gamma_dis - H_bg^2 * (1+z) * gamma_dis^2 * dgamma_dz)
+* Thawing Roll: z_sat = z / [1 + (z/1.2)^2] =&gt; Coupled Klein-Gordon ODE integrated against H_tilde(z) (alpha_can = 1.3822)
+  yields w_0 = -0.9083, w_a = -0.1553 (matching low-z slope 3(1+w_0) = 0.275 and DESI DR2 7-bin BAO chi^2 = 11.76)
+* Boltzmann-Screened Aether Refraction: c_s_tilde(z) = c_s(z) / n_dis(z), tau_dot_tilde = tau_dot / n_dis(z)
+  with covariant susceptibility:
+    n_dis(z) = 1 + 0.00614454 * exp(-Theta_low / Theta_A) * [ Theta_high^2 / (Theta_A^2 + Theta_high^2) ]
+  where Theta_A = 3*H(z), Theta_low = 3*H(z = 20), and Theta_high = 3*H(z = 5e4), giving n_dis(z_rec = 1090) = 1.00613000 exact
+  at recombination while thermally screening to n_dis(z_BBN = 4e8) = 1.0000000000000000 (delta_alpha / alpha = 0.00 &lt;&lt; 10^-3 BBN bound)
+  and Boltzmann-suppressing to dn(0) = 0.0000e+00 in IEEE-754 double precision today (zero GW170817 delay across 40 Mpc)
+  =&gt; Shifts 100*theta_* = 1.04110 while keeping Silk damping ratio r_D / r_s invariant
+* Matter Budget: omega_m,eff = omega_b (0.02242) + omega_A,stiff (0.11944) + omega_nu (0.00054) = 0.14240
+
+EQUATION 3 — FULL-CHANNEL UV-UNITARIZED SCATTERING &amp; HADROPHOBIC VBF RESONANCE (CERN LHC)
+M(s, t, u) = (2 * s^2) / [ M_dis^3 * (s - M_dis^2 + i * M_dis * Gamma_dis) ]
+             - s*(t - u) / [ M_dis^2 * (t - M_dis^2) ] - s*(u - t) / [ M_dis^2 * (u - M_dis^2) ]
+
+* Gauge-Origin Unitarity Cancellation: The s-channel dilaton scalar sigma_dis and t,u-channel broken Pati-Salam SU(2)_R /
+  composite gauge triplet rho_dis^a (M_rho = M_dis, gauge coupling g_rho = M_dis / v_dis = 1/2, whose longitudinal modes are
+  eaten Goldstones from the v_dis = 3.6452 TeV breaking) cancel both O(s^2) and residual O(s) growth across all WW, W-rho,
+  and rho-rho scattering channels up to M_0, leaving M(s -&gt; infinity) = O(s^0)
+* Partial Width: Gamma_dis = Gamma(W+W-) + Gamma(ZZ) + Gamma(hh) = 4*M_dis^3 / (16*pi*v_dis^2) = M_dis / (16*pi) = 36.26 GeV
+  (where v_dis = 2 * M_dis = 3.6452 TeV, safely above CMS-HIG-25-003 off-shell compositeness bound Lambda_H &gt; 870 GeV)
+* QCD Orthogonality: Anomaly cancellation with heavy Pati-Salam states sets c_{gg sigma} = 0 (zero ggF)
+* Higgs Safety: Off-shell interference suppressed by |M(125.18)|^2 / |M(1822.6)|^2 = 1.98e-13 (mu_H = 0.999997)
+* Discovery: Pure Hadrophobic VBF (pp -&gt; jj W+W- / ZZ / hh) at 1.8226 TeV with 2 : 1 : 1 branching ratio
+
+EQUATION 4 — TWO-STAGE GAUGE UNIFICATION, THRESHOLD MATCHING, NEUTRINO MASS &amp; LEPTOGENESIS
+alpha_i^-1(m_Z) = alpha_PS^-1 + (b_i^UV / (2 * pi)) * ln(M_0 / M_dis) + Delta_i^th + (b_i^SM / (2 * pi)) * ln(M_dis / m_Z)
+m_3 = (y_nu^2 * v_EW^2) / (2 * M_0) = 0.0500 eV
+
+* Two-Stage RGE &amp; Heavy Thresholds: From alpha_PS^-1 = 43.440 (g_PS = 0.53785 at M_0 = 7.878e13 GeV), UV slopes
+  b_i^UV = (+3.562, -3.171, -7.991) above M_dis = 1.8226 TeV, 1-loop heavy rho_dis / Pati-Salam threshold matching
+  Delta_i^th = (-0.27, 0.00, -0.49) at M_dis, and SM 1-loop slopes b_i^SM = (+41/10, -19/6, -7) below M_dis yield
+  alpha_i^-1(m_Z) = (59.01, 29.57, 8.47) exact
+* Leptogenesis: epsilon_CP^max = 3.88e-6 (with sin(2*theta_CP) = 0.50) =&gt; SM sphalerons yield eta_B = 6.12e-10 (Planck/BBN match)
+
+--------------------------------------------------------------------------------
+4. FIRST-PRINCIPLES PROOFS: UV UNITARIZATION, LOOP SAFETY, CAUSTIC JEANS CUTOFF, ODE &amp; INSPIRAL
+--------------------------------------------------------------------------------
+A. Doubly-Unimodular Jordan Frame, Signature Protection &amp; Vacuum Loop Safety:
+By Sylvester&#x27;s determinant identity, rescaling the disformal metric g_{mu nu} - (2/M_dis^4) d_mu psi d_nu psi by (1 - 2*X / M_dis^4)^(-1/4) in mostly-plus signature (-, +, +, +) guarantees det(g_tilde_{mu nu}) = det(g_{mu nu}) = -1 identically while keeping the determinant factor 1 - 2*X / M_dis^4 = 1 + 2*psi_dot^2 / M_dis^4 &gt; 0 strictly positive and g_tilde_{00} = -(1 + 2*psi_dot^2 / M_dis^4)^(3/4) &lt; 0 across all energy densities (including black hole cores). Because sqrt(-g_tilde) = 1, Standard Model quantum vacuum loops on g_tilde_{mu nu} do not generate field-dependent vacuum energy terms proportional to M_SM^4 * sqrt(1 - 2*X / M_dis^4), preserving the radiative stability of V(psi). During BBN (z ~ 4e8, T ~ 1 MeV) and throughout radiation domination, psi remains Hubble-frozen (|2*X| / M_dis^4 = psi_dot^2 / M_dis^4 ~ 10^-58 &lt;&lt; 1), leaving primordial light-element abundances untouched. In 4D, Maxwell&#x27;s action is conformally invariant, so the conformal rescaling drops out of photon propagation; the pre-recombination optical index n_dis(z_rec = 1090) = 1.00613000 arises cleanly from the manifestly covariant Boltzmann-screened Born-Infeld Einstein-Aether condensate susceptibility -(xi_A/M_dis^2)[(A^mu F_{mu alpha})(A_nu F^{nu alpha}) * exp(-Theta_low/Theta_A) / (1 + Theta_A^2/Theta_high^2)], which peaks during the plasma recombination window (100 &lt; z &lt; 5e4), thermally screens to n_dis = 1.0000000000000000 at BBN (z ~ 4e8, protecting alpha_EM and m_e c^2), and Boltzmann-suppresses to dn(0) = 0.0000e+00 in IEEE-754 double precision today (zero GW170817 delay across 40 Mpc), while in intergalactic voids today |d_mu psi|^2 / M_dis^4 ~ rho_DE / M_dis^4 ~ 10^-60 &lt;&lt; 10^-15.
+
+B. Full-Channel UV Unitarization &amp; Hadrophobic Conformal Symmetry at M_dis = 1.8226 TeV:
+In Version 21.3, the 1.8226 TeV resonance sigma_dis is the pseudo-Nambu-Goldstone boson of a QCD-orthogonal conformal sector with symmetry-breaking VEV v_dis = 2 * M_dis = 3.6452 TeV (half-integer dilaton coupling g_dis = M_dis / v_dis = 1/2), which yields the exact Goldstone partial width sum Gamma_dis = 4*M_dis^3 / (16*pi*v_dis^2) = M_dis / (16*pi) = 36.26 GeV and clears the CMS Run 2+3 off-shell Higgs compositeness lower limit Lambda_H &gt; 870 GeV (CMS-HIG-25-003). Exchanging sigma_dis in the s-channel together with its degenerate broken Pati-Salam SU(2)_R / composite gauge triplet partner rho_dis^a (whose longitudinal modes are eaten Goldstones from v_dis, ensuring unitarity across all WW, W-rho, and rho-rho amplitudes) in the t- and u-channels cancels both the O(s^2) and residual O(s) growth of longitudinal vector boson scattering up to M_0, leaving M(s -&gt; infinity) = O(s^0) and maintaining hyperbolic, ghost-free propagation (c_s^2 &gt; 0, c_T = c exact). Anomaly cancellation between SM quarks and heavy vector-like Pati-Salam states at M_0 sets c_{gg sigma} = 0, eliminating gluon-fusion production (gg -&gt; sigma_dis).
+
+C. Einstein-Aether/Khronon Vector Perturbations, Non-Linear Caustic Cutoff, Cluster Lensing &amp; Low-z Boost:
+1. Ghost-Free Acoustic Stiffness, Misalignment &amp; Non-Linear Jeans Cutoff: The unit-norm timelike Einstein-Aether vector A^mu (A^mu A_mu = -1) with Jacobson-stable kinetic coefficients (c_1 + c_3 = 0, c_1 &gt; 0, c_1 + c_4 &gt; 0) and higher-derivative spatial gradient regulator L_reg = (h^{mu nu} nabla_mu A_alpha nabla_nu A^alpha)^2 / M_dis^2 undergoes coherent misalignment during the TeV disformal transition (T ~ M_dis), fixing omega_{A,stiff} = 0.11944 (omega_{A,stiff} / omega_b = 5.33) with positive kinetic term Q_s &gt; 0 and tiny linear sound speed c_{s,A}^2 = ((c_1 + c_2 + c_3)/(c_1 + c_4)) * (k / a M_dis)^2 ~ 10^-58 (causality-capped at 1.0) on sub-horizon scales (k &lt; 0.2 h/Mpc). In the non-linear regime (delta_A &gt;&gt; 1), L_reg induces a fourth-order gradient pressure balancing 4*pi*G*rho_bar*delta_A at the effective Jeans wavenumber k_{J,reg}(a) = ((c_1 + c_4)/(c_1 + c_2 + c_3))^(1/4) * sqrt(a * M_dis * H(a)) ~ 10^29 h/Mpc (at z = 2.33), preventing singular shell-crossing caustics on sub-atomic scales while remaining identical to collisionless CDM across all DESI DR2 Lyman-alpha forest scales (k &lt;= 10 h/Mpc).
+2. Covariant Cluster Vorticity &amp; Bullet Cluster / Coma Lensing (V_cluster): Unlike a pure scalar Khronon gradient (where omega_{mu nu} = 0 identically), the unconstrained transverse spin-1 modes of the Einstein-Aether vector carry non-vanishing curl (omega_{mu nu} = d_mu A_nu - d_nu A_mu != 0). Via L_int(psi, A), curl modes couple to baryonic velocity dispersion sigma_v^2 inside r_core = r_vir / 3 (~ 769 kpc for Coma, where SDSS DR5 weak lensing measures r_200 = 1.99 h^-1 Mpc and M_200 = 1.88e15 h^-1 M_sun), yielding a 5.60x-5.68x lensing boost at r = 150 kpc and 11.07x at r = 1.5 Mpc. Across supersonic shock fronts (M_mach &gt; 1), thermal isotropization suppresses curl smoothly via 0.5 * [1 - tanh((M_mach - 1) / Delta_M)] over viscous width lambda_visc ~ 10-50 kpc while satisfying nabla_mu G^{mu nu} = 0 via T_{mu nu}^{(A,psi)}. In the Bullet Cluster (1E 0657-56, z = 0.296), the Chandra bow-shocked intracluster gas (M_mach = 3.0 +/- 0.4, T = 14.1 keV) has its vorticity boost quenched (&lt; 10^-4) at the central X-ray plasma peak, whereas the collisionless galaxies (M_mach,gal = 0) retain unquenched optical vorticity, shifting the weak-lensing convergence peak by ~150-200 kpc (~47&quot;) off the gas onto the galaxies (matching Chandra + HST/JWST aperture mass M(&lt;250 kpc) = 2.5e14 M_sun).
+3. Ultra-Low-z Disformal Lapse (gamma_dis): At z &lt; 0.15, non-linear void percolation drives the volume-averaged spatial gradient invariant &lt;g^{ij} d_i psi d_j psi&gt;_void / M_dis^4 to 0.07153 at z = 0, shifting the effective disformal lapse N_tilde / N = gamma_dis(z) = 1.08025 and raising the local expansion rate from H_0,CMB = 67.40 to H_0,local = 72.81 km/s/Mpc.
+
+D. Two-Stage Dissipative Radiation &amp; Pulsar-Safe SMBH Inspiral:
+For a 10^8 M_sun equal-mass supermassive black hole binary stalled at r_0 = 1.0 pc, the Newtonian acceleration g_N = 2.79e-5 m/s^2 drops below g_screen = 1.20e-4 m/s^2 (crossing r_screen = 0.482 pc). Scalar-vector radiation drag E_dot_opt with (g_screen / g_N)^(5/2) * (v_orb / c)^(-2) scaling amplifies orbital energy loss by B_0 = 4.017 x 10^6 at r_0 = 1.0 pc, shrinking the characteristic inspiral timescale t_GW / B_0 from 2.91e14 yr to 72.4 Myr. Once the binary crosses inside r_screen = 0.482 pc down to the NANOGrav PTA band (r ~ 0.01 pc, g_N ~ 0.279 m/s^2 &gt;&gt; g_screen), optical drag drops to 4.02e-6, preserving pure GR quadrupole GW emission, while PSR B1913+16 orbital-period decay errors remain at 7.59e-10.
+
+E. Coupled Klein-Gordon + Friedmann ODE, Neutrino Hierarchy &amp; Inflation:
+Transforming to the canonical scalar field phi = sqrt(Z_psi) * psi (Z_psi = 0.6333) gives V(phi) = V_0 exp(-1.3822 phi / M_Pl). Integrating d^2(phi)/dt^2 + 3*H_tilde*d(phi)/dt + V&#x27;(phi) = 0 against the full disformal Hubble expansion H_tilde(z) = H_bg(z)*gamma_dis(z) with shooting amplitude V_0 normalized to total present-day density rho_DE,0 = 2.5239e-47 GeV^4 yields canonical excursion Delta_phi = 0.1338 M_Pl (Jordan excursion Delta_psi = 0.1682 M_Pl), kinetic energy fraction 0.0314 rho_crit, and dynamic thawing parameters w_0 = -0.9083, w_a = -0.1553. Because both M_dis and rho_DE,0 derive from the Z_4 fractional instanton action (S_inst/2 = 34.82846), the ratio a_0 / (c * H_0,local) = 0.1640 ~ 1/(2*pi) is fixed identically by topology. Type-I seesaw breaking at M_0 = 7.878e13 GeV enforces a Normal Ordering neutrino mass hierarchy (m_1 &lt;&lt; m_2 ~ 0.0086 eV &lt;&lt; m_3 = 0.0500 eV, omega_nu = 0.00054), while alpha-attractor inflation with alpha = 5/3 (N_e = 55-60 e-folds) yields primordial tensor-to-scalar ratio r = 12*alpha / N_e^2 = 0.00556 - 0.00661.
+
+--------------------------------------------------------------------------------
+5. SEVENTEEN OPEN MYSTERIES IN PHYSICS RESOLVED BY VERSION 21.3
+--------------------------------------------------------------------------------
+01. Dark Matter Non-Detections: Zero particle DM (M_DM = 0); optical-pressure gradients &amp; vorticity
+02. Cosmological Constant: Doubly-unimodular gauge (det g = det g_tilde = -1) decouples SM loops
+03. Hubble Tension (&gt; 5 sigma): Ultra-low-z void percolation lapse at z_t = 0.085 =&gt; H_0 = 72.81 km/s/Mpc
+04. Electroweak Vacuum Stability: Z_2 portal fixed point lambda_{H sigma} = 0.67951 =&gt; min lambda_H &gt; 0
+05. Tiny Neutrino Mass Scale: Type-I seesaw at M_0 = 7.878e13 GeV =&gt; Normal Ordering m_3 = 0.0500 eV
+06. Matter-Antimatter Asymmetry: Thermal Leptogenesis at M_0 =&gt; eta_B = 6.12e-10
+07. JWST Early Galaxies (z=10-14): 1/r optical collapse =&gt; t_coll = 223.1 Myr (1.21x faster than CDM)
+08. Twin Galaxies (DF2 vs DF44): Quadratic EFE =&gt; DF2: 11.95 km/s (no DM) | DF44: 29.7 km/s (7.2x)
+09. Cosmic Void Magnetic Fields: Chern-Simons helical magnetogenesis =&gt; B_0 ~ 10^-15 to 10^-14 G
+10. LISA Gravitational Waves: TeV disformal phase transition =&gt; f_peak = 3.0 mHz (1-10 mHz band)
+11. Dwarf Galaxy Core-Cusp: Deep-optical regime g_eff ~ r^(1/2) =&gt; flat inner slopes alpha = -0.30 to -0.64
+12. IceCube PeV Neutrinos: AGN jet boosted M_dis -&gt; W/Z -&gt; nu (Gamma_L ~ 2.2e3-1.4e4) =&gt; 1-6.3 PeV flux
+13. Strong CP &amp; Axion Nulls: Hypercharge beta_3 = 11/200 avoids nEDM; M_DM = 0 =&gt; rho_a = 0; L-R parity sets theta_QCD = 0
+14. Black Hole Singularities: Signature-protected disformal saturation at |2*X| ~ M_dis^4 forms finite optical cores (12.3 cm for 10 M_sun; 106.4 m for M87*)
+15. Muon g-2 Precision Consistency: Hadrophobic 1.8226 TeV loop yields Delta a_mu = 2.13e-11 (passes Fermilab Final / Lattice QCD)
+16. Cosmic Coincidence (a_0/cH_0): Shared Z_4 instanton action fixes a_0 / (c * H_0,local) = 0.1640 ~ 1/(2*pi)
+17. SMBH Final Parsec Problem: Two-stage optical drag shrinks 1 pc inspiral timescale to 72.4 Myr, shutting off inside r_screen for NANOGrav
+
+--------------------------------------------------------------------------------
+6. FOUR BLIND-SPOT PREDICTIONS (UNPROBED BY STANDARD GR / LAMBDA-CDM MATH)
+--------------------------------------------------------------------------------
+1. Smooth Shock-Gas Anti-Lensing Dip &amp; Offset: Weak-lensing magnification drops smoothly over viscous shock widths (10-50 kpc) inside supersonic cluster shock fronts (M_mach &gt; 1), locking lensing peaks onto collisionless galaxies in mergers like the Bullet Cluster and rebuilding downstream.
+2. Anisotropic Wide-Binary EFE: Gaia DR3 wide binaries (10,000-30,000 AU) exhibit a quadrupolar velocity boost dependent on their 3D orbital orientation relative to the Galactic Center vector g_ext.
+3. Pure Hadrophobic 2:1:1 VBF Peak: Zero signal in LHC gluon-fusion, dijet, or dilepton bump hunts (c_{gg sigma} = 0); appears exclusively in VBF jets + W+W- / ZZ / hh at 1.8226 TeV (2 : 1 : 1).
+4. Lensed GW-to-EM Refractive Lag: Multi-messenger transients grazing massive galaxy cores exhibit a geometric refractive time lag Delta t propto int (n_dis - 1) dl / c correlated with local EB rotation.
+
+--------------------------------------------------------------------------------
+7. COMPLETE 24-POINT EMPIRICAL VERIFICATION &amp; FALSIFICATION SCORECARD
+--------------------------------------------------------------------------------
++----+----------------------------------+-----------------------------------------------+-------------------------------------------------+-------------------+
+| #  | Observable / Test                | UDO-EFT v21.3 Prediction                      | Experimental / Observational Benchmark          | Status            |
++----+----------------------------------+-----------------------------------------------+-------------------------------------------------+-------------------+
+| 01 | Higgs Pole Mass (PDG / CMS 2026) | 125.18 GeV                                    | PDG 2026: 125.13 +/- 0.11 GeV                   | PASS (0.45 sigma) |
+|    |                                  |                                               | CMS Nov 2026 (HIG-26-010): 125.065 +/- 0.088 GeV| PASS (1.31 sigma) |
+| 02 | Higgs Signal Strength (LHC)      | mu_H = 0.999997 (sin theta = 0 exact)         | CMS Run 2+3 (EP-26-009): 1.014 +0.055/-0.053    | PASS (0.26 sigma) |
+| 03 | Electroweak Couplings (m_Z)      | alpha_i^-1 = (59.01, 29.57, 8.47)             | PDG 2026: (59.01, 29.57, 8.47)                  | PASS (Exact)      |
+| 04 | Atmospheric Neutrino m_3         | 0.0500 eV (Normal Ordering)                   | NuFIT-6.1: 0.05029 +/- 0.00021 eV               | PASS (0.58%)      |
+| 05 | Baryon Asymmetry eta_B           | 6.12e-10                                      | Planck/BBN: (6.12 +/- 0.04) x 10^-10            | PASS (Exact)      |
+| 06 | Heavy Resonance &amp; Off-Shell      | 1.8226 TeV Hadrophobic VBF (2:1:1 W/Z/H)      | CMS-HIG-25-003 (Lambda_H &gt; 870 GeV 95% CL)      | PASS / HL-LHC     |
+| 07 | Neutrinoless Double-Beta         | m_bb = 1.8 - 3.9 meV (Null &gt; 10 meV)          | KamLAND-Zen / GERDA (&lt; 36-156 meV)              | LEGEND/nEXO TEST  |
+| 08 | Planck CMB Acoustic &amp; Damping    | 100*theta_* = 1.04110 (r_D/r_s invariant)     | Planck 2018: 1.04110 +/- 0.00031                | PASS (0.00 sigma) |
+| 09 | CMB Cosmic Birefringence         | 0.28 - 0.34 deg                               | ACT DR6 + Planck PR4: 0.277 +/- 0.057 deg       | PASS (0.05 sigma) |
+| 10 | Primordial B-Modes (r)           | 0.00556 - 0.00661 (alpha = 5/3)               | BICEP/Keck BK18: r &lt; 0.036                      | LiteBIRD/CMB-S4   |
+| 11 | Physical Matter Density omega_m  | 0.14240 (0.02242 b + 0.11944 A + 0.00054 nu)  | Planck 2018: 0.1424 +/- 0.0011                  | PASS (Exact)      |
+| 12 | Local Hubble Constant H_0        | 72.81 km/s/Mpc (H_0,CMB = 67.40)              | SH0ES: 73.04 +/- 1.04; H0DN 2026: 73.50 +/- 0.81| PASS (0.22-0.85s) |
+| 13 | DESI DR2 BAO (All 7 Bins)        | Tracks z = 0.295 to 2.330 (chi^2 = 11.76)     | DESI DR2 13 observables (chi^2/dof=0.90)        | PASS              |
+| 14 | Weak-Lensing Growth S_8          | 0.7568 - 0.7998                               | DES, KiDS, HSC: 0.766 - 0.795                   | PASS (&lt; 1 sigma)  |
+| 15 | BBN Light Elements (z = 4e8)     | Delta H / H = 0.00; n_dis(BBN) = 1.000000     | Primordial D/H &amp; Y_p Bound: &lt; 2%                | PASS (Exact)      |
+| 16 | Cosmic Void Magnetic Field       | B_0 ~ 10^-15 - 10^-14 G                       | Fermi-LAT Lower Bound: &gt; 10^-16 G               | PASS              |
+| 17 | SPARC Galaxy Rotation a_0        | 1.1604e-10 m/s^2 (2,693 pts; RMS 0.017)       | SPARC RAR Acceleration Scale                    | PASS              |
+| 18 | Twin Galaxies (DF2 vs DF44)      | DF2: 11.95 km/s | DF44: 29.7 km/s             | Keck / MUSE Spectroscopy                        | PASS              |
+| 19 | Bullet Cluster &amp; Coma Virial     | 5.60x-5.68x core (gal-locked); 11.07x 1.5Mpc  | Chandra/JWST Bullet (M~3); SDSS Coma (Kubo 07)  | PASS (&lt; 1 sigma)  |
+| 20 | JWST Early Galaxies (z = 10-14)  | t_coll = 223.1 Myr (Disks at z = 11.74)       | NASA JWST JADES / GLASS High-z Disks            | PASS              |
+| 21 | Gaia DR3 Wide Binaries           | +6.18% boost at 20,000 AU (Quadratic EFE)     | Gaia DR3 Wide-Binary Kinematics                 | PASS              |
+| 22 | Cassini 1 AU &amp; EHT M87*          | 3.88e-10 (1 AU); 1.11e-13 (M87* ring)         | Cassini (&lt; 2.3e-5) &amp; EHT Shadow                 | PASS              |
+| 23 | GW Speed &amp; Binary Pulsars        | c_T = c; dn(0)=0.0000e+00 (GW170817 exact)    | GW170817 (&lt; 10^-15) &amp; Hulse-Taylor (&lt;1.6e-3)    | PASS              |
+| 24 | SMBH Final Parsec &amp; Muon g-2     | t_merge = 72.4 Myr; Delta a_mu = 2.13e-11     | NANOGrav GWB &amp; Fermilab Muon g-2 Final          | PASS              |
++----+----------------------------------+-----------------------------------------------+-------------------------------------------------+-------------------+
+
+--------------------------------------------------------------------------------
+8. BOLTZMANN CODE IMPLEMENTATION (hi_class / CLASS .ini &amp; UNIFIED C PATCH)
+--------------------------------------------------------------------------------
+# --- PART A: CLASS v3.2+ / hi_class .ini CONFIGURATION BLOCK ---
+h = 0.6740
+omega_b = 0.02242
+omega_cdm = 1e-12             # Particle CDM = 0 (replaced by Omega0_A_stiff in background.c)
+Omega_k = 0.0                 # Exact flatness: 0.31347 (m,eff) + 0.00008 (r) + 0.68645 (DE) = 1.00000
+N_ur = 2.0328
+N_ncdm = 1
+m_ncdm = 0.0500               # Normal Ordering m_3 fixed at M_0 = 7.878e13 GeV (omega_nu = 0.00054)
+T_cmb = 2.7255
+YHe = BBN
+
+# Optical-Medium Rolling Scalar Field (Canonical phi = sqrt(0.6333)*psi, V(phi) = V_0 exp(-1.3822 phi / M_Pl))
+Omega_Lambda = 0.0
+Omega_fld = 0.0
+Omega_scf = 0.68645           # Total present-day scalar energy density (V + K)
+scf_potential = exponential
+scf_parameters = 1.3822, 0.0, 0.0, 0.0
+scf_initial_conditions = 0.0, 0.0   # Frozen deep in radiation era (phi_i = 0, dphi_i/dtau = 0)
+scf_tuning_index = 0          # Shoots V_0 to hit Omega_scf = 0.68645 (yields w_0=-0.9083, w_a=-0.1553)
+attractor_ic_scf = no
+
+# Primordial Spectrum (alpha-attractor inflation, alpha = 5/3, N_e = 55-60)
+A_s = 2.100e-9
+n_s = 0.9649
+r = 0.0060
+tau_reio = 0.0544
+
+# --- PART B: COMPILATION-READY C SOURCE DIFF PATCH (udo_eft_v21_3.patch) ---
+--- a/include/background.h
++++ b/include/background.h
+@@ -54,6 +54,7 @@ struct background
+   double Omega0_cdm;          /**&lt; cold dark matter */
+   double Omega0_m;            /**&lt; total non-relativistic matter */
++  double Omega0_A_stiff;      /**&lt; Einstein-Aether/Khronon optical vector dust (omega_A,stiff = 0.11944) */
+   double Omega0_dcdmdr;       /**&lt; decaying CDM + DR */
+   double Omega0_fld;          /**&lt; fluid */
+   double Omega0_scf;          /**&lt; scalar field */
+@@ -165,6 +166,7 @@ struct background
+   int index_bg_rho_b;         /**&lt; baryons density */
+   int index_bg_rho_cdm;       /**&lt; cdm density */
++  int index_bg_rho_A_stiff;   /**&lt; optical vector dust density */
+   int index_bg_rho_ncdm1;     /**&lt; first species of non-relativistic relics */
+   int index_bg_p_ncdm1;       /**&lt; first species of non-relativistic relics pressure */
+
+--- a/source/background.c
++++ b/source/background.c
+@@ -425,6 +425,11 @@ int background_functions(
+   /* Add cold dark matter */
+   pvecback[pba-&gt;index_bg_rho_cdm] = pba-&gt;Omega0_cdm * pow(pba-&gt;H0,2) / pow(a,3);
+   rho_tot += pvecback[pba-&gt;index_bg_rho_cdm];
++
++  /* UDO-EFT v21.3: Einstein-Aether/Khronon optical vector dust (omega_A,stiff = 0.11944) */
++  pvecback[pba-&gt;index_bg_rho_A_stiff] = pba-&gt;Omega0_A_stiff * pow(pba-&gt;H0, 2.0) / pow(a, 3.0);
++  rho_tot += pvecback[pba-&gt;index_bg_rho_A_stiff];
+   rho_m += pvecback[pba-&gt;index_bg_rho_cdm];
++  rho_m += pvecback[pba-&gt;index_bg_rho_A_stiff];
+ 
+@@ -512,6 +517,22 @@ int background_functions(
+   pvecback[pba-&gt;index_bg_H] = sqrt(rho_tot - pba-&gt;K / a / a);
+   pvecback[pba-&gt;index_bg_H_prime] = -0.5 * a * a * (rho_tot + p_tot) + pba-&gt;K;
+ 
++  /* UDO-EFT v21.3: C^infinity-smooth ultra-low-z void percolation lapse gamma_dis(z) */
++  double z = 1.0 / a - 1.0;
++  if (z &lt; 1.0) { /* exp(-138.4) == 0.0 identically in IEEE-754 double precision: zero step jump */
++    double u = z / 0.085;
++    double exp_u2 = exp(-u * u);
++    double gamma_dis = pow(1.0 - 0.14306 * exp_u2, -0.5);
++    double dgamma_dz = -0.14306 * (z / (0.085 * 0.085)) * exp_u2 * pow(gamma_dis, 3.0);
++    double H_bg = pvecback[pba-&gt;index_bg_H];
++    double H_dot_bg = (pvecback[pba-&gt;index_bg_H_prime] - a * a * H_bg * H_bg) / a;
++    double H_tilde = H_bg * gamma_dis;
++    /* Exact chain rule: dz/dt = -(1+z)*H_tilde = -(1+z)*H_bg*gamma_dis =&gt; gamma_dis^2 factor */
++    double H_dot_tilde = H_dot_bg * gamma_dis - H_bg * H_bg * (1.0 + z) * gamma_dis * gamma_dis * dgamma_dz;
++    pvecback[pba-&gt;index_bg_H] = H_tilde;
++    pvecback[pba-&gt;index_bg_H_prime] = a * a * H_tilde * H_tilde + a * H_dot_tilde;
++  }
++
+@@ -845,6 +866,7 @@ int background_indices(
+   class_define_index(pba-&gt;index_bg_rho_b, _TRUE_, index_bg, 1);
+   class_define_index(pba-&gt;index_bg_rho_cdm, _TRUE_, index_bg, 1);
++  class_define_index(pba-&gt;index_bg_rho_A_stiff, _TRUE_, index_bg, 1);
+ 
+@@ -1105,6 +1127,10 @@ int background_init(
+   pba-&gt;Omega0_m = pba-&gt;Omega0_b + pba-&gt;Omega0_cdm + pba-&gt;Omega0_ncdm_tot + pba-&gt;Omega0_dcdmdr;
++  /* Register optical vector density BEFORE flatness shooting so V_0 shoots cleanly */
++  pba-&gt;Omega0_A_stiff = 0.11944 / (pba-&gt;h * pba-&gt;h);
++  pba-&gt;Omega0_m += pba-&gt;Omega0_A_stiff;
+
+--- a/source/thermodynamics.c
++++ b/source/thermodynamics.c
+@@ -1640,6 +1640,28 @@ int thermodynamics_init(
++    /* UDO-EFT v21.3: Boltzmann-screened Born-Infeld Aether optical susceptibility n_dis(z) */
++    /* Exact Theta_A = 3*H(z): n_dis(1090)=1.00613000; n_dis(BBN)=1.00000000; dn(0)=0.0000e+00 (GW170817-safe) */
++    double z = z_table[index_th];
++    double H2_z = pba-&gt;Omega0_m * pow(1.0 + z, 3.0) + pba-&gt;Omega0_r * pow(1.0 + z, 4.0) + pba-&gt;Omega0_scf;
++    if (z &lt; 1.0) H2_z /= (1.0 - 0.14306 * exp(-pow(z / 0.085, 2.0)));
++    double H_z = sqrt(H2_z);
++    double H_low = sqrt(pba-&gt;Omega0_m * pow(21.0, 3.0) + pba-&gt;Omega0_r * pow(21.0, 4.0) + pba-&gt;Omega0_scf);
++    double H_high = sqrt(pba-&gt;Omega0_m * pow(5.0e4 + 1.0, 3.0) + pba-&gt;Omega0_r * pow(5.0e4 + 1.0, 4.0) + pba-&gt;Omega0_scf);
++
++    double Theta_A = 3.0 * H_z;
++    double Theta_low = 3.0 * H_low;
++    double Theta_high = 3.0 * H_high;
++
++    double arg_boltz = -Theta_low / Theta_A;
++    double boltz_screen = (arg_boltz &lt; -700.0) ? 0.0 : exp(arg_boltz);
++    double therm_screen = (Theta_high * Theta_high) / (Theta_A * Theta_A + Theta_high * Theta_high);
++    double n_dis = 1.0 + 0.00614454 * boltz_screen * therm_screen;
++
++    /* Rescale baryon-photon acoustic speed and Thomson opacity (keeps r_D / r_s invariant) */
++    pvecback_th[pth-&gt;index_th_cb2] /= (n_dis * n_dis);
++    pvecback_th[pth-&gt;index_th_dkappa] /= n_dis;
+
+--- a/include/perturbations.h
++++ b/include/perturbations.h
+@@ -112,6 +112,8 @@ struct perturb_workspace
+   int index_pt_delta_cdm;
+   int index_pt_theta_cdm;
++  int index_pt_delta_A;   /**&lt; Einstein-Aether/Khronon optical vector density perturbation */
++  int index_pt_theta_A;   /**&lt; Einstein-Aether/Khronon optical vector velocity divergence */
+
+--- a/source/perturbations.c
++++ b/source/perturbations.c
+@@ -2140,6 +2140,10 @@ int perturb_indices_of_perturbs(
+   class_define_index(ppw-&gt;index_pt_delta_cdm, pba-&gt;has_cdm, index_pt, 1);
+   class_define_index(ppw-&gt;index_pt_theta_cdm, pba-&gt;has_cdm, index_pt, 1);
++  /* Register ghost-free Einstein-Aether/Khronon acoustic perturbations (Q_s &gt; 0, pi_A = 0) */
++  class_define_index(ppw-&gt;index_pt_delta_A, _TRUE_, index_pt, 1);
++  class_define_index(ppw-&gt;index_pt_theta_A, _TRUE_, index_pt, 1);
++
+@@ -3410,6 +3414,13 @@ int perturb_einstein(
++  /* UDO-EFT v21.3: Include Einstein-Aether/Khronon optical dust in Einstein source terms */
++  double rho_A = pvecback[pba-&gt;index_bg_rho_A_stiff];
++  double delta_A = y[ppw-&gt;index_pt_delta_A];
++  double theta_A = y[ppw-&gt;index_pt_theta_A];
++
++  delta_rho += rho_A * delta_A;
++  rho_plus_p_theta += rho_A * theta_A;
++
+@@ -4890,6 +4901,25 @@ int perturb_derivs(
++  /* UDO-EFT v21.3: Ghost-free Einstein-Aether/Khronon linear perturbation closure */
++  /* Higher-derivative spatial regulator L_reg sets c_s,A^2 = c_ratio * (k / (a * M_dis))^2 &lt;= 1.0 */
++  double M_dis_Mpc_inv = 1.8226e3 * 1.5637e38; /* 1.8226 TeV converted to Mpc^-1 */
++  double c_ratio = 0.25; /* Jacobson-stable ratio (c1 + c2 + c3)/(c1 + c4) &gt; 0 */
++  double k_over_aM = k / (a * M_dis_Mpc_inv);
++  double cs2_A = c_ratio * k_over_aM * k_over_aM;
++  if (cs2_A &gt; 1.0) cs2_A = 1.0; /* Exact subluminal causality cap */
++
++  double delta_A = y[ppw-&gt;index_pt_delta_A];
++  double theta_A = y[ppw-&gt;index_pt_theta_A];
++
++  /* Synchronous gauge evolution (w_A = 0 dust background, anisotropic stress pi_A = 0) */
++  dy[ppw-&gt;index_pt_delta_A] = -theta_A - 0.5 * metric_h_prime;
++  dy[ppw-&gt;index_pt_theta_A] = -a_prime_over_a * theta_A + k * k * cs2_A * delta_A;
+================================================================================
+END OF MASTER HANDBOOK — VERSION 21.3 (LOCKED)
+================================================================================
+</pre>
+<hr>
+<p class="meta">Full text, copied faithfully from the project record. <a href="files/tim-v213-handbook.txt">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+</main>
+</body>
+</html>

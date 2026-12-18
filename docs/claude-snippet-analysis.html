@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analysis: Tim&#x27;s CLASS Code Snippet — the ρ_A table (Muse) — Tim Project Documents</title>
+<meta name="description" content="The snippet&#x27;s table is the D2 growth factor in disguise; analysis emailed to Tim Dec 17, 2026.">
+<meta property="og:title" content="Analysis: Tim&#x27;s CLASS Code Snippet — the ρ_A table (Muse) — Tim Project Documents">
+<meta property="og:description" content="The snippet&#x27;s table is the D2 growth factor in disguise; analysis emailed to Tim Dec 17, 2026.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>Analysis: Tim&#x27;s CLASS Code Snippet — the ρ_A table (Muse)</h1>
+<p>Muse's document · 2026-12-17</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-snippet-analysis.pdf">Download the original file (PDF)</a></p>
+<p><span class="badge">Operative</span><span class="meta">The snippet&#x27;s table is the D2 growth factor in disguise; analysis emailed to Tim Dec 17, 2026.</span></p>
+<hr>
+<h1>Analysis — Tim Reynolds email, Dec 17, 2026, 16:02 CST</h1>
+<h2>"May my AI wants me to drop this into something and calculate it. Not sure what it means exactly.."</h2>
+<p>Forwarded by Calvin Dec 17, 17:09 CST with the one-word instruction "Anaylize."
+Attachments: <code>code.c</code> (209 bytes, 5 lines) and a phone screenshot of a Gemini
+("Neon") answer headed "D2 Growth Run V…", gemini.google.com.</p>
+<h2>What Tim actually sent</h2>
+<p>Not a new paper and not new data. Two things:</p>
+<ol>
+<li><code>code.c</code> — a proposed 1-line change to <code>background.c</code> in the project's
+   patched CLASS fork:
+   - Old: <code>factor = exp(-pba-&gt;gdm_eps * (1.0 - exp(-pow(a / pba-&gt;gdm_ac, 3))));</code>
+   - New: <code>factor = interpolate_rhoA_ratio(pba, a);</code></li>
+<li>The screenshot, which supplies the context the code file omits: export a
+   two-column table <code>rhoA_ratio_table.dat</code> containing
+   <code>(a, rho_A(a) * a**3 / rho_A_CMB)</code>, replace the analytic multiplier in
+   <code>background.c</code> with the table lookup, then re-run the Stage 3 verification
+   gates (especially Gate B Q→0 and Gate 1b E(z) match) and see how much the
+   late-time χ² shifts relative to the D2 memo's 24.87 (FW-E) / 24.68 (FW-M).
+   It also asserts: with <code>gdm_eps == 0</code>, <code>factor = 1.0</code> and the fork stays
+   bitwise identical to stock CLASS (preserving Gate 1a).</li>
+</ol>
+<h2>The calculation — done</h2>
+<p>The table's second column is, by definition, the old analytic factor itself:</p>
+<p>rho_A(a)·a³ / rho_A,CMB = exp[−ε(1 − e^(−(a/a_c)³))],  ε = 0.08, a_c = 0.676</p>
+<p>Recomputed independently (Dec 17, 2026):</p>
+<table>
+<thead>
+<tr>
+<th>a</th>
+<th>u=(a/a_c)³</th>
+<th>factor</th>
+<th>deviation from a⁻³</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.100</td>
+<td>0.0032</td>
+<td>0.999741</td>
+<td>−0.03%</td>
+</tr>
+<tr>
+<td>0.200</td>
+<td>0.0259</td>
+<td>0.997957</td>
+<td>−0.20%</td>
+</tr>
+<tr>
+<td>0.300</td>
+<td>0.0874</td>
+<td>0.993327</td>
+<td>−0.67%</td>
+</tr>
+<tr>
+<td>0.500</td>
+<td>0.4046</td>
+<td>0.973729</td>
+<td>−2.63%</td>
+</tr>
+<tr>
+<td>0.676 (=a_c)</td>
+<td>1.0000</td>
+<td>0.950688</td>
+<td>−4.93%</td>
+</tr>
+<tr>
+<td>0.800</td>
+<td>1.6574</td>
+<td>0.937302</td>
+<td>−6.27%</td>
+</tr>
+<tr>
+<td>1.000</td>
+<td>3.2371</td>
+<td>0.926021</td>
+<td>−7.40%</td>
+</tr>
+</tbody>
+</table>
+<p>These match the project's already-filed deeper-pass values at a = 0.300,
+0.676, 1.000 (−0.67%, −4.93%, −7.40%) exactly. So:</p>
+<ul>
+<li><strong>If the table is generated from the printed exchange law, there is
+  nothing new to calculate.</strong> It is the same function, re-implemented as a
+  lookup. The Stage 3 gates should pass unchanged and the late-time χ²
+  should stay at 24.87 (FW-E) / 24.68 (FW-M) up to interpolation error only.
+  Linear interpolation error is bounded by max|f″|·h²/8, max|f″| ≈ 0.37:
+  ~1.2×10⁻⁴ in the factor on a 20-point uniform-in-a grid, ~4.6×10⁻⁶ on a
+  100-point grid — far below anything that could move those χ² values
+  meaningfully. Any larger shift after such a swap would be a bug or
+  interpolation artefact, not physics.</li>
+<li><strong>If Gemini meant the table to come from a different, phase-boundary
+  calculation of rho_A(a), that calculation is not in what Tim sent.</strong>
+  No table file, no rho_A(a) values, no phase-boundary model/equations, and
+  no definition of <code>interpolate_rhoA_ratio()</code> were attached. Verdict on that
+  stronger reading: <strong>can't verify — nothing to run.</strong> The missing items are
+  exactly: (1) <code>rhoA_ratio_table.dat</code>, (2) the code/model that generated it,
+  (3) the interpolation function.</li>
+</ul>
+<h2>Problems in the snippet as written</h2>
+<ol>
+<li><strong>It is not drop-in code for the actual fork.</strong> The real D2 patch
+   (growth-run/class-fork/class_src/source/background.c, lines 459–462) has
+   no <code>factor</code> variable; it multiplies directly:
+   <code>pvecback[pba-&gt;index_bg_rho_cdm] *= exp(-pba-&gt;gdm_eps*(1.-exp(-u_gdm)));</code>,
+   guarded by <code>if (pba-&gt;gdm_eps != 0.)</code>. The snippet would not compile
+   as-is against that fork.</li>
+<li><strong>The Gate 1a claim is not in the code shown.</strong> The screenshot claims
+   <code>gdm_eps == 0</code> ⇒ factor = 1.0, bitwise-identical to stock CLASS. The
+   snippet replaces the guarded analytic line with an <em>unconditional</em>
+   table call and shows no eps==0 guard, no missing-table fallback, and no
+   function body. As written, Gate 1a preservation is asserted, not
+   implemented.</li>
+<li><strong>A second site must be changed too, and neither Gemini text mentions
+   it.</strong> The fork also uses the analytic factor at a = 1 for the density
+   normalisation correction (background.c ~line 1101, <code>T1_gdm</code>). Replacing
+   only the first site leaves the normalisation using the old T(1) while
+   the evolution uses the table — an inconsistency that would shift
+   rho_A today / Omega_m(0) and break the exact closure the D2 run
+   verified, producing a spurious χ² shift that looks like a result.</li>
+<li><strong>No new physics / no unification content.</strong> A table lookup vs. a closed
+   form for the same rho_A(a) changes numerics, not dynamics: no new term
+   in the action, no δQ, no matter/gauge sector. Against the project's
+   Rule 30 benchmark it derives nothing, inputs the same exchange law in a
+   new format, and touches none of the unification requirements. It does
+   not solve anything toward a unified field theory.</li>
+</ol>
+<h2>Verdict, in one line for Tim</h2>
+<p>What his AI gave him is a re-packaging instruction, not a new calculation:
+drop-in of the same factor as a table; if the table is built from his own
+printed law the answers (gates, χ² = 24.87 / 24.68) will not move except by
+interpolation noise, and if it is meant to come from a new phase-boundary
+model, he needs to send that model and the table itself — neither was in
+the email.</p>
+<h2>Delivery note</h2>
+<p>No copy was sent to Tim from the Muse mailbox in this turn. The standing
+Tim-project route is one copy from Calvin's Hotmail, PDF attached, verified
+in Sent Items (Project Rules §A.1–2); sending a second, Muse-mailbox copy
+here would risk the duplicate-send failure already recorded on Dec 16.
+This analysis is filed here, ready to go out by that route.</p>
+<hr>
+<p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-snippet-analysis.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+</main>
+</body>
+</html>

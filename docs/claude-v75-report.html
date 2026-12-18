@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fact-Check: Version 7.5 — full report (Muse) — Tim Project Documents</title>
+<meta name="description" content="58 claims: 9 hold, 22 partly, 17 don&#x27;t, 10 can&#x27;t verify.">
+<meta property="og:title" content="Fact-Check: Version 7.5 — full report (Muse) — Tim Project Documents">
+<meta property="og:description" content="58 claims: 9 hold, 22 partly, 17 don&#x27;t, 10 can&#x27;t verify.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>Fact-Check: Version 7.5 — full report (Muse)</h1>
+<p>Muse's document · 2026-12-11</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-v75-report.pdf">Download the original file (PDF)</a></p>
+<p><span class="badge">Operative</span><span class="meta">58 claims: 9 hold, 22 partly, 17 don&#x27;t, 10 can&#x27;t verify.</span></p>
+<hr>
+<h1>Independent Fact-Check</h1>
+<h2>"The Superfluid Pressure &amp; Geometric Knot Model of Space-Time (Version 7.5 Final)" — Tim Brown</h2>
+<p><strong>Independent fact-check prepared for Calvin Johns — December 11, 2026</strong></p>
+<p><strong>Basis of this report:</strong> the complete Version 7.5 Final document, received as the attachment <code>Superfluid_Knot_Model_v7_5.txt</code> (21,514 bytes, ending "END OF DOCUMENT — VERSION 7.5 FINAL"). Every formula, number, named experiment, date, and factual assertion in the complete text was checked — §1 through §9.4, line by line. <em>Methods note: an earlier draft of this check was prepared from a truncated email-body copy of the paper; at Calvin's direction that draft was discarded and its conclusions withdrawn. This report is a single, fresh assessment of the complete document only.</em></p>
+<p><strong>Verdicts used:</strong> <strong>HOLDS UP</strong> (matches published data/theory) · <strong>PARTLY</strong> (partly right, or a right number with a wrong or borrowed reason) · <strong>DOESN'T HOLD UP</strong> (contradicted by data, by established theory, or by the paper itself) · <strong>CAN'T BE VERIFIED</strong> (nothing given that could be checked — no data, no code, no derivation, or too vague to test).</p>
+<hr />
+<h2>Methods — what was actually consulted</h2>
+<p>Tim's own test, in his texts to Calvin, was: <em>"put it in your most advanced AI and test it against the current standard model of physics and see which one is better."</em> That is exactly what was done — except that an AI's say-so is not a test, so every check below is mechanical: recompute the arithmetic from the paper's own formulas, and look the constants up in the databases physicists actually use.</p>
+<p><strong>Databases and primary sources used (all opened during this check):</strong></p>
+<ul>
+<li><strong>Particle Data Group (PDG), <em>Review of Particle Physics</em> (2026 edition, live at pdg.lbl.gov)</strong> — particle masses, widths, lifetimes, quark masses, LEP exclusion limits.</li>
+<li><strong>NIST / CODATA 2022</strong> (physics.nist.gov) — the fine-structure constant and fundamental constants.</li>
+<li><strong>arXiv &amp; NASA ADS literature</strong> — the peer-reviewed papers cited throughout. (The ADS web interface returned no readable text to this reader; papers were read via arXiv and publisher pages instead. Noted here rather than skipped silently.)</li>
+<li><strong>ESA Gaia mission pages &amp; the Gaia DR4 "Content and Properties" release paper</strong> — DR3/DR4 release dates, catalogue contents, binary counts.</li>
+<li><strong>CERN / CMS publications</strong> — the 2026 CMS dijet contact-interaction analysis (CMS-EXO-24-011).</li>
+<li><strong>Planck Legacy Archive (pla.esac.esa.int) &amp; Planck published values</strong> — H₀, CMB acoustic-scale results.</li>
+<li><strong>Fermilab Muon g−2 (final 2025 result) &amp; the Muon g−2 Theory Initiative 2025 White Paper</strong> — via Fermilab/APS reporting.</li>
+<li><strong>LIGO / GW Open Science Center (gwosc.org)</strong> — gravitational-wave results.</li>
+<li><strong>Journals &amp; publishers</strong> — <em>The Astrophysical Journal</em>, <em>MNRAS</em> (Oxford Academic), <em>Physics Letters B</em>, NRAO lens pages, IOP.</li>
+</ul>
+<p><strong>Recomputation:</strong> every checkable number was recomputed with an independent script, preserved with this report as <code>computations.py</code> / <code>computations.txt</code> and summarized in Appendix A.</p>
+<hr />
+<h2>The bottom line, up top</h2>
+<p>Tim, the effort is real and parts of the homework are genuinely good. The knot mathematics quoted in §6 is real published mathematics. Several famous measured numbers are copied accurately. The paper even gets a very current fact right: Gaia DR4 really was released on December 2, 2026, nine days before this check.</p>
+<p>But the paper's central claim — a <strong>zero-parameter</strong> derivation of gravity, time, the particle spectrum, and α that <strong>beats the Standard Model</strong> — <strong>does not hold up</strong>, for reasons that can each be shown with numbers:</p>
+<ol>
+<li><strong>The flagship constant is wrong by the standards of the field it challenges.</strong> The model's α⁻¹ = 137.1745; the measured value is 137.035999177, known to ten decimal places. The miss is ~<strong>6.3 million experimental error bars</strong>, and the paper closes it with an admitted after-the-fact patch ("0.10% core elastic compression") — in a paper titled <em>Zero-Parameter</em>.</li>
+<li><strong>Where the paper matches relativity, it is because relativity was pasted in.</strong> The master clock formula <em>is</em> Einstein's factor √(1 − 2GM/rc² − v²/c²) with a pressure label on it. GPS, Mercury, and light-bending then "come out right" the way an answer key comes out right when it's copied into the exam.</li>
+<li><strong>Where the paper predicts something new, it is wrong or excluded.</strong> Its mass ladder predicts a fourth charged lepton at 10.3 GeV; LEP excluded any such particle below ~100 GeV. Its own muon g−2 value sits ~3,300 error bars from Fermilab's final measurement — while the actual Standard Model prediction (2025) agrees with that measurement to 0.6 error bars.</li>
+<li><strong>The newest section (§9.4) repeats the pattern.</strong> The Gaia DR4 release date is right, but the "22.8M physical binaries" mislabels the catalogue, the claimed boost range "γ ~ 1.32–2.07" appears in no published paper, the boosts quoted are 2023–2026 <strong>DR3</strong> results attributed to a nine-day-old DR4, and the lensing numbers (0.3954″ / 0.3943″) match neither named lens system — and don't even subtract to the paper's own claimed difference.</li>
+<li><strong>Most of the framework is prior art, uncredited.</strong> Superfluid vacuum (Volovik), superfluid dark matter (Berezhiani–Khoury), gravity from thermodynamics (Jacobson), the inward "river" of space (Painlevé–Gullstrand, 1921), the optical metric (Gordon, 1923), Schwinger's α/2π (1948), Kelvin's vortex atoms (1867) and Kelvin waves (1880). Standing on published work is normal science; presenting it as a new unified theory is not.</li>
+<li><strong>"Gemini verified it" is not verification.</strong> The paper was assembled with an AI that also graded it ("All Verified," "99.9% match"). A chatbot will produce that table whether the numbers are right or not — in this paper, both kinds sit side by side, formatted identically. Verification is what this report does instead: arithmetic, databases, and error bars.</li>
+</ol>
+<p><strong>Scoreboard: 58 distinct claims checked — 9 hold up, 22 are partly right, 17 don't hold up, 10 can't be verified.</strong> The holds are almost all accurate <em>quotations</em> of other people's results. Every load-bearing <em>derivation</em> fails at the precision the field works at.</p>
+<hr />
+<h2>1. How to read this report</h2>
+<ul>
+<li><strong>Error bar / "sigma" (σ):</strong> every measurement carries a margin. Physicists state it in sigmas. 5σ is the "we're sure" line. A prediction thousands or millions of sigmas away is not "close" — it is wrong, even if the percent difference looks tiny. Several quantities here (α, electron g−2) are among the most precisely measured numbers in all of science, so percent-grading ("99.9% match") badly misleads.</li>
+<li><strong>Predicted vs. fitted vs. quoted:</strong> a <em>prediction</em> is produced before looking at the answer; a <em>fit</em> inserts the answer as an input; a <em>quotation</em> copies a published result. Only the first tests a theory. This report tags which is which.</li>
+<li><strong>Prior art:</strong> an idea published earlier by someone else. Using it is fine; claiming it as new is not.</li>
+</ul>
+<p>Each claim gets: <strong>what the paper says → what the check found → verdict → one plain-English line.</strong></p>
+<hr />
+<h2>2. Scoreboard — every claim, one line each</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Claim (paper section)</th>
+<th>Compared against</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Space is a high-pressure elastic superfluid; no drag below a critical speed (§1.1)</td>
+<td>Lab superfluids; Volovik's superfluid vacuum</td>
+<td>CAN'T BE VERIFIED as stated — a postulate whose later numbers contradict it (see #11)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Gravity is pressure pushing matter toward low-pressure sinks (§1.2)</td>
+<td>GR; river model (1921)</td>
+<td>PARTLY — a known re-description of Einstein, not a new mechanism; no force law derived</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Time is local fluid pressure; time stops at zero pressure (§1.3)</td>
+<td>GR clock effects</td>
+<td>PARTLY — relativity's results renamed; the only formula given is relativity's</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Photons = corkscrew waves; leptons = trefoil knots; quarks = Borromean braids (§1.4)</td>
+<td>Standard Model spectrum</td>
+<td>CAN'T BE VERIFIED — a picture; no computed energy is ever compared to a measured mass</td>
+</tr>
+<tr>
+<td>5</td>
+<td>The four-part "master fluid equation" system (§2)</td>
+<td>Gross–Pitaevskii / Madelung fluid theory</td>
+<td>DOESN'T HOLD UP as a working theory — real borrowed terms collaged; key symbols undefined; nothing is ever derived from it</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Sound-speed lock c_s = c/√3 via B = μ/3 (§2)</td>
+<td>ΛCDM early-universe plasma</td>
+<td>PARTLY — c/√3 is real textbook physics; the B = μ/3 route is asserted, and a fluid with shear stiffness is a contradiction in terms</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Time-signature lock τ = t₀√(P_local/P₀) (§2, §3.1)</td>
+<td>GR + SR</td>
+<td>PARTLY — internally consistent, but it is relativity's formula relabeled</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Solar pressure drop 4.2412 ppm → clock effect 2.1206 ppm (§3.1)</td>
+<td>GR solar redshift</td>
+<td>PARTLY — right ballpark; the paper's own formula with standard solar constants gives 4.2451 → 2.1226 ppm</td>
+</tr>
+<tr>
+<td>9</td>
+<td>At v = c and at the horizon P = 0, time stops; knot crystal avoids singularities (§3.2)</td>
+<td>GR; Hawking radiation</td>
+<td>PARTLY — the limits are relativity's, true by construction; the "crystal" core is asserted, not shown</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Subatomic particles oscillate at ~10²⁰–10²⁴ Hz (§3.1)</td>
+<td>Compton frequencies (PDG masses)</td>
+<td>PARTLY — right ballpark (electron 1.24×10²⁰ Hz, proton 2.27×10²³ Hz), but it does no work in any derivation</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Landau critical velocity v_L = c, so laboratories feel zero drag (§4.1)</td>
+<td>Landau criterion; the paper's own §2</td>
+<td>DOESN'T HOLD UP — the paper's own sound speed (c/√3) caps v_L below c (Conflict C3); in real superfluid helium v_L ≈ 58 m/s</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Vortex threshold Ω_c ≈ 10⁻³⁵ rad/s; galaxies exceed it by 10¹⁹ (§4.2)</td>
+<td>Feynman–Onsager vortex law</td>
+<td>CAN'T BE VERIFIED — Ω_c needs m_bit and a₀, never given values anywhere</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Earth moves at ~30 km/s = 0.01% of c (§4.1)</td>
+<td>Measured orbital speed 29.78 km/s</td>
+<td>HOLDS UP — correct</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Electromagnetism is a 90° elastic twist of the medium (§5.1)</td>
+<td>Maxwell/QED</td>
+<td>DOESN'T HOLD UP as a derivation — an analogy; Maxwell's equations never come out of it</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Entanglement is a shared vortex filament fixing both particles instantly (§5.2)</td>
+<td>Bell tests; no-signaling theorem</td>
+<td>DOESN'T HOLD UP as an explanation — reproduces no Bell-test numbers; never addresses no-signaling</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Knot ropelengths 16.374 / 21.17 / 23.55 / 28.30 (§6.1)</td>
+<td>Published tight-knot tables</td>
+<td>HOLDS UP (as mathematics) — the real published values, within numerical noise</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Mass ∝ (L/R)^(4/3); the 6₁ ratio 2.07 "matches" the down/up quark ratio 2.16 (§6.1)</td>
+<td>PDG quark masses</td>
+<td>PARTLY — arithmetic right; the "match" is 4.2% off, and no particle mass is ever actually computed from the scaling</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Trefoil writhe Wr = 3 → Berry phase π → spin-½ (§6.2)</td>
+<td>Published knot geometry; SU(2)</td>
+<td>DOESN'T HOLD UP — the real ideal-trefoil writhe is ≈ 3.41, which breaks the paper's own phase argument</td>
+</tr>
+<tr>
+<td>19</td>
+<td>α_geom⁻¹ = (8π/3)(16.374) = 137.1745 (§6.3)</td>
+<td>CODATA 2022: 137.035999177</td>
+<td>DOESN'T HOLD UP — arithmetic correct; result is 0.1011% off, ≈ 6.3 million error bars</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Muon from the ladder: 105.655 MeV, "99.997% match" (§6.3)</td>
+<td>PDG: 105.6583755 MeV</td>
+<td>PARTLY — close in percent, ~1,470 error bars away, and only lands there using the wrong α</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Tau from the ladder: 1,787.96 MeV, "99.38% match" (§6.3)</td>
+<td>PDG: 1,776.86 MeV</td>
+<td>DOESN'T HOLD UP — 11.1 MeV high, ~93 error bars</td>
+</tr>
+<tr>
+<td>22</td>
+<td>A 4th lepton at 10,304.63 MeV "snaps apart" at a cavitation floor (§6.3)</td>
+<td>LEP exclusions (PDG)</td>
+<td>DOESN'T HOLD UP — LEP excluded such a particle below ~100,000 MeV; the cavitation rescue is never calculated</td>
+</tr>
+<tr>
+<td>23</td>
+<td>The 6₁ knot also "matches heavy meson/glueball spectra" (§6.1)</td>
+<td>PDG / lattice QCD spectra</td>
+<td>CAN'T BE VERIFIED — no meson or glueball number is ever produced to compare</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Charge = knot handedness; annihilation = knots untying (§7.1)</td>
+<td>QED</td>
+<td>CAN'T BE VERIFIED — qualitative picture; Coulomb's 1/r² law is claimed, not derived</td>
+</tr>
+<tr>
+<td>25</td>
+<td>a_e = 0.00116024, "99.95% match" (§7.1)</td>
+<td>QED vs experiment</td>
+<td>PARTLY — it is Schwinger's 1948 α/(2π) with the wrong α; ~4.5 million error bars off; the printed Biot–Savart integral is never evaluated</td>
+</tr>
+<tr>
+<td>26</td>
+<td>a_μ: torsion adds +6.2×10⁻⁶, "matching Fermilab 0.001165920705" (§7.1)</td>
+<td>Fermilab final (2025); SM 2025 prediction</td>
+<td>DOESN'T HOLD UP — the paper's own addition gives 0.00116644; its §9.1 value 0.0011664 is ~3,300 error bars from measurement</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Parity violation from "kinematic helicity" (§7.2)</td>
+<td>Standard Model weak force</td>
+<td>DOESN'T HOLD UP as a derivation — renames the known left-handedness; produces no W mass, no G_F</td>
+</tr>
+<tr>
+<td>28</td>
+<td>A WKB integral derives G_F and the neutron lifetime 878.4 s (§7.2)</td>
+<td>PDG neutron data</td>
+<td>DOESN'T HOLD UP as a derivation — the integral is never evaluated; 878.4 s is the published bottle value, quoted; and it is the mean lifetime, not the "half-life" the paper calls it (half-life ≈ 609 s)</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Q_β = 0.7823 MeV (§7.2)</td>
+<td>PDG masses</td>
+<td>HOLDS UP as a number — but computed from PDG particle masses, not from knots</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Neutrino flavors = Kelvin-wave modes m = 1, 2, 3 → PMNS oscillations (§7.2)</td>
+<td>Measured oscillation parameters</td>
+<td>DOESN'T HOLD UP — produces none of the measured numbers (two Δm² values, three mixing angles)</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Healing length ξ₀ ≤ 10⁻²¹ m, matching "CMS 2026 dijet bounds &lt; 10⁻²⁰ m" (§7.3)</td>
+<td>CMS-EXO-24-011 (2026)</td>
+<td>PARTLY — the CMS paper is real and its limits do correspond to ~0.5–1.2×10⁻²⁰ m; but they bound quark substructure — they do not detect a fluid, and the same data fit standard physics</td>
+</tr>
+<tr>
+<td>32</td>
+<td>String tension σ ≈ 1 GeV/fm (§7.3)</td>
+<td>QCD</td>
+<td>HOLDS UP — the real QCD value (quoted, not derived)</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Gravitational waves are transverse shear waves at c, "matching LIGO waveforms" (§7.4)</td>
+<td>LIGO/Virgo (GWOSC)</td>
+<td>PARTLY — the speed matches (measured to 1 part in 10¹⁵); no waveform or polarization is ever computed</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Galaxy rotation: v = √(GM/r + v_vortex²), flat at ~220 km/s "without dark matter" (§8.1)</td>
+<td>MOND; superfluid DM; ΛCDM</td>
+<td>DOESN'T HOLD UP as a prediction — v_vortex = 220 km/s is inserted by hand and <em>is</em> the observed answer; the logarithmic-EOS superfluid idea is 2015 prior art</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Milky Way at 50 kpc: 231.4 km/s vs 71.8 Newtonian (§9.1)</td>
+<td>Gaia-era rotation curves</td>
+<td>PARTLY — the arithmetic √(71.8² + 220²) = 231.4 checks; both inputs are chosen, not derived</td>
+</tr>
+<tr>
+<td>36</td>
+<td>The universe is a pocket in a tidal stream between two mega-black holes (§8.2)</td>
+<td>Any observable</td>
+<td>CAN'T BE VERIFIED — no observable consequence is computed</td>
+</tr>
+<tr>
+<td>37</td>
+<td>Baryon asymmetry from ambient helicity, "no ad-hoc CP violation needed" (§8.2)</td>
+<td>Measured n_B/n_γ ≈ 6×10⁻¹⁰; Sakharov conditions</td>
+<td>CAN'T BE VERIFIED — the measured value is never produced</td>
+</tr>
+<tr>
+<td>38</td>
+<td>CMB acoustic peaks from sound at c/√3 (§8.2)</td>
+<td>Planck / ΛCDM peak fit</td>
+<td>PARTLY — c/√3 is the textbook plasma sound speed (minus the baryon correction the paper omits); the full peak pattern is a precision ΛCDM fit, not an output of this model</td>
+</tr>
+<tr>
+<td>39</td>
+<td>Hubble tension "~67.4 vs ~73.5" explained by stream stretching (§8.2)</td>
+<td>Planck 67.4 ± 0.5; SH0ES 73.04 ± 1.04</td>
+<td>PARTLY — 67.4 is Planck's real value; SH0ES published 73.04, not 73.5; the model computes no expansion rate in any direction</td>
+</tr>
+<tr>
+<td>40</td>
+<td>Sky axis 1: expansion axis (280°, −15°), ~9% variation (§8.2)</td>
+<td>Migkas et al. 2021</td>
+<td>HOLDS UP as a quotation — exact, including the 9%</td>
+</tr>
+<tr>
+<td>41</td>
+<td>Sky axis 2: spin dipole (174.6°, +4.8°) (§8.2)</td>
+<td>Shamir's published axes</td>
+<td>CAN'T BE VERIFIED — matches no published table found; Shamir's axes are published in equatorial coordinates and convert to ≈ (98°, +10°); his results are also contested</td>
+</tr>
+<tr>
+<td>42</td>
+<td>Sky axis 3: CMB "axis of evil" (260°, +60°) (§8.2)</td>
+<td>Land &amp; Magueijo 2005</td>
+<td>HOLDS UP as a quotation — their (−100°, +60°) is the same direction (−100° ≡ 260°)</td>
+</tr>
+<tr>
+<td>43</td>
+<td>The three axes (73.9° / 76.7° / 83.5° apart) form one "helical trail" (§8.2)</td>
+<td>The three source papers</td>
+<td>DOESN'T HOLD UP — the separation arithmetic is exactly right (recomputed), but three unrelated, individually contested anomalies are not one structure; the section calls them "orthogonal," which would be 90°</td>
+</tr>
+<tr>
+<td>44</td>
+<td>Instrument credits: expansion axis "(Chandra/XMM-Newton)", CMB axis "(WMAP/Planck)" (§8.2)</td>
+<td>The source papers</td>
+<td>HOLDS UP — Migkas et al. did use XMM-Newton/Chandra; the axis of evil is a WMAP result re-examined with Planck</td>
+</tr>
+<tr>
+<td>45</td>
+<td>Sun's Schwarzschild radius 2,953.34 m (§9.1)</td>
+<td>2GM/c²</td>
+<td>HOLDS UP — recomputed exactly</td>
+</tr>
+<tr>
+<td>46</td>
+<td>Light bending 1.7496″; Mercury 42.98″/century; GPS +38.62 µs/day (§9.1)</td>
+<td>GR's measured values</td>
+<td>PARTLY — all three are the real GR values; they emerge because GR's formula was inserted (Conflict B5)</td>
+</tr>
+<tr>
+<td>47</td>
+<td>LHC: protons at γ ≈ 7,460; P_local ~ 1.8×10⁻⁸ P₀ (§9.2)</td>
+<td>SR at 7 TeV</td>
+<td>PARTLY — γ and v/c are exactly right; the "pressure" figure is the SR identity 1/γ² restated</td>
+</tr>
+<tr>
+<td>48</td>
+<td>W/Z/top/Higgs debris "snaps back in ~10⁻²⁵ s" (§9.2)</td>
+<td>PDG lifetimes</td>
+<td>PARTLY — right ballpark for W, Z, top (2.6–4.9×10⁻²⁵ s); the Higgs lives ~1.6×10⁻²² s, a thousand times longer</td>
+</tr>
+<tr>
+<td>49</td>
+<td>Simulation: single trefoil relaxes E = 4520.17 → 48.02, P_min = 0.16205 P₀ (§9.3)</td>
+<td>Reproducibility standard</td>
+<td>CAN'T BE VERIFIED — no code, no data, no parameter values; a 32³ grid is also very coarse for a knot core</td>
+</tr>
+<tr>
+<td>50</td>
+<td>Simulation: two-knot collision conserves energy "to 99.9943%" (§9.3)</td>
+<td>Numerical-methods practice</td>
+<td>CAN'T BE VERIFIED — no code or data; and split-step Fourier integrators conserve energy to high precision <em>by construction</em>, so the number would not evidence the physics even if the run were shared</td>
+</tr>
+<tr>
+<td>51</td>
+<td>"Gaia DR4 (Released Dec 2, 2026)" (§9.4)</td>
+<td>ESA</td>
+<td>HOLDS UP — DR4 was released 2 December 2026, 66 months of data, 2.8 billion sources</td>
+</tr>
+<tr>
+<td>52</td>
+<td>DR4 contains "22.8M physical binaries" (§9.4)</td>
+<td>Gaia DR4 Content &amp; Properties paper</td>
+<td>PARTLY — the real catalogue has ~33M non-single-star entries, 5.9M two-body orbits and ~23M resolved pairs; "22.8M" garbles the resolved-pairs figure, resolved pairs are not all physical binaries, and the gravity-test samples in the literature number ~10⁴ stars, not tens of millions</td>
+</tr>
+<tr>
+<td>53</td>
+<td>Wide binaries &gt; 3,000 AU show a velocity boost "γ ~ 1.41," matching reports (§9.4)</td>
+<td>Chae 2023; Chae et al. 2026; Banik et al. 2024; Cookson et al. 2026</td>
+<td>PARTLY — γ ≈ 1.43 is Chae's <strong>DR3 acceleration</strong> boost (the <em>velocity</em> boost is √γ ≈ 1.19); the literature is split down the middle — Banik et al. prefer Newton at 19σ, Cookson et al. find no boost in high-purity samples</td>
+</tr>
+<tr>
+<td>54</td>
+<td>"Newly reported Gaia DR4 wide-binary boosts (γ ~ 1.32–2.07)" (§9.4)</td>
+<td>Publication record</td>
+<td>DOESN'T HOLD UP — no published analysis reports a 1.32–2.07 range; the highest published γ is 1.60 (+0.24) — and every boost quoted is from DR3-era work. DR4 was nine days old at compilation; no DR4 wide-binary gravity analysis exists</td>
+</tr>
+<tr>
+<td>55</td>
+<td>These boosts are ones "standard Dark Matter cannot explain" (§9.4)</td>
+<td>Galactic dynamics</td>
+<td>DOESN'T HOLD UP as framing — dark matter was never expected to affect wide binaries: the DM mass inside a 3,000-AU orbit is ~10⁻⁷ solar masses (recomputed). The actual contest is Newton vs. MOND, and half the literature finds Newton sufficient</td>
+</tr>
+<tr>
+<td>56</td>
+<td>Tie-breaker: prograde wide binaries will outrun retrograde ones (§9.4)</td>
+<td>MOND external-field-effect literature</td>
+<td>PARTLY — a genuinely directional, in-principle-testable prediction (credit for sticking its neck out), but no size for the effect is computed (galactic shear across 3,000 AU is ~0.4 m/s against ~200–400 m/s orbital speeds), orientation-dependent gravity is already MOND-EFE territory, and no current dataset can decide it</td>
+</tr>
+<tr>
+<td>57</td>
+<td>VLBI lenses: a 1.159 mas bending split between 0.3954″ and 0.3943″ (§9.4)</td>
+<td>Measured lens separations</td>
+<td>DOESN'T HOLD UP — B0218+357's images are 0.335″ apart and PKS 1830-211's ~1″; the paper's figures match neither system, and its own two numbers subtract to 1.100 mas, not 1.159</td>
+</tr>
+<tr>
+<td>58</td>
+<td>The "superfluid lensing tension" (§9.4)</td>
+<td>Mistele, McGaugh &amp; Hossenfelder 2022</td>
+<td>PARTLY — the tension is real <em>published</em> criticism of superfluid dark matter (its mass runs into strong-lensing data); the paper echoes it without credit and answers it with "calibrating" a coupling — one more free parameter</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Totals: 58 claims — 9 HOLDS UP · 22 PARTLY · 17 DOESN'T HOLD UP · 10 CAN'T BE VERIFIED.</strong></p>
+<hr />
+<h2>3. Section-by-section check</h2>
+<h3>§1 — Core postulates</h3>
+<p><strong>§1.1 The medium.</strong> Space as a zero-viscosity, high-pressure <em>elastic</em> superfluid. Superfluids are real, and the Landau criterion is real. But a fluid, by definition, has zero static shear stiffness — it cannot carry the transverse waves the paper needs light to be (c = √(μ/ρ₀) requires μ ≠ 0, a solid's property). The paper needs the medium to be liquid and solid at once and never faces it; 19th-century elastic-aether theories wrecked on exactly this rock, and modern resonator experiments bound any such medium's light-speed anisotropy to ~10⁻¹⁸. <strong>CAN'T BE VERIFIED as stated.</strong>
+<em>Plain English: the starting picture is legitimate to imagine — physicists have imagined it for a century — but it contains a contradiction (liquid vs. solid) that the paper never addresses.</em></p>
+<p><strong>§1.2 Mass as a low-pressure sink.</strong> Gravity as an inward push. The inward-flow picture already exists inside standard relativity: in Painlevé–Gullstrand coordinates (1921), space is describable as flowing inward at the escape velocity √(2GM/r) — the "river model" (Hamilton &amp; Lisle 2008). That is a <em>re-description of Einstein's equations</em>, not a new mechanism, and the paper never derives a force law from pressure; every number comes from the relativity formula inserted in §3.1. <strong>PARTLY.</strong></p>
+<p><strong>§1.3 Time as pressure.</strong> As a relabeling of relativity's clock effects (slowing near mass, freezing at horizons) it is consistent; as a mechanism it is circular, because the only quantitative form ever given is relativity's factor with P_local/P₀ defined to equal it. <strong>PARTLY.</strong></p>
+<p><strong>§1.4 Particles as knots.</strong> Kelvin proposed vortex-knot atoms in 1867; the image is honorable. But no knot is ever assigned a computed energy and set against a measured particle mass anywhere in the paper — the §6 formulas (checked below) do not do it either. <strong>CAN'T BE VERIFIED.</strong>
+<em>Plain English: a picture becomes a theory when it produces a number that could come out wrong. Mostly, this one doesn't.</em></p>
+<h3>§2 — The master equation</h3>
+<p>The four-part system mixes a Navier–Stokes-style momentum equation, a Bohm "quantum pressure" term (genuine Gross–Pitaevskii/Madelung mathematics, borrowed), a shear coupling, a continuity equation with a mass-sink term, and an energy functional E[ψ, u].</p>
+<p><em>Check:</em> ψ is never defined. Γ, κ, μ, ρ₀ are never given values. No later result in the paper is derived from this system — not α, not the ladder, not the rotation curve; each arrives by its own separate assertion. A "master equation" that is never used masters nothing. The sound-speed lock c_s = c/√3 is real physics (the photon-baryon plasma of the early universe), but the stated route (B = μ/3) is asserted, and it quietly contradicts §1.1: bulk modulus is a fluid property, shear modulus μ is not. <strong>Verdicts: system DOESN'T HOLD UP as a working theory; c_s lock PARTLY.</strong>
+<em>Plain English: the big equation on page 2 is decoration. Every result in the paper comes from somewhere else.</em></p>
+<h3>§3 — Gravity and time</h3>
+<p><strong>§3.1</strong> The formula τ = t₀√(1 − 2GM/rc² − v²/c²) is the standard weak-field GR × SR clock factor. Built from it, the solar numbers land near GR's — but not on the paper's own digits: with standard solar constants the paper's formula gives a pressure drop of <strong>4.2451 ppm</strong> and a clock effect of <strong>2.1226 ppm</strong>, not the printed 4.2412 / 2.1206 (Conflict C9). The claim that particles oscillate at 10²⁰–10²⁴ Hz is the right ballpark for Compton frequencies (electron 1.24×10²⁰ Hz; proton 2.27×10²³ Hz — recomputed) but plays no derived role. <strong>PARTLY.</strong></p>
+<p><strong>§3.2</strong> "Time stops at v = c and at the horizon" is relativity, true here by construction. The singularity-avoiding "superfluid crystal" core is asserted with no calculation; Hawking radiation is named but never used quantitatively. <strong>PARTLY.</strong></p>
+<h3>§4 — The no-wind paradox</h3>
+<p><strong>§4.1</strong> Sets the Landau critical velocity v_L = c by fiat ("min[ε(p)/p] = c"). Two problems. (i) In the one real superfluid we can measure, helium, v_L ≈ 58 m/s — set by the roton spectrum, nowhere near any wave speed of the medium. (ii) The Landau velocity is the <em>minimum</em> over all excitation branches; the paper's own §2 gives the medium a sound branch at c/√3 ≈ 0.577c, which caps v_L at c/√3 by the paper's own numbers (Conflict C3). Earth at 30 km/s (0.01% of c — that figure is correct) would feel no drag either way, but the claimed <em>proof</em> is internally broken. <strong>DOESN'T HOLD UP.</strong></p>
+<p><strong>§4.2</strong> Ω_c = [ħ/(m_bit R²)] ln(R/a₀): with m_bit and a₀ never assigned, Ω_c can be placed anywhere; the printed "~10⁻³⁵ rad/s" and "19 orders of magnitude" cannot be checked and explain nothing until the constants exist. (The galactic spin figure itself, ~1.4×10⁻¹⁶ rad/s, recomputes correctly.) <strong>CAN'T BE VERIFIED.</strong>
+<em>Plain English: a speed limit and a threshold are announced, but the numbers that would set them are never supplied — so both claims are unfalsifiable as printed.</em></p>
+<h3>§5 — Electromagnetism and entanglement</h3>
+<p><strong>§5.1</strong> E and B as perpendicular elastic twists is a suggestive analogy (real EM waves do have E ⊥ B), but Maxwell's equations — the actual content of electromagnetism — are never derived: no Gauss law, no Faraday law, no wave equation from the medium's equations. <strong>DOESN'T HOLD UP as a derivation.</strong></p>
+<p><strong>§5.2</strong> A shared filament that fixes both particles' orientations at formation is a local hidden-variable picture. Bell tests (loophole-free since 2015) exclude pre-set local properties of that kind, and the no-signaling theorem forbids any controllable instant influence; the paper engages neither, and reproduces no Bell correlation number. <strong>DOESN'T HOLD UP as an explanation.</strong>
+<em>Plain English: these two sections rename known physics in fluid words. Renaming is not deriving.</em></p>
+<h3>§6 — Mass, spin, and alpha from knots</h3>
+<p><strong>§6.1 Ropelengths.</strong> The tight-knot values are real: trefoil L/R ≈ 16.37 (published bound 16.372), figure-eight ≈ 21.2, and the 5₁/6₁ figures sit inside the published numerical spread. <strong>HOLDS UP as mathematics.</strong> The mass law m ∝ (L/R)^(4/3) reproduces its printed ratios (1.41, 1.62, 2.07 — recomputed exactly), but the exponent 4/3 is asserted, the ratios are compared to a quark-mass ratio (2.16, PDG) they miss by 4.2%, and no absolute particle mass is ever computed from the scaling. The further claim that 6₁ "matches heavy meson/glueball spectra" comes with no numbers at all. <strong>PARTLY / CAN'T BE VERIFIED (spectra claim).</strong></p>
+<p><strong>§6.2 Writhe and spin.</strong> The argument needs the ideal trefoil's writhe to be exactly 3 so that Φ = π·Wr ≡ π (mod 2π). The published ideal-trefoil writhe is ≈ <strong>3.41</strong> (near 24/7), giving Φ ≈ 1.41π ≠ π — the argument collapses on the correct number from its own field (Conflict C4). Separately, spin-½ in real physics comes from the rotation group's double cover and applies to point particles with no internal structure at all. <strong>DOESN'T HOLD UP.</strong></p>
+<p><strong>§6.3 Alpha and the ladder.</strong> (8π/3)·16.374 = 137.1745 — arithmetic exact. Against CODATA's 137.035999177 ± 0.000000021, that is +0.1011%, ≈ <strong>6.3 million error bars</strong> — and §6.3 calls the measured 137.036 "exact," which no measurement is (Conflict C8). The 0.10% gap is closed by "core elastic compression," an uncomputed patch (Conflict C2). The ladder E_n = m_e[1 + (3/2)α⁻¹Σk⁴]: with the paper's α it gives the muon at 105.655 MeV (−0.0032%, but ~1,470 error bars, since the muon mass is known to 2.3×10⁻⁶ MeV); with the <em>real</em> α it gives 105.549 MeV (−0.104%) — the formula needs the wrong α to land where it lands. The tau comes out 1,787.96 vs. 1,776.86 MeV (~93 error bars). The n = 3 rung predicts a 10.3 GeV charged lepton; LEP excluded new charged leptons below ≈ 100.8–102.6 GeV, and the "cavitation floor" that removes it is invoked, never computed. <strong>α: DOESN'T HOLD UP. Muon: PARTLY. Tau: DOESN'T HOLD UP. 4th lepton: DOESN'T HOLD UP.</strong>
+<em>Plain English: this is the paper's engine room, and it's where it fails hardest. The one constant it "derives" is off by six million error bars, and the one new particle it predicts was ruled out before some of its readers were born.</em></p>
+<h3>§7 — The four forces</h3>
+<p><strong>§7.1 g−2.</strong> The electron value 0.00116024 is exactly α_geom/(2π) — Schwinger's 1948 one-loop term with the paper's wrong α substituted. Experiment: 0.00115965218059; full QED: 0.001159652181643 — theory and experiment agree to more than ten significant figures (see §4 of this report). The paper's value is ~4.5 million error bars off, and the Biot–Savart double integral printed above it is never evaluated. For the muon, §7.1 says a torsion term of +6.2×10⁻⁶ brings the base 0.00116024 to "match Fermilab's 0.001165920705." The addition actually gives <strong>0.00116644</strong>, and §9.1 prints the model's value as <strong>0.0011664</strong> — ~3,300 error bars from Fermilab's final result (Conflict C1). The delta that would have worked is 5.68×10⁻⁶. <strong>a_e: PARTLY (real formula, wrong input). a_μ: DOESN'T HOLD UP.</strong></p>
+<p><strong>§7.2 Weak force.</strong> "Kinematic helicity" renames the weak force's known left-handedness without producing the W mass (80.37 GeV), G_F, or any decay rate. The neutron section never evaluates its WKB integral; the quoted 878.4 s is the published <em>bottle</em> lifetime, and the paper mislabels this mean lifetime a "half-life" (the half-life is ≈ 609 s — Conflict C6). Q_β = 0.7823 MeV is correct — computed from PDG masses. The neutrino section assigns flavors to Kelvin modes m = 1, 2, 3 but produces none of the measured oscillation parameters (Δm²₂₁, Δm²₃₁, three mixing angles) that any PMNS derivation must output. <strong>Parity &amp; lifetime derivations: DOESN'T HOLD UP. Q_β: HOLDS UP as a number.</strong></p>
+<p><strong>§7.3 Strong force.</strong> The CMS citation is real: CMS-EXO-24-011 (2026) excludes contact interactions below Λ = 17–37 TeV, whose length equivalents (ħc/Λ, recomputed) are 1.16×10⁻²⁰ m and 5.3×10⁻²¹ m — so "&lt; 10⁻²⁰ m" is a fair scale quotation. But those are <em>upper limits on undetected substructure</em>, equally consistent with point-like quarks; a non-detection cannot confirm a fluid core of any specific size. σ ≈ 1 GeV/fm is the genuine QCD string tension, quoted. <strong>PARTLY / HOLDS UP (string tension).</strong></p>
+<p><strong>§7.4 Gravitational waves.</strong> Shear waves at c match the measured GW speed (GW170817 bounded |c_g − c|/c to ~10⁻¹⁵), but no waveform, chirp, or polarization pattern is computed — "matching LIGO waveforms" is asserted. <strong>PARTLY.</strong></p>
+<h3>§8 — Cosmology</h3>
+<p><strong>§8.1 Galaxy rotation.</strong> The formula v = √(GM/r + v_vortex²) with v_vortex = 220 km/s "predicts" a flat 220 km/s because 220 km/s was typed in. Real galaxies flatten at 30–300 km/s in lockstep with their baryonic mass (the baryonic Tully–Fisher relation, v⁴ ∝ M_b); the model would need a fresh hand-inserted v_vortex per galaxy and offers no reason for that pattern. The logarithmic-EOS superfluid behind it is Berezhiani &amp; Khoury's 2015 superfluid dark matter, uncredited — and the Milky Way's measured outer curve in the Gaia era gently <em>declines</em> rather than pinning to a constant. <strong>DOESN'T HOLD UP as a prediction.</strong></p>
+<p><strong>§8.2 Stream, asymmetry, CMB, Hubble, axes.</strong> The mega-black-hole stream and helicity-driven baryon asymmetry produce no observable number (the measured asymmetry is n_B/n_γ ≈ 6.1×10⁻¹⁰; nothing is computed to compare). <strong>CAN'T BE VERIFIED.</strong> CMB peaks: c/√3 is the textbook plasma sound speed <em>before</em> the baryon-loading correction c/√(3(1+R)) (true value at recombination ≈ 0.45c); the observed peak pattern is a six-parameter ΛCDM fit, not a consequence of one sound speed. <strong>PARTLY.</strong> Hubble: Planck's 67.4 ✓; SH0ES published 73.04 ± 1.04, not "~73.5"; no directional expansion rate is computed. <strong>PARTLY.</strong> The axes: axes 1 and 3 are quoted <em>exactly</em> from Migkas 2021 and Land &amp; Magueijo (and the instrument credits, Chandra/XMM-Newton and WMAP/Planck, are right); axis 2 matches no published table found; the three separations recompute exactly (73.9° / 76.7° / 83.5°) — but three unrelated, individually contested anomalies do not become one "helical trail" by being listed together, and none of the angles is the "orthogonal" 90° the header claims (Conflict C7). <strong>Quotations HOLDS UP; the trail conclusion DOESN'T HOLD UP.</strong></p>
+<h3>§9 — Benchmarks, colliders, simulation, telescope audit</h3>
+<p><strong>§9.1</strong> Line by line: α — ~6.3 million σ off. a_e — ~4.5 million σ off (real 1948 formula, wrong α). a_μ 0.0011664 — ~3,300 σ off. Muon mass — ~1,470 σ off. Tau — ~93 σ off. Solar ppm — the paper's digits disagree with its own formula. Schwarzschild radius 2,953.34 m — exact. Bending 1.7496″, Mercury 42.98″/cy, GPS +38.62 µs/day — the real GR values, produced by the inserted GR formula. Milky Way 231.4 km/s — arithmetic exact, inputs chosen. A table headed "All Verified" containing values 93 to 6,300,000 error bars from measurement is not verified in any sense the word survives (Conflict C10).</p>
+<p><strong>§9.2</strong> γ = 7,460 at 7 TeV and v = 0.999999991c recompute exactly; P_local ~ 1.8×10⁻⁸ P₀ is 1/γ², i.e., the SR identity restated as pressure. W/Z/top lifetimes (3.2 / 2.6 / 4.9 ×10⁻²⁵ s, from PDG widths) fit "~10⁻²⁵ s"; the Higgs (1.6×10⁻²² s) does not — it lives a thousand times longer than the claimed universal snap-back. No W, Z, top, or Higgs <em>mass</em> is produced anywhere (see §4). <strong>PARTLY.</strong></p>
+<p><strong>§9.3 The simulation (now complete in the document).</strong> Three claims: trefoil relaxation (E = 4520.17 → 48.02, P_min = 0.16205 P₀); a two-knot collision with P_min = 0.00014 P₀ "conserving total energy to 99.9943%"; and a plan to scale to 512³/1024³ GPU grids. None can be verified: no code, no data, and none of the model's own constants (κ, μ, ρ₀, Γ) is ever given a value, so the run cannot be reproduced even in principle. The 99.9943% figure deserves a specific note: split-step Fourier integrators of Gross–Pitaevskii-type equations are unitary/symplectic — near-perfect energy conservation is a <em>property of the numerical method</em>, expected on any run, right or wrong physics. It is evidence the integrator worked, not that space is a superfluid. A 32³ grid is also very coarse for resolving a knot core. <strong>CAN'T BE VERIFIED.</strong>
+<em>Plain English: "the computer conserved energy" is like "the calculator's arithmetic checked out" — necessary, and no evidence at all for the theory. Without the code, there is nothing here anyone can test.</em></p>
+<p><strong>§9.4 The telescope audit (new in the complete document).</strong></p>
+<ul>
+<li><strong>Gaia DR4's release date is right.</strong> ESA released DR4 on <strong>2 December 2026</strong> (66 months of observations, 2.8 billion sources). <strong>HOLDS UP.</strong></li>
+<li><strong>"22.8M physical binaries" is a garbled catalogue figure.</strong> The DR4 Content &amp; Properties paper lists ~33 million non-single-star entries, 5.9 million two-body orbital solutions, and ~23 million <em>resolved pairs</em>. Resolved pairs include optical (chance-alignment) pairs — they are not all "physical binaries" — and the wide-binary gravity literature works with carefully cleaned samples of ~10⁴ systems (Chae: 26,615; Banik: 8,611), not tens of millions. <strong>PARTLY.</strong></li>
+<li><strong>The boost numbers conflate two different quantities and two different data releases.</strong> Chae (2023, <em>ApJ</em> 952:128) measured an <strong>acceleration</strong> boost γ = g_obs/g_pred = 1.43 ± 0.06 at g_N ≈ 10⁻¹⁰·¹⁵ m/s² in <strong>DR3</strong> data; the corresponding <em>velocity</em> boost is √γ ≈ 1.196, and Chae's directly measured projected-velocity boost was 1.18 ± 0.06. The paper's "~19–41% velocity boost (γ ~ 1.41)" spans exactly √1.41 − 1 = 19% to 1.41 − 1 = 41% — the same γ quoted under both conventions at once (Conflict C13). Its threshold is also loose: a 1 M☉ binary at 3,000 AU has a Newtonian acceleration of 6.6×10⁻¹⁰ m/s² (recomputed), not &lt; 1.2×10⁻¹⁰.</li>
+<li><strong>"γ ~ 1.32–2.07, newly reported from DR4" matches nothing published.</strong> The published γ values are 1.43 ± 0.06 (Chae 2023), 1.60 (+0.24/−0.14) from a 36-system 3D-velocity sample (Chae et al. 2026) — whose own authors note the result is dominated by two systems and falls to ≈ 1.2 without them — and MOND-with-external-field predicts γ ≈ 1.35–1.40. Nothing reaches 2.07, and all of it is DR3-era: DR4 was nine days old when the paper was compiled, and no DR4 wide-binary gravity analysis exists. <strong>DOESN'T HOLD UP.</strong></li>
+<li><strong>The field is split, and the paper cites only one side.</strong> Banik et al. (2024, <em>MNRAS</em> 527:4573), analyzing 8,611 DR3 wide binaries with the external field effect included, find Newtonian gravity preferred over MOND at <strong>19σ</strong>; Cookson et al. (2026, <em>MNRAS</em>) find no velocity boost in a high-purity sample; an August 2026 estimator study re-measuring Chae's own sample finds γ = 1.05 [1.04, 1.07] and rejects γ = 1.4 at ~16σ, attributing the anomaly to unseen triple stars. An honest audit reports the dispute; §9.4 reports a verdict.</li>
+<li><strong>"Standard Dark Matter cannot explain it" is a strawman.</strong> Dark matter was never a candidate explanation for wide-binary speeds: the DM mass enclosed within a 3,000-AU orbit at the local density (~0.01 M☉/pc³) is ~<strong>10⁻⁷ solar masses</strong> (recomputed) — dynamically nothing. In ΛCDM, wide binaries are predicted to be purely Newtonian; the live contest is Newton vs. MOND. <strong>DOESN'T HOLD UP as framing.</strong></li>
+<li><strong>The prograde/retrograde tie-breaker is the section's best idea — and it still isn't a test yet.</strong> A directional prediction is genuinely falsifiable in principle, and Tim's side deserves credit for making one. But: (i) no size is predicted — galactic differential-rotation shear across a 3,000-AU binary is ~0.4 m/s (recomputed) against orbital speeds of 200–400 m/s, so the "whirlpool coupling" has three orders of magnitude to make up, with no mechanism quantified; (ii) orientation-dependent gravity is already a signature of MOND's external field effect, so a positive result would not single out this model; (iii) classifying binaries as prograde/retrograde needs full 3D orbits — periods of ~10⁶ years mean only instantaneous velocity vectors exist, and the samples with precise radial velocities number in the dozens to thousands. <strong>PARTLY.</strong></li>
+<li><strong>The lensing numbers match neither lens.</strong> JVAS B0218+357's two images are separated by <strong>0.335″</strong> (335 mas — one of the smallest known lens separations, measured for three decades); PKS 1830-211's by <strong>~1″</strong>. The paper's "approaching (0.3954″) and receding (0.3943″) sides" match neither system — 0.3954″ is 18% off B0218+357 and nowhere near PKS 1830-211 — and no derivation from either system's lens galaxy (B0218's is a nearly face-on spiral at z = 0.685) is shown. Worse, the paper's own subtraction fails: 0.3954 − 0.3943 = 0.0011″ = <strong>1.100 mas, not the claimed 1.159 mas</strong> (Conflict C11). For scale, GR's genuine rotation (frame-dragging) contribution to lensing is at the microarcsecond level; a mas-scale systematic asymmetry is not hiding in data that standard lens models already fit to sub-mas precision. <strong>DOESN'T HOLD UP.</strong></li>
+<li><strong>The "superfluid lensing tension" is real — as somebody else's published criticism.</strong> Mistele, McGaugh &amp; Hossenfelder (2022) showed superfluid dark matter, forced into its MOND-like regime, carries a total mass in tension with strong-lensing data. §9.4 echoes the phrase uncited and answers it by "calibrating elastic shear coupling" — i.e., by adjusting a parameter, in a zero-parameter paper (Conflicts C2, C14). <strong>PARTLY.</strong>
+<em>Plain English for §9.4: the date is right and the topic is real — astronomers genuinely are fighting over wide binaries right now. But the section reads one side of a split field, mislabels the catalogue, mixes up acceleration and velocity boosts, attributes three-year-old DR3 results to a nine-day-old data release, and prints lens numbers that match neither lens and don't survive their own subtraction.</em></li>
+</ul>
+<hr />
+<h2>4. Prediction head-to-head — the test Tim asked for</h2>
+<p>Tim's stated test: <em>"test it and see how it predicts versus the Standard Model… see which one actually works the best."</em> Here it is, quantity by quantity. "Predicts" means the number comes out of the theory; "quotes" means it is copied from a measurement; "inserts" means the measured value is placed in by hand.</p>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Measured value</th>
+<th>Standard Model / established physics</th>
+<th>This paper</th>
+<th>Winner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>α⁻¹ (fine-structure constant)</td>
+<td>137.035999177 ± 0.000000021 (CODATA)</td>
+<td>An input to the SM — but QED + this α predicts a_e below to 10+ digits</td>
+<td>"Derives" 137.1745: <strong>6.3 million σ off</strong>, plus a 0.10% patch</td>
+<td><strong>Established physics, by ~6 million σ.</strong> The paper's one claimed derivation of a constant fails at the precision the constant is known to</td>
+</tr>
+<tr>
+<td>Electron g−2, a_e</td>
+<td>0.00115965218059(13)</td>
+<td>QED: 0.001159652181643(764) — <strong>agrees to &gt;10 significant figures</strong> (0.15σ-class agreement)</td>
+<td>0.00116024 — agrees to ~4 significant figures; <strong>~4.5 million σ off</strong></td>
+<td><strong>QED, overwhelmingly.</strong> The paper keeps Schwinger's first term and stops; QED's five-loop result is the most precise prediction in science</td>
+</tr>
+<tr>
+<td>Muon g−2, a_μ</td>
+<td>0.001165920705(148) (Fermilab final, 2025)</td>
+<td>SM (Theory Initiative 2025): 0.00116592033(62) — <strong>0.6σ from experiment</strong></td>
+<td>0.0011664 — <strong>~3,300 σ off</strong>; its §7.1 "match" fails its own addition</td>
+<td><strong>Standard Model.</strong> The famous g−2 "anomaly" closed in 2025 — from the theory side, in the SM's favor</td>
+</tr>
+<tr>
+<td>Muon mass</td>
+<td>105.6583755 ± 0.0000023 MeV</td>
+<td>SM: input parameter (not predicted) — honestly labeled as such</td>
+<td>Ladder: 105.655 — <strong>~1,470 σ off</strong>, and only with the wrong α</td>
+<td><strong>Paper gets style points for attempting a prediction; the number still misses by 1,470 σ.</strong> SM loses nothing — it never claimed to predict it</td>
+</tr>
+<tr>
+<td>Tau mass</td>
+<td>1,776.86 ± 0.12 MeV</td>
+<td>SM: input parameter</td>
+<td>Ladder: 1,787.96 — <strong>~93 σ off</strong></td>
+<td><strong>Paper attempts, paper misses</strong></td>
+</tr>
+<tr>
+<td>Next charged lepton</td>
+<td>None below ~100 GeV (LEP)</td>
+<td>SM: exactly three generations fit all data</td>
+<td>Ladder predicts 10.3 GeV, removed by an uncomputed "cavitation floor"</td>
+<td><strong>Established physics.</strong> A prediction contradicted by experiment, rescued by an excuse with no calculation</td>
+</tr>
+<tr>
+<td>W mass</td>
+<td>80.369 ± 0.013 GeV (PDG)</td>
+<td>SM: predicted from α, G_F, m_Z before discovery-class precision; fits globally</td>
+<td><strong>No number produced</strong> — W is a "cavitation tangle"</td>
+<td><strong>SM by default.</strong> A theory of everything that outputs no mass for the W scores zero on this row</td>
+</tr>
+<tr>
+<td>Z mass</td>
+<td>91.1876 ± 0.0021 GeV</td>
+<td>SM: precision electroweak fits</td>
+<td><strong>No number produced</strong></td>
+<td><strong>SM by default</strong></td>
+</tr>
+<tr>
+<td>Higgs mass &amp; lifetime</td>
+<td>125.20 GeV; τ ≈ 1.6×10⁻²² s</td>
+<td>SM: mass is an input; width/lifetime <em>predicted</em> 4.1 MeV ↔ ~1.6×10⁻²² s, consistent with measurement</td>
+<td>No mass; lifetime lumped into "~10⁻²⁵ s snap-back" — <strong>1,000× too short</strong></td>
+<td><strong>SM</strong></td>
+</tr>
+<tr>
+<td>Top quark mass</td>
+<td>172.69 ± 0.30 GeV</td>
+<td>SM: input; its <em>existence and mass range</em> were predicted from precision fits before discovery (1995)</td>
+<td><strong>No number produced</strong></td>
+<td><strong>SM by default</strong></td>
+</tr>
+<tr>
+<td>Neutron lifetime</td>
+<td>878.4 ± 0.5 s (bottle)</td>
+<td>SM: computed from G_F, V_ud, g_A — the same framework that predicts β-decay rates across the chart of nuclei</td>
+<td>The published value is quoted; the "deriving" integral is never evaluated; the value is mislabeled a half-life</td>
+<td><strong>SM.</strong> Quoting a number is not predicting it</td>
+</tr>
+<tr>
+<td>Particle spectrum</td>
+<td>17 fundamental particles + full hadron spectrum, all observed where predicted</td>
+<td>SM accounts for every observed particle, incl. 3 neutrino flavors, 8 gluons, and predicts oscillation parameters' framework (PMNS) with measured Δm² and angles fit to ~% precision</td>
+<td>Knots assigned to some particles by shape; no masses computed for quarks (only ratios), no gluons, no oscillation numbers, one excluded extra lepton</td>
+<td><strong>SM, completely</strong></td>
+</tr>
+<tr>
+<td>Mercury precession</td>
+<td>42.98″/century anomalous</td>
+<td>GR predicts it from the field equations</td>
+<td>Reproduced — because GR's factor is inside the paper's clock formula</td>
+<td><strong>Tie on the digit; GR owns the prediction.</strong> The paper's version is GR with a pressure label</td>
+</tr>
+<tr>
+<td>GPS clock rate</td>
+<td>≈ +38 µs/day net</td>
+<td>GR + SR predict +45 − 7 ≈ +38 µs/day; the system is engineered on it</td>
+<td>Same number out, same formula in</td>
+<td><strong>Tie on the digit; GR owns the prediction</strong></td>
+</tr>
+<tr>
+<td>Light bending</td>
+<td>1.75″ at the solar limb</td>
+<td>GR (1915 prediction, 1919 test)</td>
+<td>1.7496″ via Gordon's 1923 optical metric built on GR</td>
+<td><strong>Tie on the digit; GR owns the prediction</strong></td>
+</tr>
+<tr>
+<td>Galaxy rotation curves</td>
+<td>Flat curves; v⁴ ∝ baryonic mass (Tully–Fisher)</td>
+<td>MOND predicts the Tully–Fisher slope and normalization from a₀; ΛCDM reproduces curves with halo fits</td>
+<td>Inserts each galaxy's observed speed as v_vortex; no Tully–Fisher relation</td>
+<td><strong>MOND (phenomenology), then ΛCDM.</strong> The paper finishes behind both rivals on their home field</td>
+</tr>
+<tr>
+<td>CMB acoustic peaks</td>
+<td>Full peak series fit by Planck</td>
+<td>ΛCDM: six parameters fit all peaks, heights, and damping tail</td>
+<td>One sound speed, c/√3 — and the wrong one at recombination (omits baryon loading; true ≈ 0.45c)</td>
+<td><strong>ΛCDM, decisively.</strong> One number is not a spectrum</td>
+</tr>
+<tr>
+<td>Wide binaries</td>
+<td>Disputed (see §9.4 check)</td>
+<td>Newton/GR: no boost. MOND+EFE: γ ≈ 1.35–1.40</td>
+<td>γ ~ 1.41 claimed — i.e., where it agrees with anyone, it agrees with <strong>MOND's</strong> published number, while citing only the pro-boost side of a split literature</td>
+<td><strong>Unresolved in the field; the paper adds no new analysis and misattributes the data release</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Head-to-head summary:</strong> on every quantity where both sides actually produce a number, established physics is closer — usually by thousands to millions of error bars. On the collider masses (W, Z, Higgs, top) the paper produces no number at all. The paper's best rows (Mercury, GPS, bending) are ties scored with relativity's own formula. There is no row the paper wins.</p>
+<p><em>Plain English: Tim asked which one works best. Measured the way physics measures — digits and error bars — it isn't close.</em></p>
+<hr />
+<h2>5. Model vs. model — against every framework it competes with</h2>
+<p><strong>(a) Standard Model of particle physics.</strong> <em>Already predicts:</em> a_e to 10+ digits, a_μ to 0.6σ (2025), the full particle spectrum, β-decay rates, collider cross-sections. <em>Paper reproduces:</em> Schwinger's first term; quoted masses and lifetimes. <em>Paper diverges:</em> α (6.3M σ), a_e, a_μ, tau mass, an extra excluded lepton. <em>Data supports:</em> the Standard Model, on every row of §4.</p>
+<p><strong>(b) General Relativity.</strong> <em>Already predicts:</em> Mercury, bending, GPS, gravitational waves (waveforms matched by LIGO templates), black-hole shadows, cosmology. <em>Paper reproduces:</em> GR's clock factor and infall velocity, relabeled as pressure — hence identical digits. <em>Paper diverges:</em> it adds a medium GR doesn't need, with a fluid/solid contradiction (§1.1) and a self-capped Landau velocity (§4.1). <em>Data supports:</em> GR; the paper is GR plus extra machinery that does no extra work.</p>
+<p><strong>(c) ΛCDM cosmology.</strong> <em>Already predicts:</em> the full CMB peak series (Planck six-parameter fit), baryon acoustic oscillations, structure formation, BBN abundances. <em>Paper reproduces:</em> the plasma sound speed c/√3 (without its baryon correction) and Planck's H₀ as a quotation. <em>Paper diverges:</em> no peak series, no abundances, no expansion history is computed. <em>Data supports:</em> ΛCDM on every cosmological observable the paper touches.</p>
+<p><strong>(d) MOND (Milgrom).</strong> <em>Already predicts:</em> flat rotation curves, the baryonic Tully–Fisher relation, and — for wide binaries — γ ≈ 1.35–1.40 <em>including</em> the external field effect. <em>Paper reproduces:</em> a flat-curve fit form and, in §9.4, effectively MOND's boost number. <em>Paper diverges:</em> MOND's boost comes from a stated acceleration scale a₀ = 1.2×10⁻¹⁰ m/s²; the paper inserts v_vortex per galaxy and never states an equivalent law, so it cannot reproduce Tully–Fisher. Note the irony in §8.1/§9.4: the paper's galaxy claims <em>behave like MOND with the serial numbers filed off</em> — while its "zero-parameter" branding claims to outdo MOND too. <em>Data supports:</em> on galaxies, MOND's phenomenology over the paper's; on wide binaries, the field is split between MOND-like boosts (Chae) and Newton (Banik, Cookson) — the paper's contribution is a citation of one side.</p>
+<p><strong>(e) Superfluid dark matter (Berezhiani–Khoury 2015).</strong> <em>Already predicts:</em> MOND-like galactic force from superfluid phonons, derived from an action, with a stated equation of state. <em>Paper reproduces:</em> the concept — a superfluid whose state produces flat curves — including a logarithmic EOS, presented as its own. <em>Paper diverges:</em> SFDM's authors publish their parameters and face their known problems in print (clusters; the Mistele et al. lensing tension the paper later echoes as the "superfluid lensing tension"). <em>Data supports:</em> SFDM is a live, criticized research program; the paper is that program minus the derivations, parameters, and citations.</p>
+<p><strong>(f) Superfluid vacuum theory (Volovik).</strong> <em>Already provides:</em> a full framework (2003 book) in which gravity, gauge fields, and fermionic particles emerge as excitations of a superfluid vacuum, with the same analogies the paper uses. <em>Paper reproduces:</em> the worldview. <em>Paper diverges:</em> Volovik's version is explicit that analogies constrain rather than replace GR/QFT, and it does not claim 99.9% derivations of α. <em>Data supports:</em> the framework as an analogy program — which is all the paper's version could claim either, if it cited it.</p>
+<p><strong>(g) Emergent gravity (Verlinde 2016; Jacobson 1995).</strong> <em>Already provides:</em> gravity as a thermodynamic/emergent phenomenon, with Jacobson deriving Einstein's equation as an equation of state. <em>Paper reproduces:</em> the slogan — gravity as pressure/thermodynamics of a medium. <em>Paper diverges:</em> no entropy, no temperature, no derivation connects the paper's pressure to any field equation. <em>Data supports:</em> emergent gravity remains speculative but mathematically articulated; the paper borrows the conclusion without the articulation.</p>
+<p><strong>(h) Painlevé–Gullstrand "river model" (1921/1922; Hamilton &amp; Lisle 2008).</strong> <em>Already provides:</em> the exact inward-flow picture — space flowing at √(2GM/r), clocks slowing in the flow — as a coordinate description <em>of GR itself</em>. <em>Paper reproduces:</em> the picture and the infall velocity, as its §1.2/§3.1 mechanism. <em>Paper diverges:</em> the river model changes no prediction of GR and claims none; the paper presents the same picture as a new mechanism that "explains" GR's numbers. <em>Data supports:</em> the river model as pedagogy for GR — which is what the paper's gravity sections are, minus the acknowledgment.</p>
+<p><strong>(i) Gordon optical metric (1923).</strong> <em>Already provides:</em> light propagation in media/dielectrics as geodesic motion in an effective metric — the paper's own cited tool for its 0.8748″ + 0.8748″ bending split. <em>Paper reproduces:</em> the standard heuristic decomposition of GR's 1.75″. <em>Paper diverges:</em> Gordon's construction lives inside GR and yields GR's answer; it is not independent evidence for a superfluid. <em>Data supports:</em> GR, via Gordon — the paper's use is legitimate technique, borrowed authority.</p>
+<p><strong>Model-vs-model bottom line:</strong> against each rival, the same pattern — the rival published first, derived more, and fits the data at the precision the data demand. The paper's distinct additions (knot α, the ladder, the lens split, the DR4 audit) are precisely the parts that fail.</p>
+<hr />
+<h2>6. The CONFLICTS section — every contradiction, both sides shown</h2>
+<h3>A. The paper vs. experimental data</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Paper says</th>
+<th>Measurement says</th>
+<th>Gap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1</td>
+<td>α⁻¹ = 137.1745 (§6.3)</td>
+<td>137.035999177 ± 0.000000021 (CODATA 2022)</td>
+<td>0.1011% ≈ <strong>6.3 million error bars</strong></td>
+</tr>
+<tr>
+<td>A2</td>
+<td>Muon mass 105.655 MeV (§6.3)</td>
+<td>105.6583755 ± 0.0000023 MeV (PDG)</td>
+<td><strong>~1,470 error bars</strong></td>
+</tr>
+<tr>
+<td>A3</td>
+<td>Tau mass 1,787.96 MeV (§6.3)</td>
+<td>1,776.86 ± 0.12 MeV (PDG)</td>
+<td>11.1 MeV ≈ <strong>93 error bars</strong></td>
+</tr>
+<tr>
+<td>A4</td>
+<td>a_e = 0.00116024 (§7.1)</td>
+<td>0.00115965218059 (experiment); QED agrees to &gt;10 digits</td>
+<td><strong>~4.5 million error bars</strong></td>
+</tr>
+<tr>
+<td>A5</td>
+<td>a_μ = 0.0011664 (§9.1)</td>
+<td>0.001165920705 ± 0.000000000146 (Fermilab final 2025); SM prediction within 0.6σ</td>
+<td><strong>~3,300 error bars</strong></td>
+</tr>
+<tr>
+<td>A6</td>
+<td>4th lepton at 10.3 GeV (§6.3)</td>
+<td>No new charged lepton below ~100.8–102.6 GeV (LEP via PDG)</td>
+<td>Prediction sits <strong>10× below</strong> a decades-old exclusion</td>
+</tr>
+<tr>
+<td>A7</td>
+<td>Higgs "snaps back" in ~10⁻²⁵ s with the other collider states (§9.2)</td>
+<td>Higgs lifetime ≈ 1.6×10⁻²² s (PDG width)</td>
+<td><strong>1,000× longer</strong> than claimed</td>
+</tr>
+<tr>
+<td>A8</td>
+<td>SH0ES side of the Hubble tension "~73.5" (§8.2)</td>
+<td>73.04 ± 1.04 (SH0ES 2022)</td>
+<td>The paper's number is not the published one</td>
+</tr>
+<tr>
+<td>A9</td>
+<td>Solar pressure drop 4.2412 ppm (§3.1)</td>
+<td>The paper's own formula + standard solar constants: 4.2451 ppm</td>
+<td>Internal slip in a paper claiming exactness</td>
+</tr>
+<tr>
+<td>A10</td>
+<td>Lens "sides" at 0.3954″ / 0.3943″ for B0218+357 &amp; PKS 1830-211 (§9.4)</td>
+<td>B0218+357 separation 0.335″; PKS 1830-211 ~1″</td>
+<td>Matches <strong>neither</strong> system (18% off the nearer one)</td>
+</tr>
+<tr>
+<td>A11</td>
+<td>"Newly reported Gaia DR4 boosts, γ ~ 1.32–2.07" (§9.4)</td>
+<td>Published record: γ = 1.43 ± 0.06 (2023, DR3); 1.60 (+0.24/−0.14) (2026, DR3); no DR4 analysis exists; DR4 released Dec 2, 2026</td>
+<td>A range nobody published, attributed to a release nine days old</td>
+</tr>
+</tbody>
+</table>
+<h3>B. The paper vs. established theory</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Paper's position</th>
+<th>Established result it runs into</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B1</td>
+<td>Entanglement = a filament pre-fixing both knots' orientations (§5.2)</td>
+<td>Loophole-free Bell tests exclude pre-set local properties; no-signaling forbids controllable instant influence. Neither is addressed.</td>
+</tr>
+<tr>
+<td>B2</td>
+<td>Spin-½ from trefoil writhe (§6.2)</td>
+<td>Spin-½ follows from SU(2) double cover and holds for structureless point particles; writhe is a shape property, not a statistics mechanism.</td>
+</tr>
+<tr>
+<td>B3</td>
+<td>A <em>fluid</em> with shear stiffness μ carrying transverse waves (§1.1, §2)</td>
+<td>Fluids have zero static shear modulus by definition; μ ≠ 0 makes it a solid, and elastic-solid media predict light-speed anisotropy bounded to ~10⁻¹⁸ by resonator experiments.</td>
+</tr>
+<tr>
+<td>B4</td>
+<td>Neutrino flavors = Kelvin modes m = 1, 2, 3 (§7.2)</td>
+<td>Oscillation data fix two Δm² and three mixing angles, all fit by PMNS. The paper outputs none of them — no numbers, no derivation.</td>
+</tr>
+<tr>
+<td>B5</td>
+<td>GR benchmarks "verify" the model (§9.1)</td>
+<td>The benchmarks are outputs of a formula with GR+SR factors inserted (§3.1). Reproducing inputs is not confirmation — any relabeling of relativity would "pass" the same table.</td>
+</tr>
+<tr>
+<td>B6</td>
+<td>"CMS bounds match the model's core size" (§7.3)</td>
+<td>CMS bounds are upper limits on <em>undetected</em> structure, equally consistent with point-like quarks. A non-detection cannot confirm a specific hidden structure.</td>
+</tr>
+<tr>
+<td>B7</td>
+<td>§9.4's tie-breaker presented as this model's decisive test</td>
+<td>Orientation-dependent wide-binary gravity is already MOND's external-field-effect signature, in print since 2018 (Banik &amp; Zhao). A positive result would support that whole class, not this model uniquely — and the paper computes no effect size to test.</td>
+</tr>
+</tbody>
+</table>
+<h3>C. The paper vs. itself</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>One place says</th>
+<th>Another place says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1</td>
+<td>§7.1: base 0.00116024 + torsion Δ ≈ +6.2×10⁻⁶ "matches Fermilab's 0.001165920705"</td>
+<td>The addition gives <strong>0.00116644</strong>; §9.1 lists the model's own value as <strong>0.0011664</strong>. The delta that would work is 5.68×10⁻⁶. §7.1 presents the <em>measured</em> number as if it were the model's output.</td>
+</tr>
+<tr>
+<td>C2</td>
+<td>Title &amp; §9.1: "<strong>Zero-Parameter</strong>… All Verified"</td>
+<td>§6.3 patches α with "0.10% core elastic compression"; §6.3 removes its failed lepton with an uncomputed "cavitation floor"; §8.1 inserts v_vortex = 220 km/s by hand; §9.4 answers the lensing tension by "calibrating" a coupling. Four patches, plus the standing constants of §7 (audit below).</td>
+</tr>
+<tr>
+<td>C3</td>
+<td>§4.1: Landau critical velocity v_L = c</td>
+<td>§2: the medium's sound speed is c_s = c/√3 ≈ 0.577c. The Landau velocity is the minimum over excitations, so the paper's own sound branch caps v_L at c/√3.</td>
+</tr>
+<tr>
+<td>C4</td>
+<td>§6.2: Berry phase π requires writhe Wr = 3 exactly</td>
+<td>The published ideal-trefoil writhe is ≈ 3.41; the paper's own formula then gives Φ ≈ 1.41π ≠ π.</td>
+</tr>
+<tr>
+<td>C5</td>
+<td>§1.4 &amp; §7.3: a quark is a lobe of an inseparable Borromean 3-knot braid</td>
+<td>§7.2: neutron decay is a single 6₁ knot (down quark) reconnecting into a single 3₁ knot (up quark). A quark cannot be both an inseparable braid-lobe and a standalone knot.</td>
+</tr>
+<tr>
+<td>C6</td>
+<td>§7.2: "the free neutron <strong>half-life</strong> (τ_n ~ 878.4 s)"</td>
+<td>878.4 s is the <strong>mean lifetime</strong>; the half-life is τ·ln 2 ≈ 609 s.</td>
+</tr>
+<tr>
+<td>C7</td>
+<td>§8.2 header: "<strong>Orthogonal</strong> 3D Helical Trail Coordinates"</td>
+<td>§8.2's own separations: 73.9°, 76.7°, 83.5°. Orthogonal means 90°; none qualifies.</td>
+</tr>
+<tr>
+<td>C8</td>
+<td>§6.3: measured α⁻¹ called "137.036 <strong>exact</strong>"</td>
+<td>137.036 is a measurement with an uncertainty (137.035999177 ± 0.000000021). Calling it exact is how a 6.3-million-σ miss gets graded "99.90%."</td>
+</tr>
+<tr>
+<td>C9</td>
+<td>§3.1: solar drop 4.2412 ppm → dilation 2.1206 ppm, presented as exact outputs</td>
+<td>The paper's own formula with standard solar constants gives 4.2451 → 2.1226 ppm.</td>
+</tr>
+<tr>
+<td>C10</td>
+<td>§9.1's table is headed "All Verified"</td>
+<td>The same table contains values 93 to 6,300,000 error bars from measurement (A1–A5).</td>
+</tr>
+<tr>
+<td>C11</td>
+<td>§9.4: lens split "1.159 milliarcseconds" between 0.3954″ and 0.3943″</td>
+<td>0.3954 − 0.3943 = 0.0011″ = <strong>1.100 mas</strong>. The headline number fails the paper's own subtraction.</td>
+</tr>
+<tr>
+<td>C12</td>
+<td>§9.4: boosts are "newly reported" from <strong>Gaia DR4</strong></td>
+<td>Every boost value traces to DR3-era papers (2023–2026); DR4 was released Dec 2, 2026, days before compilation. The section's own first line dates the release that its citations predate.</td>
+</tr>
+<tr>
+<td>C13</td>
+<td>§9.4: "velocity boost ~19–41% (γ ~ 1.41)"</td>
+<td>19% is √γ − 1 and 41% is γ − 1 for the <em>same</em> γ = 1.41 — an acceleration boost and a velocity boost quoted as one range. In the source literature the two are distinct numbers (1.43 vs. 1.18).</td>
+</tr>
+<tr>
+<td>C14</td>
+<td>§8.1/§9.4: the model replaces dark matter; "standard Dark Matter cannot explain" wide binaries</td>
+<td>The model's own mechanism is a dark, gravitating, space-filling medium whose effects are inserted where needed — functionally a dark-matter substitute — while §9.4 dismisses dark matter for failing a test (wide binaries) that ΛCDM never expected it to affect (enclosed DM ≈ 10⁻⁷ M☉).</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>7. Prior art — the ideas that were already published</h2>
+<p>Using published ideas is normal. Presenting them as a new framework is the problem.</p>
+<table>
+<thead>
+<tr>
+<th>Idea in the paper</th>
+<th>Published before as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Space as a superfluid vacuum; particles/forces as its excitations</td>
+<td><strong>Volovik, <em>The Universe in a Helium Droplet</em> (2003)</strong> and the superfluid-vacuum literature</td>
+</tr>
+<tr>
+<td>Superfluid medium yielding flat galaxy rotation curves; special superfluid equation of state</td>
+<td><strong>Berezhiani &amp; Khoury, "Theory of Dark Matter Superfluidity," Phys. Lett. B 753 (2015)</strong></td>
+</tr>
+<tr>
+<td>Gravity as thermodynamics/pressure of a medium</td>
+<td><strong>Jacobson, "Thermodynamics of Spacetime," PRL 75 (1995)</strong>; emergent-gravity field after him (Verlinde 2016)</td>
+</tr>
+<tr>
+<td>Space flowing inward at √(2GM/r); clock effects from the flow</td>
+<td><strong>Painlevé (1921) &amp; Gullstrand (1922)</strong>; "river model," <strong>Hamilton &amp; Lisle, Am. J. Phys. 76 (2008)</strong></td>
+</tr>
+<tr>
+<td>Light bending via an optical metric, split into two halves</td>
+<td><strong>Gordon (1923)</strong> — named in the paper; the split is the standard heuristic on GR's result</td>
+</tr>
+<tr>
+<td>a_e = α/(2π) leading term</td>
+<td><strong>Schwinger (1948)</strong> — with the measured α</td>
+</tr>
+<tr>
+<td>Particles as vortex knots</td>
+<td><strong>Kelvin (1867)</strong> vortex atoms; modern Faddeev–Niemi knot solitons</td>
+</tr>
+<tr>
+<td>Kelvin waves on vortices, ω ∝ k² (§7.2's neutrino carriers)</td>
+<td><strong>Kelvin (1880)</strong>; standard superfluid physics (Donnelly)</td>
+</tr>
+<tr>
+<td>Vortex reconnection approach law δ ∝ √(κ|t − t₀|) (§7.2)</td>
+<td>The known quantum-vortex reconnection scaling (Bewley et al. 2008; Paoletti et al. 2008)</td>
+</tr>
+<tr>
+<td>Quantized vortices; Feynman–Onsager circulation law (§4.2)</td>
+<td><strong>Onsager (1949); Feynman (1955)</strong> — named in the paper, correctly</td>
+</tr>
+<tr>
+<td>Bohm quantum-pressure term (§2)</td>
+<td><strong>Madelung (1926); Bohm (1952)</strong>; Gross–Pitaevskii theory</td>
+</tr>
+<tr>
+<td>CMB sound speed c/√3</td>
+<td><strong>Standard plasma cosmology</strong> (Sakharov 1965; Peebles &amp; Yu 1970), with the baryon correction c/√(3(1+R)) the paper omits</td>
+</tr>
+<tr>
+<td>Wide-binary boost γ ≈ 1.4 with orientation/EFE dependence (§9.4)</td>
+<td><strong>Chae (2023)</strong> for the boost (as a MOND confirmation); <strong>Banik &amp; Zhao (2018)</strong> for EFE orientation dependence in MOND</td>
+</tr>
+<tr>
+<td>"Superfluid lensing tension" (§9.4)</td>
+<td><strong>Mistele, McGaugh &amp; Hossenfelder (2022)</strong> — published criticism <em>of</em> superfluid dark matter</td>
+</tr>
+<tr>
+<td>The three sky axes (§8.2)</td>
+<td><strong>Migkas et al. (2021)</strong>; <strong>Land &amp; Magueijo (2005)</strong>; <strong>Shamir's</strong> spin-dipole papers — real, quoted (two of three exactly), and all contested in their own literature</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>8. The "zero-parameter" audit</h2>
+<p>The title promises zero parameters. What the paper actually needs before it can produce any number:</p>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Where</th>
+<th>Given a value?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shear stiffness μ</td>
+<td>§2 (sets c = √(μ/ρ₀))</td>
+<td>No — only the ratio, fixed by c itself (circular)</td>
+</tr>
+<tr>
+<td>Baseline density ρ₀; ambient pressure P₀</td>
+<td>§1–§3</td>
+<td>No — all results are ratios to P₀</td>
+</tr>
+<tr>
+<td>Quantum knot tension κ</td>
+<td>§2, §3.2, §7.2</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Mass-sink coupling Γ</td>
+<td>§2</td>
+<td>No</td>
+</tr>
+<tr>
+<td>"Bit" mass m_bit; vortex core radius a₀</td>
+<td>§4.2</td>
+<td>No — so Ω_c (§4.2) can be anything</td>
+</tr>
+<tr>
+<td>Knot core radius R_core</td>
+<td>§7.1 (inside the g−2 integral)</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Geometric factor 8π/3; exponent 4/3; ladder's 3/2 and k⁴</td>
+<td>§6.1, §6.3</td>
+<td>Asserted, not derived</td>
+</tr>
+<tr>
+<td>v_vortex = 220 km/s</td>
+<td>§8.1</td>
+<td><strong>Yes — inserted; it is the observed answer</strong></td>
+</tr>
+<tr>
+<td>"Core elastic compression," 0.10%</td>
+<td>§6.3</td>
+<td><strong>Yes — inserted after the α miss</strong></td>
+</tr>
+<tr>
+<td>"Cavitation floor"</td>
+<td>§6.3</td>
+<td>Invoked to delete a failed prediction; never computed</td>
+</tr>
+<tr>
+<td>"Elastic shear coupling" calibration</td>
+<td>§9.4</td>
+<td>Invoked to answer the lensing tension; never computed</td>
+</tr>
+</tbody>
+</table>
+<p>A dozen unspecified constants, three after-the-fact patches, and one invoked calibration: the paper's central selling point — "it fits with no free parameters, so it must be right" — inverts the record. Where it fits, a parameter, a patch, or a quotation did the fitting.</p>
+<hr />
+<h2>9. What the paper gets right (credit where due)</h2>
+<ol>
+<li><strong>The knot mathematics is real.</strong> The ropelength values are the genuine published tight-knot numbers; the unknot's 2π is exact.</li>
+<li><strong>Its internal arithmetic is mostly careful.</strong> Nearly every printed multiplication, ratio, and root reproduces exactly (Appendix A) — including the three sky-axis separations, to the tenth of a degree.</li>
+<li><strong>Several famous numbers are quoted accurately:</strong> Fermilab's final a_μ (0.001165920705), the bottle neutron lifetime (878.4 s), the Sun's Schwarzschild radius (2,953.34 m, exact), LHC γ ≈ 7,460 and v = 0.999999991c, the QCD string tension (~1 GeV/fm), Planck's H₀ = 67.4, Earth's orbital speed (30 km/s ≈ 0.01% c), the modern Lorentz-test frontier (~10⁻¹⁸).</li>
+<li><strong>The CMS 2026 citation is real and current</strong>, and its limits do correspond to ~10⁻²⁰ m scales.</li>
+<li><strong>The sky-axis research is the paper's best sourcing:</strong> two of three axes quoted exactly, with correct instrument credits (Chandra/XMM-Newton; WMAP/Planck).</li>
+<li><strong>Gaia DR4's release date (Dec 2, 2026) is right</strong>, and §9.4 engages a genuinely live scientific controversy (wide binaries) — the paper is reading current literature, even if it reports only one side of it.</li>
+<li><strong>The instincts point at real research programs.</strong> Superfluid vacuum, emergent gravity, and superfluid dark matter employ real physicists. The gap is not imagination; it is derivations, error bars, prior-art credit, and reproducible computation — the work those programs actually do.</li>
+</ol>
+<hr />
+<h2>10. A necessary word about "the AI verified it"</h2>
+<p>Tim's texts say the model was built with Google Gemini, which also told him it "beats the standard model on all evaluations," and the paper's benchmark table is headed "All Verified." This deserves a straight answer, because the trap is not Tim's alone — professionals fall into it too:</p>
+<p><strong>A chatbot cannot verify a physics paper.</strong> An AI asked to "check" a document generates text that <em>looks like</em> checking — confident tables, percent matches, plausible citations — whether the content is right or wrong. In this paper both kinds sit side by side in identical formatting: a writhe of 3 (wrong; it's 3.41), a delta of 6.2 (wrong; 5.68 was needed), a "half-life" that is a lifetime, a lens split that fails its own subtraction — each presented with the same assurance as the numbers that are genuinely right. The AI did not know the difference and could not flag it. Verification is the mechanical process used here: recompute from the stated formulas, look constants up in the databases, open every citation, and state distances in error bars. That process is the only "independent test" there is — and it is the test the paper fails, on precision, originality, and one excluded particle, not on effort or imagination.</p>
+<hr />
+<h2>11. What it would take to be taken seriously</h2>
+<p>An honest checklist, in order, if Tim wants to keep developing this:</p>
+<ol>
+<li><strong>Fix α or drop the claim.</strong> A derivation landing 6.3 million error bars away is a refutation, not a near-miss. The geometry must produce 137.035999177 to several decimals, with no compression patch — or the claim goes.</li>
+<li><strong>One novel prediction, registered in advance.</strong> A specific number, at a specific size, in a specific experiment, that this model requires and the Standard Model forbids — stated <em>before</em> the measurement. (The §9.4 prograde/retrograde idea is the right <em>shape</em> of such a prediction; it needs a computed size and a defined dataset.)</li>
+<li><strong>Error bars on everything.</strong> Every claimed match stated as: model value, measured value, distance in sigmas. Percentages alone are marketing.</li>
+<li><strong>Publish the simulation.</strong> Code, parameter values, and data for §9.3, so anyone can rerun it. Unverifiable simulation claims count for zero.</li>
+<li><strong>Report both sides of live controversies.</strong> §9.4's wide-binary section must engage Banik et al. and Cookson et al., not only Chae.</li>
+<li><strong>Credit the prior art.</strong> Volovik, Berezhiani–Khoury, Jacobson, Hamilton–Lisle, Schwinger, Gordon. Building on published work, stated openly, makes a paper <em>stronger</em>.</li>
+<li><strong>Face the exclusions by name.</strong> The LEP lepton bound, the Bell tests, the measured neutrino parameters, the baryonic Tully–Fisher relation, the Mistele lensing tension.</li>
+<li><strong>Peer review.</strong> Journal submission, or arXiv with critique invited. Every claim in this report can be checked the same way the paper was — that openness is the system working, and it is available to this paper too once items 1–7 are done.</li>
+</ol>
+<hr />
+<h2>Appendix A — Independent recomputations (from <code>computations.py</code>)</h2>
+<p>All arithmetic recomputed from the paper's own formulas and stated inputs with an independent script (preserved with this report).</p>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Paper</th>
+<th>Recomputed</th>
+<th>Reference value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(8π/3)·16.374</td>
+<td>137.1745</td>
+<td>137.1745 ✓</td>
+<td>α⁻¹ = 137.035999177 (CODATA 2022) → +0.1011% ≈ 6.3M σ</td>
+</tr>
+<tr>
+<td>Ladder n=1 (paper's α)</td>
+<td>105.655 MeV</td>
+<td>105.655 ✓</td>
+<td>muon 105.6583755 → −0.0032% (~1,470σ)</td>
+</tr>
+<tr>
+<td>Ladder n=1 (real α)</td>
+<td>—</td>
+<td>105.549 MeV</td>
+<td>−0.104% (the formula needs the wrong α)</td>
+</tr>
+<tr>
+<td>Ladder n=2 (paper's α)</td>
+<td>1,787.96 MeV</td>
+<td>1,787.96 ✓</td>
+<td>tau 1,776.86 → +0.62% (~93σ)</td>
+</tr>
+<tr>
+<td>Ladder n=3</td>
+<td>10,304.63 MeV</td>
+<td>10,304.63 ✓</td>
+<td>excluded by LEP below ~100 GeV</td>
+</tr>
+<tr>
+<td>(21.17/16.374)^(4/3); (23.55/16.374)^(4/3); (28.30/16.374)^(4/3)</td>
+<td>1.41; 1.62; 2.07</td>
+<td>1.4085; 1.6235; 2.0742 ✓</td>
+<td>m_d/m_u = 2.16 (PDG) → the 2.07 "match" is −4.2%</td>
+</tr>
+<tr>
+<td>Sun 2GM/(Rc²)</td>
+<td>4.2412 ppm</td>
+<td><strong>4.2451 ppm</strong></td>
+<td>half: 2.1226 ppm (paper: 2.1206)</td>
+</tr>
+<tr>
+<td>Sun Schwarzschild radius</td>
+<td>2,953.34 m</td>
+<td>2,953.34 m ✓</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>α_geom/(2π)</td>
+<td>a_e = 0.00116024</td>
+<td>0.00116023709 ✓</td>
+<td>experiment 0.00115965218059 → ~4.5M σ</td>
+</tr>
+<tr>
+<td>a_μ model value</td>
+<td>0.0011664 (§9.1)</td>
+<td>base + 6.2×10⁻⁶ = 0.00116644</td>
+<td>Fermilab 0.001165920705 → ~3,300σ; needed delta 5.68×10⁻⁶</td>
+</tr>
+<tr>
+<td>SM a_μ (2025) vs experiment</td>
+<td>—</td>
+<td>diff 3.8×10⁻¹⁰</td>
+<td>0.6σ — the standard the paper must beat</td>
+</tr>
+<tr>
+<td>LHC γ at 7 TeV</td>
+<td>~7,460</td>
+<td>7,460.5 ✓</td>
+<td>1/γ² = 1.797×10⁻⁸ (paper ~1.8×10⁻⁸ ✓)</td>
+</tr>
+<tr>
+<td>Galaxy √(71.8² + 220²)</td>
+<td>231.4 km/s</td>
+<td>231.4 ✓</td>
+<td>inputs inserted, not derived</td>
+</tr>
+<tr>
+<td>Axis separations</td>
+<td>73.9 / 76.7 / 83.5°</td>
+<td>73.9 / 76.7 / 83.5 ✓</td>
+<td>exact (headless-axis convention)</td>
+</tr>
+<tr>
+<td>CMS Λ = 17 / 37 TeV → ħc/Λ</td>
+<td>"&lt; 10⁻²⁰ m"</td>
+<td>1.16×10⁻²⁰ / 5.3×10⁻²¹ m</td>
+<td>CMS-EXO-24-011 (2026)</td>
+</tr>
+<tr>
+<td>Neutron "half-life"</td>
+<td>878.4 s</td>
+<td>τ·ln 2 = <strong>608.9 s</strong></td>
+<td>878.4 s is the mean lifetime</td>
+</tr>
+<tr>
+<td>Q_β from PDG masses</td>
+<td>0.7823 MeV</td>
+<td>0.7823 ✓</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Lifetimes ħ/Γ: W / Z / top / Higgs</td>
+<td>"~10⁻²⁵ s" for all</td>
+<td>3.2 / 2.6 / 4.9 ×10⁻²⁵ s; <strong>Higgs 1.6×10⁻²² s</strong></td>
+<td>PDG widths</td>
+</tr>
+<tr>
+<td>Compton frequencies: e / μ / p / top</td>
+<td>"~10²⁰–10²⁴ Hz"</td>
+<td>1.24×10²⁰ / 2.55×10²² / 2.27×10²³ / 4.18×10²⁵ Hz</td>
+<td>right ballpark for known particles</td>
+</tr>
+<tr>
+<td>Earth orbital speed</td>
+<td>30 km/s = 0.01% c</td>
+<td>29.78 km/s = 0.0099% c ✓</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Lens split 0.3954″ − 0.3943″</td>
+<td>"1.159 mas"</td>
+<td><strong>1.100 mas</strong></td>
+<td>B0218+357 measured separation 0.335″; PKS 1830-211 ~1″</td>
+</tr>
+<tr>
+<td>Wide-binary γ → velocity boost</td>
+<td>"γ ~ 1.41 → 19–41%"</td>
+<td>√1.41 = 1.187 (+19%); γ − 1 = +41%</td>
+<td>the paper's range mixes the two conventions; Chae 2023: γ = 1.43 (acceleration), velocity boost 1.18 ± 0.06</td>
+</tr>
+<tr>
+<td>Highest published wide-binary γ</td>
+<td>"1.32–2.07"</td>
+<td>—</td>
+<td>1.60 (+0.24) → upper edge 1.84 &lt; 2.07 (Chae et al. 2026)</td>
+</tr>
+<tr>
+<td>Newtonian accel., 1 M☉ at 3,000 AU</td>
+<td>"&lt; 1.2×10⁻¹⁰ m/s²"</td>
+<td>6.6×10⁻¹⁰ m/s²</td>
+<td>1.2×10⁻¹⁰ m/s² is MOND's a₀, reached at ~7,000 AU for 1 M☉</td>
+</tr>
+<tr>
+<td>DM mass inside a 3,000-AU orbit</td>
+<td>"DM cannot explain"</td>
+<td>~1.3×10⁻⁷ M☉</td>
+<td>vs ~1–2 M☉ of star — DM is dynamically irrelevant here, as ΛCDM expects</td>
+</tr>
+<tr>
+<td>Galactic shear across 3,000 AU</td>
+<td>(tie-breaker mechanism)</td>
+<td>~0.4 m/s</td>
+<td>vs orbital speeds 200–400 m/s — the coupling the tie-breaker needs is ~0.1% scale, unquantified in the paper</td>
+</tr>
+<tr>
+<td>Milky Way Ω at 50 kpc</td>
+<td>~1.4×10⁻¹⁶ rad/s</td>
+<td>1.43×10⁻¹⁶ ✓</td>
+<td>for v = 220 km/s</td>
+</tr>
+</tbody>
+</table>
+<h2>Appendix B — Sources (all opened and read during this check)</h2>
+<ol>
+<li>CODATA 2022 inverse fine-structure constant 137.035999177(21) — NIST, via <a href="https://en.wikipedia.org/wiki/Fine-structure_constant">Fine-structure constant (Wikipedia, quoting CODATA 2022)</a>; NIST constants portal: <a href="https://physics.nist.gov/cuu/Constants/">physics.nist.gov/cuu/Constants</a></li>
+<li>Particle Data Group, <em>Review of Particle Physics</em> (2026) — <a href="https://pdg.lbl.gov/">pdg.lbl.gov</a>; quark masses <a href="https://pdg.lbl.gov/2021/tables/rpp2021-sum-quarks.pdf">PDG summary table</a>; heavy charged-lepton limits <a href="https://pdgweb.lbl.gov/2022/listings/rpp2022-list-charged-lepton.pdf">PDG listings</a></li>
+<li>Muon g−2 final result &amp; SM 2025 prediction (a_μ^SM = 0.00116592033(62); agreement 0.6σ) — <a href="https://physics.aps.org/articles/v18/116">APS Physics 18, 116 (2025)</a>; <a href="https://www.washington.edu/news/2025/06/03/muon-g-2-announces-most-precise-measurement-of-the-magnetic-anomaly-of-the-muon/">University of Washington / Fermilab release</a></li>
+<li>Electron g−2: QED prediction 0.001159652181643(764) vs experiment 0.00115965218059(13) — <a href="https://en.wikipedia.org/wiki/Precision_tests_of_QED">Precision tests of QED (Wikipedia, with primary refs)</a>; <a href="https://en.wikipedia.org/wiki/Anomalous_magnetic_dipole_moment">Anomalous magnetic dipole moment</a></li>
+<li>Ropelength — <a href="https://en.wikipedia.org/wiki/Ropelength">Ropelength (Wikipedia)</a>; <a href="http://ia801500.us.archive.org/17/items/arxiv-math0408026/math0408026.pdf">Denne, Diao &amp; Sullivan (2006)</a>; <a href="https://projecteuclid.org/journals/experimental-mathematics/volume-20/issue-1/Knot-Tightening-by-Constrained-Gradient-Descent/em/1317924390.full">Ashton et al. (2011)</a></li>
+<li>Ideal-trefoil writhe ≈ 3.42 — <a href="https://arxiv.org/html/2501.02139v1">arXiv:2501.02139</a></li>
+<li>GPS relativity (+45 − 7 ≈ +38 µs/day; Ashby) — <a href="https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html?v=1">Ohio State Astronomy 162</a></li>
+<li>Hubble tension (Planck 67.4 ± 0.5; SH0ES 73.04 ± 1.04) — <a href="https://cerncourier.com/a/the-hubble-tension/">CERN Courier</a>; Planck Legacy Archive: <a href="https://pla.esac.esa.int/">pla.esac.esa.int</a></li>
+<li>Migkas et al. 2021 (expansion axis (280°, −15°), ~9%) — <a href="https://arxiv.org/abs/2103.13904">arXiv:2103.13904</a></li>
+<li>Land &amp; Magueijo axis of evil (−100°, +60°), as quoted in Longo (2007) — <a href="https://pdfs.assets.alphaxiv.org/0707.3793v1.pdf">PDF</a></li>
+<li>Shamir galaxy-spin dipole axes — <a href="https://arxiv.org/pdf/2011.03723">arXiv:2011.03723</a></li>
+<li>CMS dijet contact interactions, Λ = 17–37 TeV (CMS-EXO-24-011) — <a href="https://arxiv.org/html/2603.25458v1">arXiv:2603.25458</a></li>
+<li>No-communication theorem — <a href="https://en.wikipedia.org/wiki/No-communication_theorem">Wikipedia</a></li>
+<li>River model (Painlevé–Gullstrand) — <a href="http://reprints.gravitywaves.com/Blackholes/Hamilton-2007_TheRiverModelOfBlackHoles.pdf">Hamilton &amp; Lisle (2008), PDF</a></li>
+<li>Volovik, superfluid vacuum — <a href="https://eprints.lancs.ac.uk/id/eprint/32820/1/cpgrishaPostPrint.pdf">Lancaster EPrints postprint</a></li>
+<li>Berezhiani &amp; Khoury, superfluid dark matter, PLB 753 (2016) — <a href="https://arxiv.org/pdf/1506.07877">arXiv:1506.07877</a>; <a href="https://scoap3-prod-backend.s3.cern.ch/media/files/13127/10.1016/j.physletb.2015.12.054_a.pdf">published PDF</a></li>
+<li>Mistele, McGaugh &amp; Hossenfelder (2022), superfluid-DM lensing tension — <a href="https://astroweb.case.edu/ssm/papers/aa43216prepub.pdf">A&amp;A preprint PDF</a></li>
+<li>Jacobson (1995), thermodynamics of spacetime — <a href="https://sammiezx.github.io/horizon-thermodynamics/learning/jacobson-1995.html">study guide with full references</a></li>
+<li>Neutron lifetime (bottle 878.4 ± 0.5 s vs beam 888.0 ± 2.0 s) — <a href="https://arxiv.org/pdf/2306.11349">Fornal, arXiv:2306.11349</a></li>
+<li>Landau critical velocity in superfluid helium ≈ 58–60 m/s — <a href="https://arxiv.org/pdf/1807.08464">arXiv:1807.08464</a></li>
+<li>BAO / plasma sound speed c/√(3(1+R)) — <a href="https://www.emergentmind.com/topics/baryon-acoustic-oscillations-bao">EmergentMind BAO reference</a></li>
+<li>LIGO / GW Open Science Center — <a href="https://gwosc.org/">gwosc.org</a></li>
+<li><strong>Gaia DR4 release, 2 December 2026</strong> — <a href="https://www.cosmos.esa.int/web/gaia/bulletin-archive">ESA Gaia Bulletin archive</a>; <a href="https://www.mpia.de/6498503/2026_12_GaiaDR4_EN">MPIA release story</a></li>
+<li>Gaia DR4 Content &amp; Properties (≈33M non-single-star entries; 5.9M two-body orbits; ~23M resolved pairs; 2.8B sources) — <a href="https://openalex.org/W7242604104">OpenAlex record W7242604104</a>; <a href="https://arxiv.org/abs/2612.04623v1">DR4 astrometric binary processing, arXiv:2612.04623</a></li>
+<li>Chae (2023), wide-binary acceleration boost γ = 1.43 ± 0.06; projected velocity boost 1.18 ± 0.06 (DR3) — <a href="http://arxiv.science/abs/2305.04613">ApJ 952:128, arXiv:2305.04613</a></li>
+<li>Chae et al. (2026), 36 wide binaries with 3D velocities, γ = 1.60 (+0.24/−0.14) — <a href="https://arxiv.org/abs/2601.21728v1">arXiv:2601.21728</a></li>
+<li>Banik et al. (2024), Newton preferred over MOND at 19σ (DR3) — <a href="https://arxiv.org/abs/2311.03436?context=astro-ph">MNRAS 527:4573; arXiv:2311.03436</a></li>
+<li>Cookson et al. (2026), no MOND boost in high-purity wide binaries — <a href="https://academic.oup.com/mnras/article/547/2/stag342/8497444">MNRAS (Oxford Academic)</a></li>
+<li>Estimator-forensics re-analysis (2026): γ = 1.05 [1.04, 1.07] on Chae's sample; γ = 1.4 rejected at ~16σ; MOND+EFE predicts γ ≈ 1.35–1.40 (+18% velocities) — <a href="https://arxiv.org/pdf/2608.24556">arXiv:2608.24556</a></li>
+<li>JVAS B0218+357 (separation 0.335″) &amp; PKS 1830-211 (~1″ Einstein ring) — <a href="https://www.aoc.nrao.edu/~smyers/class/pnas/pnas.html">NRAO, "Gravitational Lenses" (PNAS classics)</a>; <a href="https://iopscience.iop.org/article/10.1088/0004-637X/738/1/37">IOP, ApJ 738:37 (lens redshifts &amp; 335 mas separation)</a></li>
+</ol>
+<p><em>Prepared December 11, 2026, from the complete Version 7.5 Final document (received as an attachment; ends "END OF DOCUMENT — VERSION 7.5 FINAL"). Method: full close read; independent recomputation of every checkable number (script and output preserved as <code>computations.py</code> / <code>computations.txt</code>); every factual claim compared against the published sources above, each opened and read. Databases: PDG, NIST/CODATA, arXiv/NASA ADS literature, ESA Gaia, CERN/CMS, Planck Legacy Archive, Fermilab, LIGO/GWOSC. (An earlier draft based on a truncated copy was discarded at the requester's direction and its conclusions withdrawn; this is the sole assessment.)</em></p>
+<hr>
+<p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-v75-report.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+</main>
+</body>
+</html>

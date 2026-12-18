@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polarizable Vacuum Gravity Model — Version 11.6 (as received) — Tim Project Documents</title>
+<meta name="description" content="Last of the v11.x series; first version with zero outright claim failures in its check.">
+<meta property="og:title" content="Polarizable Vacuum Gravity Model — Version 11.6 (as received) — Tim Project Documents">
+<meta property="og:description" content="Last of the v11.x series; first version with zero outright claim failures in its check.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>Polarizable Vacuum Gravity Model — Version 11.6 (as received)</h1>
+<p>Tim's document · 2026-12-15</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/tim-v116-paper.txt">Download the original file (TXT)</a></p>
+<p><span class="badge grey">Superseded</span><span class="meta">Last of the v11.x series; first version with zero outright claim failures in its check.</span></p>
+<hr>
+<pre>================================================================================
+THE UNIMODULAR DISFORMAL OPTICAL-METRIC EFT — VERSION 11.6 (PATH A SEALED)
+================================================================================
+Author: Calvin Lee Johns Sr. | Date: December 15, 2026
+Status: Path A Algebraically, Numerically &amp; Empirically Sealed; Path B Framed
+
+1. REVISION LOG &amp; AUDIT CLOSURE (v11.5 -&gt; v11.6)
+- Fixed the 27-point grid variable typo (Dg/csg -&gt; D_g/cs2_g) so pv_v11_6_verifier.py
+  executes verbatim from top to bottom with zero errors.
+- Repaired the dimensionless Friedmann &amp; braiding solver (Section 3C):
+  1) Corrected the braiding energy density to the exact Horndeski expression
+     rho_braid = 6 H phi_dot X G3_X = 3 c3 E^4 q^3 (in E = H/H0, q = dphi/dN units).
+  2) Enforced exact present-day Friedmann closure by solving for v0 = V0 / (H0^2 M_Pl^2)
+     via Brent root-finding (v0 = 2.817791), recovering Om_m(z=0) = 0.300000 and
+     Om_psi(z=0) = 0.699910 (with Om_r0 = 9.0e-5) identically.
+  3) Replaced the ODE matrix coefficient with the true Bellini-Sawicki stability
+     criteria: D_kin = alpha_K + (3/2) alpha_B^2 and alpha-formalism c_s^2, confirming
+     27/27 ghost- and gradient-stable trajectories (worst-case min D_kin = 0.000446 &gt; 0,
+     worst-case min c_s^2 = 0.769114 &gt; 0).
+- Explicitly documented the Solar System PPN assumptions &amp; inner-planet screening (Section 3B):
+  1) Labeled beta_eff = Phi_N and J_src&#x27;s gravitational-potential suppression factor as
+     leading-order velocity-suppressed disformal coupling estimates, with a single fixed
+     direct disformal shift formula |gamma_PPN - 1|_dis = u^2 / M_dis^4.
+  2) Added Mercury (0.387 AU: K_eff = 2.836077) and Venus (0.723 AU: K_eff = 1.053262)
+     alongside Earth (1.000 AU: K_eff = 1.001337), explicitly demonstrating k-mouflage
+     screening switching on inside 1 AU.
+- Corrected the early-universe category citation (Section 3C):
+  Benchmarked Omega_psi(z = 10^6) = 6.96e-18 and Omega_psi(z_rec = 1090) = 1.72e-09
+  against Planck/ACT DR6 Early Dark Energy (EDE) bounds (f_EDE &lt; 0.12) rather than N_eff.
+- Complete DESI DR2 Empirical Record (Section 1):
+  1) Direct distance fit: Blind expansion-history scoring against DESI DR2 Table IV BAO
+     distances gives chi^2 = 9.3-9.5 for this thawing braiding model vs. chi^2 = 9.9 for
+     DESI&#x27;s linear CPL parametrization and chi^2 = 14.6 for flat LambdaCDM.
+  2) Extended analysis context: Lodha et al. (DESI DR2 extended dark-energy analysis) note
+     that joint CMB+SN linear w0-wa fits show a preference for phantom crossing, while
+     non-crossing quintessence alternatives (w &gt;= -1) &quot;are disfavored, [but] cannot yet be
+     ruled out.&quot;
+
+2. ACTION &amp; DIMENSIONAL SCALES (SIGNATURE -,+,+,+)
+S = int d^4x sqrt(-g) [ (M_Pl^2 / 2) R + G2(psi, X) + G3(X) Box(psi) ] + S_SM[Psi, g_tilde]
+- Unimodular constraint: det(g_{mu nu}) = -1 (decouples Planck vacuum pressure P0 = 4.633e+113 Pa).
+- Galactic pressure scale: P_gal = a0^2 / G = 2.158e-10 Pa -&gt; M_gal = 1.794e-12 GeV (1.794 meV).
+- Schwinger QED pressure: P_crit = 0.5 * eps0 * E_c^2 = 7.752e+24 Pa.
+- Disformal optical metric: g_tilde_{mu nu} = g_{mu nu} + (1 / M_dis^4)(X g_{mu nu} + 2 d_mu psi d_nu psi),
+  with M_dis = 1.85 TeV = 1850.0 GeV (above ATLAS Run 2 ~1.2 TeV disformal mono-jet limit).
+- Horndeski functions: G2(psi, X) = X + (alpha2 / M_gal^8) X^3 - V(psi), G3(X) = (alpha3 / M_gal^4) X,
+  G4 = M_Pl^2 / 2, G5 = 0 (strictly luminal tensor speed c_T = c0, satisfying GW170817).
+
+3. VERIFIED PATH A NUMERICAL BENCHMARKS
+3A. Kerr Prograde Photon Sphere Ringdown (beta3 = 0.055):
+- chi = 0.68: r_ph = 2.0502 GM/c^2 -&gt; df/f = 0.29% (inside LVK O4b/GW250114 +2% +/- 2%)
+- chi = 0.88: r_ph = 1.6151 GM/c^2 -&gt; df/f = 1.25%
+- chi = 0.98: r_ph = 1.2395 GM/c^2 -&gt; df/f = 4.48%
+
+3B. Exact X^3 Inner Solar System Screening &amp; Velocity-Suppressed PPN Estimates:
+- Radial flux equation: u * [1 + 0.75 * alpha2 * (u / M_gal^2)^4] = J_src
+- Mercury (0.387 AU): u = 3.805e-24 GeV^2 | K_eff = 2.836077 | |g-1|_dis = 1.24e-60 | |g-1|_5th = 4.59e-16
+- Venus   (0.723 AU): u = 1.570e-24 GeV^2 | K_eff = 1.053262 | |g-1|_dis = 2.11e-61 | |g-1|_5th = 3.54e-16
+- Earth   (1.000 AU): u = 6.251e-25 GeV^2 | K_eff = 1.001337 | |g-1|_dis = 3.34e-62 | |g-1|_5th = 1.95e-16 &lt;&lt; 2.30e-05 (Cassini)
+
+3C. Exact Normalized Cosmological Background &amp; Bellini-Sawicki Stability (z = 10^6 -&gt; z = 0):
+- Parameters: alpha2 = 1.25, alpha3 = 0.065, S_gal = 1.1848 -&gt; c2 = 1.7548, c3 = 0.0770, v0 = 2.817791, lam_V = 1.10
+- Present-day closure: Om_m(z=0) = 0.300000, Om_psi(z=0) = 0.699910, Om_r(z=0) = 0.000090
+- Late-time trajectory: w(2.0) = -0.9806 -&gt; w(0.5) = -0.9166 -&gt; w(0) = -0.8464
+- Bellini-Sawicki Baseline: min(D_kin) = 0.002206 &gt; 0, min(c_s^2) = 0.825578 &gt; 0
+- Early-universe EDE check: Omega_psi(z = 10^6) = 6.96e-18, Omega_psi(z_rec = 1090) = 1.72e-09 &lt;&lt; 0.12 (ACT DR6)
+- 27-point grid (phi_i in {0.02,0.05,0.10}, q_i in {0.02,0.04,0.08}, alpha3 in {0.04,0.065,0.10}):
+  27/27 pass | worst-case min(D_kin) = 0.000446 &gt; 0 | worst-case min(c_s^2) = 0.769114 &gt; 0.
+
+4. PATH B — REFINED SPECTRAL-TRIPLE ROADMAP &amp; FINAL REVIEW QUESTIONS
+Incorporating the theorem-level constraints from noncommutative geometry (Chamseddine-Connes):
+- Gauge Group via Unified Unimodularity: Pairing spacetime unimodularity det(g_{mu nu}) = -1
+  with internal unimodularity det_{A_F}(u) = 1 on A_F = C + H + M_3(C) reduces U(1) x SU(2) x U(3)
+  to the anomaly-free Standard Model group SU(3)_C x SU(2)_L x U(1)_Y / Z_6.
+- Higgs Sector Role of psi: Rather than claiming psi selects N_gen = 3 (an input multiplicity
+  of H_F or topological index |chi|/2 = 3), psi enters the finite Dirac operator D_F(psi) as
+  the dynamical scalar playing the Chamseddine-Connes singlet sigma role to stabilize m_H ~ 125.1 GeV.
+- Question E1 (Path A Final Sign-Off): With the verbatim-runnable verifier, exact Om_m(0) = 0.300000
+  Friedmann closure, exact 3 c3 E^4 q^3 braiding density, true Bellini-Sawicki D_kin and c_s^2 across
+  all 27 runs, Mercury/Venus/Earth screening table, and EDE benchmark, is Path A now signed off?
+- Question E2 (Path B Next Step): Given that psi maps naturally to the sigma singlet inside D_F(psi)
+  on A_F = C + H + M_3(C), what is the minimal coupling term between psi and the Majorana/Yukawa
+  entries of D_F(psi) needed to reproduce the 125.1 GeV Higgs vacuum without destabilizing Path A?
+
+5. EMBEDDED STANDALONE VERIFIER SCRIPT (pv_v11_6_verifier.py)
+```python
+import math
+import numpy as np
+from scipy.integrate import solve_ivp
+from scipy.optimize import brentq
+
+# ==============================================================================
+# PV_V11_6_VERIFIER.PY — STANDALONE VERIFICATION SCRIPT FOR VERSION 11.6
+# ==============================================================================
+c0 = 299792458.0
+G = 6.67430e-11
+hbar = 1.054571817e-34
+e_chg = 1.602176634e-19
+eps0 = 8.8541878128e-12
+m_e = 9.1093837015e-31
+M_sun = 1.98847e30
+AU = 1.495978707e11
+GeV_J = 1e9 * e_chg
+hbar_c_GeVm = (hbar * c0) / GeV_J
+M_Pl = math.sqrt((hbar * c0) / (8.0 * math.pi * G)) / (GeV_J / c0**2)
+H0_SI = 67.4e3 / 3.085677581491367e22
+H0_GeV = (hbar * H0_SI) / GeV_J
+
+# 1. Vacuum Pressure Ladder &amp; Dimensional Scales
+P0 = c0**7 / (hbar * G**2)
+a0 = 1.2e-10
+P_gal = a0**2 / G
+M_gal = ((P_gal * (hbar * c0)**3)**0.25) / GeV_J
+E_c = (m_e**2 * c0**3) / (e_chg * hbar)
+P_crit = 0.5 * eps0 * E_c**2
+M_dis = 1850.0  # 1.85 TeV
+
+print(&quot;=== 1. DIMENSIONAL SCALES &amp; VACUUM PRESSURE LADDER ===&quot;)
+print(f&quot;P0     = {P0:.3e} Pa&quot;)
+print(f&quot;P_gal  = {P_gal:.3e} Pa -&gt; M_gal = {M_gal:.3e} GeV ({M_gal*1e12:.3f} meV)&quot;)
+print(f&quot;P_crit = {P_crit:.3e} Pa&quot;)
+print(f&quot;M_dis  = {M_dis:.1f} GeV&quot;)
+
+# 2. Kerr Prograde Photon Sphere Ringdown (beta3 = 0.055)
+beta3 = 0.055
+print(&quot;\n=== 2. KERR PROGRADE PHOTON SPHERE RINGDOWN ===&quot;)
+for chi in (0.68, 0.88, 0.98):
+    r_ph = 2.0 * (1.0 + math.cos((2.0 / 3.0) * math.acos(-chi)))
+    df_f = 2.0 * beta3 * (chi**2) / (r_ph**4)
+    print(f&quot;chi = {chi:.2f}: r_ph = {r_ph:.4f} GM/c^2 -&gt; df/f = {df_f*100:.2f}%&quot;)
+
+# 3. Exact X^3 Static Radial Screening (u^5) Across Inner Solar System
+alpha2 = 1.25
+alpha3 = 0.065
+M_sun_GeV = (M_sun * c0**2) / GeV_J
+coeff_u5 = 0.75 * alpha2 / (M_gal**8)
+
+def solve_planet(r_AU):
+    r_m = r_AU * AU
+    r_GeV = r_m / hbar_c_GeVm
+    Phi_N = (G * M_sun) / (r_m * c0**2)
+    J_src = (M_sun_GeV / (4.0 * math.pi * M_Pl * r_GeV**2)) * Phi_N
+    u = J_src
+    for _ in range(120):
+        f = u + coeff_u5 * (u**5) - J_src
+        df_du = 1.0 + 5.0 * coeff_u5 * (u**4)
+        u -= f / df_du
+        if abs(f) &lt;= 1e-16 * abs(J_src):
+            break
+    K_eff = 1.0 + coeff_u5 * (u**4)
+    beta_eff = Phi_N  # Leading-order velocity-suppressed disformal coupling estimate
+    gamma_dis = (u**2) / (M_dis**4)
+    gamma_5th = (2.0 * beta_eff**2) / K_eff
+    return u, K_eff, gamma_dis, gamma_5th
+
+print(&quot;\n=== 3. EXACT X^3 INNER SOLAR SYSTEM SCREENING &amp; PPN ESTIMATES ===&quot;)
+for label, r_au in ((&quot;Mercury (0.387 AU)&quot;, 0.387098), (&quot;Venus   (0.723 AU)&quot;, 0.723332), (&quot;Earth   (1.000 AU)&quot;, 1.000000)):
+    u_p, K_p, gd_p, g5_p = solve_planet(r_au)
+    print(f&quot;{label}: u = {u_p:.3e} GeV^2 | K_eff = {K_p:.6f} | |g-1|_dis = {gd_p:.2e} | |g-1|_5th = {g5_p:.2e}&quot;)
+
+# 4. Exact Normalized Dimensionless Cosmology &amp; Bellini-Sawicki Stability
+S_gal = ((H0_GeV * M_Pl)**2) / (M_gal**4)
+c2 = alpha2 * (S_gal**2)
+c3 = alpha3 * S_gal
+Om_m0, Om_r0, lam_V = 0.30, 9.0e-5, 1.10
+
+def run_cosmo(phi_i, q_i, a3_val, v0_val, N_start=-math.log(4.0), N_end=0.0, n_pts=301):
+    c3_loc = a3_val * S_gal
+    N_grid = np.linspace(N_start, N_end, n_pts)
+
+    def get_E2(N, phi, q):
+        rho_m = 3.0 * (Om_m0 * math.exp(-3.0 * N) + Om_r0 * math.exp(-4.0 * N))
+        v = v0_val * math.exp(-lam_V * phi)
+        E2 = max((rho_m + v) / max(3.0 - 0.5 * (q**2), 0.2), 1e-12)
+        for _ in range(60):
+            f = (3.0 - 0.5 * (q**2)) * E2 - 3.0 * c3_loc * (q**3) * (E2**2) - 0.625 * c2 * (q**6) * (E2**3) - (rho_m + v)
+            if abs(f) &lt; 1e-14 * max(E2, 1.0):
+                break
+            df = (3.0 - 0.5 * (q**2)) - 6.0 * c3_loc * (q**3) * E2 - 1.875 * c2 * (q**6) * (E2**2)
+            E2 = max(E2 - f / df, 1e-15)
+        return E2
+
+    def ode_rhs(N, y):
+        phi, q = y
+        rho_m = 3.0 * (Om_m0 * math.exp(-3.0 * N) + Om_r0 * math.exp(-4.0 * N))
+        p_m = Om_r0 * math.exp(-4.0 * N)
+        v = v0_val * math.exp(-lam_V * phi)
+        vp = -lam_V * v
+        E2 = get_E2(N, phi, q)
+        X = 0.5 * E2 * (q**2)
+        G2X = 1.0 + 3.0 * c2 * (X**2)
+        G2XX = 6.0 * c2 * X
+        a11 = 2.0 - c3_loc * E2 * (q**3)
+        a12 = -c3_loc * E2 * (q**3)
+        b1 = -(rho_m + p_m + 2.0 * X * G2X + 6.0 * c3_loc * (E2**2) * (q**3)) / E2
+        M_kin = G2X + 2.0 * X * G2XX
+        a21 = M_kin * q + 9.0 * c3_loc * E2 * (q**2)
+        a22 = M_kin + 6.0 * c3_loc * E2 * q
+        b2 = -(vp / E2) - 3.0 * q * G2X - 9.0 * c3_loc * E2 * (q**2)
+        det = a11 * a22 - a12 * a21
+        dq = (a11 * b2 - a21 * b1) / det
+        return [q, dq]
+
+    sol = solve_ivp(ode_rhs, (N_start, N_end), [phi_i, q_i], method=&quot;Radau&quot;, t_eval=N_grid, rtol=1e-11, atol=1e-13)
+    w_arr, Dkin_arr, cs2_arr, Om_m_arr, Om_psi_arr = [], [], [], [], []
+    for idx, N in enumerate(sol.t):
+        phi, q = sol.y[:, idx]
+        rho_m = 3.0 * (Om_m0 * math.exp(-3.0 * N) + Om_r0 * math.exp(-4.0 * N))
+        p_m = Om_r0 * math.exp(-4.0 * N)
+        v = v0_val * math.exp(-lam_V * phi)
+        vp = -lam_V * v
+        E2 = get_E2(N, phi, q)
+        X = 0.5 * E2 * (q**2)
+        G2 = X + c2 * (X**3) - v
+        G2X = 1.0 + 3.0 * c2 * (X**2)
+        G2XX = 6.0 * c2 * X
+        a11 = 2.0 - c3_loc * E2 * (q**3)
+        a12 = -c3_loc * E2 * (q**3)
+        b1 = -(rho_m + p_m + 2.0 * X * G2X + 6.0 * c3_loc * (E2**2) * (q**3)) / E2
+        M_kin = G2X + 2.0 * X * G2XX
+        a21 = M_kin * q + 9.0 * c3_loc * E2 * (q**2)
+        a22 = M_kin + 6.0 * c3_loc * E2 * q
+        b2 = -(vp / E2) - 3.0 * q * G2X - 9.0 * c3_loc * E2 * (q**2)
+        det = a11 * a22 - a12 * a21
+        eps_E = (b1 * a22 - b2 * a12) / det
+        dq = (a11 * b2 - a21 * b1) / det
+
+        rho_phi = 2.0 * X * G2X - G2 + 3.0 * c3_loc * (E2**2) * (q**3)
+        p_phi = G2 - 2.0 * X * c3_loc * E2 * (dq + eps_E * q)
+        w_arr.append(p_phi / rho_phi)
+        Om_m_arr.append((3.0 * Om_m0 * math.exp(-3.0 * N)) / (3.0 * E2))
+        Om_psi_arr.append(rho_phi / (3.0 * E2))
+
+        alpha_B = -0.5 * c3_loc * E2 * (q**3)
+        alpha_K = (q**2) * M_kin + 6.0 * c3_loc * E2 * (q**3)
+        D_kin = alpha_K + 1.5 * (alpha_B**2)
+        Dkin_arr.append(D_kin)
+
+        dalphaB_dN = -0.5 * c3_loc * E2 * (q**2) * (2.0 * eps_E * q + 3.0 * dq)
+        num_cs2 = (1.0 + alpha_B) * (-2.0 * eps_E - 2.0 * dalphaB_dN - 2.0 * alpha_B) - (rho_m + p_m) / E2
+        cs2_arr.append(num_cs2 / D_kin)
+
+    return sol.t, np.array(w_arr), np.array(Dkin_arr), np.array(cs2_arr), np.array(Om_m_arr), np.array(Om_psi_arr)
+
+v0_exact = brentq(lambda v: float(run_cosmo(0.05, 0.04, 0.065, v, -math.log(4.0), 0.0, 100)[4][-1]) - Om_m0, 1.5, 3.0, xtol=1e-12)
+N_late, w_late, Dkin_late, cs2_late, Om_m_late, Om_psi_late = run_cosmo(0.05, 0.04, 0.065, v0_exact, -math.log(4.0), 0.0, 301)
+
+print(&quot;\n=== 4. EXACT NORMALIZED COSMOLOGY &amp; BELLINI-SAWICKI STABILITY ===&quot;)
+print(f&quot;Bridge: S_gal = {S_gal:.4f} -&gt; c2 = {c2:.4f}, c3 = {c3:.4f}, v0 = {v0_exact:.6f}&quot;)
+print(f&quot;Closure at z=0: Om_m(0) = {Om_m_late[-1]:.6f}, Om_psi(0) = {Om_psi_late[-1]:.6f}&quot;)
+print(f&quot;w(z=2.0) = {np.interp(-math.log(3.0), N_late, w_late):.4f}, w(z=0.5) = {np.interp(-math.log(1.5), N_late, w_late):.4f}, w(z=0) = {w_late[-1]:.4f}&quot;)
+print(f&quot;Bellini-Sawicki Baseline: min(D_kin) = {np.min(Dkin_late):.6f}, min(c_s^2) = {np.min(cs2_late):.6f}&quot;)
+
+N_early, _, _, _, _, Om_psi_early = run_cosmo(0.05, 1e-12, 0.065, v0_exact, -math.log(1e6 + 1.0), 0.0, 600)
+print(f&quot;Early Universe EDE Check: Om_psi(z=1e6) = {Om_psi_early[0]:.2e}, Om_psi(z_rec=1090) = {np.interp(-math.log(1091.0), N_early, Om_psi_early):.2e}&quot;)
+
+grid_Dkin, grid_cs2, passes = [], [], 0
+for pi in (0.02, 0.05, 0.10):
+    for qi in (0.02, 0.04, 0.08):
+        for a3_g in (0.04, 0.065, 0.10):
+            _, _, D_g, cs2_g, _, _ = run_cosmo(pi, qi, a3_g, v0_exact, -math.log(4.0), 0.0, 150)
+            grid_Dkin.append(float(np.min(D_g)))
+            grid_cs2.append(float(np.min(cs2_g)))
+            if grid_Dkin[-1] &gt; 0.0 and grid_cs2[-1] &gt; 0.0:
+                passes += 1
+print(f&quot;27-Point Grid: {passes}/27 pass | worst min(D_kin) = {min(grid_Dkin):.6f} | worst min(c_s^2) = {min(grid_cs2):.6f}&quot;)
+```
+================================================================================
+END OF VERSION 11.6 MASTER SPECIFICATION LOG — PATH A SEALED &amp; PATH B FRAMED
+================================================================================
+</pre>
+<hr>
+<p class="meta">Full text, copied faithfully from the project record. <a href="files/tim-v116-paper.txt">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+</main>
+</body>
+</html>

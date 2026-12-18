@@ -1,0 +1,493 @@
+THE TIM PROJECT — UDO-EFT FACT-CHECKS & UNIFICATION WORK
+Plain-text digest — generated Dec 17, 2026 from the filed project record.
+
+THE ALL-VERSIONS VERDICT
+The framework is a viable, reproducible quintessence-braiding dark-energy EFT (BAO χ² ≈ 9.3–9.5 vs CPL 9.9, ΛCDM 14.6 on the BAO-only instrument; joint 28-point instrument: CPL 29.8, project 34.7, Tim 35.3, ΛCDM 57.0), NOT a unified theory — the matter sector is input in every version, the galaxy/MOND sector never became dynamics, and Tim's field cannot be both dark matter and dark energy in his action's kinetic structure. V4 restates the same conclusion at the framework's strongest: a consistent, empirically uncontradicted dark-sector phenomenology with six registered kill-sets, solving nothing toward a unified field theory.
+
+CURRENT STATE
+The queue Calvin set is complete: the D2 growth run, the checklist check, and MF-1 (the project's own model) were all finished, reported, and emailed to Tim on Dec 17, 2026. D3 — the full-Planck-likelihood evidence run, the one named remainder — is RUNNING.
+
+HEADLINE NUMBERS
+- +6.33 / +6.31: D2 evidence gate: FW-E / FW-M Δln Z vs ΛCDM (compressed dataset) — the registered kill condition (Δln Z < 0) did NOT occur
+- +0.22 / +0.21: FW-E / FW-M Δln Z vs CPL — a statistical tie with a plain CPL dark-energy fluid
+- −1.70: MF-1 (the project's own model) Δln Z vs ΛCDM — its deficit is the Occam price of one parameter the data don't need
+- +61.9: FW-E Planck penalty at its fiducial point (Δχ², point evaluation) — the full-Planck evidence is still outstanding
+- D3 RUNNING: Full-Planck evidence for ΛCDM, CPL, FW-E, FW-M, MF-1 — the named remainder, now in progress (Stage B — Alt A+B)
+
+D3 STATUS: RUNNING — Stage B — scout / posterior-focused training (Alt A + B adopted Dec 17, 2026, 18:10 CST)
+Stage A pilot COMPLETE (Dec 17, 2026): NO-GO for the route as designed — flat full-prior-box emulator training measured ΔlogL RMS 1228 at N = 256 (scaling exponent −0.43 → ~10¹² points/model for RMS 0.1, infeasible); CLASS per-point cost median 3.41 s (n = 320); plik_lite 0.0017 s/call vs full plik 0.124 s/call (73×). Registered predictions scored: D3-P1 CONFIRMED; D3-P2 FAILED; D3-P3 FAILED as registered, with surviving clauses. Calvin adopted Alternative A (posterior-focused training, costed ~140 CPU-hours for five models) + Alternative B (plik_lite Stage C stack) at 18:10 CST on Dec 17, 2026; Stages B–D authorised, Stage C priors and KAT-1…3 frozen, new predictions D3-P4/P5 registered. Stage B is running: the KAT-1 pre-check passed (fiducial ΛCDM χ² = 1027.27 vs D2 reference 1026.86, inside ±2), and the FW-M fork extension passed both gates (ε→0 recovery RMS 1.03×10⁻⁴; fiducial σ₈ 0.8229 vs D2 integrator 0.8192, +0.45%) — FW-M route OPEN. No D3 evidence numbers exist yet; Stage C has not run.
+
+VERSION SCORECARDS
+Version 7.5 (Tim Brown / Reynolds) [Dec 11, 2026]: 58 claims — 9 hold, 22 partly, 17 don't, 10 can't verify.
+   * The Standard Model won all 18 head-to-head prediction rows.
+   * A repaired 'Version 7.6' was produced from it.
+   * An earlier draft check, prepared from a truncated copy, was discarded and withdrawn whole (correction C-01).
+Version 9.3 [Dec 2026]: Disregarded — no claim tally.
+   * A preliminary check was drafted, put on hold, then DISREGARDED whole by Calvin's explicit instruction. It counts for nothing and is listed only so the record is complete.
+Version 10.3 [Dec 15, 2026]: 36 claims — 13 hold, 10 partly, 9 don't, 4 can't verify.
+   * NIST samarium data as quoted held up exactly (claim L-64).
+   * The Sm clock kink predictions failed by a factor of ~7.35 million against the model's own formula (L-61).
+Standalone Sm⁺ GKP proposal [Dec 15, 2026]: 22 claims — 4 hold, 7 partly, 8 don't, 3 can't verify.
+   * The 'Null SM Theorem' fails: the determinant vanishing is a trivial rank identity for the 4×4 construction, and an explicit pure-SM counterexample gives det ≠ 0 for the 3×3 construction (L-62).
+   * The experiment as designed cannot decide the question: 9 measurements vs 12 unknowns (L-63).
+Version 11.0 [Dec 15, 2026]: 24 claims — 10 hold, 7 partly, 5 don't, 2 can't verify.
+   * Carried the project's own disclosed correction: the ATLAS disformal bound is ≳1.2 TeV, not ~0.5 TeV as the v10.3 audit had said (C-04).
+Version 11.2 [Dec 15, 2026]: 20 claims — 7 hold, 5 partly, 5 don't, 3 can't verify.
+   * Its §3D stability prints are self-refuting as printed ('min(D_kin) = −0.0057 > 0'); root cause: the −X kinetic term is a ghost (L-06).
+Version 11.3 [Dec 15, 2026]: 18 claims — 7 hold, 6 partly, 3 don't, 2 can't verify.
+   * The raw stability minima are genuinely positive — for the toy system actually integrated, not the bridged parameter values (L-05).
+Version 11.4 [Dec 15, 2026]: 24 claims — 8 hold, 6 partly, 6 don't, 4 can't verify.
+   * α₃ = 0.065 had silently changed from 2.4 in earlier versions, with no change-log entry (L-08).
+   * The parameter bridge arithmetic itself holds (L-07) but carries input-scale status, not derivation credit (Rule 29).
+Version 11.5 [Dec 15, 2026]: 20 claims — 6 hold, 7 partly, 4 don't, 3 can't verify.
+   * §8 of this report is where the all-versions conclusion was first stated: a viable quintessence-braiding dark-energy EFT — not a unified theory. It has been re-verified every round since.
+Version 11.6 [Dec 15, 2026]: 14 claims — 9 hold, 4 partly, 0 don't, 1 can't verify.
+   * The first version with ZERO outright failures.
+   * E1: Path A signed off on its stated terms. E2: the ψ-as-σ reframing is correct; minimal coupling is a ψ-dependent Majorana block, with three named costs.
+   * Tim's own root-fit V₀ = 2.817791 independently matched the project's repaired normalisation V₀* = 2.8189.
+Unification working paper + Algorithm v1 + Capstone model + Model v2 / Algorithm v2 [Dec 15, 2026]: Constructive work (project's own) — no claim tally.
+   * The project's own attempt at the unification problem: index theory and Kaluza–Klein routes closed; Connes spectral action kept as benchmark.
+   * Capstone: growth computed for the first time in the project — σ₈ = S₈ = 0.786 (DES Y6: 0.789 ± 0.012).
+   * Model v2 carried the Furey–Hughes correction (C-09) and the Rule 31 verdict: a unified dark sector is structurally excluded in Tim's action.
+   * Scores (total χ² / AIC): DESI CPL 29.8 / 35.8; Project model v2 34.7 / 40.7; Tim v11.6 35.3 / 41.3; ΛCDM 57.0 / 63.0.
+Version 12.4 [Dec 16, 2026]: 23 claims — 3 hold, 11 partly, 7 don't, 2 can't verify.
+   * A step back from v11.6. His own code contradicts his text: the RG block prints m_H = 132.11 GeV, not the text's 125.20 (L-44).
+   * Earth's K_eff = 1.001337 is the calibration input by construction in his code (L-39).
+UDO-EFT v19.5 [Dec 16, 2026]: 24 claims — 0 hold, 10 partly, 5 don't, 9 can't verify.
+   * Proton lifetime implied ~10²⁷ yr against Super-Kamiokande's bound > 2.4×10³⁴ yr (L-46).
+   * SPARC scatter of 0.017 dex sits below every published floor, with no residuals ever published (L-33).
+   * The closures are inputs: c_s,A² = 0 hand-typed into CLASS; n_dis chosen so θ_* lands on Planck (L-23, L-30).
+   * §7 of the report listed nine exact fixes for v19.6 — their status is tracked on the Corrections page.
+UDO-EFT v21.3 Handbook + v21.9 Mobile Abstract (joint reassessment) [Dec 16, 2026]: 24 claims — 0 hold, 12 partly, 5 don't, 7 can't verify.
+   * Of the nine v19.5 fixes: 1 applied (gauge couplings), 1 partly (sound speed), 7 not applied.
+   * This report also carried a correction of OUR side: the v19.5 report's claim that Tim's pulsar number was wrong does not survive re-derivation — his number reproduces; our figure was withdrawn (C-10).
+   * The two documents contradict each other on four points.
+   * RECONCILIATION NOTE: a parallel report with a different tally (0/13/3/8) also reached Tim. A Rule 20 reconciliation email (Dec 16, 20:38 CST) withdrew that tally — the 0/12/5/7 line above is the operative one.
+v21.9 Mobile Abstract (standalone, parallel report) [Dec 16, 2026]: 40 claims — 10 hold, 13 partly, 8 don't, 9 can't verify.
+   * A standalone scoring of the abstract alone. The Dec 16 reconciliation email clarified its place in the record next to the joint reassessment.
+'Neon A.I.' paper — series-context report [Dec 16, 2026]: 31 claims — 3 hold, 14 partly, 8 don't, 6 can't verify.
+   * Electromagnetism fails as the dark-sector mechanism: the MHD term is inserted by hand, and magnetic pressure is 100–1,000× too weak at Bullet Cluster magnitudes (L-31).
+   * The birefringence PASS does not hold: one metric gives one light cone, and the Chern–Simons operator is absent from the printed ℒ_int (L-54).
+'Neon A.I.' paper — standalone report v1 [Dec 16, 2026]: 38 claims — 7 hold, 16 partly, 5 don't, 10 can't verify.
+   * ℒ_int is dimensionally inconsistent as printed.
+   * NOTE: this report contained the PDG citation error corrected in v3 (ledger O-1) — Tim's 'PDG 2026: 125.13' citation was correct.
+'Neon A.I.' paper — standalone report v2 [Dec 16, 2026]: 39 claims — 7 hold, 18 partly, 6 don't, 8 can't verify.
+   * Every claim benchmark-tagged. The only surviving clean predictions are the pulsar factor and solar-system suppression.
+   * NOTE: v2 repeated the PDG citation error, corrected in v3.
+v3 — full re-research under the upgraded Rule 20 [Dec 16, 2026]: 39 claims — 7 hold, 18 partly, 6 don't, 8 can't verify.
+   * A fresh score, re-earned from zero — same tally as v2, now with the full corrections ledger.
+   * Nine corrections of OUR OWN errors (O-1…O-9) lead the document. O-1 is major and in Tim's favor: PDG 2026 exists and publishes m_H = 125.13 ± 0.11 — his citation was correct; ours (125.20, PDG 2024) was the wrong edition.
+   * His ledger: 17 entries (H-1…H-17) with exact fixes — see the Corrections page.
+The Repair — fixing UDO-EFT without breaking its hypothesis [Dec 16, 2026]: Constructive work (project's own) — no claim tally.
+   * Calvin's instruction: fix/solve it, but resolve the issues without breaking the initial hypothesis. Five marked amendments: [R1] Pati–Salam scalar-sector selection rule, [R2] leptogenesis restated, [R3] genuine Chern–Simons operator ψFF̃, [R6] aether coefficients fixed, [R10] Bekenstein-general optical metric.
+   * Ledger of 11 items: 1 REPAIRED (documentary coherence), 6 PARTIALLY REPAIRED, 4 NOT REPAIRABLE WITHIN THE HYPOTHESIS (Λ as a prediction; resonance testability at the LHC; cluster shutoff / SPARC 0.017 dex; generations/masses).
+   * Plain verdict delivered with it: the skeleton survives; neither headline elimination survives as a derivation; the repair solves nothing toward a unified field theory.
+V4 — the framework rebuilt at its strongest [Dec 16, 2026]: Constructive work (project's own) — no claim tally.
+   * Benchmark census of 24 rows: 5 PREDICTION, 5 FIT (+1 anchored), 4 INPUT (+1 parameterized), 3 CONSISTENT, 2 Partly, 2 NO STATEMENT (S₈ — the gated D2 plan; κ_λ). Contradicted: 0.
+   * Six registered kill-set prediction families — the five scored rows plus the PPN profile/null.
+   * Built with Tim's philosophy at the center, at its five rigorous addresses; the two closed claims (CMB produced in place; two-black-hole stream) stated as closed.
+Head-to-head: V4 vs the current models [Dec 16, 2026]: Comparison — no claim tally.
+   * 11 sectors: OUTPERFORMS 1 (birefringence, PROVISIONAL — v4's band pulls 0.68σ where the champion predicts exactly zero, 4.86σ away; if the disputed hint dissolves, the band is excluded instead) · MATCHES 4 · UNDERPERFORMS 4 · NO STATEMENT 2.
+   * Underperforms on expansion (CPL 29.8 vs v4-lineage 34.7–35.3), the full CMB (never faced), galactic dynamics (predicted scatter 0.065 dex vs champions' achieved 0.057), and particle physics (zero computed-and-scored predictions).
+   * Note: under the project's binding protocol the birefringence hint scores CONSISTENT — NOT SCORED against the registered band; the head-to-head's 'provisional win' language is tightened accordingly.
+UDO-EFT v23.1 — Groundwork Specification (LOCKED) [Dec 16, 2026]: 28 claims — 4 hold, 11 partly, 9 don't, 4 can't verify.
+   * §5's five frontiers are the most honest scoping in the series — Rule 30 discipline adopted by the author.
+   * The B_μ photon claim genuinely HOLDS: the potential's Hessian at the condensate minimum is rank one; transverse fluctuations are exactly massless Maxwell photons at tree level, forcing c_T = c identically (L-56).
+   * The longitudinal sector is misdescribed (no propagating scalar mode, no ghost); the fermion 'phase absorption' claim is backwards (L-57, L-58).
+   * The Φ scalar is the series' first genuine unified-dark-sector ARCHITECTURE — with none of its equations (L-35).
+   * Its 'CERN & NASA Benchmarked' section fails the benchmark's own standard (Bullet Cluster is Chandra, not 'NASA JWST'; the 'JWST < 6.0 kpc ceiling' does not exist).
+   * A parallel 22-claim report on v23.1 exists but was NEVER sent; this 28-claim report is the sole operative one.
+UDO-EFT V4 — Revised Specification (standalone research) [Dec 16, 2026]: 40 claims — 25 hold, 7 partly, 4 don't, 4 can't verify.
+   * Judged on its own contents only, at Calvin's direction. The document as received is TRUNCATED — it ends mid-§2.4 with at least six dangling cross-references, so its 'strongest complete statement' claim fails.
+   * Its header's three revision claims are the failures: no perturbation closure is printed; 'completion of the §2.4 agenda' is refuted by its own §2.4.
+   * Credit where due: the inherited body is faithful — a word-level diff shows no number altered and no tag upgraded. Tim was asked to send the complete file if one exists.
+D2 Growth Run — the framework's dark sector, computed [Dec 16–17, 2026]: Computation (project's own) — no claim tally.
+   * Stage 2 proved the stated action contains NO term that generates the exchange Q — proved, not merely un-found. Two completions (E and M) were implemented and scored; a third (G) was diagnosed as double-counting and run only as a diagnostic.
+   * Evidence gate: FW-E Δln Z = +6.33 and FW-M +6.31 vs ΛCDM; +0.22/+0.21 vs CPL (a tie). The registered kill condition (Δln Z < 0) did NOT occur.
+   * S₈: FW-E 0.8153 (CLASS fork) / 0.7975 (integrator); FW-M 0.8092 — against DES Y6 0.789 ± 0.012, KiDS-Legacy 0.815, Planck 0.832 ± 0.013.
+   * Not a full-Planck statement: at its fiducial point FW-E is Planck-poor by Δχ² = +61.9. The full-Planck evidence is the named remainder — now running as D3.
+   * A framework-side defect was found and is owed a repair by the framework: the fiducial background drives ρ_ψ formally negative below a ≈ 0.0104 (w₀ + wₐ = −1.048 < −1).
+Checklist check — Tim's 'UDO-EFT V4 Prioritized Technical Checklist' [Dec 17, 2026]: 12 claims — 5 hold, 7 partly, 0 don't, 0 can't verify.
+   * Priority 1 (the gated D2 pipeline) is verdicted against the growth run's final results — the run Tim's checklist asked for is the run that had just been completed.
+   * Priorities 2 (birefringence solver reconciliation) and 3 (α₁/α₂ from the action; the γ(r) derivation audit) checked item by item with primary sources.
+MF-1 — The Medium Field (the project's own model) [Dec 17, 2026]: Constructive work (project's own) — no claim tally.
+   * Calvin's order: take the rules and develop our own model — a different route, keeping the ruleset. One scalar field, one kinetic action: the medium's rest state IS the dark energy, its motion IS the clustering dust, and the perturbation closure is a theorem of the action.
+   * Exact identity, registered in advance as killable prediction P-21: c_s² = w_d = 1/(2n−1), the same number at all times.
+   * Evidence: Δln Z = −1.70 vs ΛCDM, −7.81 vs CPL — its best fit IS ΛCDM's fit; the whole deficit is the Occam price of one parameter. The data confine it to c_s² < 1.4×10⁻⁶ (95%).
+   * Planck leg (point evaluation): χ² = 1006.52 vs the ΛCDM reference 1026.86 — NO Planck penalty, against FW-E's +61.93 on the same recipe.
+   * The galactic leg FAILS as stated — MF-1 is CDM-like in galaxies and derives no MOND a₀. Recorded plainly. And MF-1 solves nothing toward a unified field theory — its Rule 30 scorecard says so line by line.
+Hydrophobicity & interface physics — PhD-level study [Dec 17, 2026]: Study (project's own) — no claim tally.
+   * Commissioned by Calvin as a prerequisite before D3. Headline: a scalar action's gradient term IS surface tension (theorem, not analogy), and Coleman's thin-wall vacuum decay is classical nucleation theory transplanted.
+   * Cavitation cuts against the philosophy's 'mass gathers in low pressure' reading: low-pressure regions in a real medium nucleate the other phase. Any future pressure-medium model owes a nucleation audit.
+   * MF-1 provably has no interface sector. D3-relevance verdict: NO CHANGE — background only, plus a standing gate for post-D3 constructions.
+D3 — full-Planck evidence run [Dec 17, 2026 — RUNNING]: Computation (in progress) — no claim tally.
+   * STATUS: RUNNING — Stage B (scout / posterior-focused training). Stage A pilot is COMPLETE: NO-GO for the route as designed — flat full-prior-box emulator training measured ΔlogL RMS 1228 at N = 256 (scaling exponent −0.43 → ~10¹² points/model for RMS 0.1, infeasible). CLASS per-point cost median 3.41 s (n = 320); plik_lite 0.0017 s/call vs full plik 0.124 s/call (73×).
+   * Registered predictions scored: D3-P1 CONFIRMED; D3-P2 FAILED; D3-P3 FAILED as registered, with surviving clauses. The full Stage A report is filed as a document (D3 Stage A — Pilot Report).
+   * Calvin adopted Alternative A (posterior-focused training, costed ~140 CPU-hours for five models) + Alternative B (plik_lite Stage C stack) on Dec 17, 2026 at 18:10 CST; Stages B–D authorised. Stage C priors, KAT-1…3 and new predictions D3-P4/P5 were frozen in the ledger before any Stage B training.
+   * Stage B filed so far: KAT-1 pre-check passed (fiducial ΛCDM χ² = 1027.27 vs D2 reference 1026.86, inside ±2); the FW-M fork extension passed both gates (ε→0 recovery RMS 1.03×10⁻⁴; fiducial σ₈ 0.8229 vs D2 integrator 0.8192, +0.45%) — FW-M route OPEN.
+   * Goal: full Planck-likelihood Bayesian evidence for ΛCDM, CPL, FW-E, FW-M, and MF-1, with early parameters refit jointly — replacing the compressed-set evidence and the fiducial-point Planck evaluations.
+   * NO D3 evidence numbers exist yet — Stage C has not run. Anything else would be invented, and this record doesn't do that.
+
+MODEL COMPARISON (D2 fiducial point; evidences on the compressed dataset)
+- ΛCDM: sigma8 0.8233; S8 0.8415; lnZ −38.343 ± 0.144; dlnZ vs LCDM — (reference); vs CPL −6.11; Planck: Reference: total χ² = 1026.86
+- CPL: sigma8 0.8041; S8 0.8218; lnZ −32.233 ± 0.166; dlnZ vs LCDM +6.11; vs CPL — (reference); Planck: Δχ² = +738.57 at the fiducial point — not Planck-competitive there
+- FW-E (UDO-EFT, Completion E): sigma8 0.8074 (integrator) / 0.8254 (CLASS fork); S8 0.7975 / 0.8153; lnZ −32.016 ± 0.167; dlnZ vs LCDM +6.33; vs CPL +0.22 (tie); Planck: Δχ² = +61.93 at the fiducial point — Planck-poor there; full-Planck evidence outstanding (D3)
+- FW-M (UDO-EFT, Completion M): sigma8 0.8192; S8 0.8092; lnZ −32.028 ± 0.167; dlnZ vs LCDM +6.31; vs CPL +0.21 (tie); Planck: No separate number — its C_ℓ differs from E's only through horizon-scale drag (ISW/low-ℓ); full-Planck evidence outstanding (D3)
+- MF-1 (the project's own model): sigma8 0.789 (log₁₀n = 6 fiducial); S8 0.808 (fiducial); 0.800 (stack fit); lnZ −40.042 ± 0.152; dlnZ vs LCDM −1.70; vs CPL −7.81; Planck: χ² = 1006.52 vs ΛCDM reference 1026.86 (Δχ² ≈ −20) at log₁₀n = 6 — no Planck penalty on the point evaluation; full-Planck evidence outstanding (D3)
+
+REGISTERED PREDICTIONS
+- P-01 Expansion ledger, Algorithm v1 vintage: D_C(z=5)/(c/H₀): ΛCDM 1.786, CPL 1.795, Tim v11.4 1.801; ages 13.79/13.80/13.86 Gyr; H(5)/H₀ 8.29/8.20/8.10. Plus: w(z) never crosses −1 (Tim/project class) vs CPL crossing at z ≈ 0.4. STATUS: UNSCORED — no z = 5 distance measurement exists yet (Euclid/DESI-full era)
+- P-02 Expansion ledger, capstone-repaired vintage: Project model D_C(5) = 1.786, age 13.74 Gyr, H(5)/H₀ = 8.11 at Ω_m = 0.30 (repaired solver). STATUS: UNSCORED
+- P-03 Expansion ledger, Algorithm v2 vintage: Floated Ω_m: scalar pair separates from ΛCDM/CPL by ~3% in D_C(5) and ~2.4% in H(5); implied r_d 144.8–144.9 Mpc vs standard-physics 146.3–147.1 at the same Ω_m. STATUS: UNSCORED — deciding data are future high-z distances and the settled R value
+- P-04 Birefringence angle [R3]: β_CMB ∈ [0.211°, 0.265°] from Tim's own β₃ = 11/200 and the framework's own field excursion; no number fit to data. STATUS: INSIDE the current measurement's error bars — joint ACT DR6 + Planck PR4: 0.277° ± 0.057° (midpoint pull 0.68σ). The anchor is a DISPUTED, calibration-degenerate hint; under the binding protocol this scores CONSISTENT — NOT SCORED. Kill criteria registered in both directions
+- P-05 Birefringence tomography: β(z ≈ 0.5) ∈ [0.10°, 0.17°] registered envelope; computed excursion fraction f = 0.55 sharpens to [0.115°, 0.145°]; a pre-recombination origin predicts ≈ 0. STATUS: UNSCORED — SKA-era tomography (≲0.05°) decides the profile; LiteBIRD decides the angle (CMB-S4 was cancelled in July 2025)
+- P-06 Pulsar drag factor (PSR B1913+16): 7.59×10⁻¹⁰ at the semi-major axis (verified 7.585×10⁻¹⁰); orbit average 1.154×10⁻⁸. STATUS: CONSISTENT — five-plus orders inside the 1.6×10⁻³ timing bound. The framework's cleanest prediction
+- P-07 SPARC total scatter (repair-derived): σ_tot = 0.065 ± 0.006 dex (σ_int ≈ 0.045 ± 0.008), from an explicit error budget. STATUS: CONSISTENT with SPARC as published — but above the champion fits' achieved 0.057 dex
+- P-08 w(z) trajectory (adopted, Model v2): w = −0.848 / −0.917 / −0.954 / −0.981 at z = 0 / 0.5 / 1 / 2; CPL-equivalent (−0.8465, −0.2098); never crosses −1. STATUS: CONSISTENT, disfavored at class level — <1σ from ΛCDM; 2.33σ/2.75σ from DESI+CMB centrals
+- P-09 The resonance at FCC-hh: Mass 1.8226 TeV; Γ_dis = M_dis/16π = 36.26 GeV; hadrophobic 2:1:1 (WW : ZZ : hh); σ_VBF = 0.041 fb at 13.6 TeV; framework ceiling σ×BR(WW) ≤ 0.082 fb. STATUS: REGISTERED, σ computation still owed — the printed σ is asserted, and Tim's two documents print different amplitudes. Not excluded; below LHC reach; an FCC-hh-era prediction
+- P-10 Static-sector profile / null: γ(r) − 1 = −3.0×10⁻⁶ β^{6/5} (r/AU)^{8/5}; β_PPN − 1 = 0 at leading order; at every drift-allowed β (≤ 4×10⁻⁸): γ − 1 ≈ −4×10⁻¹⁵ at 1 AU. STATUS: REGISTERED NULL — indistinguishable from GR by any 2025-programme instrument
+- P-11 Four blind-spot predictions (v19.5 §6): (1) shock-gas anti-lensing dip at cluster shock fronts; (2) anisotropic wide-binary EFE; (3) hadrophobic 2:1:1 VBF peak at 1.8226 TeV; (4) lensed GW-to-EM refractive lag correlated with EB rotation. STATUS: (1) mechanism deleted in the repair; (2) UNSCORED; (3) = P-09; (4) DROPPED SILENTLY from the v21.9 abstract — never scored, never withdrawn on the record
+- P-12 v21.9 replacement prediction set: (1) directional H₀ anisotropy; (2) magnetosonic shock-gas anti-lensing dip + ICL wake; (3) screened wide binaries (+0.06%) vs magnetized dwarf outskirts (−3% to −7%); (4) the VBF peak. STATUS: (1) internally contradicted by his own formula (H-12); (2) mechanism not repairable; (3) dwarf half demotes to a standard magnetic-support correction; (4) = P-09
+- P-13 Kerr ringdown shifts: +0.29% (χ = 0.68), +1.25% (χ = 0.88), +4.48% (χ = 0.98), photon-sphere evaluation; β₃ = 0.055 asserted. STATUS: UNSCORED, and not action predictions (L-53) — the action predicts the GR value
+- P-14 Sm clock kinks: Stated in advance: 'confirmation' at −92.28 / −105.20 / −115.40 Hz; 'falsification' null < 1.5 Hz rules out M_dis ≤ 5.2 TeV. STATUS: MOOT as designed — the model's own formula predicts ~10⁻⁵ Hz (corrected values −1.256×10⁻⁵ / −1.432×10⁻⁵ / −1.571×10⁻⁵ Hz); the experiment cannot reach the interesting scale as designed
+- P-15 Prograde/retrograde wide-binary tie-breaker: Shear across a 3,000-AU binary ≈ 0.4 m/s against orbital speeds 200–400 m/s — a 0.1–0.2% effect; a null at 0.1% kills the shear-coupling mechanism specifically. STATUS: UNSCORED — the deciding data (Gaia DR5/DR6 era + RV follow-up) do not exist yet
+- P-16 v7.6 Simulation Specification: Success: a trefoil relaxing to a non-collapsing equilibrium, topology surviving at 128³ and doubled resolution. Failure: collapse, untying, or resolution-dependent survival — to be reported, not tuned away. STATUS: UNRUN — no simulation has ever been produced by either side
+- P-17 v9.3 superheavy elements [EXPLORATORY]: Z 124–126 with 6–9 parallel unpaired 5g spins. STATUS: CONTRADICTED at registration by published Dirac–Fock calculations. Recorded for completeness; v9.3 is disregarded whole
+- P-18 Assorted handbook registrations: m_ββ = 1.8–3.9 meV; r = 0.00556–0.00661 (α-attractor arithmetic, α = 5/3 chosen); LISA f_peak = 3.0 mHz; v12.4's Σm_ν drift '+1.52%, testable by CMB-S4'. STATUS: UNSCORED (instruments future); r's status is INPUT-parameterized, not a derivation. (CMB-S4 was cancelled July 2025.)
+- P-19 SMBH merger chain: t_merge = 72.4 Myr at 1 pc for a 2×10⁸ M_⊙ equal-mass binary, under the asserted drag formula. STATUS: CONSISTENT as arithmetic (L-66); not a scored prediction — the drag formula is asserted
+- P-20 BTFR normalization: v_flat = 167.98 km/s at 5×10¹⁰ M_⊙. STATUS: CONSISTENT — and it is MOND's law with a₀ as an input: a consistency check, not a prediction
+- P-21 MF-1 sound-speed identity: c_s²(a) = w_d = 1/(2n−1) = const, DERIVED from MF-1's action. Any future measurement that separates them (w_d ≠ c_s² at >3σ) kills MF-1 specifically. STATUS: REGISTERED — decidable by Euclid/DESI full-shape + CMB lensing GDM fits
+- P-22 MF-1 growth at fixed primordial amplitude: σ₈,0 / S₈ = 0.789 / 0.808 (log₁₀n = 6); 0.612 / 0.627 (log₁₀n = 5); 0.809 / 0.829 (log₁₀n = 7, the ΛCDM corner). fσ₈(0.38/0.51/0.61/0.70) at log₁₀n = 6: 0.454 / 0.454 / 0.450 / 0.444. STATUS: CONSISTENT (scored Dec 17, 2026) — every fiducial point within ~1σ of the data; the stack's own fit lands at S₈ = 0.800
+- P-23 MF-1 Jeans suppression profile: D(k, a=1)/D(k→0, a=1) at log₁₀n = 5: 0.997 (k=0.01), 0.989 (0.02), 0.933 (0.05), 0.755 (0.1), 0.308 (0.2 h/Mpc); at log₁₀n = 6: 0.9997 / 0.9989 / 0.993 / 0.973 / 0.895. STATUS: REGISTERED — UNSCORED (no full-shape likelihood in this build)
+- P-24 MF-1 early-boost identity: ω_m^early/ω_m^today = exp[3 ln(1060)/(2n−1)]: 1.0105 (log₁₀n=3) → 1.00001 (log₁₀n=6). A Planck-vs-late-time ω_m comparison at 0.1% bounds log₁₀n ≳ 5 independently of growth. STATUS: CONSISTENT (scored Dec 17, 2026) — at the posterior (log₁₀n > 5.54, 95%) the boost is < 1.0002; the Planck leg shows no penalty
+- P-25 MF-1 evidence expectation (self-registered): MF-1's lnZ lands within [−3, 0] of ΛCDM's −38.343 and at least 4 below CPL's −32.233 — registered BEFORE the run, with the note that landing outside the band would indict the machinery, not the model. STATUS: CONFIRMED (scored Dec 17, 2026) — lnZ = −40.042 ± 0.152: Δ vs ΛCDM = −1.70 ∈ [−3, 0] ✓; vs CPL = −7.81, at least 4 below ✓. Stiff prior −39.857 ± 0.151 — prior-robust
+- P-26 MF-0 (quadratic minimum) gate bound: The minimum-type medium passes the recombination gate only for κ ≳ 3×10¹⁰, where c_s²(0) ≲ 3×10⁻¹² — it survives only where indistinguishable from ΛCDM. STATUS: COMPUTED (Dec 17, 2026) — MF-0 rejected on this evidence before MF-1 was adopted
+- D3-P1 D3: CLASS per-point cost: One plik-grade ΛCDM classy evaluation on this VM costs 2–10 s wall (median). STATUS: CONFIRMED (scored Dec 17, 2026) — measured median 3.41 s/point (mean 3.42, range 2.59–5.44, n = 320)
+- D3-P2 D3: pilot emulator accuracy scaling: A PCA+MLP emulator trained on 256 ΛCDM points reaches held-out |ΔlogL| RMS in 1–10 (not yet evidence-grade); evidence-grade training size lands in 10⁴–10⁵ points per model. STATUS: FAILED (scored Dec 17, 2026) — measured ΔlogL RMS 1228 at N = 256, two orders above the 1–10 band; the exponent clause survives (−0.43) and extrapolates to ~10¹² points/model for full-box RMS 0.1, not 10⁴–10⁵
+- D3-P3 D3: full-plik per-call cost: Full plik via the installed clipy costs ≥ 0.5 s per call, making sampled-nuisance full plik the dominant Stage C cost: ≥ 15 CPU-hours/model of pure likelihood time even with a perfect emulator. STATUS: FAILED as registered, with surviving clauses (scored Dec 17, 2026) — measured full plik 0.124 s/call, ~4× below the ≥ 0.5 s headline; ratio clause survives (73× ≥ 30×; plik_lite 0.0017 s/call); the ≥ 15 CPU-h/model clause survives only at 10⁶ calls (~34 CPU-h)
+- D3-P4 D3: focused-design gate (Alt A): For ΛCDM, an emulator trained on N ≤ 30,000 posterior-focused points (5σ ellipsoid) passes the gate: held-out focused ΔlogL RMS ≤ 0.1. STATUS: UNSCORED (registered Dec 17, 2026, ~18:12 CST, frozen under P8 after the Alt A adoption) — scored when the ΛCDM Stage B validation result is filed
+- D3-P5 D3: containment (Alt A): For every model that receives an evidence number, ≥ 99% of its dynesty posterior mass lies inside its validated ellipsoid. STATUS: UNSCORED (registered Dec 17, 2026, ~18:12 CST) — scored when the Stage C per-model cards are filed
+
+CLAIM LEDGER (73 claims, one line each)
+- L-01 [Gravity sector — structure and stability] The action is Horndeski with 2 tensor + 1 scalar DOF, no Ostrogradsky ghost => HOLDS (structure) (proof: Model v1 §2.1; Model v2 §2.1)
+- L-02 [Gravity sector — structure and stability] c_T = c identically (α_T = α_M = 0); GW170817 satisfied by construction in the v11.x–Model line => HOLDS (proof: Model v1 §2.2; Model v2 §2.2)
+- L-03 [Gravity sector — structure and stability] D_kin > 0 and 0 < c_s² < 1 on the trajectory (background/linear level) => HOLDS at that level — as-published minima: min D_kin = +0.001919 at z = 2.317, min c_s² = 0.7599; repaired (V₀\*): min D_kin = +0.002206 at z = 3, min c_s² = 0.7480. In v11.6's own solver: baseline min D_kin = 0.002206, grid-worst 0.000446 (proof: Model v1 §2.3; v11.6 report §2; friend-paper-v116)
+- L-04 [Gravity sector — structure and stability] Nonlinear well-posedness of the braiding sector => OPEN — generic Horndeski is only weakly hyperbolic (Papallo–Reall 2017); strong hyperbolicity only at weak coupling (Kovács–Reall 2020); the MGH weak-coupling check at Tim's c₂/c₃ has never been run. All stability claims in the project are background/linear only (proof: Model v2 §2.1; math-physics-phd.md; sweep phd2-01)
+- L-05 [Gravity sector — structure and stability] v11.3's stability numbers are genuine => HOLDS (for the toy system actually integrated: c₂ = 0.1, c₃ = 0.08 — not the bridged values) — raw min D_kin = +0.0004746, min c_s² = +0.89405, both at z = 3.0 (proof: friend-paper-v113/report.md §1.2; audit-checks.txt)
+- L-06 [Gravity sector — structure and stability] v11.2's §3D stability prints ("min(D_kin) = −0.0057 > 0") => FAILS — self-refuting as printed; root cause: the −X kinetic term (a ghost), identified in the v11.3 report (proof: friend-paper-v112; friend-paper-v113/report.md)
+- L-07 [Gravity sector — structure and stability] The parameter bridge S_gal = 1.1848 → c₂ = 1.7548, c₃ = 0.0770 => HOLDS arithmetically (independent recompute 1.184834677935628, reduced Planck mass); status is INPUT-SCALE per Rule 29, not derivation credit (proof: friend-paper-v114/report.md §1.2, computations.txt)
+- L-08 [Gravity sector — structure and stability] α₃ = 0.065 (v11.4 onward) => INPUT — silently changed from 2.4 (v11.2/v11.3) with no change-log entry; with α₃ = 2.4, c₃ would be 2.8436, not 0.0770. Persists through v11.6 (proof: friend-paper-v114/computations.txt)
+- L-09 [Gravity sector — structure and stability] λ_V = 1.1 => INPUT — silently changed from 1.45 (v11.2) in v11.3, no log entry (proof: friend-paper-v112/v113 papers)
+- L-10 [Gravity sector — structure and stability] M_gal = 1.794×10⁻¹² GeV (= 1.794 meV) => INPUT SCALE (Rule 29). The audit's reading (a) of the ladder formula, adopted by the paper in v11.2. (One recompute prints 1.7935×10⁻¹² — rounding of the same quantity, §5 D-27.) v12.4's alternative seesaw gives 1.7894 meV by a different (4/π) route (proof: friend-paper-v110/computations.txt §2; v11.2 report §1.1)
+- L-11 [Gravity sector — structure and stability] The pressure ladder (P₀ = 4.633×10¹¹³ Pa = Planck pressure; P_gal = a₀²/G; P_crit = 7.752×10²⁴ Pa) => HOLDS as arithmetic/bookkeeping; carries NO derivation credit (Rule 29). P₀ is the Planck pressure exactly (recomputed ratio 1.0000). Our own recompute of the Schwinger pressure is 7.749×10²⁴ Pa — E_c rounding, explained in the v11.2 report (proof: friend-paper-v93/report-v103.md #26; friend-paper/computations.txt; PROJECT-RULES Rule 29)
+- L-12 [Gravity sector — structure and stability] Published V₀ = 0.72 realizes the stated Ω_m0 = 0.30 cosmology => FAILS — integrating honestly gives E(0) = 0.708 (0.7082 in Tim's v11.4 solver), Ω_m(0) = 0.598 (0.5982). Read as H(0): 47.7 km/s/Mpc, excluded by everything (proof: Model v1 §2.3; Model v2 §2.3)
+- L-13 [Gravity sector — structure and stability] V₀ is predicted by the framework => FAILS — V₀\* = 2.8189 (project, bisection) and v₀ = 2.817791 (Tim v11.6, Brent) are the same closure fit by two codes (0.04% apart): one number adjusted to one boundary condition in both. At Algorithm v2's floated best Ω_m = 0.32 the project's V₀\* is 2.7066 (proof: Model v2 §2.3; expansion-algorithm-v2.md §3)
+- L-14 [Gravity sector — structure and stability] The PPN total |γ−1| = 1.95×10⁻¹⁶ is a derived prediction => FAILS as derivation — it is 2β_eff²/K_eff with β_eff ≡ Φ_N = 9.87×10⁻⁹ DEFINED, not derived, in every v11.x version; the M_dis contribution is 1.67×10⁻⁹³ (v11.4 formula) / 3.34×10⁻⁶² (v11.5/11.6 formula — the formula itself changed silently between versions). Closed in v11.6 only by honest labeling as estimates. Superseded in V4 by the performed PPN derivation (L-38) (proof: friend-paper-v113/report.md §2; v114 §3; v115 §3; v116 §2)
+- L-15 [Gravity sector — structure and stability] The papers' J_src / β_eff follow from the disformal coupling => FAILS — varying S_SM[Ψ, g̃] gives no linear static source at all (the source is second order in ∂ψ); J_src is a conformal-coupling form imported into an action that doesn't contain it. The single largest structural gap in the v11.x line (proof: Model v1 §2.4, §3.4; Model v2 §2.4)
+- L-16 [Gravity sector — structure and stability] Solar-system safety => HOLDS conditionally — Cassini-safe on both branches of the (underived) source; in V4, superseded by the derived profile + registered null (L-38) (proof: Model v1 §2.4 table; v4 §2.2)
+- L-17 [Cosmology — expansion, growth, early universe] BAO viability: the thawing trajectory scores χ² = 9.3 (BAO-only, 13 pts) vs CPL 9.9, ΛCDM 14.6 => HOLDS as scored (v11.4 trajectory 9.3; v11.5 trajectory 9.5 at s = 30.30; v11.6 trajectory 9.3 — BAO cannot distinguish the solvers' trajectories). Continuity note: Algorithm v2's reproduction prints ΛCDM 14.7 / CPL 9.8 under its joint s-fitting (§5, D-17) (proof: Algorithm v1; friend-paper-v115/report.md §7(b); v116 report §2)
+- L-18 [Cosmology — expansion, growth, early universe] Joint-fit standing (28-pt instrument) => HOLDS as scored: CPL 29.8 < project 34.7 ≈ Tim v11.6 35.3 < ΛCDM 57.0; scalar deficit vs CPL concentrated in R (1.7373–1.7381 vs 1.7502 ± 0.0046, ~2.6σ each); scalars post the best SN shapes (14.3–14.4 vs ΛCDM 37.5); at fixed Ω_m = 0.30 in the joint instrument the project model totals 70.4 (the 34.7 is only at its floated Ω_m = 0.32) (proof: expansion-algorithm-v2.md; expansion_test_results_v2.txt)
+- L-19 [Cosmology — expansion, growth, early universe] Growth: σ₈ = S₈ = 0.786 => HOLDS as computed (QS approximation, Planck σ₈ = 0.811 anchor at z = 3, Ω_m = 0.30) — the first growth computation in the project; suppression is background-driven (max μ_QS − 1 = 3.3×10⁻⁴ on the repaired trajectory; ≲ 1.4×10⁻⁵ as-published). fσ₈ at this anchor: 0.443/0.444/0.441/0.437 (z = 0.38/0.51/0.61/0.70), all within 1.2σ of RSD. NOT V4's number — V4's own S₈ is uncomputed (D2 unrun) (proof: Model v1 §2.5; Model v2 §2.5; v4-vs-current-models.md §1.2)
+- L-20 [Cosmology — expansion, growth, early universe] Early-universe cleanliness => HOLDS — repaired trajectory: Ω_ψ(z = 4×10⁹) = 3.86×10⁻³⁵, Ω_ψ(10⁶) = 9.85×10⁻²¹, Ω_ψ(1090) = 1.74×10⁻⁹, against bounds Ω_e ≲ 0.04–0.06 and ACT DR6 f_EDE < 0.12 — passes by 7–33 orders. (His papers' own early runs print different values per version — v11.5: 7.55×10⁻²¹ / 1.32×10⁻⁹; v11.6: 6.96×10⁻¹⁸ / 1.72×10⁻⁹ — because the early initial conditions differ; §5, D-28.) (proof: Model v1 §2.5; Model v2 §2.6)
+- L-21 [Cosmology — expansion, growth, early universe] A full CMB likelihood has been run for any version => FAILS — never run, in any version, by either side. Only distance priors (R, l_A). The largest untested surface in the project (benchmark gap #1) (proof: Model v1 §3.6.2; Model v2 §4.2; Algorithm v2 §8)
+- L-22 [Cosmology — expansion, growth, early universe] DESI prefers the model's (w₀, wₐ) => FAILS — the adopted trajectory's CPL equivalent is (−0.8465, −0.2098); the handbook ODE trajectory is (−0.9083, −0.1553), which sits 2.33σ (w₀) / 2.75σ (wₐ) from the DESI+CMB centrals (−0.42 ± 0.21, −1.75 ± 0.58). A canonical scalar never crosses w = −1; the CPL preference is precisely for a crossing, is SN-sample-dependent, and is flagged DISPUTED at research level. Two trajectories coexist in the record — one must be chosen and the other withdrawn (the repair flags this; V4 adopts the Model v2 trajectory) (proof: repaired-udo-eft.md §2.5; v3 O-6; v4 §2.3)
+- L-23 [Cosmology — expansion, growth, early universe] θ_* = 1.04110 "predicted" (v21.x) => FAILS as prediction — FIT: the n_dis amplitude is chosen so θ_* lands on Planck's central value; handbook and abstract use different n_dis coefficients (1.00613000 vs 1.004623 at z* = 1090) and both claim the same PASS (§5, D-24) (proof: benchmark row 1; v21.3 reports)
+- L-24 [Cosmology — expansion, growth, early universe] Local H₀ = 72.81 derived (v21.x) => FAILS as derivation — FIT: γ_dis is a two-parameter function reverse-engineered to turn 67.40 into 72.81 (γ_dis(0) = 1.08025), implemented in code as a global low-z H overwrite, with no SNe/BAO imprint test at z < 0.15. H₀,CMB = 67.40 is itself Planck's input (v3, H-8) (proof: benchmark row 4; v19.5 report §2)
+- L-25 [Cosmology — expansion, growth, early universe] Ω_DE,0 derived (v21.3+) => FAILS — the value silently changed 0.6847 → 0.68645, was deleted from the input table (4 inputs → "3 UV inputs"), and is typed into the .ini as the target the code shoots V₀ to hit (scf_tuning_index = 0). The closed form (4π/√3)(M_dis⁸/M_Pl⁴) = 2.51293×10⁻⁴⁷ GeV⁴ at C_1loop = 1 sits 0.062% from Planck's ρ_DE = 2.51449×10⁻⁴⁷ GeV⁴ — a real numerical coincidence, conditional on M_dis; the printed 2.5239×10⁻⁴⁷ requires C_1loop = 1.004364, a factor printed nowhere in the abstract (§3, O-5/H-3) (proof: v21.3 reports §3; v3 Part I; standalonev2 item 7)
+- L-26 [Cosmology — expansion, growth, early universe] Λ = 0 solves the cosmological-constant problem => FAILS as a solution — unimodular gravity makes Λ an integration constant (formally evading Weinberg hypothesis (iii), failing (iv) in substance: the value is relocated to initial data at ~10⁻¹²⁰); his own portal λ_Hσ = 0.67951 sources δV ≈ 4×10⁵² ρ_DE. Status in V4: ACCOMMODATED, not predicted. NOT REPAIRABLE within the hypothesis (repair item 5) (proof: Model v2 §3.6; repaired-udo-eft.md §2.5)
+- L-27 [Cosmology — expansion, growth, early universe] Σm_ν from the framework => INPUT/FIT — m₃ = 0.0500 eV via a seesaw with y_ν = 0.3605 unstated in the abstract; Σ ≈ 0.059 eV is the oscillation floor itself inserted. His handbooks' ω_ν = 0.00054 counts m₃ alone; with m₂ ≈ 0.0086 eV (printed in his own hierarchy), ω_ν = 0.000629 and ω_m,eff = 0.14249, not the printed "exact" 0.14240 (proof: benchmark row 8; v21.3 report §1.8)
+- L-28 [Dark sector] Tim's action contains a unified dark-sector regime => FAILS — PROVED absent in the v11.x/Model action: kinetic sector w ∈ [1/5, 1] for β > 0 (X + βX³ has no nonzero minimum — Scherrer's condition fails; β < 0 hits the G₂,ₓ = 0 ghost wall); the potential supplies only w ≈ −1; clustering needs c_s² ≲ 10⁻⁴–10⁻⁵ and this action has c_s² = 0.75–1.0 wherever the field matters. Rule 31 verdict for the series' main line (proof: Model v2 §3.3)
+- L-29 [Dark sector] "M_DM = 0" (v19.5–v21.x) => FAILS as an elimination — ω_A,stiff = 0.11944 occupies the CDM slot in the code (ω_cdm zeroed, Ω_A,stiff added to ρ_m and ρ_tot in its place) and sits 0.47σ from Planck's Ω_ch² = 0.1200 ± 0.0012; his published CLASS patch evolves δ_A/θ_A with the CDM equations verbatim. Under Domènech–Ganz, "M_DM = 0" as an .ini statement is a parametrization artifact — in mimetic gauge the dust is a constraint integration constant, an input in every gauge. V4 restates it honestly as a composition claim about the total sector (proof: v19.5 report; v21.3 reports (Rule 31); deeper-pass §4; v4 §2.1)
+- L-30 [Dark sector] The condensate's sound-speed closure (c_s,A² = 0, π_A = 0) => v19.5: INPUT (hand-typed into CLASS). v21.3: PARTLY — a formula exists but c_ratio = 0.25 is hand-inserted, the c_i are never printed, and text (~10⁻⁵⁸) vs code (1.2×10⁻⁸⁵ at k = 0.2 h/Mpc) disagree by ~27 orders; k_J,reg printed ~10²⁹ vs formula value ~1.5×10¹⁹ Mpc⁻¹. Repair [R6]: DERIVED at c₁₃ = 0, c₂ = 0 — exact zero costs the unprotected choice c₂ = 0 (proof: v19.5 report; v21.3 reports §1.5–1.6; repaired-udo-eft.md §2.6)
+- L-31 [Dark sector] Magnetic/MHD effects organize the dark sector (Neon/v21.9; philosophy claim 6) => FAILS as mechanism — canonical Bullet Cluster ratios (v3, O-4): p_B/p_gas = 0.149% (1 μG) – 1.34% (3 μG), plasma β = 670–74, v_A = 64 km/s, p_B/p_ram = 9.2×10⁻⁵ at 4,700 km/s. Magnetic organization of mass is real plasma physics measured 100–1,000× too weak for the dark-sector job. The MHD term in his force law is textbook MHD inserted by hand; nothing in the printed ℒ_int produces it (proof: report-series-context.md §2.2; v3 O-4; phd2-11)
+- L-32 [Dark sector] Cluster shutoff / Coma boost (v19.5–v21.3) => FAILS — the shutoff is an inserted tanh ansatz, not derived; Coma's claimed 11.07× point is suppressed by its own Gaussian factor exp(−(1500/769)²) = 0.0223 (~45×). No gas velocity exists in the A^μ equation. WITHDRAWN in the repair; the Bullet offset is salvaged only via collisionless-dust lensing — the CDM mechanism. (The repair's own generous-profile V_cluster numbers are internally inconsistent — §5, D-09.) (proof: v19.5 report §3; repaired-udo-eft.md §2.8)
+- L-33 [Dark sector] SPARC RMS 0.017 dex at zero free parameters => FAILS — below every published floor (raw RAR scatter 0.13 dex; best per-galaxy marginalized fits 0.057 dex; the observational error floor for any MOND-class theory is 0.046 dex); no residuals ever published. WITHDRAWN in the repair; replaced by the derived prediction σ_tot = 0.065 ± 0.006 dex (σ_int ≈ 0.045 ± 0.008), which sits ABOVE the champions' achieved 0.057 dex (proof: v19.5 report §3.5; repaired-udo-eft.md §2.8; v4 row 17)
+- L-34 [Dark sector] The Q(a) exchange is a real discriminator => HOLDS as mathematics, OPEN as physics — the exchange solution ρ_A(a) is verified to ~4×10⁻¹⁰ relative (ODE agreement); deviations −0.67% (a = 0.3), −4.93% (a = a_c = 0.676), −7.40% today, bounded by 7.69% asymptotically; w_A(a) ∈ [0, +0.029] (peak at a_c), never negative — the claimed phantom crossing cannot live in the A sector. It exists in NEITHER the handbook nor its code (whose a⁻³ evolution contradicts it by up to 7.40% today). Unimplemented in any Boltzmann code; scored only via D2 (§6) (proof: v3 Part I; repaired-udo-eft.md §2.4; v4 §2.4)
+- L-35 [Dark sector] v23.1's Φ (modulus = dust/superfluid, phase = DE) is a unified dark sector => PARTLY — the series' first genuine unified-dark-sector ARCHITECTURE under Rule 31, with none of its equations: m_Φ, λ₄, λ₆, M_*, Ω_Φh² never printed; T_c is a classification label, not a mechanism (no finite-T potential, no order parameter, Φ's temperature never established); the core has no sound speed in the document; the analytic |Φ|⁴ form may have deleted the non-analytic phonon coupling that produces MOND-like phenomenology in the published superfluid literature. Carried in V4 as the density's named candidate origin, equations OPEN (deliverable #5) (proof: friend-paper-last/report.md §§4, 12; v4 §2.4)
+- L-36 [Dark sector] The gCG (generalized Chaplygin gas) unifies the dark sector => FAILS except at its Λ+dust corner — Algorithm v2's background-only best fit is A_s = 0.725, α = 0.0 (total 58.9, worse than every main model); perturbations independently drive α ≲ 10⁻⁴–10⁻⁵ (STZW 2004). The data push the unified parameter to where unification does nothing (proof: Algorithm v2 §6; Model v2 §3.3)
+- L-37 [Static sector, PPN, varying constants (post-repair / post-deeper-pass state)] Repair [R10] (conformal factor A(ψ) = e^{βψ/M_Pl}) produces a genuine linear static source => HOLDS as algebra — the only mechanism repaired in full. J_src = βM/(4πM_Pl r²), no Φ_N factor (proof: repaired-udo-eft.md §2.10)
+- L-38 [Static sector, PPN, varying constants (post-repair / post-deeper-pass state)] [R10] has observable static phenomenology => FAILS — priced in the deeper pass: α has no tree-level drift (4D conformal invariance), but m_q/Λ_QCD and μ = m_e/m_p drift at the full rate β·ψ̇/M_Pl = β × 2.7×10⁻¹¹ yr⁻¹ on the repaired trajectory. Bounds: Oklo-integrated β < 4×10⁻⁸ (strongest), Yb⁺ loop channel β < 4×10⁻⁶, quasar μ β < 1×10⁻⁵. At the allowed β every static consequence is ≲ 4×10⁻¹⁵. The performed PPN derivation gives γ(r) − 1 = −3.0×10⁻⁶ β^{6/5} (r/AU)^{8/5} (−1.2×10⁻⁹ at the Cassini ray, −6.5×10⁻⁷ at Mercury, −3.0×10⁻⁶ at 1 AU, all at β = 1); β_PPN − 1 = 0 at leading order. Registered prediction at allowed β: null (~−4×10⁻¹⁵). The repair's "Cassini-safe by ~8×" framing is WITHDRAWN (§3, C-13). Channel-selective fallback lands in the same inert corner via MICROSCOPE. Aether preferred-frame parameters α₁, α₂ remain OWED (deliverable #7) (proof: deeper-pass §§1–2; v4 §2.2)
+- L-39 [Static sector, PPN, varying constants (post-repair / post-deeper-pass state)] The papers' static numbers (K_eff = 1.001337 etc.) describe the repaired framework => FAILS — withdrawn in the repair. (As v11.x-series numbers they are verified arithmetic on an underived source: Earth K_eff = 1.001337 is the calibration input by construction in v12.4's code; v11.6's verified table: Mercury 2.836077, Venus 1.053262, Earth 1.001337.) (proof: repaired-udo-eft.md §1, §2.10; friend-paper-v116/report.md)
+- L-40 [Particle sector, couplings, proton decay, leptogenesis] A spectral variational principle can select the SM point (the D_F(ψ) route) => CLOSED — PROVED impossible as a spectral principle (deeper pass §7): (A) a spectral action depends on D_F only through its spectrum; CKM/PMNS mixings live in eigenvectors, so "a spectral minimum at the SM point" is ill-posed, not merely unachieved; (B) three heat-kernel moments cannot isolate a minimum in a ≥13-dimensional moduli space; any non-spectral functional that could would carry ≥ the Yukawa tuning it was meant to explain. Printed in V4 §4.1 where Model v2, the repair, and phd2-03 carried the route as open (§3, C-13) (proof: deeper-pass §7; v4 §4.1)
+- L-41 [Particle sector, couplings, proton decay, leptogenesis] The gauge group is derived => FAILS in every version — SU(3)×SU(2)×U(1)/ℤ₆ (or Pati–Salam at M₀) is ASSUMED. Cl(1,3)'s even subalgebra is one Dirac spinor (v10.3). In v23.1, gauge invariance and charge coupling enter through S_SM. Rule 30: INPUT (proof: report-v103.md #7; v4 §5)
+- L-42 [Particle sector, couplings, proton decay, leptogenesis] Three generations are derived => FAILS as dynamics for everyone; at REPRESENTATION level, Furey–Hughes (PLB 865 (2025) 139473) construct three generations via triality + Cartan factorization — the project's own earlier "one generation only" statement was outdated and is corrected (§3, C-09). No Lagrangian, masses, or mixings from that programme; the V-sector identification is emerging/disputed. In Tim's papers, N_gen = 3 is an input multiplicity (his v11.6 paper concedes this) (proof: correction-furey-hughes-draft.md; Model v2 §3.2; phd2-03)
+- L-43 [Particle sector, couplings, proton decay, leptogenesis] Gauge couplings (59.01, 29.57, 8.47) are derived => v19.5: FAILS (his own RGE gives (58.72, 29.57, 7.94); α₃ off ~6%). v21.3: FIT, honestly presented — two-stage RGE with stated thresholds Δ^th = (−0.27, 0.00, −0.49) reproduces (59.008, 29.571, 8.467); the coefficients (b^UV, Δ^th) are asserted, not computed from a spectrum. The single largest available upgrade is computing Δ^th from the R1 spectrum (deliverable #3) (proof: v19.5 report §3.1; v21.3 reports §1.1)
+- L-44 [Particle sector, couplings, proton decay, leptogenesis] m_H is computed => FAILS in every version — 125.18 GeV is adopted, never computed (v12.4's own RG code prints 132.11 GeV against its text's "exact 125.20"). His citation "PDG 2026: 125.13 ± 0.11" is CORRECT (Takahashi et al., IJMPA 41, 2630011 (2026)); PDG 2024 publishes 125.20 ± 0.11. Our contrary statement in standalone v1/v2 was wrong (§3, O-1) (proof: friend-paper-v124/report.md §3B; v3 O-1)
+- L-45 [Particle sector, couplings, proton decay, leptogenesis] CKM elements are outputs => FAILS — the printed values are PDG numbers; the ε_F hierarchy yields ε² = 0.0506, ε³ = 0.01139 ≠ the printed |V_cb|, |V_ub| without unlisted Wolfenstein coefficients. INPUT (proof: benchmark row 15; friend-paper-v124/report.md §5)
+- L-46 [Particle sector, couplings, proton decay, leptogenesis] Proton lifetime τ_p > 10³⁶ yr at M₀ = 7.878×10¹³ GeV => FAILS as printed — dim-6 at his M₀ gives τ_p ≈ 2.08×10²⁷ yr, 7.06 orders below Super-K's 2.4×10³⁴ yr, and no symmetry was named through v21.9 (the claim then disappears silently from the v21.9 abstract rather than being withdrawn or defended). Pure-symmetry fix PROVED impossible (QQQL is a B−L singlet; any B-symmetry strong enough also kills the sphalerons). Repair/V4 route: ℤ₃^B discrete GAUGE symmetry (mediator charge separation) — floor is the Planck-suppressed dim-6 channel, τ_p ~ 1.9×10⁴⁵ yr (dim-7 ~ 1.5×10⁵⁵ yr), conditional on the assumed remainder (potential, texture, sextet check — deliverable #3). The repair's earlier ≳10⁵⁰ yr figure is superseded (§3, C-13) (proof: v19.5 report §3.4; v3 H-2; repaired-udo-eft.md §2.1; deeper-pass §6; v4 §2.7)
+- L-47 [Particle sector, couplings, proton decay, leptogenesis] Leptogenesis yields η_B = 6.12×10⁻¹⁰ => FAILS as printed — ε_CP^max is mislabeled by exactly 1,000× (printed 3.88×10⁻⁶; true max at M₀ is 3.878×10⁻³); his Eq. 4 contains no leptogenesis quantity at all (v3, H-9). Repair [R2]: a consistent region exists (Branch A: M₁ = M₀, texture-suppressed ε ≈ 4×10⁻⁶–2×10⁻⁵, κ ≈ 3×10⁻³–2×10⁻²; Branch B: M₁ ≈ 10¹¹–4×10¹¹ GeV at near-maximal CP); at ε^max and his K ≈ 46 the framework OVERPRODUCES η_B by ~190×. No texture has ever been printed (deliverable #4). Canonical washout (BDP prefactor 0.96×10⁻²): κ = 1.64×10⁻⁵ at the true ε; κ = 1.64×10⁻² at his printed ε (§3, O-3) (proof: v19.5 report §3.2; v3 H-1, O-3; repaired-udo-eft.md §2.2)
+- L-48 [Particle sector, couplings, proton decay, leptogenesis] κ_λ / Higgs self-coupling => NO STATEMENT in every version — λ_Hσ = 0.67951 is asserted as a "fixed point" with no β-function; vacuum stability claimed, not computed (proof: benchmark row 13)
+- L-49 [Particle sector, couplings, proton decay, leptogenesis] μ_H = 0.999997 => PARTLY — an off-shell ratio identity; μ_H does not follow from it alone; no coupling fit. Consistent with ATLAS 1.05 ± 0.06 / CMS 1.002 ± 0.057 (proof: benchmark row 12; v21.3 reports)
+- L-50 [Particle sector, couplings, proton decay, leptogenesis] Δa_μ (muon g−2) => The framework produces no computed value; the printed figure is consistent with the measured residual on the 2025 lattice baseline (the anomaly is RESOLVED in the SM on that baseline). Grading history: standalone v1 can't verify → v2/v3 partly; series-context can't verify (§5, D-05) (proof: standalonev2 §7; electrophysics-master-study.md)
+- L-51 [The resonance and colliders] M_dis = 1.8226 TeV (v19.5+ line) => HOLDS as arithmetic — cascade M_dis = M_Pl·exp(−34.82846) = 1.82260 TeV, anchored on the INPUT S_inst/2 = 34.82846 (which silently gained two digits from v19.5's 34.8285 in v21.3; §5, D-26). Above the ATLAS disformal bound ≳1.2 TeV (g* ≥ 3.5 condition attached, §0.2). The v11.x line's M_dis = 1.85 TeV likewise survives direct bounds as "not excluded" (proof: v21.3 reports §3; benchmark row 23)
+- L-52 [The resonance and colliders] σ_VBF = 0.041 fb at 1.8226 TeV is an HL-LHC test ("PASS") => FAILS — the σ is an uncomputed assertion (his two documents print different scattering amplitudes; §5, D-25), and at face value it is a factor ~10–45 below HL-LHC reach on σ×BR (reach ~0.2–0.9 fb; his effective σ×BR ≲ 0.02 fb after the 2:1:1 split; his own unitarity sum rule caps σ×BR(WW) ≤ 0.082 fb). Run 2 produced 5.7 events at that σ; full HL-LHC 123 raw events before BR/cuts; ZZ→4ℓ yields 0.14 events in the whole programme. Status: untestable, not excluded, at the LHC; FCC-hh reaches it (820–1,230 produced events on luminosity scaling, 20–30 ab⁻¹). Correct label: an FCC-hh-era prediction. v19.5's assessment of the resonance as "his strongest piece because HL-LHC could kill it" is superseded by the benchmark's reach computation (proof: benchmark §4; standalonev2; v4 §2.8)
+- L-53 [The resonance and colliders] Kerr ringdown shifts (+0.29% at χ = 0.68 etc.) are predictions of the action => FAILS as action predictions — β₃ = 0.055 is asserted, not in the action; the action predicts the GR value. The photon-sphere arithmetic itself holds (r_ph formula and percentages recompute). The earlier horizon-evaluation set (+0.56% / +1.80% / +5.11%) was superseded in v11.2 (§5, D-21). GW250114's remnant spin χ = 0.68 is correctly quoted; the [+2% ± 2%] interval is the LVK headline, the [−1.9%, +2.6%] interval an independent RingCWB re-analysis — the v10.3 paper conflates them (proof: friend-paper-v112/report.md §1.3; Model v1 §3.6.3; report-v103.md #23)
+- L-54 [Electromagnetism, birefringence, the B_μ sector] A pure (disformal) optical metric produces cosmic birefringence => FAILS — one metric → one light cone → both polarizations degenerate; 4D Maxwell is conformally invariant and a disformal term cannot split the cone. His ℒ_int contains no parity-odd operator (β₃ = 11/200 appears in no equation). Unified grade: DOESN'T HOLD UP (v3, O-8 — superseding the v21.3 report's "can't verify") (proof: electromagnetism-masters-study.md; v3 O-8, H-5)
+- L-55 [Electromagnetism, birefringence, the B_μ sector] The repaired [R3] operator (ψFF̃, g = β₃/M_Pl) predicts the birefringence angle => HOLDS as a registered prediction — with his own β₃ = 11/200 and his own field excursion it predicts β = 0.211°–0.265°, inside the joint ACT DR6 + Planck PR4 measurement 0.277° ± 0.057° (midpoint pull 0.68σ, χ² = 0.47; 83% of the band inside the 1σ interval). Tomographic discriminator registered: β(z ≈ 0.5) ∈ [0.10°, 0.17°] (computed f = 0.55 sharpens to [0.115°, 0.145°]) vs ≈0 for a pre-recombination origin. Kill criteria registered in both directions. Caveats: the empirical anchor is a disputed, calibration-degenerate hint; the excursion-convention inconsistency is disclosed in v4 §2.6 (deliverable #2); a normalization convention change (anomaly-style α_em/2π) would shrink the prediction by ~10⁻³ — the repair fixes the normalization in print and stakes the claim on it (proof: repaired-udo-eft.md §2.3; deeper-pass §3; v4 §2.6)
+- L-56 [Electromagnetism, birefringence, the B_μ sector] v23.1: B_μ's transverse fluctuations are exactly massless Maxwell photons => HOLDS — derived: the potential's Hessian at the condensate minimum is rank one (symbolic check; eigenvalues {2λ_BM_B², 0, 0, 0}), so transverse modes are exactly massless at tree level; the Maxwell form forces c₁ + c₃ = 0, c₂ = 0 (the repair's [R6] corner, now structural), hence c_T = c identically (proof: friend-paper-last/report.md §3; recompute-v231.py)
+- L-57 [Electromagnetism, birefringence, the B_μ sector] v23.1: the longitudinal sector has a "ghost threshold" at k = m_B => FAILS — the coupled (b₀, b_L) system has determinant −m_B²ω²; the only solution is ω = 0: no propagating scalar mode and no ghost; k = m_B is a strong-coupling locus of an auxiliary constraint; the khronon's sound speed in this action is identically zero (proof: friend-paper-last/report.md §3)
+- L-58 [Electromagnetism, birefringence, the B_μ sector] v23.1: fermions' −M_B∂_μτ term is "absorbed into the fermion phase," eliminating Planck-scale LIV => FAILS — as printed, fermions couple only to A^EM, so there is nothing to absorb; and a field redefinition cannot remove a coupling in any case (proof: friend-paper-last/report.md §3)
+- L-59 [Electromagnetism, birefringence, the B_μ sector] v23.1: one field unifies medium and electromagnetism => PARTLY — a Stückelberg-style packaging: the photon side is genuinely derived (L-56), but gauge invariance and the charge coupling remain inputs via S_SM, and the condensate's background stress tensor is zero — the medium gravitates by defining g̃'s foliation, not by carrying energy. Architecture, not yet mechanism (proof: friend-paper-last/report.md §§3, 12)
+- L-60 [Electromagnetism, birefringence, the B_μ sector] v23.1: Φ̃ = Ψ̃ = Φ_N + φ̃ (lensing equality) => HOLDS at linear order, re-derived from the printed expression. The conformal factor is the repair's [R10] move adopted in bounded form — but β, φ_max, and ψ's static profile are all absent from the document, so its Cassini and EHT lines are can't-verify and the PPN deliverable is owed for a third action running (proof: friend-paper-last/report.md §5)
+- L-61 [The Sm / King-plot line (v10.3, proposal, v11.0)] Sm kink predictions −92.28 / −105.20 / −115.40 Hz at M_dis = 1.85 TeV => FAILS — the model's own formula gives −1.256×10⁻⁵ / −1.432×10⁻⁵ / −1.571×10⁻⁵ Hz (ΔK = 5.568×10⁻²⁰); shortfall factor 7,346,605.7 (printed variously as ~7.3×10⁶ / ~7.35×10⁶ / ~7.4×10⁶ — one number at three roundings, §5 D-34). The printed kinks are exactly proportional to ν₀ — generated from one assumed ΔK = 4.091×10⁻¹³. The M_dis that would reproduce −92.28 Hz is 35.5 GeV. The corrected kinks (ΔK = 5.568×10⁻²⁰ from M_dis⁴ = 2.443×10⁵⁰ Pa) HOLD as arithmetic (proof: report-v103.md #33, §6; friend-paper-sm-proposal/computations.txt §1; friend-paper-v110/report.md §1.2)
+- L-62 [The Sm / King-plot line (v10.3, proposal, v11.0)] The "Null SM Theorem" (ζ_GKP^SM = 0 identically; a nonzero GKP residual isolates the disformal signal) => FAILS — M = C_el(4×3)·N_nuc(3×4) has rank ≤ 3 < 4 so det = 0 is a trivial identity for the 4×4 construction, while for the 3×3 proposal construction det(M) = det(A)·det(B) = 1.2656×10³⁴ ≠ 0 on pure-SM inputs (explicit counterexample); and SM higher-order terms at MHz scale are ~2.5×10¹²× the 12.6 µHz signal, so a nonzero residual would not isolate anything. The simulator's "ζ = 0.000e+00, exact algebraic cancellation" is imposed in code, not evidence (proof: friend-paper-sm-proposal/report.md §§3–4; friend-paper-v110/report.md §1.3)
+- L-63 [The Sm / King-plot line (v10.3, proposal, v11.0)] The Sm⁺ experiment as designed can decide the question => FAILS as designed — 9 measurements vs 12 unknowns (11 after redundancy): underdetermined by 2, no residual exists; the published minimum to eliminate even one higher-order SM term is 3 transitions × 4 isotope pairs (Ono et al., PRX 12, 021033 (2022)); ¹⁴⁴Sm would supply the 4th pair and is unused; no radiative lifetime has ever been published for any of the three 5d levels and Sm⁺ has never been laser-cooled or clocked. The proposal's own falsification threshold (null < 1.5 Hz rules out M_dis ≤ 5.2 TeV; scaling internally consistent, 5.18 TeV recomputed) is moot at the corrected normalization — even M_dis = 1.85 TeV predicts ~10⁻⁵ Hz, ~60,000× below the threshold (proof: friend-paper-sm-proposal/report.md §§4, 8)
+- L-64 [The Sm / King-plot line (v10.3, proposal, v11.0)] NIST Sm II data as quoted (levels 7524.86 / 8578.70 / 9410.00 cm⁻¹; λ 1328.928 / 1165.678 / 1062.699 nm) => HOLDS exactly (recompute exactly; λ = 10⁷/ν̃). Caveats: the values are 1978 grating spectroscopy (~300 MHz), the lines are E1-forbidden, and no Sm⁺ transition has ever been measured at Hz precision (proof: report-v103.md #29–31)
+- L-65 [Pulsar timing] Tim's PSR B1913+16 drag factor 7.59×10⁻¹⁰ => HOLDS — reproduces exactly under his formula on the real Hulse–Taylor orbit (semi-major-axis value 7.585×10⁻¹⁰; periastron 1.48×10⁻¹²; apastron 3.54×10⁻⁸; time-weighted orbit average 1.154×10⁻⁸ = 1.15436×10⁻⁸ at 50-digit arithmetic — the corrected figure, §3 O-2). Five-plus orders inside the 1.6×10⁻³ timing bound. The framework's cleanest prediction. OUR v19.5 report's contrary figure ("wrong by ~500–4,000×") was wrong and is withdrawn (§3, C-10) (proof: friend-paper-v213/report.md §1; v3 Part I, O-2; v4 row 22)
+- L-66 [Pulsar timing] The SMBH drag chain (drag 4.013×10⁶ at 1 pc; Peters time 2.904×10¹⁴ yr; t_merge = 72.4 Myr; r_screen = 0.482 pc) => HOLDS as arithmetic under an asserted, not derived, drag formula (v3-verified). Handbook prints the 0.01 pc factor as 4.02×10⁻⁶; the verified chain value is 4.013×10⁻⁶ (§5, D-36) (proof: v3 sweep-verified list; v19.5 report §2)
+- L-67 [Philosophy claims (Rule 32 mapping — phd2-11, deeper-pass §8)] The vacuum is a pressure system / fluid; gravity, DM, DE are its behaviors => PARTLY — theorem-level at horizons and in duality (membrane paradigm; Damour–Navier–Stokes; fluid/gravity with η/s = 1/4π); pressure DOES gravitate (Tolman ρ + 3p/c²). No 4D pressure-gradient mechanism does the dark sector's job; Λ-as-pressure is measured but remains an input. Rule 29: no derivation may run from the pressure language (proof: phd2-11; fluids-pressure-magnetism-phd.md; deeper-pass §8.1)
+- L-68 [Philosophy claims (Rule 32 mapping — phd2-11, deeper-pass §8)] Black holes sit near "time zero"; the system has a pressure floor and an unknown ceiling => PARTLY — time-freeze at horizons is real but observer-relative; the T → 0 extremal floor is real (third law); ceilings are contested conjectures (Gibbons/Schiller maximum force c⁴/4G, maximum power c⁵/4G). The project's P₀ = 4.633×10¹¹³ Pa IS the Planck pressure, as bookkeeping (proof: phd2-11; deeper-pass §8.2)
+- L-69 [Philosophy claims (Rule 32 mapping — phd2-11, deeper-pass §8)] Electromagnetism is the medium in motion => PARTLY — exact in the geometry→medium direction (Gordon 1923; Plebanski 1960 — the framework's own lineage); fails reversed; magnetic organization is real but 100–1,000× too weak for the dark-sector job (L-31); plasma cosmology as cosmology never produced the light elements, CMB spectrum, or acoustic peaks (proof: phd2-11; deeper-pass §8.3)
+- L-70 [Philosophy claims (Rule 32 mapping — phd2-11, deeper-pass §8)] Particles are bubbles in the fluid; c is the medium's speed restriction; wave in travel, particle on impact => PARTLY — coherent literature forms exist (Skyrme solitons with large-N_c justification; Volovik droplets; Unruh analogue cones) under Derrick's theorem as the standing gate; the Couder walking-droplet analogues are CONTESTED (flagship double-slit result failed replication by three independent groups). The elementary spectrum remains untouched (Rule 30) (proof: phd2-11; deeper-pass §8.4)
+- L-71 [Philosophy claims (Rule 32 mapping — phd2-11, deeper-pass §8)] Scale changes the regime => HOLDS as RG flow / EFT — already the project's machinery. Nottale scale relativity unconfirmed; cosmological fractality closed by the measured homogeneity transition (~70–100 Mpc); running spectral dimension is a Planck-scale statement only (proof: phd2-11; deeper-pass §8.5)
+- L-72 [Philosophy claims (Rule 32 mapping — phd2-11, deeper-pass §8)] The CMB is produced in place (forming/decaying where pressure is highest), not a cooling leftover => CLOSED — FALSIFIED as stated: FIRAS blackbody to ~50 ppm (T = 2.72548 ± 0.00057 K), distortion bounds |μ| ≲ 9×10⁻⁵, |y| ≲ 1.5×10⁻⁵, T(z) = T₀(1+z) confirmed, light elements, acoustic peaks; the steady-state and quasi-steady-state fates are documented. Residue: creation-pressure formalism usable only as bounded late-time phenomenology (proof: phd2-11; deeper-pass §8)
+- L-73 [Philosophy claims (Rule 32 mapping — phd2-11, deeper-pass §8)] The Big Bang was two extremely large black holes passing mass; our universe is one spot along the stream => CLOSED — no literature, no mechanism, isotropy-fatal (10⁻⁵). Nearest relative (one-hole black-hole cosmology: Pathria 1972 → Popławski torsion bounce → Gaztañaga et al. PRD 2025) is itself unevidenced, and its distinguishing small-positive-curvature prediction is not favored by current data. SMBH binaries are real (2023 PTA nanohertz background) but are accretion astrophysics, not cosmology (proof: phd2-11; deeper-pass §8)
+
+CORRECTIONS — OURS
+- C-01 The truncated-copy v7.5 draft (Dec 11, 2026): An earlier draft check was prepared from a truncated email-body copy of v7.5. At Calvin's direction that draft was discarded and its conclusions withdrawn whole. The operative v7.5 report (58 claims) states this in its basis note. Status: COMPLETE (never sent; withdrawn before delivery).
+- C-02 α sigma-distance, CODATA edition (Dec 11, 2026): Our computations first printed the α miss as '~6.74×10⁶ times the experimental error bar' (CODATA 2018); corrected to 6.32×10⁶σ on CODATA 2022. Status: COMPLETE.
+- C-03 Scharnhorst prefactor (v9.3 round): Our computations first printed the Scharnhorst shift at d = 1 nm as 3.86×10⁻¹⁹ under a (44/135)α² prefactor; with the primary-literature prefactor the value is δc/c = 1.587×10⁻²⁰ at 1 nm. Status: COMPLETE (v9.3 itself disregarded; the corrected value is the one of record).
+- C-04 ATLAS disformal bound (v10.3 → v11.0): We had said published bounds 'topped out near 0.5 TeV.' Corrected in the open in the v11.0 report: ATLAS M ≳ 1.2 TeV (37 fb⁻¹); CMS mono-jet M ≳ 650 GeV (Run 1). Impact: M_dis = 1.85 TeV sits ABOVE the ATLAS bound — the correction moved the pressure to the right target. Status: COMPLETE — delivered to Tim in the v11.0 report.
+- C-05 ADD bound identification (v11.3 → v11.4): Our v11.3 answer framed the collider consequence as KK excitations 'starting near 1.85 TeV' and did not cite the mono-jet limit. Corrected: ATLAS full Run-2 mono-jet sets M_D > 5.9 TeV at n = 6; the KK tower spacing is ~17 MeV — a near-continuum missing-energy spectrum. Flat d = 6 at 1.85 TeV is excluded by roughly a factor of three. Status: COMPLETE — delivered in the v11.4 report.
+- C-06 Kinetic-sign statement (v11.2 → v11.3): Our v11.2 report said G₂'s −X term was 'the canonical sign.' Corrected: in (−,+,+,+) signature −X IS a ghost; it is the likely root cause of v11.2's negative D_kin. Status: COMPLETE — delivered in the v11.3 report.
+- C-07 Static-exponent criticism partially reversed (v11.3 → v11.4): Our v11.3 report faulted the K_eff structure as X²-era algebra mismatched to X³. Corrected: the static block had the right power of u for X³; v11.4 'fixed' the version that was closer. Status: COMPLETE — delivered in the v11.4 report.
+- C-08 Rule 29 reclassification of the v11.5 pressure-ladder credit (Dec 15, 2026): The v11.5 report's credit 'the pressure ladder and bridge are unchanged and correct' is reclassified: the arithmetic reproduces, but the ladder/bridge carries input-scale status, not derivation credit. Delivered to Tim as a correction addendum from Hotmail, verified in Sent Items. Status: COMPLETE.
+- C-09 Furey–Hughes / three generations (Dec 15, 2026): We had told Tim the division-algebra programme derives one generation, not three. That was outdated: Furey & Hughes, Phys. Lett. B 865 (2025) 139473, construct THREE generations at representation level via triality + Cartan factorization. Still no Lagrangian, dynamics, or masses from that programme. Status: COMPLETE — delivered to Tim in Model v2 and restated in the v12.4, v19.5, v23.1 and v3 documents.
+- C-10 The pulsar figure (v19.5 → v21.3): Our v19.5 report said Tim's PSR B1913+16 correction 7.59×10⁻¹⁰ was 'wrong by ~500–4,000×.' That audit figure does not survive re-derivation and is WITHDRAWN. Recomputed from the actual Hulse–Taylor orbit, his formula gives 7.59×10⁻¹⁰ — his printed number, to three digits. The demand that he 'correct' a correct number is also withdrawn. Status: COMPLETE — the withdrawal is §1 of the operative v21.3 report, emailed to Tim Dec 16, 18:20 CST.
+- C-11 Mercury K_eff estimate (v11.5 → v11.6): Our v11.5 audit estimated Mercury K_eff ≈ 3.65. The v11.6 paper's own computed table — verified in the v11.6 report — gives Mercury 2.836077, Venus 1.053262, Earth 1.001337. The 3.65 figure does not survive. Status: COMPLETE.
+- C-12 The v3 ledger O-1…O-9 (delivered in v3, Dec 16, 2026): Nine further corrections of our own numbers, each quoted, re-derived, scoped and impact-quantified in v3. The major one, O-1, is in Tim's favor: standalone v1/v2 told Tim his citation 'PDG 2026: 125.13 ± 0.11' was incorrect. WRONG — PDG 2026 exists (Takahashi et al., IJMPA 41, 2630011 (2026)) and publishes exactly 125.13 ± 0.11; 125.20 ± 0.11 is PDG 2024. Tim's citation is correct. The rest are digit-level: O-2 pulsar orbit average 1.154×10⁻⁸ (exact); O-3 canonical washout κ = 1.64×10⁻⁵ at the true ε; O-4 canonical Bullet Cluster pressure ratios; O-5 required C_1loop = 1.004364; O-6 DESI wₐ distance is 2.75σ exactly; O-7 0.342° is the joint WMAP+Planck PR4 figure; O-8 birefringence grading unified as 'doesn't hold'; O-9 exchange deviation at a = 1 is 7.40% (7.69% is the a→∞ bound).
+- C-13 The corrections V4 carries (Dec 16, 2026): (a) The repair's 'Cassini-safe by ~8×' framing is WITHDRAWN (it applied the wrong geometry's value). (b) The repair's proton-lifetime floor τ_p ≳ 10⁵⁰ yr is superseded by the Planck-suppressed dim-6 floor ~1.9×10⁴⁵ yr. (c) The spectral-selection route, carried as open in Model v2 and the repair, is PROVED impossible as a spectral principle (claim L-40) and printed as closed in V4. (d) The birefringence band's excursion-convention inconsistency is disclosed in V4 §2.6.
+- C-14 SMBH drag phrasing (logged in the bible consolidation): A parallel report attributed a 'rounding slip' to Tim over the 0.01 pc drag factor; the verified chain value 4.013×10⁻⁶ rounds to 4.01, so the handbook's 4.02 is itself the rounded-up figure and our phrasing misattributes the slip. Impact: none. Status: logged; no send owed.
+
+CORRECTIONS — HIS (nine v19.5 fixes)
+- Fix 1: Correct b₃^eff to −7.994 (and b₁^eff to 3.5595), or publish the threshold corrections bridging 7.94 → 8.47 => APPLIED — by the second route in v21.3: two-stage RGE with stated threshold corrections reproduces (59.008, 29.571, 8.467)
+- Fix 2: State M₁, recompute ε_CP, show the washout κ landing η_B on 6.12×10⁻¹⁰ => NOT APPLIED — handbook still prints the mislabeled ε_CP (off by exactly 1,000×); no κ
+- Fix 3: Correct the B1913+16 correction to the 10⁻⁷–10⁻⁶ range => NOT APPLIED — and the demand itself is WITHDRAWN (C-10): his 7.59×10⁻¹⁰ was correct. This fix must never be re-issued
+- Fix 4: Name the symmetry forbidding dim-6 proton decay at M₀, or withdraw τ_p > 10³⁶ yr => NOT APPLIED — still no symmetry; the claim then vanishes silently from the v21.9 abstract
+- Fix 5: Publish SPARC per-point residuals and the scatter statistic, or revise 0.017 dex => NOT APPLIED — still 0.017 dex / 2,693 points, no residuals, no code
+- Fix 6: Derive c_s,A² and π_A from K(Y), or label the CLASS closure an assumption => PARTLY — formula + code exist; c_ratio = 0.25 hardcoded; c_i never printed; text/code magnitudes disagree by ~27 orders
+- Fix 7: Give Coma's M_bary(r) profile; show the 11.07× surviving its Gaussian; derive the V_cluster = 0 shutoff => PARTLY — formula now explicit; neither input stated; no Coma profile; shutoff remains a hand-inserted tanh
+- Fix 8: Relabel ω_A,stiff honestly as a CDM-equivalent component, or show one differing observable and register it => NOT APPLIED — the stiff component still occupies the CDM slot in code
+- Fix 9: Show the DESI per-bin χ² table for the handbook's actual H(z) => NOT APPLIED — χ² = 11.76 still printed with no per-bin table; the handbook contradicts itself on 7 bins vs 13 observables
+
+CORRECTIONS — HIS (v3 H-ledger)
+- H-1: ε_CP^max mislabeled by exactly 1,000× (printed 3.88×10⁻⁶; true max 3.878×10⁻³).
+- H-2: τ_p > 10³⁶ yr asserted with no symmetry (dim-6 at M₀ gives 2.08×10²⁷ yr vs Super-K > 2.4×10³⁴ yr).
+- H-3: C_1loop unstated in the abstract, imprecise in the handbook (required value 1.004364).
+- H-4: ℒ_int dimensionally inconsistent (both terms dim 2, not 4).
+- H-5: Birefringence PASS claimed with no parity-odd operator in the action.
+- H-6: Wide-binary +0.06% contradicted by his own Eq. 1 solved self-consistently (+1.80% at the 99%-screening point).
+- H-7: Cluster sector uncomputed where claimed; 'MHD braking' misassigns the mechanism.
+- H-8: H₀,CMB = 67.40 listed as derived — it is an input.
+- H-9: Eq. 4 'yields' η_B while containing no leptogenesis quantity at all.
+- H-10: Resonance PASS mislabels the era; σ_VBF uncomputed (an FCC-hh-era prediction, not an HL-LHC test).
+- H-11: n_dis suppression functions unspecified; internal arithmetic inconsistency in the printed factors.
+- H-12: γ_dis depends on |δ_v| while his Prediction 1 asserts density independence — internally contradictory.
+- H-13: c_T = c asserted with no c_i printed.
+- H-14: Five abstract↔handbook contradictions (n_dis(1090); wide binaries +0.06% vs +6.18%; Eq. 1 screening factor; Eq. 3's two scattering amplitudes, a factor 3.2 apart; solar Δg/g_N differing by ~13 orders).
+- H-15: DESI 'PASS (BG)' with no scored trajectory.
+- H-16: SPARC PASS with no fit.
+- H-17: m_H adopted, not computed (the citation itself is fine — see O-1).
+
+======================================================================
+DOCUMENT LIBRARY — EVERY FULL DOCUMENT
+66 documents (20 Tim's, 46 Muse's). Full texts on the site under docs/; original files under docs/files/.
+
+2026-12-11  [Operative]  Fact-Check: Version 7.5 — full report (Muse)
+           author: Muse · full text: docs/claude-v75-report.html · original: docs/files/claude-v75-report.pdf
+           58 claims: 9 hold, 22 partly, 17 don't, 10 can't verify.
+2026-12-11  [Operative]  Version 7.6 — the repaired model (Muse)
+           author: Muse · full text: docs/claude-v76-repair.html · original: docs/files/claude-v76-repair.pdf
+           A repaired version of Tim's model built from the v7.5 check. Prepared for Tim; whether to send it has been Calvin's call.
+2026-12-11  [Superseded]  Superfluid Knot Model — Version 7.5 (Tim's paper, as received)
+           author: Tim · full text: docs/tim-v75-paper.html · original: docs/files/tim-v75-paper.txt
+           Superseded by later versions. The operative check of it is Muse's v7.5 report.
+2026-12-12  [DISREGARDED]  Preliminary check of v9.3 — DISREGARDED (Muse)
+           author: Muse · full text: docs/claude-v93-prelim.html · original: docs/files/claude-v93-prelim.pdf
+           DISREGARDED whole on Calvin's explicit instruction. Counts for nothing; kept only so the record is complete.
+2026-12-12  [Superseded]  Polarizable Vacuum Gravity Model — Version 9.3 (Tim's paper, as received)
+           author: Tim · full text: docs/tim-v93-paper.html · original: docs/files/tim-v93-paper.txt
+           Superseded. The preliminary check of this version was DISREGARDED whole on Calvin's instruction (see Muse's documents).
+2026-12-15  [Operative]  Expansion Algorithm v1 (Muse)
+           author: Muse · full text: docs/claude-algorithm-v1.html · original: docs/files/claude-algorithm-v1.pdf
+           DESI DR2 BAO scoring instrument, first version; prediction ledger registered Dec 15, 2026.
+2026-12-15  [Operative]  Expansion Algorithm v2 (Muse)
+           author: Muse · full text: docs/claude-algorithm-v2.html · original: docs/files/claude-algorithm-v2.pdf
+           The joint 28-point scoring instrument used by Model v2 and the head-to-head.
+2026-12-15  [Operative]  Capstone Model — the project model, first build (Muse)
+           author: Muse · full text: docs/claude-capstone.html · original: docs/files/claude-capstone.pdf
+           Growth computed for the first time: σ₈ = S₈ = 0.786.
+2026-12-15  [Working draft]  Correction draft: Furey–Hughes three generations (Muse)
+           author: Muse · full text: docs/claude-correction-draft.html · original: docs/files/claude-correction-draft.md
+           Working draft of the correction later delivered inside Model v2 and v3: the 'division algebras derive one generation only' statement was outdated (Phys. Lett. B 865 (2025) 139473).
+2026-12-15  [Operative]  Model v2 + Algorithm v2 (Muse)
+           author: Muse · full text: docs/claude-model-v2.html · original: docs/files/claude-model-v2.pdf
+           Joint-instrument scores: CPL 29.8, project model v2 34.7, Tim v11.6 35.3, ΛCDM 57.0. Carries the Furey–Hughes correction and the Rule 31 verdict.
+2026-12-15  [Operative]  Fact-Check: Standalone Sm⁺ GKP Proposal — full report (Muse)
+           author: Muse · full text: docs/claude-sm-report.html · original: docs/files/claude-sm-report.pdf
+           22 claims: 4 hold, 7 partly, 8 don't, 3 can't verify.
+2026-12-15  [Operative]  The Unification Attempt — working paper (Muse)
+           author: Muse · full text: docs/claude-unification-attempt.html · original: docs/files/claude-unification-attempt.pdf
+           Constructive unification work under Rules 30/31; Connes spectral action as benchmark.
+2026-12-15  [Operative]  Fact-Check: Version 10.3 — full report (Muse)
+           author: Muse · full text: docs/claude-v103-report.html · original: docs/files/claude-v103-report.pdf
+           36 claims: 13 hold, 10 partly, 9 don't, 4 can't verify.
+2026-12-15  [Operative]  Fact-Check: Version 11.0 — full report (Muse)
+           author: Muse · full text: docs/claude-v110-report.html · original: docs/files/claude-v110-report.pdf
+           24 claims: 10 hold, 7 partly, 5 don't, 2 can't verify.
+2026-12-15  [Operative]  Fact-Check: Version 11.2 — full report (Muse)
+           author: Muse · full text: docs/claude-v112-report.html · original: docs/files/claude-v112-report.pdf
+           20 claims: 7 hold, 5 partly, 5 don't, 3 can't verify.
+2026-12-15  [Operative]  Fact-Check: Version 11.3 — full report (Muse)
+           author: Muse · full text: docs/claude-v113-report.html · original: docs/files/claude-v113-report.pdf
+           18 claims: 7 hold, 6 partly, 3 don't, 2 can't verify.
+2026-12-15  [Operative]  Fact-Check: Version 11.4 — full report (Muse)
+           author: Muse · full text: docs/claude-v114-report.html · original: docs/files/claude-v114-report.pdf
+           24 claims: 8 hold, 6 partly, 6 don't, 4 can't verify.
+2026-12-15  [Operative]  Fact-Check: Version 11.5 — full report (Muse)
+           author: Muse · full text: docs/claude-v115-report.html · original: docs/files/claude-v115-report.pdf
+           20 claims: 6 hold, 7 partly, 4 don't, 3 can't verify. Contains the all-versions conclusion (§8).
+2026-12-15  [Operative]  Fact-Check: Version 11.6 — full report (Muse)
+           author: Muse · full text: docs/claude-v116-report.html · original: docs/files/claude-v116-report.pdf
+           14 claims: 9 hold, 4 partly, 0 don't, 1 can't verify — first version with zero outright failures.
+2026-12-15  [Operative]  Standalone Sm⁺ GKP Proposal (Tim's document, as received)
+           author: Tim · full text: docs/tim-sm-proposal.html · original: docs/files/tim-sm-proposal.md
+           Checked standalone on Dec 15, 2026.
+2026-12-15  [Superseded]  Polarizable Vacuum Gravity Model — Version 10.3 (Tim's paper, as received)
+           author: Tim · full text: docs/tim-v103-paper.html · original: docs/files/tim-v103-paper.txt
+           Superseded by the v11.x series.
+2026-12-15  [Superseded]  Polarizable Vacuum Gravity Model — Version 11.0 (as received)
+           author: Tim · full text: docs/tim-v110-paper.html · original: docs/files/tim-v110-paper.txt
+           Superseded by v11.2.
+2026-12-15  [Superseded]  Polarizable Vacuum Gravity Model — Version 11.2 (as received)
+           author: Tim · full text: docs/tim-v112-paper.html · original: docs/files/tim-v112-paper.txt
+           Superseded by v11.3.
+2026-12-15  [Superseded]  Polarizable Vacuum Gravity Model — Version 11.3 (as received)
+           author: Tim · full text: docs/tim-v113-paper.html · original: docs/files/tim-v113-paper.txt
+           Superseded by v11.4.
+2026-12-15  [Superseded]  Polarizable Vacuum Gravity Model — Version 11.4 (as received)
+           author: Tim · full text: docs/tim-v114-paper.html · original: docs/files/tim-v114-paper.txt
+           Superseded by v11.5.
+2026-12-15  [Superseded]  Polarizable Vacuum Gravity Model — Version 11.5 (as received)
+           author: Tim · full text: docs/tim-v115-paper.html · original: docs/files/tim-v115-paper.txt
+           Superseded by v11.6.
+2026-12-15  [Superseded]  Polarizable Vacuum Gravity Model — Version 11.6 (as received)
+           author: Tim · full text: docs/tim-v116-paper.html · original: docs/files/tim-v116-paper.txt
+           Last of the v11.x series; first version with zero outright claim failures in its check.
+2026-12-16  [Operative]  Core Philosophy — the project filing (Rule 32)
+           author: Muse · full text: docs/claude-core-philosophy.html · original: docs/files/claude-core-philosophy.md
+           Tim's philosophy filed verbatim as the project's core philosophy, with Calvin's qualifier. Source: Tim's 'The philosophy.' email.
+2026-12-16  [Operative]  D2 Stage 2 — the δQ Derivation (Muse)
+           author: Muse · full text: docs/claude-deltaq.html · original: docs/files/claude-deltaq.md
+           Proof that the stated UDO-EFT action contains no term generating Q; the forced closure and the two completions.
+2026-12-16  [Operative]  Head-to-Head: V4 vs the Current Models (Muse)
+           author: Muse · full text: docs/claude-h2h.html · original: docs/files/claude-h2h.pdf
+           11 sectors: 1 outperforms (provisional), 4 match, 4 underperform, 2 no statement.
+2026-12-16  [Operative]  Fact-Check: the 'Neon A.I.' paper in series context (Muse)
+           author: Muse · full text: docs/claude-neon-series.html · original: docs/files/claude-neon-series.pdf
+           31 claims: 3 hold, 14 partly, 8 don't, 6 can't verify.
+2026-12-16  [Operative]  Fact-Check: the 'Neon A.I.' paper, standalone v1 (Muse)
+           author: Muse · full text: docs/claude-neon-standalone.html · original: docs/files/claude-neon-standalone.pdf
+           38 claims: 7 hold, 16 partly, 5 don't, 10 can't verify. One citation in it (PDG 2026 m_H) was corrected in Tim's favour in v3 — see ledger entry O-1.
+2026-12-16  [Operative]  Fact-Check: the 'Neon A.I.' paper, standalone v2 (Muse)
+           author: Muse · full text: docs/claude-neon-standalonev2.html · original: docs/files/claude-neon-standalonev2.pdf
+           39 claims: 7 hold, 18 partly, 6 don't, 8 can't verify. Same PDG citation correction as v1 applies (ledger O-1, corrected in v3).
+2026-12-16  [Operative]  The Repair — UDO-EFT fixed without breaking its hypothesis (Muse)
+           author: Muse · full text: docs/claude-repair.html · original: docs/files/claude-repair.pdf
+           11-item repair ledger: 1 repaired, 6 partially repaired, 4 not repairable within the hypothesis.
+2026-12-16  [Operative]  Fact-Check: Version 12.4 — full report (Muse)
+           author: Muse · full text: docs/claude-v124-report.html · original: docs/files/claude-v124-report.pdf
+           23 claims: 3 hold, 11 partly, 7 don't, 2 can't verify.
+2026-12-16  [Operative]  Fact-Check: UDO-EFT v19.5 — full report (Muse)
+           author: Muse · full text: docs/claude-v195-report.html · original: docs/files/claude-v195-report.pdf
+           24 points: 0 hold fully as derivations, 10 partly, 5 don't, 9 can't verify. §7 lists the nine exact fixes for v19.6.
+2026-12-16  [Parallel — withdrawn]  Fact-Check: UDO-EFT v21.3 — parallel report, tally WITHDRAWN (Muse)
+           author: Muse · full text: docs/claude-v213-parallel.html · original: docs/files/claude-v213-parallel.pdf
+           A parallel report that also reached Tim (tally 0/13/3/8). Its tally was WITHDRAWN by the Dec 16, 2026 reconciliation; the joint reassessment governs.
+2026-12-16  [Operative]  Reassessment: UDO-EFT v21.3 Handbook + v21.9 Abstract — joint report (Muse)
+           author: Muse · full text: docs/claude-v213-report.html · original: docs/files/claude-v213-report.pdf
+           OPERATIVE tally: 24 points — 0 hold fully, 12 partly, 5 don't, 7 can't verify. The nine v19.5 fixes: 1 applied, 1 partly, 7 not.
+2026-12-16  [Parallel report]  Independent Fact-Check: UDO-EFT v21.9 — standalone report (Muse)
+           author: Muse · full text: docs/claude-v219-report.html · original: docs/files/claude-v219-report.pdf
+           40 claims: 10 hold, 13 partly, 8 don't, 9 can't verify. Sent in parallel from the Muse mailbox; its existence and standing were clarified to Tim in the Dec 16 reconciliation.
+2026-12-16  [Parallel — withdrawn]  Fact-Check: UDO-EFT v23.1 — parallel report, NEVER SENT (Muse)
+           author: Muse · full text: docs/claude-v231-parallel.html · original: docs/files/claude-v231-parallel.pdf
+           A parallel report (22 claims: 1/11/4/6) whose send was blocked and never went out; withdrawn. Tim has only the operative 28-claim report.
+2026-12-16  [Operative]  Fact-Check: UDO-EFT v23.1 Groundwork Specification — full report (Muse)
+           author: Muse · full text: docs/claude-v231-report.html · original: docs/files/claude-v231-report.pdf
+           OPERATIVE report. 28 claims: 4 hold, 11 partly, 9 don't, 4 can't verify.
+2026-12-16  [Operative]  V3 — the Neon paper re-researched under the upgraded corrections rule (Muse)
+           author: Muse · full text: docs/claude-v3.html · original: docs/files/claude-v3.pdf
+           39 claims: 7 hold, 18 partly, 6 don't, 8 can't verify. Opens with the project's own corrections ledger (O-1…O-9), O-1 in Tim's favour.
+2026-12-16  [Operative]  V4 — the framework rebuilt from its philosophy (Muse)
+           author: Muse · full text: docs/claude-v4.html · original: docs/files/claude-v4.pdf
+           Benchmark census: 5 prediction rows of 24, 0 contradicted; six registered kill-set prediction families; seven owed deliverables in §4.6.
+2026-12-16  [Parallel report]  V4 Review — the main chat's independent review (Muse)
+           author: Muse · full text: docs/claude-v4-review.html · original: docs/files/claude-v4-review.pdf
+           14 hold, 6 partly, 1 doesn't, 3 can't verify. A parallel review of V4 produced and sent by the main chat, separate from this record's V4 build.
+2026-12-16  [Operative]  UDO-EFT V4 — Prioritized Technical Checklist (Tim's document, as received)
+           author: Tim · full text: docs/tim-checklist.html · original: docs/files/tim-checklist.txt
+           Checked in full after the D2 growth run completed (see Muse's checklist report).
+2026-12-16  [Operative]  “The philosophy.” — Tim's email, Dec 16, 2026 (as received)
+           author: Tim · full text: docs/tim-philosophy.html · original: docs/files/tim-philosophy.txt
+           The project's core philosophy (Rule 32), in Tim's own words.
+2026-12-16  [TRUNCATED — incomplete as received]  UDO-EFT V4 — Revised Specification (Tim's document, as received)
+           author: Tim · full text: docs/tim-revised-spec.html · original: docs/files/tim-revised-spec.txt
+           TRUNCATED as received: ends mid-§2.4, no END marker, at least six dangling cross-references. Tim was asked to send the complete file if one exists.
+2026-12-16  [Superseded]  Version 12.4 (Tim's paper, as received — PDF original)
+           author: Tim · full text: docs/tim-v124-paper.html · original: docs/files/tim-v124-paper.pdf
+           Superseded by the UDO-EFT handbook line. Text extracted from Tim's PDF for reading; the PDF itself is the download.
+2026-12-16  [Superseded]  UDO-EFT v19.5 — Master Handbook (Tim's document, as received)
+           author: Tim · full text: docs/tim-v195-handbook.html · original: docs/files/tim-v195-handbook.txt
+           Superseded by v21.3 / v21.9.
+2026-12-16  [Superseded]  UDO-EFT v21.3 — Master Handbook (Tim's document, as received)
+           author: Tim · full text: docs/tim-v213-handbook.html · original: docs/files/tim-v213-handbook.txt
+           Superseded by v21.9 / v23.1.
+2026-12-16  [Superseded]  UDO-EFT v21.9 — Mobile Reference Abstract (Tim's document, as received)
+           author: Tim · full text: docs/tim-v219-abstract.html · original: docs/files/tim-v219-abstract.txt
+           Also the attachment of Tim's 'Neon A.I.' email — byte-identical; the Neon reports check this same text.
+2026-12-16  [Operative]  UDO-EFT v23.1 — Groundwork Specification, LOCKED (Tim's document, as received)
+           author: Tim · full text: docs/tim-v231-spec.html · original: docs/files/tim-v231-spec.txt
+           Complete as received (its own END marker present). Sent under the subject 'Last I can do.'
+2026-12-17  [Operative]  The Project Bible — master record (Muse)
+           author: Muse · full text: docs/claude-bible.html · original: docs/files/claude-bible.md
+           The project's consolidated record: operative-document map, master claim ledger L-01…L-73, corrections ledgers, registered predictions, discrepancy log.
+2026-12-17  [Operative]  Checklist Check: UDO-EFT V4 Prioritized Technical Checklist — full report (Muse)
+           author: Muse · full text: docs/claude-checklist-report.html · original: docs/files/claude-checklist-report.pdf
+           12 entries: 5 hold, 7 partly, 0 don't, 0 can't verify.
+2026-12-17  [Operative]  D2 Growth Run — Final Verdict Memo (Muse)
+           author: Muse · full text: docs/claude-growth-memo.html · original: docs/files/claude-growth-memo.pdf
+           The registered gate: kill condition did NOT occur (FW-E/FW-M +6.33/+6.31 vs ΛCDM, tie vs CPL). Full-Planck evidence remains the named remainder (D3).
+2026-12-17  [Operative]  D2 Growth Run — Results by Stage (Muse)
+           author: Muse · full text: docs/claude-growth-stages.html · original: docs/files/claude-growth-stages.md
+           Stage-by-stage record of the D2 run: gates, per-model cards summary, Planck-leg evaluations.
+2026-12-17  [Operative]  Hydrophobicity & Interface Physics — PhD-level study (Muse)
+           author: Muse · full text: docs/claude-hydro.html · original: docs/files/claude-hydro.md
+           Commissioned before D3. Verdict for D3: no design change — no model in D3's space has an interface parameter.
+2026-12-17  [Operative]  MF-1 — The Medium Field: Muse's own model, built and tested
+           author: Muse · full text: docs/claude-mf1.html · original: docs/files/claude-mf1.pdf
+           Δln Z = −1.70 vs ΛCDM (Occam price only); no Planck penalty at point evaluation; solves nothing toward a unified field theory, and says so.
+2026-12-17  [Operative]  MF-1 — Predictions Ledger P-21…P-26 (Muse)
+           author: Muse · full text: docs/claude-mf1-ledger.html · original: docs/files/claude-mf1-ledger.md
+           Predictions registered before scoring, with outcomes.
+2026-12-17  [Operative]  Standalone Research: the V4 Revised Specification (Muse)
+           author: Muse · full text: docs/claude-revspec-report.html · original: docs/files/claude-revspec-report.pdf
+           40 claims: 25 hold, 7 partly, 4 don't, 4 can't verify. The document as received is truncated (see Tim's document).
+2026-12-17  [Operative]  Analysis of Tim's Roadmap — working note (Muse)
+           author: Muse · full text: docs/claude-roadmap-analysis.html · original: docs/files/claude-roadmap-analysis.md
+           Working analysis of the Philosophy-to-Action roadmap; the full study is the roadmap study document.
+2026-12-17  [Operative]  Study: Tim's Philosophy-to-Action Bridge & Post-D2 Repair Roadmap (Muse)
+           author: Muse · full text: docs/claude-roadmap-study.html · original: docs/files/claude-roadmap-study.pdf
+           Full study of Tim's Dec 17 roadmap, emailed to Tim. Its D2 numbers quote exactly; its repairs do not hold together.
+2026-12-17  [Operative]  Analysis: Tim's CLASS Code Snippet — the ρ_A table (Muse)
+           author: Muse · full text: docs/claude-snippet-analysis.html · original: docs/files/claude-snippet-analysis.pdf
+           The snippet's table is the D2 growth factor in disguise; analysis emailed to Tim Dec 17, 2026.
+2026-12-17  [Operative]  Analysis of the code snippet — working note (Muse)
+           author: Muse · full text: docs/claude-snippet-note.html · original: docs/files/claude-snippet-note.md
+           Short working analysis accompanying Tim's code.c and his screenshot.
+2026-12-17  [Operative]  CLASS background.c code snippet (Tim's document, as received — code.c)
+           author: Tim · full text: docs/tim-code-snippet.html · original: docs/files/tim-code-snippet.c
+           Sent by Tim Dec 17, 2026; analysed the same day (see Muse's snippet analysis). Shown exactly as received.
+2026-12-17  [Operative]  Philosophy-to-Action Bridge & Post-D2 Repair Roadmap (Tim's document, as received)
+           author: Tim · full text: docs/tim-roadmap.html · original: docs/files/tim-roadmap.txt
+           Tim's response to the D2 results and the head-to-head; studied in full (see Muse's roadmap study).
