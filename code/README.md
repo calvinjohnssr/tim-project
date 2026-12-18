@@ -87,3 +87,15 @@ Each is the independent recomputation behind one operative report; the report it
 | `cdt-crosscheck-recompute.py` | The independent cross-check of that report (agreed to the digit; filed as internal material in the ai/ library) |
 
 *Status key: a script's presence here means it is the code of record for its document — including where the document it served is superseded or disregarded, which the index says. Nothing in this folder is a library; scripts were written to be run once, read forever.*
+
+## boltzmann/ — the UDO-EFT v2.0 Boltzmann test (Dec 18, 2026)
+
+The execution of Tim's "Full Model Specification & Boltzmann Test Package, Version 2.0" — the run he asked for when his AI could not do a full Boltzmann test. Stock CLASS v3.4.5 (via `classy`, project venv — **not** the growth-run fork) plus the project integrator for the parts stock CLASS cannot take as input. The document of record is the Boltzmann test report (`ai/reports/friend-paper-boltzmann/report.md`); the run record beside it lists every failure-and-fix.
+
+| File | What it is | Produced / status |
+|---|---|---|
+| `run_class.py` | The CLASS runs: the identical ΛCDM reference (w = −1 fluid at the same base), Option 1 DESI-like CPL (w₀=−0.838, wₐ=−0.620), Option 1 Lapse-Tangent CPL (w₀=−0.807, wₐ=−0.354) — full spectra (tCl/pCl/lCl/mPk), lensing, ℓ_max 2500 | 100θ_s, r_d inputs, σ₈(z), fσ₈ at the package's redshifts; DESI-like CPL ties ΛCDM, the tangent set fails at its own point |
+| `integrator.py` | Background + growth integrator (scipy LSODA): the tanh primary model's X(a) by quadrature, the growth equation for all four models, the DESI DR2 BAO / RSD / S₈ scoring blocks, and the retired-drag shadow check at ξ = 0.442 | Tanh primary Δχ² = +1.70 / ΔAIC = +7.70; ISW sign flip reproduced; drag magnitudes reproduced (−5.37% / −11.98%), his ΔAIC = +2.69 not reproduced |
+| `cl_analysis.py` | ΔC_ℓ^TT (ℓ = 2–500 bands) and ΔC_ℓ^φφ of each Option 1 run against the identical ΛCDM reference | The low-ℓ ISW + lensing gate, Option 1 |
+| `fix_rd.py` | r_d from the CLASS backgrounds (c_s/H integral in a-space, z_d ≈ 1059) | r_d = 148.73 Mpc vs Aubourg+2015 148.67 Mpc (0.04%) |
+| `lcdm_reference.ini`, `udo_eft_cpl_desi.ini`, `udo_eft_cpl_tangent.ini` | The CLASS inputs as run. The package's .ini is NOT runnable as printed (it sets both `Omega_Lambda = 0` and `Omega_fld`); the single dropped line is documented in each file's header | The pre-flight finding of the report (§2) |

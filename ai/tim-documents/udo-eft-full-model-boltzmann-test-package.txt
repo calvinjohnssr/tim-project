@@ -1,0 +1,117 @@
+====================================================================
+UDO-EFT: FULL MODEL SPECIFICATION & BOLTZMANN TEST PACKAGE
+Version: 2.0 (Background Pressure/Lapse Branch — Pure Drag Retired)
+Date: 2026-12-18
+Target Solvers: CLASS, hi_class, EFTCAMB, or Cobaya + MontePython
+====================================================================
+
+1. EXECUTIVE MODEL DEFINITION
+--------------------------------------------------------------------
+Core Hypothesis:
+  An invisible, covariant pressure/lapse field governs cosmic
+  expansion and clock rates via the metric lapse (d_tau = alpha dt),
+  producing an effective evolving equation of state w(a) that crosses
+  the phantom divide (w = -1) around z_c ~ 0.37.
+
+Strict Sector Separation (Action Hygiene):
+  - MATTER SECTOR (CONSERVATIVE): xi_drag = 0, mu_0 = 0, Sigma_0 = 0.
+    Preserves equivalence-principle free-fall, Solar System PPN
+    bounds, and prevents late-time f*sigma8 over-damping.
+  - BACKGROUND SECTOR (ACTIVE): Evolving dark-energy/pressure density
+    X(a) = rho_DE(a) / rho_DE(0) parameterized by CPL or smooth
+    hyperbolic-tangent lapse crossing.
+  - OPTICAL / PHOTON SECTOR (ISOLATED): Any future lensing or cosmic
+    birefringence extensions must enter solely via a disformal/optical
+    null metric (g_tilde_uv) without leaking drag into matter geodesics.
+
+Retired / Falsified Parameters (DO NOT RE-ENABLE FOR JOINT FITS):
+  - xi_drag = 0.442 (Pure Euler drag): Retired. Over-damps f*sigma8
+    by -5.06% at z=0.51 and -11.51% at z=0.00; dAIC = +2.69 vs LCDM.
+  - Fixed-Lambda mu_0 <= -0.3: Retired. Same growth-vs-BAO failure.
+
+2. MATHEMATICAL EQUATIONS FOR SOLVER IMPLEMENTATION
+--------------------------------------------------------------------
+A. Friedmann Background:
+   H^2(a) / H0^2 = Omega_m0 * a^(-3) + Omega_r0 * a^(-4)
+                   + Omega_DE0 * X(a)
+
+B. Option 1 — CPL Tangent Benchmark (Standard CLASS / CAMB):
+   w(a) = w0 + wa * (1 - a)
+   X(a) = a^(-3 * (1 + w0 + wa)) * exp(-3 * wa * (1 - a))
+
+   Reference Values:
+     - DESI DR2-like:  w0 = -0.838, wa = -0.620, Omega_m0 = 0.2975
+     - Lapse Tangent:  w0 = -0.807, wa = -0.354, Omega_m0 = 0.2975
+
+C. Option 2 — Smooth 2-Parameter Crossing-Lapse (Primary UDO-EFT):
+   w_lapse(a) = -1 + dw * tanh((a - a_c) / sigma_a)
+   Best-Fit: dw = 0.242, a_c = 0.728 (z_c = 0.374), sigma_a = 0.250
+   (Note: Requires numerical integration for X(a) via
+    d(ln X)/d(ln a) = -3 * (1 + w_lapse(a)).)
+
+D. Linear Growth & ISW Source Check:
+   D'' + [2 + H'/H] D' - (3/2) * Omega_m(a) * D = 0   (No drag term)
+   Potential decay factor: g(a) = D(a) / a
+   ISW signature to verify: dg/d(ln a) flips from +0.0118 (z=1.5)
+   to -0.0147 (z=0.30) relative to LCDM.
+
+3. READY-TO-RUN CLASS .INI TEMPLATE (Option 1: CPL Tangent)
+--------------------------------------------------------------------
+# --- Copy into udo_eft_cpl.ini and run: ./class udo_eft_cpl.ini ---
+h = 0.6777
+omega_b = 0.02229
+omega_cdm = 0.11435          # Adjusted for Omega_m0 ~ 0.2975
+T_cmb = 2.7255
+N_ur = 2.0328
+N_ncdm = 1
+m_ncdm = 0.06
+
+# Dark Energy / Pressure-Lapse Fluid (CPL)
+Omega_Lambda = 0
+Omega_fld = 0.7025
+use_ppf = yes                # REQUIRED for stable w=-1 crossing
+w0_fld = -0.838              # Swap to -0.807 for Lapse Tangent
+wa_fld = -0.620              # Swap to -0.354 for Lapse Tangent
+cs2_fld = 1.0                # Smooth, non-clustering background
+
+# Standard Primordial Spectrum (Baseline)
+A_s = 2.10e-9
+n_s = 0.9649
+tau_reio = 0.0544
+
+# Required Outputs for Full Verification
+output = tCl, pCl, lCl, mPk
+lensing = yes
+l_max_scalars = 2500
+P_k_max_h/Mpc = 1.0
+z_pk = 0.0, 0.30, 0.51, 0.70, 1.00, 1.50
+root = output/udo_eft_cpl_
+write_background = yes
+write_thermodynamics = no
+# ------------------------------------------------------------------
+
+4. PRE-FLIGHT & POST-RUN CHECKLIST (WHAT MUST BE VERIFIED)
+--------------------------------------------------------------------
+Before Submitting the Run:
+  [ ] Confirm use_ppf = yes (CLASS) or PPF module (CAMB) is active.
+      Without PPF, crossing w = -1 triggers a c_s^2 / (1+w) blow-up.
+  [ ] Confirm Omega_k = 0 (flat geometry) and no leftover xi_drag
+      or modified-gravity patch is compiled into perturbations.c.
+  [ ] Verify h, omega_b, and omega_cdm yield Omega_m0 = 0.2975 +/- 0.0086
+      (or run a joint MCMC varying h, omega_cdm, w0, wa, A_s, tau).
+
+During / After the Run (Falsification Gates):
+  [ ] Acoustic Scale Check: Verify 100*theta_s and r_d remain within
+      Planck PR4 / ACT DR6 bounds (no premature shift in early universe).
+  [ ] Low-ell ISW & Lensing Check: Compare C_l^TT (l = 2..100) and
+      C_l^phi_phi against an identical LCDM reference run. Confirm
+      the dg/d(ln a) sign flip across z ~ 0.8-0.9 matches expectations.
+  [ ] Growth & RSD Check: Extract f*sigma8(z) at z = 0.38, 0.51, 0.61,
+      0.70, 1.00, 1.48 and verify it stays consistent with DESI DR1/DR2
+      full-shape GR bounds (mu_0 = 0.04 +/- 0.22, Sigma_0 = 0.044 +/- 0.047).
+  [ ] Likelihood Chain (Final Gate): Run Cobaya/MontePython with:
+      - DESI DR2 correlated BAO (D_M/r_d, D_H/r_d) covariance
+      - Planck PR4 (or plik/commander) + lensing
+      - Supernovae (Pantheon+ / Union3 / DES Y5)
+      Compare delta_chi2 and delta_AIC against flat LCDM.
+====================================================================

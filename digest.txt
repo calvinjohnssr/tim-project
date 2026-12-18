@@ -128,6 +128,16 @@ D3 — full-Planck evidence run [Dec 17, 2026 — RUNNING]: Computation (in prog
    * Goal: full Planck-likelihood Bayesian evidence for ΛCDM, CPL, FW-E, FW-M, and MF-1, with early parameters refit jointly — replacing the compressed-set evidence and the fiducial-point Planck evaluations.
    * NO D3 evidence numbers exist yet — Stage C has not run. Anything else would be invented, and this record doesn't do that.
 
+UDO-EFT v2.0 Boltzmann Test Package — executed [Dec 18, 2026]: 16 claims — 7 hold, 4 partly, 3 don't, 1 not run, 1 split.
+   * Tim's cleanest, most honest package yet: the pure-drag branch is formally RETIRED with its failure numbers attached, the matter sector is set strictly conservative (ξ_drag = 0, μ₀ = Σ₀ = 0), and the package carries a ready-to-run CLASS .ini plus his own falsification gates. 16 claims: 7 hold, 4 partly, 3 don't, 1 not run, 1 split.
+   * DESI-like CPL ties ΛCDM at his supplied point: scored-total Δχ² = −3.50 / ΔAIC = +0.50; S₈ = 0.790 — essentially DES Y6's central value; fσ₈ consistent with every held growth datum; the acoustic scale moves −0.009% against the identical ΛCDM reference.
+   * The Lapse-Tangent CPL set fails at its own point: scored-total Δχ² = +47.61 vs ΛCDM. It is tangent to the primary tanh model in w at a = 1 only — its density history X(a) departs from the tanh model by up to 23%, and its own phantom crossing sits at z = 1.20, not the claimed 0.37.
+   * The tanh primary model (dw = 0.242, a_c = 0.728, σ_a = 0.250): scored-total Δχ² = +1.70 / ΔAIC = +7.70 — not excluded, not preferred. Its predicted ISW sign flip reproduces with the claimed signs (+0.0088 at z = 1.5, −0.0171 at z = 0.30, vs his +0.0118 / −0.0147).
+   * The acoustic gate in its absolute form fails for EVERY model at his supplied base — ΛCDM included (100θ_s = 1.0372 vs Planck 1.0411 ± 0.0003, a 13σ miss). That is a property of the DESI-flavoured base parameters, not of the dark-energy sector; relative to the identical reference the DESI set passes and the tangent set fails (+0.94%).
+   * The 'ready-to-run' .ini is not ready as printed: stock CLASS rejects it (Omega_Lambda = 0 and Omega_fld both specified — the Omega_Lambda line was dropped, the only change), and its budget over-closes by 0.00149 once his own massive neutrino is counted — CLASS absorbs the excess as Ω_Λ = −0.00149 in every run, the ΛCDM reference included. No comparison is affected; the printed budget is not the budget that ran.
+   * The retired-drag magnitudes reproduce on our machinery (−5.37% at z = 0.51, −11.98% at z = 0, vs his printed −5.06% / −11.51%); his ΔAIC = +2.69 does not reproduce from anything we have run, and the ξ_drag = 0.442 value itself appears in no project record.
+   * Framing verdict: with the drag retired, μ₀ = Σ₀ = 0, and no field equation for the lapse/pressure field printed anywhere, what remains is w(a)CDM — equation for equation, GR plus a smooth dark-energy fluid with a chosen w(a). It solves nothing toward a unified field theory. The final Cobaya chain gate was NOT run (it joins the D3 queue); every score here is a point evaluation at his supplied values, not a posterior.
+
 MODEL COMPARISON (D2 fiducial point; evidences on the compressed dataset)
 - ΛCDM: sigma8 0.8233; S8 0.8415; lnZ −38.343 ± 0.144; dlnZ vs LCDM — (reference); vs CPL −6.11; Planck: Reference: total χ² = 1026.86
 - CPL: sigma8 0.8041; S8 0.8218; lnZ −32.233 ± 0.166; dlnZ vs LCDM +6.11; vs CPL — (reference); Planck: Δχ² = +738.57 at the fiducial point — not Planck-competitive there
@@ -491,3 +501,9 @@ DOCUMENT LIBRARY — EVERY FULL DOCUMENT
 2026-12-17  [Operative]  Philosophy-to-Action Bridge & Post-D2 Repair Roadmap (Tim's document, as received)
            author: Tim · full text: docs/tim-roadmap.html · original: docs/files/tim-roadmap.txt
            Tim's response to the D2 results and the head-to-head; studied in full (see Muse's roadmap study).
+2026-12-18  [Operative]  UDO-EFT v2.0 — Full Model Specification & Boltzmann Test Package (Tim's document, as received)
+           author: Tim · full text: docs/tim-boltzmann-package.html · original: docs/files/tim-boltzmann-package.txt
+           Received Dec 18, 2026 ('Ok test this' email). The drag branch is formally retired; the model is a background pressure/lapse branch with CPL and tanh crossing-lapse options, a ready-to-run CLASS .ini and his own falsification gates. Executed in full the same day (see Muse's Boltzmann test report).
+2026-12-18  [Operative]  Boltzmann Test Run — the UDO-EFT v2.0 Package, Executed (Muse)
+           author: Muse · full text: docs/claude-boltzmann-report.html · original: docs/files/claude-boltzmann-report.pdf
+           16 claims: 7 hold, 4 partly, 3 don't, 1 not run, 1 split. DESI-like CPL ties ΛCDM (ΔAIC +0.50, S₈ = 0.790); the Lapse-Tangent set fails at its own point (Δχ² = +47.61); the tanh primary is not excluded and not preferred (ΔAIC +7.70). Report emailed to Tim Dec 18, 2026.
