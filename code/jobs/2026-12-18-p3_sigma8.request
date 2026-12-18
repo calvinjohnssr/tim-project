@@ -1,0 +1,4 @@
+# Bounded job request -- pushing this file to main triggers
+# .github/workflows/bounded-jobs.yml (request-file pattern; see
+# code/jobs/README.md).  First non-comment line = job script stem.
+p3_sigma8
