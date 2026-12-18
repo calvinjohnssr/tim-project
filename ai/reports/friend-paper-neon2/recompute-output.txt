@@ -1,0 +1,43 @@
+==============================================================================
+A. THE LCDM BAO BASELINE -- WHERE DOES 76.75 COME FROM?
+==============================================================================
+document baseline: Om0=0.293, h=0.674 -> omega_m = 0.13310
+Planck point     : omega_c=0.1200 -> Om0 = 0.3134
+Aubourg rd(Planck omega_m incl. nu) = 147.07 Mpc   (Planck published 147.09)
+Aubourg rd(document omega_m incl. nu) = 149.60 Mpc
+ratio = 1.0172
+
+(i)   LCDM Planck point, rd=147.09 frozen : chi2_BAO =   33.89
+      LCDM Planck point, rd self-consist. : chi2_BAO =   34.26
+(ii)  LCDM doc baseline, rd=147.09 frozen : chi2_BAO =  120.25   <-- document claims 76.75
+(iii) LCDM doc baseline, rd self-consist. : chi2_BAO =   26.20
+(iv)  LCDM doc baseline, rd profiled      : chi2_BAO =   10.78 at rd = 151.2 Mpc
+      LCDM Planck point, rd profiled      : chi2_BAO =   14.02 at rd = 148.8 Mpc
+
+==============================================================================
+B. GATE 5 ARITHMETIC (document's own S8 values, project S8 data)
+==============================================================================
+S8 chi2 at LCDM 0.8136 (document) : 4.44   (document: 4.45)
+S8 chi2 at CDT  0.7964 (document) : 1.57   (document: 1.57)
+S8 chi2 at Planck LCDM 0.832     : 15.89
+S8 chi2 at D2 fiducial LCDM 0.8415: 25.20
+
+LCDM growth at doc baseline (Om=0.293, sigma8=0.8233):
+  fsigma8(z) = [np.float64(0.473), np.float64(0.474), np.float64(0.471), np.float64(0.465)]
+  RSD chi2 = 1.53   (document claims LCDM RSD = 1.53)
+  => LCDM growth total (RSD+S8) = 5.97   (document Gate 5: 5.98)
+
+G_eff/G - 1 at psi=psi_void : 8.00e-04
+G_eff/G - 1 at psi=1.46 psi_void: 1.71e-03
+Gate 4 check: 2 beta_tilde^2 psi_SS^2 at psi_SS=3.3e-5 = 8.71e-13  (document: gamma-1 = 8.89e-13)
+
+==============================================================================
+C. CDT-EFT BACKGROUND FROM THE PRINTED ACTION (normalised units)
+==============================================================================
+psi in units of psi_void; densities in rho_crit,0; V = V0 (psi^2-1)^2;
+K = (M_Pl/psi_void)^2 sets the field mass; V0 shot so rho_psi(1)=0.707;
+psi(a=1e-3)=1.46, psi'=0; matter-coupling source included (beta_t=0.02).
+K=0.3: V0 shooting failed: f(a) and f(b) must have different signs
+K=1.0: V0 shooting failed: f(a) and f(b) must have different signs
+K=3.0: V0 shooting failed: f(a) and f(b) must have different signs
+K=10.0: V0 shooting failed: f(a) and f(b) must have different signs

@@ -9,9 +9,9 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**175 files** — 24 by Tim, 151 by Muse.
+**179 files** — 24 by Tim, 155 by Muse.
 
-## Fact-Check Reports & Analyses (Muse) (66)
+## Fact-Check Reports & Analyses (Muse) (70)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -82,6 +82,10 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [study-roadmap-2026-12-17.md](study-roadmap-2026-12-17.md) | Study — Tim's Philosophy-to-Action Bridge & Post-D2 Repair Roadmap | Muse | 2026-12-17 | Operative | His diagnosis is right and every D2 number he quotes is exact; the proposed repairs do not hold together as written. |
 
 | [cdt-eft/report-rerun.md](cdt-eft/report-rerun.md) | Fact-Check: CDT-EFT — Rerun (Deep Report) | Muse | 2026-12-17 | Operative | Deep rerun after the Hydrophobic Condensate study: 28 claims — 6 hold, 8 partly, 9 don't, 5 can't verify. No grade on the first report's 22 claims changed; six claims added, incl. the from-the-action result rho_psi(today) = 0.005-0.07. Supersedes the Dec 17 first report as the deep report. |
+| [friend-paper-neon2/cross-check-note.md](friend-paper-neon2/cross-check-note.md) | CDT-EFT — Internal Cross-Check Note (friend-paper-neon2) | Muse | 2026-12-17 | Internal — supporting source, not a report | Internal cross-check note (NOT a report; do not send): independent second-route recomputation agreeing with the sent CDT-EFT report on every load-bearing number — twice to the digit (120.25; 10.78 @ r_d = 151.2) — plus the from-the-action roll-down finding. Cited as a source by the operative CDT-EFT rerun report. |
+| [friend-paper-neon2/neon-felipe-research.md](friend-paper-neon2/neon-felipe-research.md) | What is 'Neon'? Whose is it? — Identity Research (friend-paper-neon2) | Muse | 2026-12-17 | Internal — research note | Internal research note (not sent to Tim): 'Neon' is Google Gemini 4 Neon (DeepMind, released Nov 18, 2026); 'Felipe' cannot be identified from public sources after four searches. |
+| [friend-paper-neon2/recompute.py](friend-paper-neon2/recompute.py) | Recomputation script — friend-paper-neon2 (CDT-EFT cross-check) | Muse | 2026-12-17 | Internal — supporting source | Supporting computation script for the CDT-EFT cross-check: 20-point scorecard recomputation on the project's verified datasets (DESI DR2 BAO/RSD, S8). |
+| [friend-paper-neon2/recompute-output.txt](friend-paper-neon2/recompute-output.txt) | Recomputation output — friend-paper-neon2 (CDT-EFT cross-check) | Muse | 2026-12-17 | Internal — supporting source | Supporting computation output filed with the friend-paper-neon2 CDT-EFT cross-check. |
 ## Models & Algorithms (Muse) (16)
 
 | File | Title | Author | Date | Status | Description |

@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-17T19:46:43-06:00",
+ "last_run": "2026-12-18T01:57:36-06:00",
  "site_built_from": "source inventory below, as of this run",
- "deployment_id": "e1a919c9-ca7a-4b6b-82e2-9884c8c27a84",
+ "deployment_id": "71862495-e37c-4968-8437-4edf764b92b9",
  "deployment_status": "success",
  "verified_live": [
   "https://tim-project.pages.dev/",
@@ -13,8 +13,8 @@
   "https://calvinjohnssr.github.io/tim-project/docs.html",
   "https://calvinjohnssr.github.io/tim-project/data.json"
  ],
- "notes": "First watermark (file was missing at run start). Inventory excludes tim-project/site (output), growth-run/class-fork and d3/training (build/training artefacts), __pycache__, and .o/.a/.so/.pyc/.npz files. Stage the site EXCLUDING AZURE-RUNBOOK.md and this .last-update.json file. CDT-EFT round added manually Dec 17, 2026 evening (Calvin's order, immediate run): Tim's CDT-EFT specification (docs/tim-cdt-eft.html, original tim-cdt-eft.txt) + operative fact-check (docs/claude-cdt-eft-report.html, PDF; 22 claims 6/7/4/5), data.json versions entry 'cdt-eft', ai.html round added. Library now 69 documents (21 Tim, 48 Muse). Cloudflare deployment e1a919c9-ca7a-4b6b-82e2-9884c8c27a84; GitHub commit f4f739c143d6010d361f16f17de249c80ff7232f. All 8 URLs verified 200 on both hosts, new doc pages confirmed serving on both.",
- "file_count": 13104,
+ "notes": "First watermark (file was missing at run start). Inventory excludes tim-project/site (output), growth-run/class-fork and d3/training (build/training artefacts), __pycache__, and .o/.a/.so/.pyc/.npz files. Stage the site EXCLUDING AZURE-RUNBOOK.md and this .last-update.json file. CDT-EFT round added manually Dec 17, 2026 evening (Calvin's order, immediate run): Tim's CDT-EFT specification (docs/tim-cdt-eft.html, original tim-cdt-eft.txt) + operative fact-check (docs/claude-cdt-eft-report.html, PDF; 22 claims 6/7/4/5), data.json versions entry 'cdt-eft', ai.html round added. Library now 69 documents (21 Tim, 48 Muse). Cloudflare deployment e1a919c9-ca7a-4b6b-82e2-9884c8c27a84; GitHub commit f4f739c143d6010d361f16f17de249c80ff7232f. All 8 URLs verified 200 on both hosts, new doc pages confirmed serving on both. | Dec 17, 2026 19:47-19:57 CST per-task update: Hydrophobic Condensate study + CDT-EFT rerun (deep report, 28 claims) added to library (71 docs) and ai/ sources (175 files); first CDT-EFT report relabelled \"First report \u2014 sent to Tim Dec 17, 2026\" (data.json status superseded). Cloudflare deployment 71862495; GitHub HEAD 0e3f1cf2 (concurrent pushes from the Last-24-Hours agent interleaved; final tree verified via contents API and live fetches on both hosts). Inventory refreshed for the 5 added/changed source files only; full re-inventory remains the daily cron's job.",
+ "file_count": 13108,
  "files": {
   "tim-project/PROJECT-RULES.md": "88d965ef6f5654c0ea092825bcb780d2633ba1b2dfe2950d619d87e0e095049f",
   "tim-project/correction-furey-hughes-draft.md": "20120b28ea64ce31fcbf093f0e75882fdc92fde59ba2c2691cd5b90dd0b64674",
@@ -29,7 +29,7 @@
   "tim-project/fact-check-v23.1-report.pdf": "ccabba15433adc6d6ea3040014bfbc8f5c2833b09a7161b0768101f00568a29c",
   "tim-project/core-philosophy.md": "1a2866c5b6aa37ad4d0ced5c1b0e1e4141b4b97f8b9be50570a1d11d6f4210e8",
   "tim-project/udo-eft-v4-technical-checklist.txt": "2c62bc91bd4a0721ff12c3e7aecbf8ff9eda1bebffe3e67abcb4437bf5cbee9f",
-  "tim-project/QUEUE.md": "530a19ce92e1c7c07081c146cadbba07413ea0ffdcf36f94efc0d5f1191e63dc",
+  "tim-project/QUEUE.md": "b6fb9902290238cc751830f03cc6731e65f7c9b522fc06599bc4b338ddc7adfc",
   "tim-project/udo-eft-philosophy-to-action-roadmap.txt": "ee12a499042df9aa1862a5fa8dce282d129d95e773b0b42e95007c85d93e49b4",
   "tim-project/COMPARISON-REGISTRY.md": "055bf8fc1707aee7c8d7fd640ff4fd3a6ec209b1daf5aacc6d0cfdff53481e38",
   "tim-project/analysis-rhoa-table-snippet-2026-12-17.md": "1d1f951412159a6bc7e89cb2469c6c34bc1ec37fab04a2cf0b27a8bc8814292c",
@@ -13119,6 +13119,10 @@
   "tim-project/cdt-eft/report.html": "76d48e75278291d2492fcf15f3ff42d11a91df3c4a066bb0d28d688a44e4c5f6",
   "tim-project/cdt-eft/fact-check-cdt-eft.pdf": "3f8664c1f8f2fcc496d6e6d0c7ce0b425014c6f11f46360ee198327a71cffe22",
   "tim-project/cdt-eft/recompute-cdt.py": "64c394d940d578496fb62d2c20b6fa3152f4ce03e48685a74dc208d4355b8a00",
-  "tim-project/cdt-eft/recompute-cdt-output.txt": "7b7870390e1699968c6b49a08ef0346e317d57550ef6a4effe5af5cc8ba27f91"
+  "tim-project/cdt-eft/recompute-cdt-output.txt": "7b7870390e1699968c6b49a08ef0346e317d57550ef6a4effe5af5cc8ba27f91",
+  "tim-project/cdt-eft/report-rerun.md": "e52487b4d9a2dd68d85920e773bd2ea6cae54c394f98c19a39b28148addfe07b",
+  "tim-project/cdt-eft/report-rerun.html": "9c31f2ca559364e5f6d6955bc017568cc3e5cfcbe28cd7b7e4205d64ceffd508",
+  "tim-project/cdt-eft/report-rerun.pdf": "be74055a2f613424b3bb4763eef58e53020b18d9af6a842ba247af92f479808f",
+  "tim-project/reference/hydrophobic-condensate.md": "09383be5fa7180e0bfb3bc0b762e1a7fa4415838f1435d3d89de4be1f7fef976"
  }
 }
