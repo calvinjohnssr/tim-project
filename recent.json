@@ -1,9 +1,16 @@
 {
  "window_hours": 24,
  "timezone": "America/Chicago",
- "generated": "2026-12-18T11:33:00-06:00",
+ "generated": "2026-12-18T12:47:00-06:00",
  "note": "Rolling feed for the 'Last 24 Hours' section of index.html. Maintainers (per-task site updates and the daily updater): PREPEND each new completed-task post to 'entries' (newest first) and refresh 'generated'. Each entry: ts = ISO 8601 with offset (America/Chicago, -06:00 in CST / -05:00 in CDT), kind = short label (Report sent / Paper received / Study sent / Model sent / Run update / Site / Correction), title, text = one line, href = site-relative link (or absolute URL for off-site milestones). Do NOT prune old entries on a schedule: index.html filters to the trailing 24 hours in the browser at view time, so the section self-resets between deploys; pruning is only file hygiene. ai.html carries a static snapshot of this feed, labelled with its as-of time, refreshed on the same updates.",
  "entries": [
+  {
+   "ts": "2026-12-18T12:29:00-06:00",
+   "kind": "Run update",
+   "title": "D3 failure cascade fixed in code; chain relaunched under systemd",
+   "text": "The chain that ran to completion at ~10:29 CST did so as a failure cascade — a code failure, not a VM kill: a CLASS evaluation failure at focused point 2,472 was treated as fatal, the training manifest (1,815 entries) mismatched the 2,472 point files on disk, and the remaining scouts failed (CPL xmap logic error; fork environment missing clipy’s astropy dependency). All three fixed Dec 18: per-point failures are now recorded in failures.json and skipped with explicit accounting (registered pool minus recorded failures, no replacement draws); the manifest was rebuilt from the point files — 2,472 entries, every sample verified exact, zero mismatches; scout fixes in, plik_lite test value reproduced. Relaunched under d3-chain.service at 12:29 CST; points landing past the crash point (2,472 → 2,526 by 12:32 CST and climbing), zero banked points lost. Still Stage B, 0/5 gated — no Stage C numbers, no evidence results.",
+   "href": "ai/runs/d3/design.md"
+  },
   {
    "ts": "2026-12-18T11:33:00-06:00",
    "kind": "Correction",
