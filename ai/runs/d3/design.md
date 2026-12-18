@@ -195,14 +195,38 @@ BEFORE any Stage B computation, per P8; Stage B–D products carry it.
    cross-checks at each model's MAP point where feasible; the
    plik_lite↔full-plik offset at the MAP is reported per model.
    A_planck is fixed at 1.0 for all models (the D2 planck-leg
-   convention), stated in the prior table; it is identical across
-   models, so it cannot move any Δln Z.
+   convention), stated in the prior table. AMENDED Dec 18, 2026
+   (cross-walk C2/A2, crediting the ChatGPT-repo evidence audit):
+   identical fixing does NOT make Δln Z invariant — it makes every
+   Stage C evidence *conditional on A_planck = 1.0*, and that
+   condition is labelled on every product alongside the plik_lite
+   label. A sensitivity evaluation at the plik_lite calibration
+   prior's edge (±0.25%) is run per model at Stage C and the shift
+   in Δln Z reported; if it is not negligible against the sampling
+   error, it is carried as an uncertainty on Δln Z.
 5. **Lensing likelihood.** The installed stack used by every D2/D3
    Planck evaluation to date is plik_lite + lowl (no lensing
    likelihood); §2's conditional is resolved: lensing likelihood is
    EXCLUDED, and the exclusion is stated in every D3 product. Emulators
    still carry C_ℓ^φφ (it enters plik_lite's lensing smoothing via the
    theory spectra as in the D2 harness).
+
+
+6. **Stage C emulator-tail hardening (added Dec 18, 2026, cross-walk
+   P1/A3, crediting the ChatGPT-repo evidence audit).** A held-out
+   ΔlogL gate inside the focused training region does not by itself
+   bound the evidence error from posterior tails outside that region.
+   Before any Stage C number is quoted: (i) exact-likelihood
+   spot-checks (full theory route, not emulator) at posterior samples
+   drawn from the tails / outside the certified region, per model;
+   (ii) exact-reweighting diagnostics (ESS and tail behaviour) on
+   those samples; (iii) a multimodal-scout check that no posterior
+   mass sits outside the training ellipsoid; (iv) an uncertainty
+   carried on Δln Z itself combining sampling error, emulator-tail
+   reweighting spread, and the A_planck sensitivity (item 4). If the
+   tail checks fail for a model, that model gets no evidence number
+   until its training region is extended and re-gated — same rule as
+   a failed validation gate.
 
 **What does NOT change:** the five models and their theory routes (§3),
 the parameterisations and frozen priors (ledger), protocols P1–P8 as

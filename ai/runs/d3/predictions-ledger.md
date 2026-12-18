@@ -82,7 +82,7 @@ Model-specific, flat priors (the D2 Stage-5 base/freeex conventions):
 | FW-M | same as FW-E |
 | MF-1 | log₁₀n ∈ [1, 7] (MF-1's own base prior; ω_cdm slot carries ω_dust) |
 
-A_planck fixed = 1.0 for all models (D2 planck-leg convention).
+A_planck fixed = 1.0 for all models (D2 planck-leg convention) — Stage C evidences are therefore CONDITIONAL on A_planck = 1.0 (amended Dec 18, 2026, cross-walk C2; sensitivity at the plik_lite prior edge reported per model, design.md §8 items 4 and 6).
 Likelihood stack (all models, Alt B): planck_2018_highl_plik.TTTEEE_lite
 + planck_2018_lowl.TT + planck_2018_lowl.EE, plc_3.0 data at
 growth-run/cobaya_packages — labelled "nuisance-marginalised plik

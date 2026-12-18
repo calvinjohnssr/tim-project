@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-18T08:28:14.033283-06:00",
+ "last_run": "2026-12-18T09:57:00-06:00",
  "site_built_from": "source inventory below, as of this run",
- "deployment_id": "c9b45b38-7b4b-43a5-890b-a2b4e8ee6a8f",
+ "deployment_id": "2fdfd63e-d641-4490-b92b-674dc9db964c",
  "deployment_status": "success",
  "verified_live": [
   "https://tim-project.pages.dev/",
@@ -13,8 +13,8 @@
   "https://calvinjohnssr.github.io/tim-project/docs.html",
   "https://calvinjohnssr.github.io/tim-project/data.json"
  ],
- "notes": "First watermark (file was missing at run start). Inventory excludes tim-project/site (output), growth-run/class-fork and d3/training (build/training artefacts), __pycache__, and .o/.a/.so/.pyc/.npz files. Stage the site EXCLUDING AZURE-RUNBOOK.md and this .last-update.json file. CDT-EFT round added manually Dec 17, 2026 evening (Calvin's order, immediate run): Tim's CDT-EFT specification (docs/tim-cdt-eft.html, original tim-cdt-eft.txt) + operative fact-check (docs/claude-cdt-eft-report.html, PDF; 22 claims 6/7/4/5), data.json versions entry 'cdt-eft', ai.html round added. Library now 69 documents (21 Tim, 48 Muse). Cloudflare deployment e1a919c9-ca7a-4b6b-82e2-9884c8c27a84; GitHub commit f4f739c143d6010d361f16f17de249c80ff7232f. All 8 URLs verified 200 on both hosts, new doc pages confirmed serving on both. | Dec 17, 2026 19:47-19:57 CST per-task update: Hydrophobic Condensate study + CDT-EFT rerun (deep report, 28 claims) added to library (71 docs) and ai/ sources (175 files); first CDT-EFT report relabelled \"First report \u2014 sent to Tim Dec 17, 2026\" (data.json status superseded). Cloudflare deployment 71862495; GitHub HEAD 0e3f1cf2 (concurrent pushes from the Last-24-Hours agent interleaved; final tree verified via contents API and live fetches on both hosts). Inventory refreshed for the 5 added/changed source files only; full re-inventory remains the daily cron's job. | Dec 18, 2026 daily update (08:17 CST run): D3 run-record Dec 18 entries added to site D3 status (chain relaunched Dec 17 22:18, Dec 18 07:47 and 08:15 CST, zero points lost, focused LCDM 1,908, still Stage B, NO results/evidence numbers); ai/ library +4 files (friend-paper-neon2 CDT-EFT cross-check sources cited by the operative rerun: cross-check-note, neon-felipe-research, recompute.py, recompute-output.txt; labelled Internal, not reports) \u2014 library 179 files (24 Tim, 155 Muse, reports 70); ai/reference/project-bible.md synced (Hydrophobic Condensate study entry). Cloudflare deployment c9b45b38-7b4b-43a5-890b-a2b4e8ee6a8f success; GitHub commit 8481f9ff640827fef6aea2f4cc3f305e9e0196bd. All 8 URLs verified 200 on both hosts (CF ai.html/docs.html 308->200 clean URLs), new neon2 page 200 on both, data.json file_count 179 on both. Inventory refreshed for the changed/new source files listed in this run only; venv/pycache artefacts in friend-paper*/ excluded as noise.",
- "file_count": 13117,
+ "notes": "Dec 18, 2026 manual update: ChatGPT-research cross-walk filed (reference/ + ai/ library, 180 files) and the code/ space (49 files) + .devcontainer added; Cloudflare deployment 2fdfd63e success, GitHub commit 232a467d; both hosts verified (home, ai, docs, data.json, code/README.md all 200). Full re-inventory left to the daily cron, per convention.",
+ "file_count": 13118,
  "files": {
   "tim-project/PROJECT-RULES.md": "88d965ef6f5654c0ea092825bcb780d2633ba1b2dfe2950d619d87e0e095049f",
   "tim-project/correction-furey-hughes-draft.md": "20120b28ea64ce31fcbf093f0e75882fdc92fde59ba2c2691cd5b90dd0b64674",
@@ -53,7 +53,7 @@
   "tim-project/reference/.nasa-research-notes.md": "1f15959dd58d8f4849463be49c3a8ccdb1a2c04bb39abeb0af95ae0b82efdde7",
   "tim-project/reference/.cern-research-notes.md": "3712d36a73677274dd489dbdf1a4c5f9c450edf3deecdf64453511e6d16558a8",
   "tim-project/reference/nasa-cern-benchmark.md": "0661d6fc2fb3408f79405a1c8429ca3e1f1205298785bf79d17da2b5c3ae8c13",
-  "tim-project/reference/project-bible.md": "45529210d97223fd6c5ee7dd32238d0a2d5a2bc845bd9d4f41c618df4a9502a2",
+  "tim-project/reference/project-bible.md": "2e4379138250e2edf0af0d078d432e074e160c626dd0a94c536625e9bd2a5fda",
   "tim-project/reference/own-model-sources.md": "29fc23a8ddeb4c4b49cbaffabb76b7139665324cee6e895f615200c0e1c01f52",
   "tim-project/reference/hydrophobicity-interfaces.md": "b8b06d1dea42fa03a9b87c647aeebad239b787a3b3b1e88455fbef3ababdd450",
   "tim-project/reference/sweep/phd2-01-modified-gravity-scalar-tensor.md": "49940d229184589c15e737d8c0d9eac207f262b7fc7c897df6da5dc21b15826c",
@@ -13132,7 +13132,8 @@
   "friend-paper-neon2/neon-felipe-research.md": "138943f6934c45fdfcbc284f323f672eece2e2c21181a4edddaa69f786921a22",
   "friend-paper-neon2/recompute.py": "be7c69c638f0e42019b57405212b757ed4e1c35d780ddd8965deb902f768ee8c",
   "friend-paper-neon2/recompute-output.txt": "b08f86fc46f934b237e17cb4922b1ac9fe68b4c1e6973d7d52920a604dd7ac33",
-  "friend-paper-neon2/run-record.md": "03f87b2d2ebbbba3e9d164a649a61d748a94ef5934e238e3ed9dd4dec7345835"
+  "friend-paper-neon2/run-record.md": "03f87b2d2ebbbba3e9d164a649a61d748a94ef5934e238e3ed9dd4dec7345835",
+  "tim-project/reference/chatgpt-research-crosswalk.md": "7f3efa41844383ec5d16d721ebbe11efdc9b98f3056cf7ce7ba3e69a32535856"
  },
- "github_commit": "8481f9ff640827fef6aea2f4cc3f305e9e0196bd"
+ "github_commit": "232a467d2ecb20626332866e6cd4147e7c5f64f3"
 }

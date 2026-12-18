@@ -1692,25 +1692,25 @@
    "path": "runs/d3/design.md",
    "title": "D3 — Design (Alt A Amended)",
    "author": "Muse",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "status": "operative",
    "status_label": "Operative",
    "description": "Full-Planck Bayesian evidence for ΛCDM, CPL, FW-E, FW-M and MF-1 via the emulator route, as amended by the adopted Alt A posterior-focused design.",
    "source": "tim-project/d3/design.md",
-   "bytes": 14736,
-   "sha256": "356b9db25d354e49f383a8e9e0ff46fcfdfb6d3d0c387b129e3bfd7f0ad365f3"
+   "bytes": 16188,
+   "sha256": "72d5a4072eb09b2581a87481537dee62bcb9a57e77368fbbebae3b50fef17154"
   },
   {
    "path": "runs/d3/predictions-ledger.md",
    "title": "D3 — Predictions Ledger (D3-P1…P5, KAT-1…3)",
    "author": "Muse",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "status": "operative",
    "status_label": "Operative",
    "description": "Registered predictions and known-answer tests, frozen before scoring.",
    "source": "tim-project/d3/predictions-ledger.md",
-   "bytes": 7137,
-   "sha256": "d643dd922127065a5eb5e5baaa5a1d336a0f88cd5d4e2174c9a0ace873798eb8"
+   "bytes": 7330,
+   "sha256": "c2d712815967ca3748c36f5a1744120b64fd11a213c35e3ded32dce50099a4e6"
   },
   {
    "path": "runs/d3/results/stageA-pilot.md",
