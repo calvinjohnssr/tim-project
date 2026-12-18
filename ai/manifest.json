@@ -8,12 +8,12 @@
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 180,
+  "total": 181,
   "tim": 24,
-  "Muse": 156,
+  "Muse": 157,
   "by_area": {
    "models": 16,
-   "reference": 55,
+   "reference": 56,
    "reports": 70,
    "runs": 15,
    "tim-documents": 24
@@ -2179,6 +2179,18 @@
    "source": "tim-project/reference/chatgpt-research-crosswalk.md",
    "bytes": 18419,
    "sha256": "7f3efa41844383ec5d16d721ebbe11efdc9b98f3056cf7ce7ba3e69a32535856"
+  },
+  {
+   "path": "reference/p3-verdict.md",
+   "title": "P3 verdict — MF-1's σ₈: the proxy falls, the window integral confirms the challenge",
+   "author": "Muse",
+   "date": "2026-12-18",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "The P3 verification verdict: MF-1's filed fiducial σ₈ = 0.789 was the growth ratio at the single scale k = 0.1 h/Mpc, not σ₈; the top-hat window integral over MF-1's own growth profile gives σ₈ = 0.722 and S₈ = 0.740. The ChatGPT repo's recovered challenge (≈0.725) is confirmed within 0.003; P-22's CONSISTENT grading is superseded at the fiducial point; P-25's evidence is untouched on the σ₈ channel (σ₈ enters Stage 5 as a free sampled amplitude). Cross-checked on a GitHub Actions runner — agreement to 3.5×10⁻¹¹.",
+   "source": "tim-project/reference/p3-verdict.md",
+   "bytes": 5939,
+   "sha256": "71356acfca11e6c3dc8a62f9a44d06ccd0bd2ca14e167e91be7c39c4f48a270d"
   }
  ]
 }

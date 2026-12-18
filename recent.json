@@ -1,9 +1,16 @@
 {
  "window_hours": 24,
  "timezone": "America/Chicago",
- "generated": "2026-12-18T12:47:00-06:00",
+ "generated": "2026-12-18T15:11:00-06:00",
  "note": "Rolling feed for the 'Last 24 Hours' section of index.html. Maintainers (per-task site updates and the daily updater): PREPEND each new completed-task post to 'entries' (newest first) and refresh 'generated'. Each entry: ts = ISO 8601 with offset (America/Chicago, -06:00 in CST / -05:00 in CDT), kind = short label (Report sent / Paper received / Study sent / Model sent / Run update / Site / Correction), title, text = one line, href = site-relative link (or absolute URL for off-site milestones). Do NOT prune old entries on a schedule: index.html filters to the trailing 24 hours in the browser at view time, so the section self-resets between deploys; pruning is only file hygiene. ai.html carries a static snapshot of this feed, labelled with its as-of time, refreshed on the same updates.",
  "entries": [
+  {
+   "ts": "2026-12-18T15:11:00-06:00",
+   "kind": "Correction",
+   "title": "MF-1 evidence suspended: baryon-density defect found by ChatGPT's V-001 audit; re-run running",
+   "text": "ChatGPT's independent V-001 audit in the collaboration repo found a confirmed defect in MF-1's own code: medium.py's omega_m_early_eff adds today's baryon density to the drag-epoch dust density and multiplies the sum by a_d\u00b3 \u2248 8.4\u00d710\u207b\u00b9\u2070, effectively deleting the baryon term from the quantity that feeds the sound horizon r_d \u2014 r_d inflated \u22485.2% at the Stage-5 MAP (\u22484.4% at the fiducial). P-25's evidence (lnZ = \u221240.042 \u00b1 0.152, \u0394lnZ = \u22121.70 vs \u039bCDM) is SUSPENDED pending a Stage-5 re-run with the one-line fix (same priors, same stack) \u2014 the re-run is in progress and no corrected value is quoted. P-24 is suspended with it, to be re-scored from the re-run. NOT affected: the Planck leg (\u03c7\u00b2 = 1006.52), the growth results, P-21, P-22 (as corrected by P3), P-23, and MF-1's verdict. This is the second time ChatGPT's independent reproduction has corrected this record. Also shipped in this pass: the P3 verdict file is live in the ai/ library (ai/reference/p3-verdict.md; the library is now 181 files) \u2014 it previously returned 404 on both hosts; that was our filing gap, now closed.",
+   "href": "ai/reference/p3-verdict.md"
+  },
   {
    "ts": "2026-12-18T12:29:00-06:00",
    "kind": "Run update",
