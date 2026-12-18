@@ -1,17 +1,20 @@
 {
- "last_run": "2026-12-18T09:57:00-06:00",
+ "last_run": "2026-12-18T10:20:45-06:00",
  "site_built_from": "source inventory below, as of this run",
- "deployment_id": "2fdfd63e-d641-4490-b92b-674dc9db964c",
+ "deployment_id": "9d14c8e2-ec78-4471-ac32-4277bd265d7c",
  "deployment_status": "success",
  "verified_live": [
   "https://tim-project.pages.dev/",
   "https://tim-project.pages.dev/ai.html",
   "https://tim-project.pages.dev/docs.html",
   "https://tim-project.pages.dev/data.json",
+  "https://tim-project.pages.dev/ai/runs/d3/design.md",
+  "https://tim-project.pages.dev/recent.json",
   "https://calvinjohnssr.github.io/tim-project/",
   "https://calvinjohnssr.github.io/tim-project/ai.html",
   "https://calvinjohnssr.github.io/tim-project/docs.html",
-  "https://calvinjohnssr.github.io/tim-project/data.json"
+  "https://calvinjohnssr.github.io/tim-project/data.json",
+  "https://calvinjohnssr.github.io/tim-project/ai/runs/d3/design.md"
  ],
  "notes": "Dec 18, 2026 manual update: ChatGPT-research cross-walk filed (reference/ + ai/ library, 180 files) and the code/ space (49 files) + .devcontainer added; Cloudflare deployment 2fdfd63e success, GitHub commit 232a467d; both hosts verified (home, ai, docs, data.json, code/README.md all 200). Full re-inventory left to the daily cron, per convention.",
  "file_count": 13118,
@@ -13135,5 +13138,5 @@
   "friend-paper-neon2/run-record.md": "03f87b2d2ebbbba3e9d164a649a61d748a94ef5934e238e3ed9dd4dec7345835",
   "tim-project/reference/chatgpt-research-crosswalk.md": "7f3efa41844383ec5d16d721ebbe11efdc9b98f3056cf7ce7ba3e69a32535856"
  },
- "github_commit": "232a467d2ecb20626332866e6cd4147e7c5f64f3"
+ "github_commit": "9cadf89a15d587b00ebd9b8ab682cb9d9214ff9e"
 }
