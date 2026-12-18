@@ -1,0 +1,155 @@
+{
+ "window_hours": 24,
+ "timezone": "America/Chicago",
+ "generated": "2026-12-17T19:47:00-06:00",
+ "note": "Rolling feed for the 'Last 24 Hours' section of index.html. Maintainers (per-task site updates and the daily updater): PREPEND each new completed-task post to 'entries' (newest first) and refresh 'generated'. Each entry: ts = ISO 8601 with offset (America/Chicago, -06:00 in CST / -05:00 in CDT), kind = short label (Report sent / Paper received / Study sent / Model sent / Run update / Site / Correction), title, text = one line, href = site-relative link (or absolute URL for off-site milestones). Do NOT prune old entries on a schedule: index.html filters to the trailing 24 hours in the browser at view time, so the section self-resets between deploys; pruning is only file hygiene. ai.html carries a static snapshot of this feed, labelled with its as-of time, refreshed on the same updates.",
+ "entries": [
+  {
+   "ts": "2026-12-17T19:47:00-06:00",
+   "kind": "Report",
+   "title": "CDT-EFT fact-check rerun — deep report filed",
+   "text": "28 claims: 6 hold, 8 partly, 9 don't, 5 can't verify. No grade on the first report's 22 claims changed; the condensate is the symmetron, its analogies are closed, and its printed dynamics give rho_psi(today) = 0.005-0.07, not 0.707.",
+   "href": "docs/claude-cdt-eft-rerun.html"
+  },
+  {
+   "ts": "2026-12-17T19:46:00-06:00",
+   "kind": "Study",
+   "title": "The Hydrophobic Condensate — PhD-level study filed",
+   "text": "The condensate is the symmetron term for term; dual-Meissner analogy closed; 'hydrophobic' is analogy only; domain walls obligatory and unfiled; section 9 sets the standing gate for condensate constructions.",
+   "href": "docs/claude-hydrophobic-condensate.html"
+  },
+  {
+   "ts": "2026-12-17T19:37:00-06:00",
+   "kind": "Site",
+   "title": "CDT-EFT round joins the document library",
+   "text": "Tim's CDT-EFT specification and the fact-check report are filed in the library in full.",
+   "href": "docs/tim-cdt-eft.html"
+  },
+  {
+   "ts": "2026-12-17T19:35:00-06:00",
+   "kind": "Site",
+   "title": "AI Markdown library published",
+   "text": "173 Markdown sources — 24 of Tim's, 149 of Muse's — with a full index and SHA-256 manifest, live on both the Cloudflare and GitHub sites.",
+   "href": "ai/README.md"
+  },
+  {
+   "ts": "2026-12-17T19:33:00-06:00",
+   "kind": "Report sent",
+   "title": "CDT-EFT fact-check emailed to Tim",
+   "text": "22 claims: 6 hold up, 7 partly, 4 don't, 5 can't verify. His ΛCDM DESI χ² of 76.75 recomputes to 30.69 at Planck's actual parameters; CDT-EFT's own winning numbers cannot be reproduced from the spec.",
+   "href": "docs/claude-cdt-eft-report.html"
+  },
+  {
+   "ts": "2026-12-17T19:27:00-06:00",
+   "kind": "Site",
+   "title": "GitHub mirror live",
+   "text": "New repo calvinjohnssr/tim-project created and GitHub Pages built — the full site, AI section included, is live on the second host.",
+   "href": "https://calvinjohnssr.github.io/tim-project/"
+  },
+  {
+   "ts": "2026-12-17T19:06:00-06:00",
+   "kind": "Paper received",
+   "title": "CDT-EFT received from Tim",
+   "text": "A new model out of the 'Neon' AI: a conformal drag-trace EFT built on a symmetron-type 'hydrophobic condensate'. Its own §7 keeps particle CDM — it does not replace it.",
+   "href": "docs/tim-cdt-eft.html"
+  },
+  {
+   "ts": "2026-12-17T18:48:00-06:00",
+   "kind": "Run update",
+   "title": "D3 Stage B: master chain running",
+   "text": "KAT-1 pre-check passed (fiducial ΛCDM χ² = 1027.27 vs D2 reference 1026.86); the ΛCDM scout is complete; the FW-M fork extension passed both gates. No evidence numbers yet — Stage C has not run.",
+   "href": "ai/runs/d3/results/stageB-progress.md"
+  },
+  {
+   "ts": "2026-12-17T18:10:00-06:00",
+   "kind": "Run update",
+   "title": "D3: Alternatives A + B adopted",
+   "text": "Stage A pilot closed NO-GO for the route as designed (emulator accuracy, not cost, was the blocker). Calvin adopted posterior-focused training (Alt A) and the plik_lite Stage C stack (Alt B) — costed at ~140 CPU-hours for five models.",
+   "href": "docs/claude-d3-stagea.html"
+  },
+  {
+   "ts": "2026-12-17T18:03:00-06:00",
+   "kind": "Site",
+   "title": "This website goes live",
+   "text": "The Tim Project site launches on Cloudflare Pages — the whole record, public, in one place — and the link is emailed to Tim the same hour.",
+   "href": "https://tim-project.pages.dev/"
+  },
+  {
+   "ts": "2026-12-17T17:20:00-06:00",
+   "kind": "Study sent",
+   "title": "Roadmap study emailed to Tim",
+   "text": "On his 'Philosophy-to-Action Bridge' roadmap: his diagnosis is right and every D2 number he quotes is exact — but Repair 1 is a new theory (Completion C), not a repair, and three claims do not hold as written.",
+   "href": "docs/claude-roadmap-study.html"
+  },
+  {
+   "ts": "2026-12-17T17:16:00-06:00",
+   "kind": "Model sent",
+   "title": "MF-1 — the project's own model — emailed to Tim",
+   "text": "Built from the project ruleset and tested: a unified dark sector inside its own equations, Δln Z = −1.70 vs ΛCDM, confined by the data to c_s² < 1.4×10⁻⁶. It solves nothing toward a unified field theory — stated plainly in the document.",
+   "href": "docs/claude-mf1.html"
+  },
+  {
+   "ts": "2026-12-17T17:12:00-06:00",
+   "kind": "Report sent",
+   "title": "code.c analysis emailed to Tim",
+   "text": "The lookup table his AI proposed is the D2 suppression factor in disguise, so χ² does not move; the three missing pieces (table file, interpolation function, table provenance) are named.",
+   "href": "docs/claude-snippet-analysis.html"
+  },
+  {
+   "ts": "2026-12-17T15:53:00-06:00",
+   "kind": "Paper received",
+   "title": "Tim's repair roadmap received",
+   "text": "'Philosophy-to-Action Bridge & Post-D2 Repair Roadmap' arrives — his reading of the D2 growth results, with three repairs proposed and a D3 checklist.",
+   "href": "docs/tim-roadmap.html"
+  },
+  {
+   "ts": "2026-12-17T15:12:00-06:00",
+   "kind": "Report sent",
+   "title": "Checklist check emailed to Tim",
+   "text": "Tim's V4 Prioritized Technical Checklist, checked item by item: 12 entries — 5 hold up, 7 partly, 0 don't, 0 can't verify. Its Priority 1 core was already closed by the growth run.",
+   "href": "docs/claude-checklist-report.html"
+  },
+  {
+   "ts": "2026-12-17T15:09:00-06:00",
+   "kind": "Report sent",
+   "title": "D2 growth report emailed to Tim",
+   "text": "The registered kill condition did not occur: FW-E Δln Z = +6.33 and FW-M +6.31 vs ΛCDM, a tie with CPL (+0.22). The framework's own S₈, computed at last.",
+   "href": "docs/claude-growth-memo.html"
+  },
+  {
+   "ts": "2026-12-16T22:06:00-06:00",
+   "kind": "Report sent",
+   "title": "Revised V4 specification — standalone research emailed to Tim",
+   "text": "Judged on its own contents only: 40 claims — 25 hold up, 7 partly, 4 don't, 4 can't verify. The document as received is truncated mid-§2.4; Tim was asked to send the complete file if one exists.",
+   "href": "docs/claude-revspec-report.html"
+  },
+  {
+   "ts": "2026-12-16T20:38:00-06:00",
+   "kind": "Correction",
+   "title": "Rule 20 reconciliation emailed to Tim",
+   "text": "The parallel v21.3 tally (0 hold / 13 partly / 3 don't / 8 can't verify) is withdrawn; the joint reassessment (0/12/5/7) governs. The Δa_μ grade is unified as Partly.",
+   "href": "docs/claude-v213-report.html"
+  },
+  {
+   "ts": "2026-12-16T20:19:00-06:00",
+   "kind": "Report sent",
+   "title": "Head-to-head: V4 vs the current models — emailed to Tim",
+   "text": "11 sectors: OUTPERFORMS 1 (birefringence, provisional), MATCHES 4, UNDERPERFORMS 4, NO STATEMENT 2. What V4 is missing from being a unified field theory, stated sector by sector.",
+   "href": "docs/claude-h2h.html"
+  },
+  {
+   "ts": "2026-12-16T20:13:00-06:00",
+   "kind": "Model sent",
+   "title": "V4 emailed to Tim",
+   "text": "The framework rebuilt at its strongest, philosophy at the centre: of 24 benchmark rows, 5 are genuine predictions, 5 fits, the rest inputs, consistent or no statement — and none contradicted.",
+   "href": "docs/claude-v4.html"
+  },
+  {
+   "ts": "2026-12-16T20:00:00-06:00",
+   "kind": "Report sent",
+   "title": "v23.1 fact-check emailed to Tim",
+   "text": "28 claims: 4 hold up, 11 partly, 9 don't, 4 can't verify. The B_μ photon claim genuinely holds — c_T = c identically. The 'CERN & NASA Benchmarked' section fails the benchmark's own standard.",
+   "href": "docs/claude-v231-report.html"
+  }
+ ]
+}
