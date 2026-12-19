@@ -32,7 +32,13 @@ by reference/comms-protocol.md:
     (processed flags <-> processed_ledger <-> ledger.json, no duplicates);
   * mechanical conflicts (protocol section 8): the same assignment_id
     claimed by two assignment messages, or completed by two completion
-    messages; a completion that references a message whose hash fails.
+    messages; a completion that references a message whose hash fails;
+  * reference ambiguity (CG-COMMS-005, Dec 19, 2026): a bare reference
+    whose target ID is held by BOTH senders cannot be resolved by rule
+    when the referrer may have intended its own twin -- the mechanical
+    decision paths (completion credit, manifest-rebuild attribution)
+    refuse to guess (conflict error / unattributed + reported), and
+    every ambiguous bare reference is surfaced as a warning.
 
 Usage:
     python3 validate_comms.py [--root PATH] [--rebuild-manifest] [--quiet]
@@ -319,7 +325,17 @@ def resolve_reference(messages, referrer, target_id):
     the message whose sender differs from the referrer's; fall back to
     the referrer's own message with that ID (depends_on chains). This
     is what keeps an ack of chatgpt:MSG-2026-0001 from also marking
-    claude:MSG-2026-0001 acknowledged (CG-COMMS-001 fixture, step 4)."""
+    claude:MSG-2026-0001 acknowledged (CG-COMMS-001 fixture, step 4).
+
+    CG-COMMS-005 (Dec 19, 2026): when BOTH senders hold the target ID
+    the counterparty-first rule can pick the wrong twin for a reference
+    the referrer intended at its OWN message (an own-sender depends_on
+    chain) -- reproduced in TEST-RECORD section 16 (rebuild marked the
+    counterparty twin completed; the completion-vs-hash-failed check
+    was silently bypassed). Callers that make a mechanical decision
+    from a resolution must use resolve_reference_checked and treat an
+    ambiguous target as an error, never a guess. The long-term fix is
+    sender-qualified references (protocol Amendment 7, proposed)."""
     candidates = [k for k in messages if k[1] == target_id]
     if not candidates:
         return None
@@ -327,6 +343,40 @@ def resolve_reference(messages, referrer, target_id):
         if key[0] != referrer.get("sender"):
             return key
     return candidates[0]
+
+
+def is_ambiguous_reference(messages, target_id):
+    """True when a bare target ID is held by BOTH senders in this tree,
+    so a bare reference to it has two candidate targets (CG-COMMS-005)."""
+    return len({s for (s, i) in messages if i == target_id}) > 1
+
+
+def resolve_reference_checked(messages, referrer, target_id):
+    """resolve_reference plus ambiguity detection: returns
+    (key, ambiguous). When ambiguous is True the returned key is the
+    counterparty-first guess and MUST NOT drive a mechanical decision;
+    the caller reports the ambiguity instead (CG-COMMS-005)."""
+    return (resolve_reference(messages, referrer, target_id),
+            is_ambiguous_reference(messages, target_id))
+
+
+def check_reference_ambiguity(messages):
+    """Visibility for CG-COMMS-005: warn on every bare reference
+    (depends_on entry or message-kind reference) whose target ID is
+    held by both senders. Historical sealed messages cannot be edited,
+    so this is a warning, not an error -- the ambiguity is real in the
+    merged tree and is documented, while the mechanical-decision paths
+    (completion credit, rebuild attribution) refuse to guess."""
+    for (sender, mid), (msg, rel) in sorted(messages.items()):
+        targets = set(msg.get("depends_on") or [])
+        targets |= {r["value"] for r in msg.get("references", [])
+                    if r.get("kind") == "message"}
+        for t in sorted(targets):
+            if is_ambiguous_reference(messages, t):
+                warn(f"{rel}: bare reference to {t} is ambiguous in the merged tree "
+                     f"(both senders hold {t}); counterparty-first resolution may not "
+                     "match the referrer's intent (CG-COMMS-005; sender-qualified "
+                     "references proposed in protocol Amendment 7)")
 
 
 def check_sequence(messages):
@@ -395,7 +445,16 @@ def check_conflicts(messages):
         pointed |= {r["value"] for r in msg.get("references", []) if r.get("kind") == "message"}
         bad = set()
         for target_id in pointed:
-            resolved = resolve_reference(messages, msg, target_id)
+            resolved, ambiguous = resolve_reference_checked(messages, msg, target_id)
+            if ambiguous:
+                # CG-COMMS-005: both senders hold this ID, so the
+                # completion's target cannot be determined mechanically.
+                # Credit is withheld rather than guessed.
+                err(f"CONFLICT: completion {msg['id']} references {target_id}, which is "
+                    "held by BOTH senders -- the target cannot be determined mechanically, "
+                    "so no credit is taken from this reference (CG-COMMS-005; a "
+                    "sender-qualified reference is required, protocol Amendment 7)")
+                continue
             if resolved is not None and resolved in failed_hash_keys:
                 bad.add(composite(*resolved))
         if bad:
@@ -534,11 +593,17 @@ def rebuild_manifest(root, messages):
     so an ack from claude of MSG-2026-0001 marks chatgpt's message --
     never claude's own same-numbered one."""
     referenced_by = {}
+    ambiguous_refs = []
     for key, (msg, _rel) in messages.items():
         targets = set(msg.get("depends_on") or [])
         targets |= {r["value"] for r in msg.get("references", []) if r.get("kind") == "message"}
         for t in targets:
-            resolved = resolve_reference(messages, msg, t)
+            resolved, ambiguous = resolve_reference_checked(messages, msg, t)
+            if ambiguous:
+                # CG-COMMS-005: never attribute a status transition to a
+                # guessed twin. The reference is reported, unattributed.
+                ambiguous_refs.append(f"{composite(*key)} -> {t}")
+                continue
             if resolved is not None:
                 referenced_by.setdefault(resolved, []).append(msg)
         # A supersedes target is attributed own-only (check_supersedes
@@ -627,6 +692,12 @@ def rebuild_manifest(root, messages):
         "last_updated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
     mpath.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    if ambiguous_refs:
+        print("AMBIGUOUS bare references left UNATTRIBUTED (CG-COMMS-005): "
+              + "; ".join(sorted(ambiguous_refs))
+              + " -- each names an ID held by both senders; no status was "
+              "derived from a guessed twin. Resolve by sender-qualified "
+              "reference (protocol Amendment 7) or a crosswalk-note.")
     print(f"manifest rebuilt from {len(entries)} message file(s); "
           f"processed ledger preserved ({len(old_processed)} identity(ies)). "
           "NOTE: rebuild is lossy for in-progress/blocked states -- re-derive them "
@@ -658,6 +729,7 @@ def main(argv=None):
     check_sequence(real)
     check_conflicts(real)
     check_supersedes(real)
+    check_reference_ambiguity(real)
     check_manifest(root, real)
 
     if not args.quiet:

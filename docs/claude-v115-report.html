@@ -41,7 +41,7 @@
 <p><strong>The v11.4 audit's headline item is genuinely closed — and two new problems arrived with the fixes.</strong> The §3C exponent is now the true X³ structure: G₂,ₓ = 1 + 0.75·α₂·(u/M_gal²)⁴, the flux equation is the correct u⁵ equation, and u(1 AU) = 6.251×10⁻²⁵ GeV² with K_eff = 1.001337 reproduces exactly. The DESI non-crossing sentence is accurate (the DESI extended paper's own words: non-crossing alternatives "are disfavored, [but] cannot yet be ruled out" — v11.5 omits "disfavored"). The early-universe numbers reproduce, and the early and late integrations, though spliced from different initial conditions, converge to the same present-day trajectory.</p>
 <p>But <strong>"Path A sealed" is premature</strong>, for three reasons. <strong>(1)</strong> The embedded verifier, run exactly as shipped, <strong>crashes with a NameError at the 27-point grid</strong> (<code>Dg</code>/<code>csg</code> instead of <code>D_g</code>/<code>cs2_g</code>) — the paper's 27/27 grid numbers are not produced by the script as written. They <em>are</em> genuine: with that one-line typo fix, every printed number in the paper reproduces exactly, including the grid (worst min D = 1.037713, worst min c_s² = 0.747148). <strong>(2)</strong> The cosmology solver was <strong>wholesale replaced without mention</strong>, and the new solver's Friedmann normalization is internally inconsistent — its own output implies Ω_m(z = 0) = 0.354 against its input Ω_m0 = 0.30 — while w(0) silently moved from −0.9142 (v11.4) to −0.8294, with no revision-log entry. The new trajectory may or may not survive a normalization fix; as it stands it is an output of a solver that does not recover its own inputs. <strong>(3)</strong> The quantity v11.5 calls D_kin (min ≈ 1.08) is <strong>not</strong> the Bellini–Sawicki D_kin = α_K + (3/2)α_B² of v11.3/v11.4 (whose baseline minimum was ~10⁻³–10⁻⁴ territory): it is the ODE matrix coefficient G₂,ₓ + 2X·G₂,ₓₓ + braiding terms, renamed without notice. Its positivity is a real check, but the standard ghost/gradient quantities are never computed in v11.5, so "27/27 ghost- and gradient-stable" is not established in the sense the previous versions used. On the PPN side, β_eff is still Φ_N by definition — the new (1850 GeV/M_dis)⁴ factor equals 1 by construction at the chosen M_dis — and the source J_src carries an unexplained, load-bearing Φ_N factor (§3). D1 answer: not yet; the residual list is in §4.</p>
 <h3>Scorecard — 20 claims</h3>
-<table>
+<div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Verdict</th>
@@ -66,7 +66,7 @@
 <td>3</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <hr />
 <h2>1. What v11.5 genuinely fixes ✅</h2>
 <ol>
@@ -123,7 +123,7 @@ NameError: name 'Dg' is not defined. Did you mean: 'D_g'?
 <p><strong>(b) The new trajectory against DESI DR2 BAO (Algorithm v1).</strong> Scored blind against DESI DR2 Table IV distances with the project's expansion-history test: the v11.5 trajectory gives χ² = 9.5 (fitted scale s = 30.30), against v11.4's 9.3, DESI's CPL 9.9, and ΛCDM's 14.6. BAO distances cannot distinguish the two solvers' trajectories — the solver fault is about the model's identity, not its current fit. The joint-fit (CMB+SN) exposure of the thawing class is unchanged.</p>
 <h2>8. Conclusion — all versions, all data (requested Dec 15, 2026)</h2>
 <p>Seven documents checked in this series — v7.5; v10.3; the Sm⁺ proposal; v11.0; v11.2; v11.3; v11.4; v11.5 — roughly 195 claims in total, every embedded script run, every load-bearing number recomputed, and since v11.4 every claim tested against the current empirical record (Planck/ACT, DESI DR2, ATLAS/CMS, LVK) and the project's master references in astrophysics, electrophysics, mathematics/physics, and electromagnetism. The trajectory:</p>
-<table>
+<div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Version</th>
@@ -200,7 +200,7 @@ NameError: name 'Dg' is not defined. Did you mean: 'D_g'?
 <td>Static sector sealed; solver swapped</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p><strong>What is true at the end of all of it:</strong></p>
 <ol>
 <li><strong>The gravity core is a real, viable dark-energy EFT.</strong> A unimodular Horndeski kinetic-braiding model in exactly the subclass GW170817 leaves alive, reproducible since v11.3, solar-system safe, and fitting DESI DR2 BAO distances as well as DESI's own evolving-dark-energy parametrization. Its exposure is its model class's: joint CMB+SN fits lean toward a phantom-crossing history it does not produce, at 2.8–4.2σ depending on the supernova set — a preference, not an exclusion, with published Bayesian reanalyses dissenting.</li>
@@ -224,7 +224,7 @@ NameError: name 'Dg' is not defined. Did you mean: 'D_g'?
 <p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-v115-report.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
 </main>
 <!-- TP-FOOT:BEGIN -->
-<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 228 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 231 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
 </body>
 </html>

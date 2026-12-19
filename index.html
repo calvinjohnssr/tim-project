@@ -391,7 +391,7 @@
 <button data-filter="closed">Closed</button>
 </div>
 <p class="small" id="claim-count"></p>
-<table id="claims-table">
+<div class="tblwrap"><table id="claims-table">
 <thead><tr><th>#</th><th>Sector</th><th>Claim</th><th>Status</th><th>Proof / location</th></tr></thead>
 <tbody>
 <tr data-status="holds"><td>L-01</td><td>Gravity sector — structure and stability</td><td>The action is Horndeski with 2 tensor + 1 scalar DOF, no Ostrogradsky ghost</td><td class="st-holds">HOLDS (structure)</td><td>Model v1 §2.1; Model v2 §2.1</td></tr>
@@ -468,13 +468,13 @@
 <tr data-status="closed"><td>L-72</td><td>Philosophy claims (Rule 32 mapping — phd2-11, deeper-pass §8)</td><td>The CMB is produced in place (forming/decaying where pressure is highest), not a cooling leftover</td><td class="st-closed">CLOSED — FALSIFIED as stated: FIRAS blackbody to ~50 ppm (T = 2.72548 ± 0.00057 K), distortion bounds |μ| ≲ 9×10⁻⁵, |y| ≲ 1.5×10⁻⁵, T(z) = T₀(1+z) confirmed, light elements, acoustic peaks; the steady-state and quasi-steady-state fates are documented. Residue: creation-pressure formalism usable only as bounded late-time phenomenology</td><td>phd2-11; deeper-pass §8</td></tr>
 <tr data-status="closed"><td>L-73</td><td>Philosophy claims (Rule 32 mapping — phd2-11, deeper-pass §8)</td><td>The Big Bang was two extremely large black holes passing mass; our universe is one spot along the stream</td><td class="st-closed">CLOSED — no literature, no mechanism, isotropy-fatal (10⁻⁵). Nearest relative (one-hole black-hole cosmology: Pathria 1972 → Popławski torsion bounce → Gaztañaga et al. PRD 2025) is itself unevidenced, and its distinguishing small-positive-curvature prediction is not favored by current data. SMBH binaries are real (2023 PTA nanohertz background) but are accretion astrophysics, not cosmology</td><td>phd2-11; deeper-pass §8</td></tr>
 </tbody>
-</table>
+</table></div>
 </section>
 
 <section class="view" id="predictions">
 <h2>Registered predictions — written down before the data scored them</h2>
 <p>Predictions registered in advance are scored when data arrives; validated data is the judge, regardless of the story attached. Includes V4's six kill-set families (P-04…P-10), Tim's own registered predictions (P-11…P-20), MF-1's P-21…P-26, and D3's pilot predictions.</p>
-<table>
+<div class="tblwrap"><table>
 <thead><tr><th>ID</th><th>Prediction</th><th>Registered content</th><th>Status / score</th></tr></thead>
 <tbody>
 <tr><td>P-01</td><td>Expansion ledger, Algorithm v1 vintage</td><td>D_C(z=5)/(c/H₀): ΛCDM 1.786, CPL 1.795, Tim v11.4 1.801; ages 13.79/13.80/13.86 Gyr; H(5)/H₀ 8.29/8.20/8.10. Plus: w(z) never crosses −1 (Tim/project class) vs CPL crossing at z ≈ 0.4.</td><td>UNSCORED — no z = 5 distance measurement exists yet (Euclid/DESI-full era)</td></tr>
@@ -507,13 +507,13 @@
 <tr><td>D3-P2</td><td>D3: pilot emulator accuracy scaling</td><td>A PCA+MLP emulator trained on 256 ΛCDM points reaches held-out |ΔlogL| RMS in 1–10 (not yet evidence-grade); evidence-grade training size lands in 10⁴–10⁵ points per model.</td><td>FAILED (scored Dec 17, 2026) — measured ΔlogL RMS 1228 at N = 256, two orders above the 1–10 band; the exponent clause survives (−0.43) and extrapolates to ~10¹² points/model for full-box RMS 0.1, not 10⁴–10⁵</td></tr>
 <tr><td>D3-P3</td><td>D3: full-plik per-call cost</td><td>Full plik via the installed clipy costs ≥ 0.5 s per call, making sampled-nuisance full plik the dominant Stage C cost: ≥ 15 CPU-hours/model of pure likelihood time even with a perfect emulator.</td><td>FAILED as registered, with surviving clauses (scored Dec 17, 2026) — measured full plik 0.124 s/call, ~4× below the ≥ 0.5 s headline; ratio clause survives (73× ≥ 30×; plik_lite 0.0017 s/call); the ≥ 15 CPU-h/model clause survives only at 10⁶ calls (~34 CPU-h)</td></tr><tr><td>D3-P4</td><td>D3: focused-design gate (Alt A)</td><td>For ΛCDM, an emulator trained on N ≤ 30,000 posterior-focused points (5σ ellipsoid) passes the gate: held-out focused ΔlogL RMS ≤ 0.1.</td><td>UNSCORED (registered Dec 17, 2026, ~18:12 CST, frozen under P8 after the Alt A adoption) — scored when the ΛCDM Stage B validation result is filed</td></tr><tr><td>D3-P5</td><td>D3: containment (Alt A)</td><td>For every model that receives an evidence number, ≥ 99% of its dynesty posterior mass lies inside its validated ellipsoid.</td><td>UNSCORED (registered Dec 17, 2026, ~18:12 CST) — scored when the Stage C per-model cards are filed</td></tr>
 </tbody>
-</table>
+</table></div>
 </section>
 
 <section class="view" id="models">
 <h2>The models, side by side</h2>
 <p>Growth numbers at the D2 fiducial point (h = 0.674, ω_b = 0.02236, ω_A,CMB = 0.11944). Evidences are Bayesian ln Z on the compressed dataset (DESI DR2 BAO + Pantheon+ compressed + RSD fσ₈ + S₈ Gaussians), dynesty primary. Planck column is a point evaluation at fiducial parameters, NOT an evidence — the full-Planck evidence is D3, running now.</p>
-<table>
+<div class="tblwrap"><table>
 <thead><tr><th>Model</th><th>σ₈</th><th>S₈</th><th>fσ₈ (z = 0.38/0.51/0.61/0.70)</th><th>ln Z</th><th>Δln Z vs ΛCDM</th><th>Δln Z vs CPL</th><th>Planck status</th></tr></thead>
 <tbody>
 <tr><td><b>ΛCDM</b><br><span class="small">The standard model of cosmology — the baseline everything is scored against.</span></td>
@@ -532,7 +532,7 @@
 <td>0.722 (window-integrated; P3 correction Dec 18, 2026 — filed proxy was 0.789)</td><td>0.740 (P3-corrected fiducial); 0.800 (stack fit)</td><td>0.416 / 0.416 / 0.412 / 0.407 (P3-corrected)</td>
 <td>−39.873 ± 0.151 — CORRECTED Dec 18, 2026 (the filed −40.042 ± 0.152 was computed with an r_d defect in MF-1&#x27;s own code, found by ChatGPT&#x27;s V-001 audit; Rule 20 correction: own-model/correction-mf1-p25.md)</td><td>−1.53 ± 0.21 (corrected)</td><td>−7.64 ± 0.22 (corrected)</td><td>χ² = 1006.52 vs ΛCDM reference 1026.86 (Δχ² ≈ −20) at log₁₀n = 6 — no Planck penalty on the point evaluation; full-Planck evidence outstanding (D3)</td></tr>
 </tbody>
-</table>
+</table></div>
 <p class="small">For reference, the data these are scored against: S₈ = 0.789 ± 0.012 (DES Y6), 0.815 ± 0.019 (KiDS-Legacy), 0.805 ± 0.018 (HSC Y3), 0.832 ± 0.013 (Planck); RSD fσ₈ = 0.497 ± 0.045, 0.458 ± 0.038, 0.436 ± 0.034, 0.473 ± 0.041 at z = 0.38/0.51/0.61/0.70.</p>
 </section>
 
@@ -555,7 +555,7 @@
 <article class="corr"><h4>C-13 — The corrections V4 carries (Dec 16, 2026)</h4><p>(a) The repair&#x27;s &#x27;Cassini-safe by ~8×&#x27; framing is WITHDRAWN (it applied the wrong geometry&#x27;s value). (b) The repair&#x27;s proton-lifetime floor τ_p ≳ 10⁵⁰ yr is superseded by the Planck-suppressed dim-6 floor ~1.9×10⁴⁵ yr. (c) The spectral-selection route, carried as open in Model v2 and the repair, is PROVED impossible as a spectral principle (claim L-40) and printed as closed in V4. (d) The birefringence band&#x27;s excursion-convention inconsistency is disclosed in V4 §2.6.</p></article>
 <article class="corr"><h4>C-14 — SMBH drag phrasing (logged in the bible consolidation)</h4><p>A parallel report attributed a &#x27;rounding slip&#x27; to Tim over the 0.01 pc drag factor; the verified chain value 4.013×10⁻⁶ rounds to 4.01, so the handbook&#x27;s 4.02 is itself the rounded-up figure and our phrasing misattributes the slip. Impact: none. Status: logged; no send owed.</p></article>
 <h3>His corrections — the nine fixes demanded of v19.5, and their status in v21.3</h3>
-<table>
+<div class="tblwrap"><table>
 <thead><tr><th>#</th><th>Fix demanded</th><th>Status</th></tr></thead>
 <tbody>
 <tr><td>1</td><td>Correct b₃^eff to −7.994 (and b₁^eff to 3.5595), or publish the threshold corrections bridging 7.94 → 8.47</td><td>APPLIED — by the second route in v21.3: two-stage RGE with stated threshold corrections reproduces (59.008, 29.571, 8.467)</td></tr>
@@ -568,10 +568,10 @@
 <tr><td>8</td><td>Relabel ω_A,stiff honestly as a CDM-equivalent component, or show one differing observable and register it</td><td>NOT APPLIED — the stiff component still occupies the CDM slot in code</td></tr>
 <tr><td>9</td><td>Show the DESI per-bin χ² table for the handbook&#x27;s actual H(z)</td><td>NOT APPLIED — χ² = 11.76 still printed with no per-bin table; the handbook contradicts itself on 7 bins vs 13 observables</td></tr>
 </tbody>
-</table>
+</table></div>
 <p><b>Score: 1 applied, 1 partly applied (fix 6), 1 partly (fix 7), the rest not applied — and fix 3's demand was withdrawn by us, because his number was right (C-10).</b></p>
 <h3>His corrections — the v3 H-ledger (H-1…H-17): errors in the v21.9 abstract, each with its exact fix</h3>
-<table>
+<div class="tblwrap"><table>
 <thead><tr><th>ID</th><th>Error</th></tr></thead>
 <tbody>
 <tr><td>H-1</td><td>ε_CP^max mislabeled by exactly 1,000× (printed 3.88×10⁻⁶; true max 3.878×10⁻³).</td></tr>
@@ -592,7 +592,7 @@
 <tr><td>H-16</td><td>SPARC PASS with no fit.</td></tr>
 <tr><td>H-17</td><td>m_H adopted, not computed (the citation itself is fine — see O-1).</td></tr>
 </tbody>
-</table>
+</table></div>
 </section>
 
 <section class="view" id="ai">
@@ -608,7 +608,7 @@
 
 </main>
 <!-- TP-FOOT:BEGIN -->
-<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 228 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="index.html">Home</a> · <a href="dashboard.html">Dashboard</a> · <a href="search.html">Search</a> · <a href="explore.html">Explore</a> · <a href="models.html">Models</a> · <a href="reproduce.html">Reproduce</a> · <a href="glossary.html">Glossary</a> · <a href="docs.html">Documents</a> · <a href="ai.html">AI library</a> · <a href="code/README.md">Code space</a> · <a href="digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 231 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="index.html">Home</a> · <a href="dashboard.html">Dashboard</a> · <a href="search.html">Search</a> · <a href="explore.html">Explore</a> · <a href="models.html">Models</a> · <a href="reproduce.html">Reproduce</a> · <a href="glossary.html">Glossary</a> · <a href="docs.html">Documents</a> · <a href="ai.html">AI library</a> · <a href="code/README.md">Code space</a> · <a href="digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
 <script>
 const views=[...document.querySelectorAll('section.view')];

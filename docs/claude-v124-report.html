@@ -38,7 +38,7 @@
 <hr />
 <h2>1. Scorecard</h2>
 <p><strong>23 claims checked: 3 hold up, 11 partly, 7 don't hold up, 2 can't be verified.</strong></p>
-<table>
+<div class="tblwrap"><table>
 <thead>
 <tr>
 <th>#</th>
@@ -163,7 +163,7 @@
 <td>❌ Doesn't hold up</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <hr />
 <h2>2. What was genuinely attempted — credit first</h2>
 <p>Three of the five "holes" are real attempts at problems this audit series named, and the attempt itself is progress worth naming exactly:</p>
@@ -175,7 +175,7 @@
 </ul>
 <h2>3. The two places the paper's own code contradicts its text</h2>
 <p><strong>A. The PPN block does not reproduce the PPN table.</strong> The printed code builds its quintic coefficient from Earth's value, C5 = (1.001337 − 1)/5, so Earth comes out at K_eff = 1.001337 <em>by construction</em>. Run as printed, the same code gives:</p>
-<table>
+<div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Planet</th>
@@ -200,7 +200,7 @@
 <td>K_eff = 1.001337 (input, not output)</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>The γ_PPN values shift accordingly (Mercury 4.54 × 10⁻¹⁶, not 4.49 × 10⁻¹⁶). All values still pass Cassini by a wide margin, so the physics conclusion survives — but a verification code that disagrees with its own paper's table is not verification. Exact fix: regenerate the table from the code (or publish the coefficient set that actually produces 2.898114 / 1.053518), and state that Earth's K_eff is the calibration input.</p>
 <p><strong>B. The RG block gives m_H = 132.11 GeV, not 125.20 GeV.</strong> Run as printed, the RG integration ends at λ_H(m_Z) = 0.14394, and the code's own final line prints <code>m_H(m_Z) = 246.22 × √(2λ_H) = 132.11 GeV</code> — 6.9 GeV (about 60 PDG sigmas) above the claimed exact match. The text's boundary arithmetic is fine (0.08826 − 0.07726 = 0.01100), but both numbers in it are inputs: λ_H(M_0) = 0.01100 is set by hand in the initial conditions, and the threshold step Δλ = 0.07726 is asserted, not computed from the Majorana/portal spectrum. Exact fix: either adjust the boundary condition so the code's output <em>is</em> 125.20 GeV and disclose it as a fit, or derive Δλ from the stated spectrum. As printed, claim 10 fails on the paper's own evidence. (The stability claim 9 fares better: the run's sampled minimum is min λ_H = +0.00985, which is indeed &gt; 0 — but it is sampled at the solver's coarse output points, and positivity is driven by the input portal couplings λ_Hψ = 0.36932, λ_ψ = 0.4750, so this is "stable for the chosen inputs," not a prediction.)</p>
 <h2>4. The gradient gate does not eliminate the term it names</h2>
@@ -225,7 +225,7 @@
 <li><strong>λ_V (item 12).</strong> 4 × (9/40 + 1/20) = 1.100 exactly — and it is the same λ_V = 1.1 the cosmology has used since v11.3. The two β's are asserted formulas (β_Ω = (dim SU(3) + 1)/40 — the 40 is unexplained; β_R = 1/20 is a chosen coupling), so this is a parametrisation of the known number, not a derivation of it. The exponential potential it feeds is also in tension with the Hole #3 construction, where the spectral potential is a quartic trace polynomial — the reconciliation named in the v11.6 report (cost 1 of the E2 coupling) is still owed.</li>
 </ul>
 <h2>7. Rule 30 — the Unification Benchmark, applied to v12.4</h2>
-<table>
+<div class="tblwrap"><table>
 <thead>
 <tr>
 <th>A true UFT must supply</th>
@@ -262,7 +262,7 @@
 <td><strong>Not touched</strong> — the framework is a classical EFT with a spectral-action boundary condition; no quantum-gravity dynamics appears</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2>8. Verdict — plainly</h2>
 <p><strong>Does v12.4 solve anything toward a unified field theory? No.</strong> It is the v11.6 model — a viable, reproducible quintessence-braiding dark-energy EFT, already signed off on those terms — with three new sectors bolted on (a condensate gate, a Higgs portal, a triality flavour ansatz), and in each new sector the headline claim outruns its own evidence: the gate does not eliminate the term it names, the portal's own code returns the wrong Higgs mass, and the flavour "derivations" reproduce the PDG tables only where the measured coefficients are inserted. The manuscript's code verifies less than any version since v11.3 — it contains no cosmology, no growth, no PMNS, no ringdown calculation — while the headline claims more than any version yet ("all five holes solved &amp; dynamically verified"). The gap between claim and verification, which had closed to nearly nothing in v11.6, is wide open again.</p>
 <p>What would close it, in order: (1) regenerate the PPN table from the code and mark Earth as the calibration; (2) make the RG block output 125.20 GeV honestly — fit disclosed, or Δλ derived; (3) derive c_s,r² and the condensate sound speed from Eq. (4)'s quadratic action and tabulate them over the halo profiles; (4) publish the Yukawa matrices and the CKM/PMNS matrices they actually produce; (5) run the condensate through a Boltzmann solver before claiming the third peak or the Bullet Cluster; (6) fix the M_gal ↔ a_0 factor of 5. Do those, and v12.5 gets scored on computations instead of assertions — which is where v11.6 had earned its clean sheet.</p>
@@ -271,7 +271,7 @@
 <p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-v124-report.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
 </main>
 <!-- TP-FOOT:BEGIN -->
-<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 228 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 231 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
 </body>
 </html>

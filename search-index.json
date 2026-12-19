@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19",
- "count": 312,
+ "count": 314,
  "entries": [
   {
    "t": "Fact-Check: Version 7.5 \u2014 full report (Muse)",
@@ -2534,7 +2534,7 @@
    "url": "ai/registers/design-change-register.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "fffe2e71c8aa7258abd1a1e7e9dcaae020c30765fda43d5a7cc56d5ae8a326b1"
+   "hash": "c47dc86e63085883290d307b56e352aee7ad0983b9ae74f0b56e0d14c6af0797"
   },
   {
    "t": "Methodology Register \u2014 the standing methods",
@@ -4369,6 +4369,34 @@
    "rec": "ai.html",
    "dl": "",
    "hash": "760d070ad8499d828833f4e47ae6c71153144585dc16a6491762aff2f1d34584"
+  },
+  {
+   "t": "Website sprint Rounds 2\u20136 \u2014 final report",
+   "a": "Muse",
+   "d": "2026-12-19",
+   "s": "operative",
+   "sl": "Operative",
+   "k": "ai",
+   "area": "reference",
+   "desc": "The back-to-back sprint's closing report: per-round deliverables and deployment records, Round 6 QA results (headers, scan, contrast, accuracy), and the items left as proposals.",
+   "url": "ai/reference/site-sprint-rounds2-6-report-2026-12-19.md",
+   "rec": "ai.html",
+   "dl": "",
+   "hash": "7f5132b4d025c4ca6e933480f59a10618e848630f06e8943835a8fb37ee3d3fc"
+  },
+  {
+   "t": "Sprint Round 6 \u2014 rendered-inspection pack",
+   "a": "Muse",
+   "d": "2026-12-19",
+   "s": "operative",
+   "sl": "Operative",
+   "k": "ai",
+   "area": "reference",
+   "desc": "Per-page rendered checks (layout, narrow width, chart rendering, nav, focus) plus the frame-protection compatibility check, prepared for the parent browser session; the sprint's verification level is retrieved + content-checked, not rendered.",
+   "url": "ai/reference/sprint-round6-rendered-inspection-pack.md",
+   "rec": "ai.html",
+   "dl": "",
+   "hash": "3493ba2824d14e8d064080dd0fed12315eb984a476354306f7245822d1b06768"
   }
  ]
 }

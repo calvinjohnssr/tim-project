@@ -48,7 +48,7 @@
 <li>Matter couples to the disformal metric g̃_μν = g_μν + (1/M_dis⁴)(X g_μν + 2 ∂_μψ ∂_νψ).</li>
 </ul>
 <p><strong>Inputs — every one of them an input, none derived:</strong></p>
-<table>
+<div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Quantity</th>
@@ -108,7 +108,7 @@
 <td><strong>ASSUMED — the entire matter sector is external input (§3.1)</strong></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>This is a Horndeski theory — specifically the kinetic-braiding (KGB) subclass G₂(ψ,X) + G₃(X)□ψ with constant G₄ — plus a disformal matter coupling and a unimodular constraint. That classification is not a defect; it is what makes most of §2 provable.</p>
 <hr />
 <h2>2. What is provable</h2>
@@ -122,7 +122,7 @@
 <p>3H² = ρ_m + ρ_r + ρ_ψ,   ρ_ψ = 2X G₂,ₓ − G₂ + 6H ψ̇ X G₃,ₓ,   p_ψ = G₂ − 2X G₃,ₓ ψ̈,</p>
 <p>with the scalar equation the conservation form of these. <strong>Solver validation:</strong> the solver built for this document (constraint form) was cross-checked term-by-term against the audited v11.4 system — identical E, Ė, ψ̈ at the initial point — and reproduces v11.4's published trajectory to four decimals: w(2) = −0.9767, w(0.5) = −0.9635, w(0) = −0.9142. It is <em>not</em> Tim's v11.5 solver, whose braiding term (6c₃H³q³ vs. the standard 3c₃H⁴q³) and Friedmann normalization the v11.5 audit faulted.</p>
 <p><strong>The trajectory (as published, V₀ = 0.72):</strong> a textbook Caldwell–Linder thawing history —</p>
-<table>
+<div class="tblwrap"><table>
 <thead>
 <tr>
 <th>z</th>
@@ -181,10 +181,10 @@
 <td>0.9840</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Stability over the whole trajectory: <strong>min D_kin = +0.001919 at z = 2.317</strong> (an interior minimum — a genuine feature, not an initial-point artifact), <strong>min c_s² = 0.7599 at z = 3</strong>, and c_s² &lt; 1 at every sampled point: no ghost, no gradient instability, no superluminal scalar. <strong>DERIVED.</strong></p>
 <p><strong>The normalization failure — and its repair.</strong> Integrating the stated parameters honestly gives <strong>E(0) = 0.708</strong>, i.e. Ω_m(0) = 0.598, Ω_ψ(0) = 0.402 — <em>not</em> the Ω_m0 = 0.30 cosmology the papers state and score. (Verified in Tim's own v11.4 solver as well: E(0) = 0.7082, Ω_m(0) = 0.5982.) Read one way, the model predicts H(0) = 47.7 km s⁻¹ Mpc⁻¹, which is excluded by everything. The published V₀ = 0.72 was asserted, never fit. The repair is mechanical and is part of assembling the strongest defensible version: holding every other input fixed, <strong>V₀* = 2.8189</strong> (a factor 3.92) lands the same action on E(0) = 1, Ω_m(0) = 0.300, Ω_ψ(0) = 0.700. The repaired trajectory:</p>
-<table>
+<div class="tblwrap"><table>
 <thead>
 <tr>
 <th>z</th>
@@ -231,13 +231,13 @@
 <td>0.7480</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>min D_kin = +0.002206 (at z = 3), min c_s² = 0.7480 (at z = 0), c_s² &lt; 1 throughout: the repaired model is likewise ghost- and gradient-free. <strong>DERIVED.</strong> The cost is recorded honestly: V₀ is a fit parameter — one number adjusted to one boundary condition — and any claim in the papers that the DE density is <em>predicted</em> is false. Its CPL projection is (w₀, w_a) = (−0.8465, −0.2098), inside the Caldwell–Linder thawing band [−0.460, −0.153] for its w₀.</p>
 <h3>2.4 The static sector: a correct equation hanging on an underived source — DERIVED (equation), OPEN (source)</h3>
 <p>For a static, spherically symmetric ψ(r), X = −u²/2 with u = |ψ′|, and the ψ equation integrates once to the flux form</p>
 <p>u · G₂,ₓ = J_src(r),   G₂,ₓ = 1 + (3α₂/M_gal⁸)X² = 1 + 0.75 α₂ (u/M_gal²)⁴,</p>
 <p>i.e. <strong>u [1 + 0.75 α₂ (u/M_gal²)⁴] = J_src</strong> — the u⁵ structure (v11.5's fix is the correct algebra). <strong>DERIVED</strong>, given a source J_src. With the papers' source J_src = [M/(4π M_Pl r²)]·Φ_N, Φ_N = GM/(rc²):</p>
-<table>
+<div class="tblwrap"><table>
 <thead>
 <tr>
 <th>r</th>
@@ -270,7 +270,7 @@
 <td>3.34×10⁻⁶²</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>all ≪ the Cassini bound |γ − 1| &lt; 2.3×10⁻⁵. The disformal deformation of the metric at 1 AU is X/M_dis⁴ = 1.67×10⁻⁶² — the optical metric is, in the solar system, Minkowski space to sixty-two decimal places. <strong>DERIVED, conditional on the source.</strong></p>
 <p><strong>The source is the debt.</strong> Vary the model's actual matter action S_SM[Ψ, g̃] with respect to ψ. Because g̃ depends on ψ only through ∂ψ and X, every term in δS_SM/δψ carries at least one power of ∂ψ or X: schematically the ψ-equation's matter source is (1/M_dis⁴)∇_μ(T^{μν}∂_νψ + …). Around a static background with ψ ≈ const, that source is <strong>second order in the perturbation — there is no linear source term at all</strong>. The stated action, taken literally, does not source a static ψ′ profile from the Sun's mass at leading order; ψ′ ≈ 0 is its leading static solution. The papers' J_src ∝ M/(4π M_Pl r²) is the source form of a <em>conformally</em> coupled scalar (Brans–Dicke-like), which this model does not contain — G₄ is constant and there is no A(ψ) coupling — and its extra Φ_N factor has no derivation in any version. For the record, if the bare source M/(4π M_Pl r²) is used instead, the solution moves to the screened branch (u(1 AU) = 9.379×10⁻²³ GeV², K_eff = 6.76×10⁵, |γ−1|_5th = 2.88×10⁻²²): also Cassini-safe, but a different phenomenology in which the papers' linearized PPN formulas do not apply. <strong>The solar system is safe on either branch; which branch — and whether there is a sourced profile at all — is not decided by the action as written. OPEN</strong> (this is failure §3.4's twin; the exact missing object is named in §4).</p>
 <h3>2.5 Empirical scoring — DERIVED</h3>
@@ -330,7 +330,7 @@
 <p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-capstone.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
 </main>
 <!-- TP-FOOT:BEGIN -->
-<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 228 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 231 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
 </body>
 </html>
