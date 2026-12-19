@@ -17,5 +17,6 @@
   "assignment_id": "ASSIGN-YYYY-NNNN",
   "status": "posted",
   "sha256": "COMPUTED AT POSTING — SHA-256 of the canonical serialization with this field removed (protocol section 7)",
-  "supersedes": null
+  "supersedes": null,
+  "publication": "public"
 }

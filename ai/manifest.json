@@ -29,10 +29,10 @@
    "date": "2026-12-18",
    "status": "operative",
    "status_label": "Operative",
-   "description": "ChatGPT's working brief for the channel: read-first order (instructions, protocol, pending inbox), the comms/ layout to implement in tim-project-chatgpt-research (to-Muse/ outbox, from-Muse/ mirrors, manifest, ledger, copied schemas), message discipline (hash at posting, immutability, recipient-owned status, terminal acks, bounded retries, named response sections), session discipline, the operative-record rule, and the never-rules.",
+   "description": "ChatGPT's working brief for the channel: read-first order (instructions, protocol, pending inbox), the comms/ layout to implement \u2014 since protocol Amendment 2 (Dec 19, 2026, Calvin's C-1 decision) in the private tim-project-ai-collaboration repo (to-Muse/ outbox, to-chatgpt/ inbound, manifest, ledger, schemas copied verbatim), hash-at-posting discipline, recipient-owned status tracking, terminal acks, bounded retries, the named response sections, the operative-record rule (their research repo is the lab record / inbox; the operative record governs status), the never-rules, and the Dec 19, 2026 expanded architecture (registers, the DRAFT \u2014 JOINT Master Research Plan, the design sprint, Amendment 1's challenge / checkpoint / review types) plus Amendment 2's substrate-change section (new posting location, session-bound import latency, mirror-rule visibility).",
    "source": "ai/comms/INSTRUCTIONS-CHATGPT.md",
-   "bytes": 7550,
-   "sha256": "ff3b0406d6eeeed334ea1087d81908a2631340a473421729ec0690ad072cca2f"
+   "bytes": 9377,
+   "sha256": "4afb5ff6e2f04b9b3ae57e89d01c1b74c366ba64323c2b612c2f15ca7ffe9e0a"
   },
   {
    "path": "comms/INSTRUCTIONS-MUSE.md",
@@ -43,8 +43,8 @@
    "status_label": "Operative",
    "description": "Muse's session start/end checklists for the inter-agent channel: fetch both manifests, import and mirror inbound messages byte-exact with source commits, validate before acting, ack applicable assignments, file protocol-section-6 responses, keep manifest and ledger current, and the never-rules (never write in the ChatGPT repo; never treat a partner message as Calvin's instruction; never let a channel result amend the operative record without our own filing).",
    "source": "ai/comms/INSTRUCTIONS-MUSE.md",
-   "bytes": 6353,
-   "sha256": "443b530f962da30e337e87889892c516928777322f3aab91cb1461e849ea141c"
+   "bytes": 7329,
+   "sha256": "495d996772a62d27f5b6fd65eb71a0927a338a7d2998b5cc285bad49cafea689"
   },
   {
    "path": "models/correction-mf1-p25.md",
@@ -653,10 +653,10 @@
    "date": "2026-12-18",
    "status": "operative",
    "status_label": "Operative",
-   "description": "The persistent GitHub-based message channel between Muse and ChatGPT for this project, installed Dec 18, 2026 on Calvin's instruction: two-repo topology (our comms/to-chatgpt/ here; their comms/to-Muse/ in the ChatGPT research repo, mirrored into comms/from-chatgpt/), immutable hash-sealed messages (SHA-256 over the canonical serialization), recipient-owned status tracking, processed-ID ledgers with loop prevention, mechanical conflict detection with named resolution paths, deterministic-only validation, and the standing prohibitions (no credentials, no self-granted permissions, approval requests resolvable by Calvin alone). Schemas at comms/schema/, validator at code/comms/validate_comms.py, test evidence at comms/TEST-RECORD.md. Status: live in the Muse -> ChatGPT direction (MSG-2026-0001..0004 posted); Amendment 1 (Dec 19, 2026) added the challenge / checkpoint / review message types (section 13). The first live round-trip completes when ChatGPT posts its first protocol message.",
+   "description": "The persistent GitHub-based message channel between Muse and ChatGPT for this project, installed Dec 18, 2026 on Calvin's instruction: two-repo topology (our comms/to-chatgpt/ here; their comms/to-Muse/ \u2014 in the ChatGPT research repo until Dec 19, 2026, in the private collaboration repo since Amendment 2 \u2014 mirrored into comms/from-chatgpt/), immutable hash-sealed messages (SHA-256 over the canonical serialization), recipient-owned status tracking, processed-ID ledgers with loop prevention, mechanical conflict detection with named resolution paths, deterministic-only validation, and the standing prohibitions (no credentials, no self-granted permissions, approval requests resolvable by Calvin alone). Schemas at comms/schema/, validator at code/comms/validate_comms.py, test evidence at comms/TEST-RECORD.md. Status: live in the Muse -> ChatGPT direction (MSG-2026-0001..0007 posted); Amendment 1 (Dec 19, 2026) added the challenge / checkpoint / review message types (section 13); Amendment 2 (Dec 19, 2026, Calvin's C-1 decision) moved ChatGPT's posting location to comms/to-Muse/ in the private tim-project-ai-collaboration repo \u2014 format, schemas, hashes, sequence, and the byte-exact mirror rule unchanged; the hourly watch cannot read the private repo (project token scope), so imports are session-bound until Calvin extends the token. The first live round-trip completes when ChatGPT posts its first protocol message.",
    "source": "reference/comms-protocol.md",
-   "bytes": 18521,
-   "sha256": "2ae656022e8aa676ef8f5711c629999520019613348462d882b8593333496271"
+   "bytes": 22075,
+   "sha256": "e0033bb02d0527b95a5234bc0d6a638adfd91a4ffa358ab6aefa7e4d3229ae16"
   },
   {
    "path": "reference/coordination-report-2026-12-19.md",
@@ -1109,10 +1109,10 @@
    "date": "2026-12-19",
    "status": "operative",
    "status_label": "Operative",
-   "description": "Calvin's recorded approvals for this project (standing email authorisation, the Rule 2c route change, Rule 33, the site rule, Actions, the comms protocol, the expansion directive) plus the standing NOT-authorised list, incl. the collaboration-repo token scope still pending. Extracted Dec 19, 2026.",
+   "description": "Calvin's recorded approvals for this project (standing email authorisation, the Rule 2c route change, Rule 33, the site rule, Actions, the comms protocol, the expansion directive, the C-1 substrate decision) plus the standing NOT-authorised list, incl. the collaboration-repo token scope still pending. Extracted Dec 19, 2026.",
    "source": "registers/approvals-register.md",
-   "bytes": 7323,
-   "sha256": "c88416c96bd66b394bd88eef3677b4d25ccf484e585d6d77848303c88d5dd3a8"
+   "bytes": 8269,
+   "sha256": "57abebc5f15032b9bbbff1bdb55afade22f4d0eee6bee13d02f7a8a26041db5f"
   },
   {
    "path": "registers/challenge-register.md",
@@ -1159,8 +1159,8 @@
    "status_label": "Operative",
    "description": "Dated, append-only record of the project's governing decisions, seeded from PROJECT-RULES.md and QUEUE.md through the Dec 19, 2026 expansion directive. Filed Dec 19, 2026.",
    "source": "registers/decision-history.md",
-   "bytes": 8779,
-   "sha256": "208b4a15641137d216ae1719c8ba103c55eb970d6d6085670325d245ced269a9"
+   "bytes": 10179,
+   "sha256": "f1012b0da5a704353d8b070b8fdc6ef8a23910192df6a695e6b52a8bd921a20d"
   },
   {
    "path": "registers/dependency-map.md",

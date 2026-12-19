@@ -12,8 +12,21 @@ by reference/comms-protocol.md:
   * every message's sha256 recomputes from the canonical serialization
     (protocol section 7: sha256 field removed, keys sorted recursively,
     compact separators, UTF-8);
-  * message IDs are unique across both directions; per-sender-per-year
-    sequence gaps are reported as warnings;
+  * message identity is the composite (sender, id): IDs are allocated
+    sequentially PER SENDER per year, so the same bare ID issued by two
+    senders denotes two different messages and both may coexist in the
+    merged tree (challenge CG-COMMS-001, Dec 19, 2026). Manifest entries,
+    the processed ledger, and conflict keys are all sender-qualified;
+  * publication classification (protocol Amendment 3, Dec 19, 2026):
+    every message posted after the amendment carries a required
+    "publication" field ("public" | "private"), enforced fail-closed.
+    The sealed messages grandfathered by the amendment (claude
+    MSG-2026-0001..MSG-2026-0007) predate the field and are treated as
+    public. A message classified "private" must never be present in
+    this (operative, public) tree at all -- its presence here is an
+    error, because only public messages are mirrored into this repo;
+  * message IDs show no per-sender-per-year sequence gaps beyond what
+    is reported as warnings;
   * the manifest agrees with the files (one entry per real message,
     matching path and hash, valid status) and with ledger.json
     (processed flags <-> processed_ledger <-> ledger.json, no duplicates);
@@ -64,6 +77,21 @@ REQUIRED_FIELDS = [
     "subject", "body", "references", "depends_on", "assignment_id",
     "status", "sha256", "supersedes",
 ]
+# Amendment 3 (Dec 19, 2026): "publication" is required on every message
+# posted after the amendment and is a permitted field on any message.
+# The sealed messages below predate it and are grandfathered as public;
+# they are never edited (protocol section 7 sealing). Identity is the
+# (sender, id) composite, so the grandfather set is sender-qualified.
+OPTIONAL_FIELDS = ["publication"]
+PUBLICATIONS = {"public", "private"}
+GRANDFATHERED_PUBLIC = {
+    ("claude", f"MSG-2026-{n:04d}") for n in range(1, 8)
+}
+COMPOSITE_RE = re.compile(r"^(claude|chatgpt):MSG-\d{4}-\d{4}$")
+
+
+def composite(sender, mid):
+    return f"{sender}:{mid}"
 ID_RE = re.compile(r"^MSG-\d{4}-\d{4}$")
 ASSIGN_RE = re.compile(r"^ASSIGN-\d{4}-\d{4}$")
 HASH_RE = re.compile(r"^[0-9a-f]{64}$")
@@ -82,10 +110,20 @@ def warn(msg):
 
 
 def canonical_bytes(message):
-    """Protocol section 7 canonical serialization."""
+    """Protocol section 7 canonical serialization.
+
+    allow_nan=False is load-bearing (CG-COMMS-001 follow-up fixtures,
+    Dec 19, 2026): the serializer itself must refuse nonfinite floats,
+    not rely on the input parser having rejected them -- a message
+    constructed programmatically and sealed without parsing would
+    otherwise hash the invalid tokens Infinity/NaN as if they were
+    JSON. Raises ValueError on nonfinite values and UnicodeEncodeError
+    on lone surrogates; callers turn both into validation errors.
+    """
     stripped = {k: v for k, v in message.items() if k != "sha256"}
     return json.dumps(
-        stripped, sort_keys=True, separators=(",", ":"), ensure_ascii=False
+        stripped, sort_keys=True, separators=(",", ":"), ensure_ascii=False,
+        allow_nan=False,
     ).encode("utf-8")
 
 
@@ -101,7 +139,7 @@ def check_message(msg, where):
     for field in REQUIRED_FIELDS:
         if field not in msg:
             err(f"{where}: missing required field '{field}'")
-    extra = set(msg) - set(REQUIRED_FIELDS)
+    extra = set(msg) - set(REQUIRED_FIELDS) - set(OPTIONAL_FIELDS)
     if extra:
         err(f"{where}: unexpected field(s) {sorted(extra)} (schema is closed)")
     mid = msg.get("id")
@@ -147,6 +185,19 @@ def check_message(msg, where):
         err(f"{where}: an assignment message must carry an assignment_id")
     if msg.get("status") not in STATUSES:
         err(f"{where}: status {msg.get('status')!r} not a lifecycle state")
+    # Amendment 3: publication classification, fail-closed for every
+    # message not grandfathered by the amendment.
+    pub = msg.get("publication")
+    if pub is not None and pub not in PUBLICATIONS:
+        err(f"{where}: publication {pub!r} not in {sorted(PUBLICATIONS)} (Amendment 3)")
+    elif pub is None and (msg.get("sender"), mid) not in GRANDFATHERED_PUBLIC:
+        err(f"{where}: missing required field 'publication' -- required on every message "
+            "posted after Amendment 3 (Dec 19, 2026); only the sealed grandfathered "
+            "messages (claude MSG-2026-0001..0007) may omit it")
+    if pub == "private":
+        err(f"{where}: publication is 'private' but the message is present in the operative "
+            "(public) tree -- Amendment 3 mirroring rule: private messages live only in the "
+            "collaboration repository and are never copied here")
     sup = msg.get("supersedes")
     if sup is not None and not (isinstance(sup, str) and ID_RE.match(sup)):
         err(f"{where}: supersedes {sup!r} is neither null nor a message ID")
@@ -154,7 +205,12 @@ def check_message(msg, where):
     if not isinstance(h, str) or not HASH_RE.match(h or ""):
         err(f"{where}: sha256 {h!r} is not a 64-char lowercase hex digest")
     else:
-        actual = canonical_hash(msg)
+        try:
+            actual = canonical_hash(msg)
+        except (ValueError, UnicodeEncodeError) as exc:
+            err(f"{where}: canonical serialization failed ({exc}) -- the message "
+                "cannot be hash-sealed as filed")
+            return mid
         if actual != h:
             err(f"{where}: HASH MISMATCH -- stored {h[:16]}... recomputed {actual[:16]}... (protocol section 7: work on this message halts; file a blocker)")
     return mid
@@ -180,24 +236,54 @@ def _unique_pairs(pairs):
     return result
 
 
+def _reject_lone_surrogates(value, where):
+    """Reject lone UTF-16 surrogates (U+D800..U+DFFF) anywhere in a
+    parsed structure. Python's json parser accepts an escape like
+    \\ud800 and produces a str that cannot be encoded as UTF-8, which
+    otherwise surfaces as an uncaught UnicodeEncodeError inside the
+    canonical serializer (found by the Dec 19, 2026 fixture expansion).
+    Valid surrogate pairs are already combined into one code point by
+    the parser, so any remaining char in the range is lone."""
+    if isinstance(value, str):
+        for ch in value:
+            if 0xD800 <= ord(ch) <= 0xDFFF:
+                raise ValueError(f"lone surrogate U+{ord(ch):04X} in string ({where})")
+    elif isinstance(value, list):
+        for item in value:
+            _reject_lone_surrogates(item, where)
+    elif isinstance(value, dict):
+        for k, v in value.items():
+            _reject_lone_surrogates(k, where)
+            _reject_lone_surrogates(v, where)
+
+
 def load_json(path, where):
     # Strict loading (adopted Dec 19, 2026 from the ChatGPT research repo's
     # quality-gate discipline, coordination report 2026-12-19 §3): Python's
     # json module otherwise accepts NaN/Infinity constants, overflows 1e999
     # to inf, and silently keeps the last of duplicate keys -- none of which
-    # a hash-sealed canonical record may contain.
+    # a hash-sealed canonical record may contain. This is the ONLY read
+    # path in this validator: messages, manifest, and ledger all load
+    # through it (grep-verified, TEST-RECORD section 13).
     try:
-        return json.loads(path.read_text(encoding="utf-8"),
-                          parse_constant=_reject_constant,
-                          parse_float=_finite_float,
-                          object_pairs_hook=_unique_pairs)
+        parsed = json.loads(path.read_text(encoding="utf-8"),
+                            parse_constant=_reject_constant,
+                            parse_float=_finite_float,
+                            object_pairs_hook=_unique_pairs)
+        _reject_lone_surrogates(parsed, where)
+        return parsed
     except Exception as exc:  # noqa: BLE001 - report and continue
         err(f"{where}: cannot parse JSON ({exc})")
         return None
 
 
 def collect_messages(root):
-    """Return (real, examples): dicts id -> (message, relpath)."""
+    """Return (real, examples): dicts (sender, id) -> (message, relpath).
+
+    Identity is the composite (sender, id) (CG-COMMS-001): each sender
+    allocates its own MSG-YYYY-NNNN sequence, so the same bare ID from
+    two senders is two messages, not a duplicate. A duplicate is the
+    same (sender, id) appearing twice."""
     real, examples = {}, {}
     for sub, store, is_example in (
         ("to-chatgpt", real, False),
@@ -216,13 +302,31 @@ def collect_messages(root):
             mid = check_message(msg, rel)
             if mid is None:
                 continue
-            if mid in store:
-                err(f"{rel}: duplicate message ID {mid} (also at {store[mid][1]}) -- IDs are unique across both directions")
+            key = (msg.get("sender"), mid)
+            if key in store:
+                err(f"{rel}: duplicate message identity {composite(*key)} (also at {store[key][1]}) -- the same sender issued this ID twice")
                 continue
             if not is_example and path.name != f"{mid}.json":
                 warn(f"{rel}: filename does not equal <id>.json ({mid}.json expected)")
-            store[mid] = (msg, rel)
+            store[key] = (msg, rel)
     return real, examples
+
+
+def resolve_reference(messages, referrer, target_id):
+    """Resolve a bare message ID referenced by `referrer` to a composite
+    key. A reference normally points at the counterparty's message (an
+    ack, completion, or response answers the other sender), so prefer
+    the message whose sender differs from the referrer's; fall back to
+    the referrer's own message with that ID (depends_on chains). This
+    is what keeps an ack of chatgpt:MSG-2026-0001 from also marking
+    claude:MSG-2026-0001 acknowledged (CG-COMMS-001 fixture, step 4)."""
+    candidates = [k for k in messages if k[1] == target_id]
+    if not candidates:
+        return None
+    for key in candidates:
+        if key[0] != referrer.get("sender"):
+            return key
+    return candidates[0]
 
 
 def check_sequence(messages):
@@ -248,33 +352,52 @@ def check_sequence(messages):
 def check_conflicts(messages):
     assign_claims = {}
     completion_claims = {}
-    failed_hash_ids = set()
-    for msg, rel in messages.values():
+    failed_hash_keys = set()
+    # Pass 1: hash failures and assignment claims (owner attribution in
+    # pass 2 must see every assignment, regardless of file order).
+    for key, (msg, rel) in messages.items():
         stored = msg.get("sha256")
-        if isinstance(stored, str) and HASH_RE.match(stored) and canonical_hash(msg) != stored:
-            failed_hash_ids.add(msg["id"])
+        if isinstance(stored, str) and HASH_RE.match(stored):
+            try:
+                if canonical_hash(msg) != stored:
+                    failed_hash_keys.add(key)
+            except (ValueError, UnicodeEncodeError):
+                failed_hash_keys.add(key)
         aid = msg.get("assignment_id")
-        if not aid:
+        if aid and msg["type"] == "assignment":
+            # Assignment identity is (assigner, assignment_id): each
+            # sender allocates its own ASSIGN sequence (CG-COMMS-001).
+            assign_claims.setdefault((msg["sender"], aid), []).append((msg["id"], rel))
+    # Pass 2: completion claims, attributed to the assignment's owner.
+    for key, (msg, rel) in messages.items():
+        aid = msg.get("assignment_id")
+        if not aid or msg["type"] != "completion":
             continue
-        if msg["type"] == "assignment":
-            assign_claims.setdefault(aid, []).append((msg["id"], rel))
-        if msg["type"] == "completion":
-            completion_claims.setdefault(aid, []).append((msg["id"], rel))
-    for aid, claims in sorted(assign_claims.items()):
+        # The owner is the sender (other than the completer) who issued
+        # an assignment message with this ID. Fall back to the
+        # completer's own scope when no such assignment is in this tree.
+        owners = {s for (s, a) in assign_claims if a == aid and s != msg["sender"]}
+        owner = owners.pop() if len(owners) == 1 else msg["sender"]
+        completion_claims.setdefault((owner, aid), []).append((msg["id"], rel))
+    for (sender, aid), claims in sorted(assign_claims.items()):
         if len(claims) > 1:
-            err(f"CONFLICT: assignment {aid} claimed by {len(claims)} assignment messages: "
+            err(f"CONFLICT: assignment {aid} claimed by {len(claims)} assignment messages from {sender}: "
                 + ", ".join(c[0] for c in claims)
                 + " (protocol section 8: the operative record governs; file a crosswalk-note)")
-    for aid, claims in sorted(completion_claims.items()):
+    for (sender, aid), claims in sorted(completion_claims.items()):
         if len(claims) > 1:
-            err(f"CONFLICT: assignment {aid} completed by {len(claims)} completion messages: "
+            err(f"CONFLICT: assignment {aid} (assigner {sender}) completed by {len(claims)} completion messages: "
                 + ", ".join(c[0] for c in claims))
-    for msg, rel in messages.values():
+    for key, (msg, rel) in messages.items():
         if msg["type"] != "completion":
             continue
         pointed = set(msg.get("depends_on") or [])
         pointed |= {r["value"] for r in msg.get("references", []) if r.get("kind") == "message"}
-        bad = pointed & failed_hash_ids
+        bad = set()
+        for target_id in pointed:
+            resolved = resolve_reference(messages, msg, target_id)
+            if resolved is not None and resolved in failed_hash_keys:
+                bad.add(composite(*resolved))
         if bad:
             err(f"CONFLICT: completion {msg['id']} claims work against hash-failed message(s) "
                 + ", ".join(sorted(bad)) + " -- not credited (protocol section 8)")
@@ -303,36 +426,49 @@ def check_manifest(root, messages):
         if not isinstance(e, dict):
             err(f"{where}: not an object")
             continue
-        for field in ("id", "file", "sha256", "status", "acked_by_recipient", "processed"):
+        for field in ("id", "sender", "file", "sha256", "status", "acked_by_recipient", "processed"):
             if field not in e:
                 err(f"{where}: missing field '{field}'")
         mid = e.get("id")
-        if mid in seen:
-            err(f"{where}: duplicate manifest entry for {mid}")
-        seen[mid] = e
+        sender = e.get("sender")
+        if sender not in SENDERS:
+            err(f"{where}: sender {sender!r} not in {sorted(SENDERS)} -- manifest entries are "
+                "sender-qualified (CG-COMMS-001)")
+            continue
+        key = (sender, mid)
+        if key in seen:
+            err(f"{where}: duplicate manifest entry for {composite(sender, mid)}")
+        seen[key] = e
         if e.get("status") not in STATUSES:
             err(f"{where}: status {e.get('status')!r} not a lifecycle state")
-        if mid not in messages:
-            err(f"{where}: entry for {mid} has no message file in to-chatgpt/ or from-chatgpt/")
+        if key not in messages:
+            err(f"{where}: entry for {composite(sender, mid)} has no message file in to-chatgpt/ or from-chatgpt/")
             continue
-        msg, rel = messages[mid]
+        msg, rel = messages[key]
         if e.get("file") != rel:
             err(f"{where}: file {e.get('file')!r} != actual {rel!r}")
         if e.get("sha256") != msg.get("sha256"):
-            err(f"{where}: manifest hash for {mid} != message hash (manifest is stale or the message changed)")
+            err(f"{where}: manifest hash for {composite(sender, mid)} != message hash (manifest is stale or the message changed)")
         if e.get("direction") == "inbound" and not e.get("source_commit"):
-            err(f"{where}: inbound mirror {mid} carries no source_commit (protocol section 3)")
-    for mid in messages:
-        if mid not in seen:
-            err(f"manifest.json: no entry for posted message {mid} ({messages[mid][1]})")
+            err(f"{where}: inbound mirror {composite(sender, mid)} carries no source_commit (protocol section 3)")
+    for key in messages:
+        if key not in seen:
+            err(f"manifest.json: no entry for posted message {composite(*key)} ({messages[key][1]})")
     # ledger consistency: manifest processed flags <-> processed_ledger <-> ledger.json
+    # Ledger entries are composite strings "sender:MSG-YYYY-NNNN" so a
+    # processed chatgpt message can never be confused with a claude
+    # message of the same bare ID (CG-COMMS-001).
     ledger_list = manifest.get("processed_ledger")
     if not isinstance(ledger_list, list):
         err("manifest.json: processed_ledger must be an array")
         ledger_list = []
+    for item in ledger_list:
+        if not (isinstance(item, str) and COMPOSITE_RE.match(item)):
+            err(f"manifest.json: processed_ledger entry {item!r} is not a composite 'sender:MSG-YYYY-NNNN' identity")
     if len(set(ledger_list)) != len(ledger_list):
         err("manifest.json: processed_ledger contains duplicates -- re-processing a ledgered ID is refused (protocol section 6)")
-    flagged = {e["id"] for e in entries if isinstance(e, dict) and e.get("processed")}
+    flagged = {composite(e["sender"], e["id"]) for e in entries
+               if isinstance(e, dict) and e.get("processed") and e.get("sender") in SENDERS}
     if set(ledger_list) != flagged:
         err(f"manifest.json: processed_ledger {sorted(ledger_list)} != IDs flagged processed {sorted(flagged)}")
     lpath = root / "ledger.json"
@@ -343,49 +479,97 @@ def check_manifest(root, messages):
         if isinstance(ledger, dict):
             lp = ledger.get("processed")
             if not isinstance(lp, list):
-                err("ledger.json: 'processed' must be an array of message IDs")
+                err("ledger.json: 'processed' must be an array of composite 'sender:MSG-YYYY-NNNN' identities")
             else:
+                for item in lp:
+                    if not (isinstance(item, str) and COMPOSITE_RE.match(item)):
+                        err(f"ledger.json: processed entry {item!r} is not a composite 'sender:MSG-YYYY-NNNN' identity")
                 if len(set(lp)) != len(lp):
                     err("ledger.json: duplicate IDs in processed -- re-processing a ledgered ID is refused (protocol section 6)")
                 if set(lp) != set(ledger_list):
                     err("ledger.json processed set != manifest processed_ledger set")
-                for mid in lp:
-                    if mid not in messages:
-                        err(f"ledger.json: processed ID {mid} has no message file")
-                    elif not messages[mid][1].startswith("from-chatgpt/"):
-                        err(f"ledger.json: processed ID {mid} is not an inbound message -- the ledger records messages this keeper received and acted on")
+                for item in lp:
+                    if not (isinstance(item, str) and COMPOSITE_RE.match(item)):
+                        continue
+                    s, mid = item.split(":", 1)
+                    key = (s, mid)
+                    if key not in messages:
+                        err(f"ledger.json: processed identity {item} has no message file")
+                    elif not messages[key][1].startswith("from-chatgpt/"):
+                        err(f"ledger.json: processed identity {item} is not an inbound message -- the ledger records messages this keeper received and acted on")
 
 
 def rebuild_manifest(root, messages):
-    """Protocol section 11 recovery: regenerate manifest.json from files."""
+    """Protocol section 11 recovery: regenerate manifest.json from files.
+
+    Identity is the (sender, id) composite throughout (CG-COMMS-001).
+    References in messages are bare IDs; they are attributed to a
+    composite target with resolve_reference (counterparty preferred),
+    so an ack from claude of MSG-2026-0001 marks chatgpt's message --
+    never claude's own same-numbered one."""
     referenced_by = {}
-    for msg, _rel in messages.values():
+    for key, (msg, _rel) in messages.items():
         targets = set(msg.get("depends_on") or [])
         targets |= {r["value"] for r in msg.get("references", []) if r.get("kind") == "message"}
         if msg.get("supersedes"):
             targets.add(msg["supersedes"])
         for t in targets:
-            referenced_by.setdefault(t, []).append(msg)
+            resolved = resolve_reference(messages, msg, t)
+            if resolved is not None:
+                referenced_by.setdefault(resolved, []).append(msg)
+    # Prior processed state, as composite identities. Sources: the old
+    # manifest's processed flags, its processed_ledger, and ledger.json.
+    # Pre-CG-COMMS-001 records may hold BARE IDs in the ledgers; resolve
+    # each against the tree (inbound preferred -- the ledger records
+    # received messages) so a rebuild never silently drops or
+    # misattributes processed state.
+    def to_composite(item, hint_inbound=False):
+        if isinstance(item, str) and COMPOSITE_RE.match(item):
+            s, m = item.split(":", 1)
+            return (s, m)
+        candidates = [k for k in messages if k[1] == item]
+        if not candidates:
+            return None
+        if hint_inbound:
+            for k in candidates:
+                if messages[k][1].startswith("from-chatgpt/"):
+                    return k
+        return candidates[0] if len(candidates) == 1 else None
+
     old_processed = set()
     old_entries = {}
     mpath = root / "manifest.json"
     if mpath.is_file():
         old = load_json(mpath, "manifest.json (pre-rebuild)")
         if isinstance(old, dict):
-            old_processed = set(old.get("processed_ledger") or [])
             for e in old.get("messages") or []:
                 if isinstance(e, dict) and e.get("id"):
-                    old_entries[e["id"]] = e
+                    esender = e.get("sender")
+                    if esender not in SENDERS:
+                        match = [k for k in messages if k[1] == e["id"]
+                                 and messages[k][1] == e.get("file")]
+                        esender = match[0][0] if match else None
+                    if esender in SENDERS:
+                        old_entries[(esender, e["id"])] = e
+                        if e.get("processed"):
+                            old_processed.add((esender, e["id"]))
+            for item in old.get("processed_ledger") or []:
+                k = to_composite(item, hint_inbound=True)
+                if k is not None:
+                    old_processed.add(k)
     lpath = root / "ledger.json"
     if lpath.is_file():
         ledger = load_json(lpath, "ledger.json (pre-rebuild)")
         if isinstance(ledger, dict):
-            old_processed |= set(ledger.get("processed") or [])
+            for item in ledger.get("processed") or []:
+                k = to_composite(item, hint_inbound=True)
+                if k is not None:
+                    old_processed.add(k)
     entries = []
-    for mid in sorted(messages):
-        msg, rel = messages[mid]
+    for key in sorted(messages, key=lambda k: (k[1], k[0])):
+        msg, rel = messages[key]
         direction = "outbound" if rel.startswith("to-") else "inbound"
-        referrers = referenced_by.get(mid, [])
+        referrers = referenced_by.get(key, [])
         status = "posted"
         if any(r["type"] == "completion" for r in referrers):
             status = "completed"
@@ -394,27 +578,28 @@ def rebuild_manifest(root, messages):
         elif msg.get("status") in STATUSES and direction == "outbound":
             status = msg["status"]
         entries.append({
-            "id": mid,
+            "id": key[1],
+            "sender": key[0],
             "file": rel,
             "sha256": msg["sha256"],
             "status": status,
             "direction": direction,
             # Import provenance is not a status: preserve it from the old
             # manifest when it exists, rather than discarding it in recovery.
-            "source_commit": old_entries.get(mid, {}).get("source_commit"),
+            "source_commit": old_entries.get(key, {}).get("source_commit"),
             "acked_by_recipient": any(r["type"] == "ack" for r in referrers)
-            or bool(old_entries.get(mid, {}).get("acked_by_recipient")),
-            "processed": mid in old_processed,
+            or bool(old_entries.get(key, {}).get("acked_by_recipient")),
+            "processed": key in old_processed,
         })
     from datetime import datetime, timezone
     manifest = {
         "messages": entries,
-        "processed_ledger": sorted(old_processed),
+        "processed_ledger": sorted(composite(*k) for k in old_processed),
         "last_updated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
     mpath.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"manifest rebuilt from {len(entries)} message file(s); "
-          f"processed ledger preserved ({len(old_processed)} ID(s)). "
+          f"processed ledger preserved ({len(old_processed)} identity(ies)). "
           "NOTE: rebuild is lossy for in-progress/blocked states -- re-derive them "
           "from the partner manifest and file a crosswalk-note (protocol section 11). "
           "Inbound source_commit provenance is NOT recoverable from message files: "

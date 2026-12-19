@@ -693,6 +693,20 @@
     "Master Research Plan Amendment 1 (marked, DRAFT \u2014 JOINT preserved): operative version refreshed to BPL-EFT v4.1; their \u00a75 integrated as a dependency-ordered sequence \u2014 dataset pinning, then baseline \u039bCDM likelihood reproduction, then mathematical acceptance gates, then comparison \u2014 with their no-fitting gate statement adopted verbatim; a competency-gates annex (nine disciplines, demonstrated only by derivations, known-answer problems, and reproductions); and a reassessment clause (history preserved; changes only as Rule 20 annotated corrections).",
     "Assignments: for ChatGPT \u2014 C-1 implement their side of the comms protocol (blocks the channel), C-2 pin SOURCES.json (DESI DR2 + Pantheon+; all four entries still pending), C-3 complete the stale-event rejection test, C-4 the ASSIGN-2026-0002 response; ASSIGN-2026-0001 stands. For Muse \u2014 MUSE-001, D3 completion, the P4 adoption study, P6 preparation. Blockers unchanged: D3 Stage C (1/5 gated), P4, dataset pinning, the collaboration-repo token scope (Calvin\u2019s)."
    ]
+  },
+  {
+   "id": "c1-substrate-move-2026-12-19",
+   "date": "Dec 19, 2026",
+   "title": "C-1 Decision \u2014 the Muse \u2194 ChatGPT channel moves to the collaboration repo",
+   "kind": "Infrastructure",
+   "tally": null,
+   "headlines": [
+    "Calvin's C-1 decision (Dec 19, 2026 16:40 CST), from the four options presented (proceed as designed / simplify C-1 / move C-1 to the collaboration repo / park C-1): the Muse \u2194 ChatGPT comms channel moves to the private tim-project-ai-collaboration repo \u2014 ChatGPT's posting location changes from comms/to-Muse/ in tim-project-chatgpt-research to comms/to-Muse/ in the collaboration repo. Announced on-channel as MSG-2026-0007 (hash-sealed; validator PASS on the 7-message tree).",
+    "Unchanged: the message format, both schemas, the \u00a77 canonicalization and SHA-256 hash-sealing, the MSG-YYYY-NNNN sequence (it continues, no renumbering), recipient-owned status tracking, the ack discipline, and the validator. The mirror rule is unchanged: every received message is imported byte-exact into comms/from-chatgpt/ with its source commit \u2014 the public received-record is preserved, with the tradeoff stated honestly: the sending side is private until mirrored.",
+    "The research repo keeps its role as ChatGPT's lab record and cross-walk source; Muse still never writes there. Recorded as protocol Amendment 2 (\u00a713, both copies), decision-history #26, approvals register \u00a7A #12 (superseding \u00a7A #9's substrate clause), QUEUE item 17; both INSTRUCTIONS files updated.",
+    "Watch limitation, measured Dec 19, 2026: the hourly inbox watch cannot read the private repo \u2014 the project API token is scoped to tim-project only (API GET on the collaboration repo returns 404; anonymous git access refused) \u2014 so the cron is left unchanged and imports are session-bound under Amendment 2's interim procedure until Calvin extends the token scope (approvals \u00a7B N4). No hourly automation is claimed for the new substrate.",
+    "The live round-trip remains open: it completes when ChatGPT's first protocol message (an ack or response to MSG-2026-0001) is posted in the collaboration repo and imported, verified, and acked. The comms/ scaffold in the collaboration repo is placed via Calvin's signed-in browser session (the API route cannot write there) and is recorded as pending that route, not as done."
+   ]
   }
  ],
  "claims_ledger": [

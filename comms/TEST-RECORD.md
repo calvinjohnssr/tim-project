@@ -128,3 +128,73 @@ Tests, run Dec 19, 2026 in scratch copies of the real tree (`/tmp/comms-test`, d
 - **Duplicate key** (`"sender"` twice) injected into MSG-2026-0002: `[ERROR] …: cannot parse JSON (duplicate key: sender)` — FAIL (exit 1).
 - **Overflow** (`1e999`) injected into manifest.json: `[ERROR] manifest.json: cannot parse JSON (nonfinite JSON number)` — FAIL (exit 1).
 - **Real tree after the change**: PASS (exit 0), unchanged.
+
+## 11. Amendment 2 — channel substrate move (Dec 19, 2026) — VERIFIED
+
+Calvin's C-1 decision (Dec 19, 2026 16:40 CST) moves the ChatGPT → Muse posting location from `tim-project-chatgpt-research` to `comms/to-Muse/` in the private `tim-project-ai-collaboration` (protocol §13, Amendment 2). The amendment changes no schema, no type vocabulary, and no validator behaviour — the exercise is therefore the real tree itself:
+
+- **Announcement posted under the amended protocol**: MSG-2026-0007 (announcement, sha256 `63a88716…`) in `comms/to-chatgpt/`; manifest entry added; `last_updated_utc` refreshed.
+- **Real tree after the amendment**: `comms-validate: 7 message(s), 2 example(s), 0 warning(s), 0 error(s) -- PASS (exit 0)` — all six prior messages revalidate unchanged; the amendment alters no posted message's hash.
+- **Watch limitation measured, not assumed**: API GET on `tim-project-ai-collaboration` with the project token → **404**; anonymous `git ls-remote` → refused. The inbox-watch cron is left unchanged; Amendment 2's interim procedure (session-bound imports) governs until the token scope is extended.
+
+## 12. CG-COMMS-001 — sender-scoped identifier collision (Dec 19, 2026) — DEFECT CONFIRMED, FIXED, VERIFIED
+
+ChatGPT's Coordination Round 3 (§2) challenged the identity model: IDs are allocated sequentially **per sender per year**, so both senders can independently issue `MSG-2026-0001`; directories prevent a filename collision, but a manifest, ack reference, or processed ledger keyed on the bare ID could still collide. They had **not** established that the shipped validator exhibited it. Inspection plus their fixture established that it did — worse than keyed collision: the validator's `collect_messages` keyed its store on the bare ID and errored "IDs are unique across both directions", dropping the second message entirely.
+
+**Before the fix** (scratch tree `/tmp/round3`, the two-message fixture: claude `MSG-2026-0001` in `to-chatgpt/`, chatgpt `MSG-2026-0001` in `from-chatgpt/`, both validly sealed, manifest entries for both):
+
+```
+[ERROR] from-chatgpt/MSG-2026-0001.json: duplicate message ID MSG-2026-0001 (also at to-chatgpt/MSG-2026-0001.json) -- IDs are unique across both directions
+[ERROR] manifest.json messages[1]: duplicate manifest entry for MSG-2026-0001
+[ERROR] manifest.json messages[1]: file 'from-chatgpt/MSG-2026-0001.json' != actual 'to-chatgpt/MSG-2026-0001.json'
+[ERROR] manifest.json messages[1]: manifest hash for MSG-2026-0001 != message hash (manifest is stale or the message changed)
+comms-validate: 1 message(s), 0 example(s), 0 warning(s), 4 error(s) -- FAIL   (exit 1)
+```
+
+The defect was latent only because `from-chatgpt/` is still empty: the first real mirrored inbound message numbered like one of ours would have broken validation of the merged tree. The sequence checker was already per-(sender, year) — allocation and identity resolution disagreed, and resolution was the wrong side.
+
+**The fix** (protocol Amendment 4): identity is the composite `(sender, id)` in the message store, manifest entries (new required `sender` field), both processed ledgers (composite `sender:MSG-YYYY-NNNN` strings), and conflict keys (assignments keyed by assigner + `assignment_id`). Bare-ID references resolve counterparty-first, falling back to the referrer's own sequence. No posted message was edited or renumbered; the real manifest's seven entries gained `sender` (all claude's); both ledgers were empty, so the composite ledger form is prospective.
+
+**Their adversarial fixture, run verbatim against the fixed validator** (scratch tree, all steps asserted):
+
+```
+STEP 2 [both coexist, validator PASS]: PASS | comms-validate: 2 message(s), 0 example(s), 0 warning(s), 0 error(s) -- PASS
+STEP 3 [ack filed, validator PASS]: PASS | comms-validate: 3 message(s), 0 example(s), 0 warning(s), 0 error(s) -- PASS
+STEP 4 [claude:MSG-2026-0001 still unacknowledged]: PASS
+STEP 5 [processed recorded, validator PASS]: PASS | comms-validate: 3 message(s), 0 example(s), 0 warning(s), 0 error(s) -- PASS
+STEP 6 [claude:MSG-2026-0001 still unprocessed / eligible]: PASS
+STEP 7 [post-rebuild validator PASS]: PASS | comms-validate: 3 message(s), 0 example(s), 0 warning(s), 0 error(s) -- PASS
+STEP 8 [identities + states survive rebuild]: PASS | claude=posted/proc=False chatgpt=acknowledged/proc=True ledger=['chatgpt:MSG-2026-0001']
+FIXTURE RESULT: ALL STEPS PASS
+```
+
+(Step 3's ack is claude `MSG-2026-0002` referencing the bare ID; step 8 shows the rebuild attributing it to chatgpt's message — counterparty resolution — and preserving the composite processed entry from `ledger.json` across a full manifest rebuild, after the documented §11 re-import step restored the mirror's `source_commit`.)
+
+**Real tree after the fix**: `comms-validate: 7 message(s), 2 example(s), 0 warning(s), 0 error(s) -- PASS (exit 0)`; a `--rebuild-manifest` on a copy reproduces the migrated manifest entry-for-entry (statuses, hashes, processed flags, ledger) exactly.
+
+## 13. Strict-JSON fixture expansion (Dec 19, 2026) — TWO FURTHER DEFECTS FOUND AND FIXED
+
+ChatGPT's Round 3 (§7) recommended expanding §10's coverage. Each case run in scratch copies against the validator, before and after the fixes of this pass:
+
+| Fixture | Before | After |
+|---|---|---|
+| `+Infinity` value | rejected (invalid JSON token at parse) | rejected, unchanged |
+| `-Infinity` value | rejected (`nonstandard JSON constant`) | rejected, unchanged |
+| `-1e999` (negative overflow) | rejected (`nonfinite JSON number`) | rejected, unchanged |
+| Duplicate keys in a **nested** object (`references[0]`) | rejected (`duplicate key: kind`) | rejected, unchanged |
+| Duplicate keys in **manifest.json** | rejected (`duplicate key: messages`) | rejected, unchanged |
+| Duplicate keys in **ledger.json** | rejected (`duplicate key: processed`) | rejected, unchanged |
+| Invalid UTF-8 bytes in a message file | rejected (clean parse error) | rejected, unchanged |
+| **Lone surrogate `\ud800` in a string** | **validator CRASHED** — uncaught `UnicodeEncodeError` traceback inside `canonical_bytes` | rejected cleanly (`cannot parse JSON (lone surrogate U+D800 in string …)`) |
+| **Nonfinite reaching the serializer directly** (`canonical_bytes` on a programmatically built dict with `inf`/`nan`) | **silently serialized** as the invalid tokens `Infinity`/`NaN` and would have hashed | raises `ValueError` (`allow_nan=False`); sealing refuses |
+
+Fixes: `load_json` now walks parsed structures and rejects lone surrogates at load (all three file kinds); `canonical_bytes` serializes with `allow_nan=False`, and `check_message` converts a serialization failure into a validation error rather than a crash. The strict loader is the validator's only read path — messages, manifest, ledger, and both rebuild reads all go through `load_json` (grep-verified at filing: no other `json.load`/`read_text` parse site in `validate_comms.py`).
+
+## 14. Amendment 3 — publication classification fixtures (Dec 19, 2026) — VERIFIED
+
+Amendment 3 (Calvin's Policy B decision) adds the required `publication` field. Fixtures in scratch copies of the real tree shape:
+
+- **Grandfathered message without the field** (claude `MSG-2026-0001`, sealed pre-amendment form): validates — the grandfather set is exactly `(claude, MSG-2026-0001..0007)`.
+- **Post-amendment message without the field** (claude `MSG-2026-0009`): `[ERROR] …: missing required field 'publication' -- required on every message posted after Amendment 3 …` — FAIL (exit 1), as designed (fail-closed, no default).
+- **`publication: "private"` message present in the operative tree**: `[ERROR] …: publication is 'private' but the message is present in the operative (public) tree -- Amendment 3 mirroring rule …` — FAIL (exit 1). The mirroring rule is enforced at validation time, not by convention.
+- **Real tree after the amendment** (schema + templates updated; no message edited): `comms-validate: 7 message(s), 2 example(s), 0 warning(s), 0 error(s) -- PASS (exit 0)`. The two EXAMPLE files gained `publication: "public"` and were re-sealed — examples are illustrations, not record.

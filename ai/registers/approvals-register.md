@@ -20,6 +20,7 @@
 | 9 | Dec 18, 2026 23:45 CST | **Comms protocol authorization:** persistent GitHub-based Muse ↔ ChatGPT communication protocol, on two substrates only — `tim-project` (public, authoritative; Muse writes) and `tim-project-chatgpt-research` (public; ChatGPT writes, Muse reads, never writes) | Calvin's authorization relayed Dec 18, 2026 23:45 CST. QUEUE.md item 10; `reference/comms-protocol.md` header |
 | 10 | Dec 19, 2026 10:20 CST | **Inbox watch approval:** hourly automatic watch of the ChatGPT inbox repo — verify hash/schema, import byte-exact, ack, silent if nothing new, reports 5 AM–10 PM, never writes ChatGPT's repo or emails Tim | Calvin, Dec 19, 2026 ("Start the automatic inbox watch"), time as briefed (10:20 CST) |
 | 11 | Dec 19, 2026 | **This infrastructure expansion directive:** standalone research registers for the Tim Project, extracted from the existing record, no new facts (Phases including this B2 batch) | Calvin, Dec 19, 2026, as briefed |
+| 12 | Dec 19, 2026 16:40 CST | **C-1 substrate decision:** the comms channel's ChatGPT → Muse direction moves from `tim-project-chatgpt-research` to the private `tim-project-ai-collaboration` repo (protocol Amendment 2; announced as MSG-2026-0007). Message format, schemas, hash-sealing, ID sequence, validator, and the byte-exact mirror rule are unchanged; the research repo remains ChatGPT's lab record / cross-walk source and Muse still never writes there. Supersedes the substrate clause of §A #9. NOT included in this decision: the token-scope extension that would let the hourly watch read the private repo — that remains pending (§B N4); until it lands, imports are session-bound per the interim procedure in Amendment 2 | Calvin, Tim chat, Dec 19, 2026 16:40 CST — chose "Move C-1 to the collaboration repo" from the four options presented (proceed as designed / simplify / move / park). QUEUE.md item 17; decision-history #26 |
 
 ## B. Standing NOT-authorized list
 
@@ -38,6 +39,6 @@ These are recorded limits in the sources / current instruction — not approvals
 
 ## Counts
 
-- Approvals/authorizations in §A: **11**
+- Approvals/authorizations in §A: **12**
 - Standing NOT-authorized entries in §B: **8**
-- **Total: 19 entries**
+- **Total: 20 entries**

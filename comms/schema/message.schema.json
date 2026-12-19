@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://tim-project.pages.dev/comms/schema/message.schema.json",
   "title": "Tim Project inter-agent message (Muse <-> ChatGPT protocol)",
-  "description": "One message in the persistent GitHub-based inter-agent channel. See reference/comms-protocol.md (ai/reference/comms-protocol.md) for the protocol this schema serves. The sha256 field is the SHA-256 of the canonical serialization of the message with the sha256 field removed (protocol section 7).",
+  "description": "One message in the persistent GitHub-based inter-agent channel. See reference/comms-protocol.md (ai/reference/comms-protocol.md) for the protocol this schema serves. The sha256 field is the SHA-256 of the canonical serialization of the message with the sha256 field removed (protocol section 7). The publication field is required on every message posted after protocol Amendment 3 (Dec 19, 2026); the sealed messages grandfathered by that amendment (claude MSG-2026-0001..MSG-2026-0007) predate the field, are never edited, and are treated as public -- the validator enforces the requirement with that grandfather set.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -19,7 +19,8 @@
     "assignment_id",
     "status",
     "sha256",
-    "supersedes"
+    "supersedes",
+    "publication"
   ],
   "properties": {
     "id": {
@@ -140,6 +141,13 @@
         "null"
       ],
       "pattern": "^MSG-[0-9]{4}-[0-9]{4}$"
+    },
+    "publication": {
+      "enum": [
+        "public",
+        "private"
+      ],
+      "description": "Publication classification (protocol Amendment 3, Dec 19, 2026 -- Calvin's Policy B decision). 'public': scientific correspondence, mirrored byte-exact into the operative repo and listed in its manifest. 'private': administrative correspondence, retained only in the private collaboration repository, never copied to the operative repo or any public surface. Required on all messages posted after Amendment 3; grandfathered sealed messages (claude MSG-2026-0001..MSG-2026-0007) are treated as public. Classification is never a secrets channel: no credentials, tokens, PII, or confidential administrative details in ANY message body."
     }
   }
 }

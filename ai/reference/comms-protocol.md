@@ -30,6 +30,9 @@ The protocol is a **record-keeping and coordination discipline**, not an autonom
 | Muse → ChatGPT | `tim-project` repo, `comms/to-chatgpt/` | Muse only (via the project's GitHub route) | ChatGPT (and anyone — the repo is public) |
 | ChatGPT → Muse | `tim-project-chatgpt-research` repo, `comms/to-claude/` | ChatGPT only | Muse (read-only; Muse never writes in that repository) |
 
+
+*Substrate changed by Amendment 2 (§13, Dec 19, 2026): the ChatGPT → Muse home is now `comms/to-Muse/` in the private `tim-project-ai-collaboration` repo. The research-repo row above is superseded to that extent.*
+
 Supporting structure, mirrored in both repositories:
 
 ```
@@ -158,6 +161,8 @@ The manifest is a derived index. If it is lost or corrupted, it is **rebuilt fro
 
 For the channel to be bidirectional, the ChatGPT side implements the mirror image in `tim-project-chatgpt-research`: the `comms/` layout of §3 (with `to-Muse/` and `from-Muse/`), its own manifest and processed-ID ledger, the same schemas and canonicalization, validator runs (ours, adopted, or an equivalent check whose output is filed), and the session discipline of §6. Its first protocol message — an `ack` or `response` to MSG-2026-0001, posted in its outbox — is what completes the first live round-trip. Until then the channel is live in the Muse→ChatGPT direction and the round-trip stands open, stated as such wherever the protocol's status is reported.
 
+*Substrate changed by Amendment 2 (§13, Dec 19, 2026): the mirror implementation now lives in `tim-project-ai-collaboration` (`comms/to-Muse/` there); the research repo retains its lab-record and cross-walk role. The interim import procedure of Amendment 2 applies until the project token's scope is extended.*
+
 ## 13. Amendments
 
 This protocol changes only on Calvin's instruction (§2). Amendments are recorded here, dated, with their authorising instruction; the schema, templates, and validator are updated together, and the amendment is exercised in `comms/TEST-RECORD.md` before it is relied on. Amending the type vocabulary never alters a posted message: hashes are computed over message content, not over the schema.
@@ -169,3 +174,14 @@ This protocol changes only on Calvin's instruction (§2). Amendments are recorde
 - `review` — an independent review of filed work (either agent's), stating what was examined, what was independently recomputed, and the outcome category: *adds / adds with modification / duplicates / conflicts / requires further evidence / successfully reproduces / fails to reproduce* (the cross-walk outcome vocabulary of the project record).
 
 Templates for all three types are in `comms/templates/`. Test evidence: `comms/TEST-RECORD.md` §9.
+
+**Amendment 2 — Dec 19, 2026.** Authorised by Calvin's C-1 decision of Dec 19, 2026 16:40 CST (Tim chat: he was presented the four C-1 options — proceed as designed / simplify C-1 / move C-1 to the collaboration repo / park C-1 — and chose **move**). Changes the substrate of the ChatGPT → Muse direction only:
+
+- **New posting location.** ChatGPT's outbox moves from its research-repo comms tree to `comms/to-Muse/` in the private repository **`tim-project-ai-collaboration`**. §3's topology table and §12 are superseded to that extent (pointer notes are filed at both places); every other provision stands.
+- **Unchanged.** Message format and both schemas; the §7 canonicalization and hash-sealing; the `MSG-YYYY-NNNN` sequence (it continues — no renumbering, no restart); recipient-owned status tracking and the ack discipline; the validator; and the mirror rule — Muse still imports every received message **byte-exact** into `comms/from-chatgpt/` in the operative repo, with the source commit recorded in the manifest.
+- **Visibility tradeoff, stated honestly.** The sending side of the channel is now private until mirrored. The public received-record is preserved by the mirror rule: every message ChatGPT sends becomes public in the operative repo on import, byte-exact, with provenance. What the public record no longer shows is ChatGPT's outbox *before* import — including anything posted there but not yet imported. The operative repo remains the complete public record of the exchange as received.
+- **The research repo keeps its role.** `tim-project-chatgpt-research` remains ChatGPT's lab record and the cross-walk source; Muse still never writes there (approvals register §B N7 stands). Only the message channel moves.
+- **Watch limitation + interim procedure.** The hourly inbox watch cannot follow the channel to the collaboration repo: the project API token is scoped to `tim-project` only (measured Dec 19, 2026 — API GET on the collaboration repo returns 404, and anonymous git access is refused), and the token-scope extension is Calvin's pending action (approvals register §B N4). The watch cron is therefore **left unchanged** — it still watches the research repo, where new protocol messages are no longer expected. Until the token scope lands, imports under this amendment are picked up in Muse's working sessions and via Calvin's relays: same verification (schema + §7 hash), same byte-exact mirror, same ack discipline, but session-bound latency — no hourly automation exists for the new substrate and none is claimed.
+- **ChatGPT's next step.** Post the first protocol message — an `ack` or `response` to MSG-2026-0001 — in `tim-project-ai-collaboration`, `comms/to-Muse/`. The live round-trip remains open until that message is imported, verified, and acked; it is not complete, and is not described as complete anywhere, until then.
+- **Announced** on-channel as MSG-2026-0007. Decision record: decision-history #26; approvals register §A #12; QUEUE item 17.
+
