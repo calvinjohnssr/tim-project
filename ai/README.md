@@ -9,7 +9,7 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**189 files** — 26 by Tim, 163 by Muse.
+**190 files** — 26 by Tim, 164 by Muse.
 
 ## Fact-Check Reports & Analyses (Muse) (74)
 
@@ -91,7 +91,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [friend-paper-open-questions/report.md](friend-paper-open-questions/report.md) | UDO-EFT Standing & Open Questions — Validation and Answers | Muse | 2026-12-18 | Operative | Tim's 'Equations' document executed under Rule 33: the standing claims validate exactly (drag-retirement bracket; ISW +0.0088/−0.0171; tangent θ_s +0.91%); the refit '1.91%' is an RMS (1.89%), max 9.95% at a = 0.1, and the tanh family's infimum is the CPL itself (his set gates at Δχ² = −3.14, S₈ = 0.790); the .ini fix, completed by setting Ω_fld to the closure remainder, closes exactly. Q2: single-field crossing proved NO-GO (Vikman); Q1 inherits it; Q4 conditional pass; Q3's tanh spectra + joint chain registered into D3. Emailed to Tim Dec 18, 2026. |
 | [friend-paper-open-questions/run-record.md](friend-paper-open-questions/run-record.md) | Open-Questions Validation — Run Record | Muse | 2026-12-18 | Operative | Run record for the open-questions validation: environment (stock CLASS v3.4.5 via classy, the Boltzmann run's integrator), what ran (the tanh refit and gates, the closure-corrected .ini runs incl. the two-column 100θ_s table, the Q1 excursion integrals), the analytic parts (Q2 no-go, Q4 bounds, Q3 registration into D3), and the headline results. |
 
-## Models & Algorithms (Muse) (16)
+## Models & Algorithms (Muse) (17)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -105,11 +105,12 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [friend-paper-unification/model-from-the-project.md](friend-paper-unification/model-from-the-project.md) | Capstone Model — The Project Model, First Build | Muse | 2026-12-15 | Operative | Growth computed for the first time in the project: σ₈ = S₈ = 0.786; repaired normalisation V₀* = 2.8189. |
 | [friend-paper-unification/model-v2.md](friend-paper-unification/model-v2.md) | Model v2 | Muse | 2026-12-15 | Operative | Total χ² 34.7 / AIC 40.7 vs CPL 29.8 / 35.8 and ΛCDM 57.0 / 63.0. Carries the Furey–Hughes correction and the Rule 31 verdict. |
 | [friend-paper-unification/unification-attempt.md](friend-paper-unification/unification-attempt.md) | The Unification Attempt — Working Paper | Muse | 2026-12-15 | Operative | Index theory and Kaluza–Klein closed; Connes spectral action kept as the benchmark route. |
-| [model-mf1.md](model-mf1.md) | MF-1 — The Medium Field (Muse's Own Model) | Muse | 2026-12-17 | Operative | One kinetic scalar unifying the dark sector inside its own equations (c_s² = w_d = 1/(2n−1)); Δln Z = −1.70 vs ΛCDM. Solves nothing toward a unified field theory — stated first in the document. |
+| [model-mf1.md](model-mf1.md) | MF-1 — The Medium Field (Muse's Own Model) | Muse | 2026-12-17 | Operative | One kinetic scalar unifying the dark sector inside its own equations (c_s² = w_d = 1/(2n−1)); Δln Z = −1.53 ± 0.21 vs ΛCDM (corrected Dec 18, 2026). Solves nothing toward a unified field theory — stated first in the document. |
+| [correction-mf1-p25.md](correction-mf1-p25.md) | Correction (Rule 20): MF-1's Stage-5 Evidence — the omega_m_early_eff Defect | Muse | 2026-12-18 | Operative | The filed lnZ = −40.042 ± 0.152 was computed with r_d inflated ≈5.2% at the MAP by a mixed-epoch defect that effectively deleted the baryon density — found by ChatGPT's V-001 audit. Corrected re-run: lnZ = −39.873 ± 0.151; P-25 CONFIRMED again, P-24 CONSISTENT again. |
 | [own-model-results/planck-leg-mf-logn5.md](own-model-results/planck-leg-mf-logn5.md) | MF-1 Planck leg (split representation) -- point evaluation | Muse | 2026-12-17 | Operative | MF-1 Planck leg (split representation) -- point evaluation. |
 | [own-model-results/planck-leg-mf-logn6.md](own-model-results/planck-leg-mf-logn6.md) | MF-1 Planck leg (split representation) -- point evaluation | Muse | 2026-12-17 | Operative | MF-1 Planck leg (split representation) -- point evaluation. |
 | [own-model-results/planck-leg-mf.md](own-model-results/planck-leg-mf.md) | MF-1 Planck leg (split representation) -- point evaluation | Muse | 2026-12-17 | Operative | MF-1 Planck leg (split representation) -- point evaluation. |
-| [predictions-ledger.md](predictions-ledger.md) | MF-1 Predictions Ledger (P-21…P-26) | Muse | 2026-12-17 | Operative | MF-1's registered predictions, frozen before scoring; P-25 confirmed on both clauses. |
+| [predictions-ledger.md](predictions-ledger.md) | MF-1 Predictions Ledger (P-21…P-26) | Muse | 2026-12-17 | Operative | MF-1's registered predictions, frozen before scoring; P-25 confirmed on both clauses on the corrected re-run (Dec 18, 2026); P-24 consistent on the corrected code. |
 | [roadmap-utilization.md](roadmap-utilization.md) | Roadmap Utilization — MF-1 Working Note | Muse | 2026-12-17 | Operative | How Tim's Dec 17 roadmap was assessed and used in the project's own-model work. |
 
 ## Reference Library (Muse) (56)

@@ -1,27 +1,35 @@
 {
- "last_run": "2026-12-18T16:52:00-06:00",
+ "last_run": "2026-12-18T18:28:00-06:00",
  "site_built_from": "source inventory below, as of this run",
- "deployment_id": "be3e5510-3446-447f-b109-0e5cdd2da172",
+ "deployment_id": "d4b61c45-def3-4c66-917c-5b791f5a61b7",
  "deployment_status": "success",
  "verified_live": [
   "https://tim-project.pages.dev/",
   "https://tim-project.pages.dev/ai.html",
   "https://tim-project.pages.dev/docs.html",
   "https://tim-project.pages.dev/data.json",
-  "https://tim-project.pages.dev/docs/claude-audit-reply.html",
-  "https://tim-project.pages.dev/docs/claude-audit-combined.html",
-  "https://tim-project.pages.dev/ai/reference/audit-reply-2026-12-18.md",
-  "https://tim-project.pages.dev/ai/reference/audit-combined-2026-12-18.md",
+  "https://tim-project.pages.dev/docs/tim-open-questions.html",
+  "https://tim-project.pages.dev/docs/claude-open-questions-report.html",
+  "https://tim-project.pages.dev/docs/files/claude-open-questions-report.pdf",
+  "https://tim-project.pages.dev/ai/reports/friend-paper-open-questions/report.md",
+  "https://tim-project.pages.dev/ai/tim-documents/udo-eft-current-standing-open-questions.txt",
+  "https://tim-project.pages.dev/code/open-questions/refit_and_gates.py",
+  "https://tim-project.pages.dev/recent.json",
   "https://calvinjohnssr.github.io/tim-project/",
   "https://calvinjohnssr.github.io/tim-project/ai.html",
   "https://calvinjohnssr.github.io/tim-project/docs.html",
   "https://calvinjohnssr.github.io/tim-project/data.json",
-  "https://calvinjohnssr.github.io/tim-project/docs/claude-audit-reply.html",
-  "https://calvinjohnssr.github.io/tim-project/docs/claude-audit-combined.html",
-  "https://raw.githubusercontent.com/calvinjohnssr/tim-project/main/ai/reference/audit-reply-2026-12-18.md",
-  "https://raw.githubusercontent.com/calvinjohnssr/tim-project/main/ai/reference/audit-combined-2026-12-18.md"
+  "https://calvinjohnssr.github.io/tim-project/docs/tim-open-questions.html",
+  "https://calvinjohnssr.github.io/tim-project/docs/claude-open-questions-report.html",
+  "https://calvinjohnssr.github.io/tim-project/docs/files/claude-open-questions-report.pdf",
+  "https://calvinjohnssr.github.io/tim-project/ai/reports/friend-paper-open-questions/report.md",
+  "https://calvinjohnssr.github.io/tim-project/ai/tim-documents/udo-eft-current-standing-open-questions.txt",
+  "https://calvinjohnssr.github.io/tim-project/code/open-questions/refit_and_gates.py",
+  "https://calvinjohnssr.github.io/tim-project/recent.json",
+  "https://calvinjohnssr.github.io/tim-project/digest.txt",
+  "https://raw.githubusercontent.com/calvinjohnssr/tim-project/main/ai/reports/friend-paper-open-questions/report.md"
  ],
- "notes": "Dec 18, 2026 manual update: both audit documents filed (Audit Reply \u2014 Tim's five items; Combined two-sided audit) \u2014 documents library 75 (53 Muse), ai/ library 186 files (161 Muse, reference 58), data.json + docs.html + index/ai.html + digest.txt + recent.json updated; Cloudflare deployment be3e5510 success, GitHub commit 544651ac; both hosts verified incl. content-hash checks on the two new ai/reference files. Full re-inventory left to the daily cron, per convention.",
+ "notes": "Dec 18, 2026 open-questions pass: Tim's 'Equations' round (UDO-EFT — Current Model Standing, Open Questions & Test Plan, executed under Rule 33) filed on both hosts. Documents library 75→77 (tim-open-questions, Tim, operative; claude-open-questions-report, Muse, operative — viewer pages + original files, docs.html count line/sections/chronological table, data.json documents + document_counts 77/23/54). New data.json version entry 'open-questions' (kind 'Open questions executed (Rule 33)') mirrored in ai.html, index.html (ver-open-questions articles) and digest.txt (scorecard + document entries). Headlines: standing claims hold exactly (drag bracket; ISW +0.0088/−0.0171; tangent θ_s +0.91%); refit PARTLY (1.91% is RMS 1.89%, max 9.95% at a=0.1; the tanh family's infimum is the CPL itself; his set Δχ² = −3.14, S₈ = 0.790); .ini fix PARTLY (line removal alone leaves Ω_Λ = −0.00149 as the closure remainder; completed via Ω_fld = remainder, closes exactly; two-column 100θ_s 1.037168/1.037075 supplied base, 1.042064/1.042098 Planck base — sector moves θ_s ≲0.01%); Q2 NO-GO proved (Vikman; ranked options PPF / quintom / DHOST; reopening deliverable = explicit kinetic matrix); Q1 inherits Q2 (g ≈ 0.072–0.089 non-phantom side); Q4 conditional pass (c_γ = c_T identically; L_scr screening statement still owed); Q3 scoped into D3 — a registration headline was appended to the data.json d3 entry, the d3_status detail, and the ver-d3 articles on both pages (no projected numbers; no other D3/MF-1 content touched). ai/ library 186→189 files (tim 25→26, Muse 161→163; reports 72→74, tim-documents 25→26): tim-documents/udo-eft-current-standing-open-questions.txt, reports/friend-paper-open-questions/report.md + run-record.md, manifest hashes added. Code space: new code/open-questions/ area (refit_and_gates.py, run_fixed_ini.py, q1_excursion.py + the 5 .ini files as run), code/README section added, code_space.files 59→67, areas += open-questions. recent.json entry prepended (17:05 CST, the report's send time), ai.html Last-24-Hours snapshot refreshed to 5:05 PM CST. Cloudflare deployment d4b61c45 success (23 files); GitHub commit dfb01430; all main URLs + new docs/ai/code entries verified 200 on both hosts with content checks (GitHub Pages rolled after the push; raw.githubusercontent serves the new report). Source-hash inventory NOT regenerated this pass (new/changed project sources: friend-paper-open-questions/*, incoming-2026-12-18-1645/* — left for the daily cron's full re-inventory). No email sent (parent delivered the report).",
  "file_count": 13118,
  "files": {
   "tim-project/PROJECT-RULES.md": "88d965ef6f5654c0ea092825bcb780d2633ba1b2dfe2950d619d87e0e095049f",
@@ -13143,6 +13151,6 @@
   "friend-paper-neon2/run-record.md": "03f87b2d2ebbbba3e9d164a649a61d748a94ef5934e238e3ed9dd4dec7345835",
   "tim-project/reference/chatgpt-research-crosswalk.md": "7f3efa41844383ec5d16d721ebbe11efdc9b98f3056cf7ce7ba3e69a32535856"
  },
- "github_commit": "415bcf9494f75cea268fcdadd4b2017defe4b214",
- "note_last_update": "Dec 18, 2026 Boltzmann pass: Tim's UDO-EFT v2.0 Boltzmann test package round filed on both hosts. Documents library 71\u219273 (tim-boltzmann-package, Tim, operative; claude-boltzmann-report, Muse, operative \u2014 viewer pages + original files, docs.html count line/sections/chronological table, data.json documents + document_counts 73/22/51). New data.json version entry 'boltzmann-v2' (16 claims: 7 hold / 4 partly / 3 don't / 1 not run / 1 split) mirrored in ai.html, index.html (ver-boltzmann-v2 articles) and digest.txt (scorecard + document entries). ai/ library 181\u2192184 files (tim 24\u219225, Muse 157\u2192159; reports 70\u219272, tim-documents 24\u219225): tim-documents/udo-eft-full-model-boltzmann-test-package.txt, reports/friend-paper-boltzmann/report.md + run-record.md, manifest hashes added; data.json ai_markdown_library synced to the manifest counts (it had drifted: 179/155/54). Code space: new code/boltzmann/ area (run_class.py, integrator.py, cl_analysis.py, fix_rd.py + the 3 .ini files as run), code/README section added, code_space.files 52\u219259 (area-source convention, verified against the tree), areas += boltzmann. recent.json entry prepended (16:08 CST, the report's completion/send time), ai.html Last-24-Hours snapshot refreshed to 4:08 PM CST. Cloudflare deployment f71a34f5 success (22 files); GitHub commit 415bcf94; all main URLs + new docs/ai/code entries verified 200 on both hosts with content checks (GitHub Pages rolled ~2 min after the push). Source-hash inventory NOT regenerated this pass (new/changed project sources: friend-paper-boltzmann/* \u2014 left for the daily cron's full re-inventory). No email to Tim (report already sent by the parent). D3 and MF-1 content untouched."
+ "github_commit": "dfb014308cf6664176d00c107563b33827f0469b",
+ "note_last_update": "Dec 18, 2026 open-questions pass: Tim's 'Equations' round (UDO-EFT — Current Model Standing, Open Questions & Test Plan, executed under Rule 33) filed on both hosts. Documents library 75→77 (tim-open-questions, Tim, operative; claude-open-questions-report, Muse, operative — viewer pages + original files, docs.html count line/sections/chronological table, data.json documents + document_counts 77/23/54). New data.json version entry 'open-questions' (kind 'Open questions executed (Rule 33)') mirrored in ai.html, index.html (ver-open-questions articles) and digest.txt (scorecard + document entries). Headlines: standing claims hold exactly (drag bracket; ISW +0.0088/−0.0171; tangent θ_s +0.91%); refit PARTLY (1.91% is RMS 1.89%, max 9.95% at a=0.1; the tanh family's infimum is the CPL itself; his set Δχ² = −3.14, S₈ = 0.790); .ini fix PARTLY (line removal alone leaves Ω_Λ = −0.00149 as the closure remainder; completed via Ω_fld = remainder, closes exactly; two-column 100θ_s 1.037168/1.037075 supplied base, 1.042064/1.042098 Planck base — sector moves θ_s ≲0.01%); Q2 NO-GO proved (Vikman; ranked options PPF / quintom / DHOST; reopening deliverable = explicit kinetic matrix); Q1 inherits Q2 (g ≈ 0.072–0.089 non-phantom side); Q4 conditional pass (c_γ = c_T identically; L_scr screening statement still owed); Q3 scoped into D3 — a registration headline was appended to the data.json d3 entry, the d3_status detail, and the ver-d3 articles on both pages (no projected numbers; no other D3/MF-1 content touched). ai/ library 186→189 files (tim 25→26, Muse 161→163; reports 72→74, tim-documents 25→26): tim-documents/udo-eft-current-standing-open-questions.txt, reports/friend-paper-open-questions/report.md + run-record.md, manifest hashes added. Code space: new code/open-questions/ area (refit_and_gates.py, run_fixed_ini.py, q1_excursion.py + the 5 .ini files as run), code/README section added, code_space.files 59→67, areas += open-questions. recent.json entry prepended (17:05 CST, the report's send time), ai.html Last-24-Hours snapshot refreshed to 5:05 PM CST. Cloudflare deployment d4b61c45 success (23 files); GitHub commit dfb01430; all main URLs + new docs/ai/code entries verified 200 on both hosts with content checks (GitHub Pages rolled after the push; raw.githubusercontent serves the new report). Source-hash inventory NOT regenerated this pass (new/changed project sources: friend-paper-open-questions/*, incoming-2026-12-18-1645/* — left for the daily cron's full re-inventory). No email sent (parent delivered the report)."
 }

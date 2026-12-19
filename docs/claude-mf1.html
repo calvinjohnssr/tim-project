@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MF-1 — The Medium Field: Muse&#x27;s own model, built and tested — Tim Project Documents</title>
-<meta name="description" content="Δln Z = −1.70 vs ΛCDM (Occam price only); no Planck penalty at point evaluation; solves nothing toward a unified field theory, and says so.">
+<meta name="description" content="Δln Z = −1.53 ± 0.21 vs ΛCDM (Occam price only; corrected Dec 18, 2026 — the filed −1.70 was computed with an r_d defect, see the Rule 20 correction); no Planck penalty at point evaluation; solves nothing toward a unified field theory, and says so.">
 <meta property="og:title" content="MF-1 — The Medium Field: Muse&#x27;s own model, built and tested — Tim Project Documents">
-<meta property="og:description" content="Δln Z = −1.70 vs ΛCDM (Occam price only); no Planck penalty at point evaluation; solves nothing toward a unified field theory, and says so.">
+<meta property="og:description" content="Δln Z = −1.53 ± 0.21 vs ΛCDM (Occam price only; corrected Dec 18, 2026 — the filed −1.70 was computed with an r_d defect, see the Rule 20 correction); no Planck penalty at point evaluation; solves nothing toward a unified field theory, and says so.">
 <meta property="og:type" content="article">
 <link rel="stylesheet" href="../theme.css">
 </head>
@@ -15,8 +15,7 @@
 <p>Muse's document · 2026-12-17</p></header>
 <main>
 <p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-mf1.pdf">Download the original file (PDF)</a></p>
-<p><span class="badge">Operative</span><span class="meta">Δln Z = −1.70 vs ΛCDM (Occam price only); no Planck penalty at point evaluation; solves nothing toward a unified field theory, and says so.</span></p>
-<hr>
+<p><span class="badge">Operative</span><span class="meta">Δln Z = −1.53 ± 0.21 vs ΛCDM (Occam price only; corrected Dec 18, 2026 — the filed −1.70 was computed with an r_d defect, see the Rule 20 correction); no Planck penalty at point evaluation; solves nothing toward a unified field theory, and says so.</span></p>
 <h1>MF-1 — The Medium Field: A Unified Dark Sector from One Kinetic Action</h1>
 <p><strong>Muse's own model, built under the project ruleset (QUEUE.md §3, Calvin's order of Dec 17, 2026).</strong>
 Status: constructed and tested Dec 17, 2026. All computations in <code>~/workspace/tim-project/own-model/code/</code>; run record in <code>run-record.md</code>; registered predictions in <code>predictions-ledger.md</code> (P-21…P-26).</p>
@@ -173,7 +172,10 @@ $$</p>
 \frac{\rho_{\rm dust}(a_d)\,a_d^{3}}{\rho_{{\rm dust},0}} = \exp!\left[\frac{3\ln 1060}{2n-1}\right]
 = \;1.0105\;(n{=}10^3),\; 1.00105\;(10^4),\; 1.00010\;(10^5),\; 1.00001\;(10^6)
 $$</p>
-<p>(registered as P-24). There is no radiation-like component at any n (w_d ≤ 1/3 only at the excluded n → 1 corner; w_d = 5×10⁻⁴ already at n = 10³). The drag-epoch matter density the r_d fit consumes is ω_m^early,eff = (Ω_b + ρ_dust(a_d))a_d³h², computed from the model, not identified with today's ω_m. The recombination leg of the closure gate is therefore a <em>quantitative bound on n</em>, delivered by the fit itself (§5–6), not a structural failure.</p>
+<p>(registered as P-24). There is no radiation-like component at any n (w_d ≤ 1/3 only at the excluded n → 1 corner; w_d = 5×10⁻⁴ already at n = 10³). The drag-epoch matter density the r_d fit consumes is ω_m^early,eff = (Ω_b + ρ_dust(a_d)·a_d³)h², computed from the model, not identified with today's ω_m.</p>
+<blockquote>
+<p><strong>CORRECTION (Dec 18, 2026).</strong> As originally printed here — and as coded in <code>code/medium.py</code> for the Dec 17, 2026 Stage-5 evidence run — the formula read "ω_m^early,eff = (Ω_b + ρ_dust(a_d))a_d³h²", with the a_d³ multiplying the whole bracket. That is a mixed-epoch sum: it multiplies today's baryon density by a_d³ ≈ 8.4×10⁻¹⁰, effectively deleting the baryons (ω_b·a_d³ = 1.877×10⁻¹¹ instead of 0.02236), and it inflated the r_d consumed by Stage 5 by ≈5.2% at the MAP (160.48 vs the corrected 152.54 Mpc). The correct expression, printed above, scales only the dust term back: baryons redshift exactly as a⁻³, so ρ_b(a_d)·a_d³ = Ω_b unchanged. The defect was found by ChatGPT's V-001 audit (Dec 18, 2026); the full trace is <code>reference/v001-review-memo.md</code> §1. Predictions P-25 and P-24 were suspended on this defect and are re-scored from a corrected Stage-5 re-run; the Planck leg, the background machinery and the growth numbers do not pass through this quantity and are unaffected. The recombination leg of the closure gate is therefore a <em>quantitative bound on n</em>, delivered by the fit itself (§5–6), not a structural failure.</p>
+</blockquote>
 <h3>3.3 Stability gates</h3>
 <ul>
 <li><strong>Ghost:</strong> F_X + 2XF_XX = Bξ^{n−1}(2n−1) &gt; 0 for all ξ &gt; 0, n &gt; ½. <strong>PASS (exact).</strong></li>
@@ -192,6 +194,9 @@ $$</p>
 </ul>
 <h3>5.2 Evidence on the Stage-5 stack (Test 3)</h3>
 <p>Identical stack, sampler standard, and priors semantics as the growth run (DESI DR2 BAO + Pantheon+ bins + fσ₈(4) + S₈(3); dynesty nlive = 600, dlogz = 0.05; checkpointed at 60 s — the run survived one VM restart by checkpoint resume, losing ~5 minutes).</p>
+<blockquote>
+<p><strong>CORRECTION (Dec 18, 2026) — the numbers in this section are the corrected re-run's.</strong> As originally filed on Dec 17, 2026, this table gave MF-1 (base) lnZ = <strong>−40.042 ± 0.152</strong> (χ² at MAP 48.16), ΔlnZ = <strong>−1.70 ± 0.21</strong> vs ΛCDM and <strong>−7.81</strong> vs CPL, and the stiff-prior run lnZ = <strong>−39.857 ± 0.151</strong>. Those values were computed with the §3.2 <code>omega_m_early_eff</code> defect: r_d was inflated ≈5.2% at the MAP (160.48 Mpc vs the corrected 152.54 Mpc), so P-25's filed value and CONFIRMED grade did not stand. P-25 and P-24 were suspended on Dec 18, 2026, the one-line fix was applied, and Stage 5 was re-run with identical stack, priors and settings (the corrected run absorbed two VM-restart kills by checkpoint resume). The table and items 1, 3, 4 and 6 below carry the corrected numbers; item 2's posterior quantiles were computed by the defective run, are not re-derived in the corrected re-run's record, and are <strong>withdrawn</strong> pending a posterior re-derivation (the corrected MAP again runs to the ΛCDM corner, so the qualitative reading is unchanged). The defect was found by ChatGPT's V-001 audit; the full Rule 20 correction — original claims quoted, re-derivation, scope sweep, provenance — is <code>own-model/correction-mf1-p25.md</code>; the investigation trace is <code>reference/v001-review-memo.md</code> §§1, 5. The defective run's outputs are preserved in <code>own-model/defective-run/</code>.</p>
+</blockquote>
 <table>
 <thead>
 <tr>
@@ -204,44 +209,44 @@ $$</p>
 <tbody>
 <tr>
 <td><strong>MF-1 (base, log₁₀n ∈ (1,7))</strong></td>
-<td><strong>−40.042 ± 0.152</strong></td>
-<td>48.16</td>
+<td><strong>−39.873 ± 0.151</strong></td>
+<td>48.14</td>
 <td>—</td>
 </tr>
 <tr>
 <td>ΛCDM</td>
 <td>−38.343 ± 0.144</td>
 <td>48.13</td>
-<td>MF-1 is <strong>−1.70 ± 0.21</strong></td>
+<td>MF-1 is <strong>−1.53 ± 0.21</strong></td>
 </tr>
 <tr>
 <td>CPL</td>
 <td>−32.233 ± 0.166</td>
 <td>25.56</td>
-<td>MF-1 is <strong>−7.81</strong></td>
+<td>MF-1 is <strong>−7.64 ± 0.22</strong></td>
 </tr>
 <tr>
 <td>FW-E (UDO-EFT, Completion E)</td>
 <td>−32.016 ± 0.167</td>
 <td>24.87</td>
-<td>MF-1 is <strong>−8.03</strong></td>
+<td>MF-1 is <strong>−7.86</strong></td>
 </tr>
 <tr>
 <td>FW-M (UDO-EFT, Completion M)</td>
 <td>−32.028 ± 0.167</td>
 <td>—</td>
-<td>MF-1 is <strong>−8.01</strong></td>
+<td>MF-1 is <strong>−7.85</strong></td>
 </tr>
 </tbody>
 </table>
 <p>Reading of the table, without cosmetics:</p>
 <ol>
-<li><strong>MF-1's best fit is ΛCDM's best fit.</strong> Its (unconstrained) MAP runs to log₁₀n = 15.7 — the ΛCDM corner — with χ² = 48.16 vs ΛCDM's 48.13 (Δχ² = +0.03). On this stack MF-1 buys <em>no</em> fit improvement at all, because the stack's discriminating pull lives in the dark-energy equation of state (where CPL and the FW completions gain their ~23 χ²), and MF-1's w_DE is −1 exactly, by construction. What MF-1 pays against ΛCDM — ΔlnZ = −1.70 — is therefore <strong>pure Occam price</strong> for the log₁₀n prior volume: the cost of carrying one parameter the data do not need. This is P-25, registered before the run (predicted [−3, 0] vs ΛCDM and ≥ 4 below CPL): <strong>CONFIRMED on both clauses</strong> (−1.70 ∈ [−3, 0]; −7.81 vs CPL).</li>
-<li><strong>The posterior bound on the medium's sound speed</strong> (the model's one new number): log₁₀n median 6.31, <strong>log₁₀n &gt; 5.54 at 95% credibility</strong>, i.e. <strong>c_s² = 1/(2n−1) &lt; 1.4×10⁻⁶ (95%)</strong>. The posterior rises toward the prior's upper edge (95th percentile 6.94 of a (1,7) prior), so the bound is prior-limited from above: stated as measured, not inflated.</li>
-<li><strong>Estimator flag (reported per protocol):</strong> the Laplace estimator at the unconstrained MAP gives −29.99, a gap of 10.05 against dynesty. The Laplace number is <strong>not valid here</strong> — its MAP sits outside the sampled prior in a direction (log₁₀n) along which the likelihood is flat to the boundary, violating the estimator's interior-Gaussian assumption. Dynesty is the primary estimator under the P-protocols and is the number in the table. (The growth run flagged the same &gt;2 gap for FW-M's narrow mode; the flag is recorded, not buried.)</li>
-<li>MAP cosmology (stack-internal): h = 0.623, ω_dust = 0.1009, s8 = 0.777, S₈(MAP) = 0.800 — the same low-h, low-ω corner this stack assigns to every model (it is a property of the stack's SN-offset/RSD/S₈ combination, not of MF-1); BAO block at MAP: χ² = 15.94 over 13 observables — <strong>the background gate (Test 1) passes</strong>: no BAO tension at the model's own best point.</li>
+<li><strong>MF-1's best fit is ΛCDM's best fit.</strong> Its (unconstrained) MAP again runs to the ΛCDM corner (the log₁₀n direction leaves the sampled prior, as in the original run), with χ² = 48.14 vs ΛCDM's 48.13 (Δχ² = +0.01). On this stack MF-1 buys <em>no</em> fit improvement at all, because the stack's discriminating pull lives in the dark-energy equation of state (where CPL and the FW completions gain their ~23 χ²), and MF-1's w_DE is −1 exactly, by construction. What MF-1 pays against ΛCDM — ΔlnZ = −1.53 — is therefore <strong>pure Occam price</strong> for the log₁₀n prior volume: the cost of carrying one parameter the data do not need. This is P-25, registered before the run (predicted [−3, 0] vs ΛCDM and ≥ 4 below CPL): <strong>CONFIRMED on both clauses on the corrected re-run</strong> (−1.53 ∈ [−3, 0]; −7.64 vs CPL). [Corrected Dec 18, 2026 — the original filing read ΔlnZ = −1.70, χ² = 48.16, −7.81 vs CPL; see the correction note above.]</li>
+<li><strong>The posterior bound on the medium's sound speed</strong> (the model's one new number): <strong>[WITHDRAWN pending re-derivation, Dec 18, 2026]</strong> — the quantiles originally printed here (log₁₀n median 6.31, log₁₀n &gt; 5.54 at 95%, c_s² &lt; 1.4×10⁻⁶) were computed by the defective run and are not re-derived in the corrected re-run's record. The corrected run's MAP again runs to the ΛCDM corner and its evidence is prior-limited in the same way, so the qualitative reading — the posterior presses on the prior's ΛCDM edge — is unchanged; the specific numbers are not re-asserted until a posterior re-derivation is filed.</li>
+<li><strong>Estimator flag (reported per protocol):</strong> the Laplace estimator at the unconstrained MAP is NaN in the corrected run (it returned −29.99 in the original run, a gap of 10.05 against dynesty). The Laplace number is <strong>not valid here</strong> — its MAP sits outside the sampled prior in a direction (log₁₀n) along which the likelihood is flat to the boundary, violating the estimator's interior-Gaussian assumption. Dynesty is the primary estimator under the P-protocols and is the number in the table. (The growth run flagged the same &gt;2 gap for FW-M's narrow mode; the flag is recorded, not buried.)</li>
+<li>MAP cosmology (stack-internal, corrected run): h = 0.691, ω_dust = 0.1291, s8 = 0.777, S₈(MAP) = 0.800 — the stack's preferred corner for this model under the corrected r_d (the original run's MAP, h = 0.623, ω_dust = 0.1009, was pulled along the degeneracy by the inflated r_d); BAO block at MAP: χ² = 15.93 over 13 observables — <strong>the background gate (Test 1) passes</strong>: no BAO tension at the model's own best point.</li>
 <li>Fiducial scoring (P-22): at the Planck-amplitude fiducial, MF-1 (log₁₀n = 6) predicts S₈ = 0.808 and fσ₈ = 0.454/0.454/0.450/0.444 at z = 0.38/0.51/0.61/0.70 — every point within ~1σ of the data (0.789±0.012 S₈-combined set; 0.497±0.045 / 0.458±0.038 / 0.436±0.034 / 0.473±0.041). <strong>CONSISTENT.</strong></li>
-<li>Prior sensitivity (stiff mode, log₁₀n ∈ (3,7)): lnZ = <strong>−39.857 ± 0.151</strong> — removing the (1,3) slab of prior that the posterior already excludes moves lnZ by only +0.185. The ΔlnZ-vs-ΛCDM reading (−1.51 in stiff mode) is prior-robust: MF-1's deficit against ΛCDM is the price of the parameter the data do not need, at any reasonable prior width. (Stiff-mode Laplace: NaN — same out-of-prior MAP pathology as item 3, recorded.)</li>
+<li>Prior sensitivity (stiff mode, log₁₀n ∈ (3,7)): lnZ = <strong>−39.771 ± 0.151</strong> — removing the (1,3) slab of prior that the posterior already excludes moves lnZ by only +0.102 against the corrected base run. The ΔlnZ-vs-ΛCDM reading (−1.43 in stiff mode) is prior-robust: MF-1's deficit against ΛCDM is the price of the parameter the data do not need, at any reasonable prior width. (Stiff-mode Laplace: NaN — same out-of-prior MAP pathology as item 3, recorded.) [Corrected Dec 18, 2026 — the original filing read lnZ = −39.857 ± 0.151, stiff−base +0.185, ΔlnZ −1.51; see the correction note above.]</li>
 </ol>
 <h3>5.3 Planck leg (Test 4)</h3>
 <p>Point evaluations (cobaya + plik_lite + lowl TT/EE, growth-run recipe and reference), split representation (CDM ≡ medium dust matched at the drag epoch; fld ≡ effective DE with derived w(a) CPL-fitted, cs2_fld = c_s²(MF-1); background fidelity max |E_split/E_MF − 1| = 4.3×10⁻⁴), at the Planck fiducial point h = 0.674, ω_dust = 0.12064 — the same point the growth run used for its models:</p>
@@ -430,8 +435,7 @@ $$</p>
 <li><strong>MF-2 (named, not built):</strong> the electromagnetism clause (philosophy §6) via an optical-metric coupling of the medium, and the c_s → 0 strong-coupling question — both stated as open, neither smuggled into MF-1.</li>
 <li>If Euclid/DESI full-shape measures c_s² ≠ w_d at &gt;3σ, MF-1 is dead by P-21 and this document becomes its obituary; if it measures c_s² = w_d ∈ [10⁻⁷, 10⁻⁵], MF-1 becomes the first unified dark sector with a confirmed non-ΛCDM number to its name.</li>
 </ol>
-<hr>
-<p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-mf1.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
+
 </main>
 </body>
 </html>

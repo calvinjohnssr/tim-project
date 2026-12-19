@@ -8,11 +8,11 @@
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 189,
+  "total": 190,
   "tim": 26,
-  "Muse": 163,
+  "Muse": 164,
   "by_area": {
-   "models": 16,
+   "models": 17,
    "reference": 58,
    "reports": 74,
    "runs": 15,
@@ -147,10 +147,10 @@
    "date": "2026-12-17",
    "status": "operative",
    "status_label": "Operative",
-   "description": "One kinetic scalar unifying the dark sector inside its own equations (c_s² = w_d = 1/(2n−1)); Δln Z = −1.70 vs ΛCDM. Solves nothing toward a unified field theory — stated first in the document.",
+   "description": "One kinetic scalar unifying the dark sector inside its own equations (c_s² = w_d = 1/(2n−1)); Δln Z = −1.53 ± 0.21 vs ΛCDM (corrected Dec 18, 2026). Solves nothing toward a unified field theory — stated first in the document.",
    "source": "tim-project/own-model/model-mf1.md",
-   "bytes": 27836,
-   "sha256": "6fb47b6b9f495d98534a53a41836a620e4c49239b4b03356e5e7eb0ade40e65d"
+   "bytes": 31034,
+   "sha256": "db672206f3b5d79754af790d86e022c9a187d7b3bf7a6ee769f38f0b95831346"
   },
   {
    "path": "models/own-model-results/planck-leg-mf-logn5.md",
@@ -195,10 +195,10 @@
    "date": "2026-12-17",
    "status": "operative",
    "status_label": "Operative",
-   "description": "MF-1's registered predictions, frozen before scoring; P-25 confirmed on both clauses.",
+   "description": "MF-1's registered predictions, frozen before scoring; P-25 confirmed on both clauses on the corrected re-run (Dec 18, 2026); P-24 consistent on the corrected code.",
    "source": "tim-project/own-model/predictions-ledger.md",
-   "bytes": 3773,
-   "sha256": "636bf8b7eb8f61a0a701e6c9b95c3185fd076eabc161e216329edc4976887915"
+   "bytes": 4979,
+   "sha256": "a146d655b8a106ac8b653ceb2924c3ccf0e6904d31de9f3a50a42703958babc3"
   },
   {
    "path": "models/roadmap-utilization.md",
@@ -2287,6 +2287,18 @@
    "source": "friend-paper-open-questions/run-record.md",
    "bytes": 3857,
    "sha256": "fe5f67d0775a223b2c5b60e6ce2706fd736ccf7f5e5e54d0600fd424b5c10eec"
+  },
+  {
+   "path": "models/correction-mf1-p25.md",
+   "title": "Correction (Rule 20): MF-1's Stage-5 Evidence — the omega_m_early_eff Defect",
+   "author": "Muse",
+   "date": "2026-12-18",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "The second Rule 20 correction for MF-1: the filed lnZ = −40.042 ± 0.152 was computed with r_d inflated ≈5.2% at the MAP by the omega_m_early_eff mixed-epoch defect (baryons effectively deleted), found by ChatGPT's V-001 audit. Corrected re-run: lnZ = −39.873 ± 0.151; P-25 CONFIRMED again, P-24 CONSISTENT again.",
+   "source": "tim-project/own-model/correction-mf1-p25.md",
+   "bytes": 15157,
+   "sha256": "1e05fb1820bdc93851a8a28470f1909085fd6ea8104c85ccbaced85b2b6e8daf"
   }
  ]
 }
