@@ -116,3 +116,15 @@ Test, run Dec 19, 2026 in a scratch copy of the tree (`/tmp/comms-amend-test`), 
 - **Real tree after the amendment**: `comms-validate: 3 message(s), 2 example(s), 0 warning(s), 0 error(s) -- PASS (exit 0)` — the three real messages revalidate unchanged under the amended schema.
 
 The scratch fixtures were discarded with the scratch tree; no fixture entered the real manifest.
+
+## 10. Strict JSON loading in the validator (Dec 19, 2026) — VERIFIED
+
+Adopted from the ChatGPT research repo's quality-gate discipline (their `compute/quality_gate.py`, independently verified in the Dec 19, 2026 coordination round): Python's `json` module otherwise accepts `NaN`/`Infinity` constants, overflows `1e999` to `inf`, and silently keeps the last of duplicate keys — none of which a hash-sealed canonical record may contain. The validator's `load_json` now loads with `parse_constant` rejection, a finite-float check, and an `object_pairs_hook` duplicate-key rejection, covering messages, manifest, and ledger alike.
+
+Tests, run Dec 19, 2026 in scratch copies of the real tree (`/tmp/comms-test`, discarded after):
+
+- **Baseline**: unmodified tree — `comms-validate: 4 message(s), 2 example(s), 0 warning(s), 0 error(s) -- PASS (exit 0)`.
+- **NaN constant** injected into MSG-2026-0001: `[ERROR] …: cannot parse JSON (nonstandard JSON constant: NaN)` — FAIL (exit 1).
+- **Duplicate key** (`"sender"` twice) injected into MSG-2026-0002: `[ERROR] …: cannot parse JSON (duplicate key: sender)` — FAIL (exit 1).
+- **Overflow** (`1e999`) injected into manifest.json: `[ERROR] manifest.json: cannot parse JSON (nonfinite JSON number)` — FAIL (exit 1).
+- **Real tree after the change**: PASS (exit 0), unchanged.

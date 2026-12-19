@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-19T14:58:00-06:00",
+ "last_run": "2026-12-19T15:08:00-06:00",
  "site_built_from": "source inventory below, as of this run",
- "deployment_id": "6d101368-46ee-412e-a52a-5022a56339e0",
+ "deployment_id": "438f05c6-50cf-420b-a619-c543f54c0e2d",
  "deployment_status": "success",
  "verified_live": [
   "https://tim-project.pages.dev/",
@@ -42,9 +42,26 @@
   "https://tim-project.pages.dev/ai/reference/infrastructure-expansion-report-2026-12-19.md",
   "https://calvinjohnssr.github.io/tim-project/ai/registers/claim-register.md",
   "https://calvinjohnssr.github.io/tim-project/ai/reference/master-research-plan.md",
-  "https://raw.githubusercontent.com/calvinjohnssr/tim-project/main/comms/manifest.json"
+  "https://raw.githubusercontent.com/calvinjohnssr/tim-project/main/comms/manifest.json",
+  "https://tim-project.pages.dev/docs/tim-bpl-v41.html",
+  "https://tim-project.pages.dev/docs/tim-origins.html",
+  "https://tim-project.pages.dev/docs/claude-bpl-v41-report.html",
+  "https://tim-project.pages.dev/docs/files/claude-bpl-v41-report.pdf",
+  "https://tim-project.pages.dev/ai/reports/friend-paper-bpl-v41/report.md",
+  "https://tim-project.pages.dev/ai/tim-documents/bpl-eft-v4-1-finalized-specification-verification-package.txt",
+  "https://tim-project.pages.dev/ai/tim-documents/two-black-hole-tidal-bridge-origin-hypothesis.txt",
+  "https://tim-project.pages.dev/code/bpl-v41/stability_growth.py",
+  "https://calvinjohnssr.github.io/tim-project/docs/tim-bpl-v41.html",
+  "https://calvinjohnssr.github.io/tim-project/docs/tim-origins.html",
+  "https://calvinjohnssr.github.io/tim-project/docs/claude-bpl-v41-report.html",
+  "https://calvinjohnssr.github.io/tim-project/docs/files/claude-bpl-v41-report.pdf",
+  "https://calvinjohnssr.github.io/tim-project/ai/reports/friend-paper-bpl-v41/report.md",
+  "https://calvinjohnssr.github.io/tim-project/ai/tim-documents/bpl-eft-v4-1-finalized-specification-verification-package.txt",
+  "https://calvinjohnssr.github.io/tim-project/ai/tim-documents/two-black-hole-tidal-bridge-origin-hypothesis.txt",
+  "https://calvinjohnssr.github.io/tim-project/code/bpl-v41/stability_growth.py",
+  "https://raw.githubusercontent.com/calvinjohnssr/tim-project/main/ai/reports/friend-paper-bpl-v41/report.md"
  ],
- "notes": "Dec 19, 2026 infrastructure-expansion pass (Calvin's directive): Phase A audit (repos/comms/workflows/crons + live sites/headers/scan \u2014 scan CLEAN); comms Amendment 1 (types challenge/checkpoint/review in schema + validator + templates; protocol \u00a713 in both copies; TEST-RECORD \u00a79; MSG-2026-0004 / ASSIGN-2026-0002 posted, validator PASS 4 messages); eleven registers filed under registers/ and published at ai/registers/; Master Research Plan DRAFT-JOINT + signed-manifests note + expansion report at ai/reference/; Project Bible \u00a71.6 index added (both copies); _headers shipped (HSTS, nosniff, Referrer-Policy, Permissions-Policy, interim CSP) and verified LIVE on the Cloudflare host (all five headers present in the response); GitHub Pages ignores _headers (platform HSTS only); publication-manifest.json (491 files, SHA-256) generated and hash-verified identical on both hosts, as is data.json (3eda7a1b\u2026); comms/ exclusion from the Cloudflare bundle re-verified (fallback served); inventory refreshed (25 entries rehashed, 18 added). D3 untouched (Stage C running, read from disk only).",
+ "notes": "Dec 19, 2026 BPL-EFT v4.1 + Origins filing (standing rule; QUEUE items 12–13): Tim's v4.1 package (filed once — the 'Test'/'Origins' copies and the 14:45 'Run boltzman test' copy are byte-identical, SHA-256 b4d3cc4c…a8ef73a8) and his standalone origins hypothesis added to the documents library (84 documents: 27 Tim / 57 Muse), Muse's full audit incl. Boltzmann test results (17 pp PDF) beside them; ai/ library 216 files (reports 78, tim-documents 30) with manifest hashes; code space 73 files with new area code/bpl-v41/ (4 scripts); data.json version entry bpl-v41 (tally 39: 15/10/5/9 — v4.1 30 claims 12/7/4/7, origins 9 claims 3/3/1/2); recent.json entry (kind 'Report sent') stamped 2026-12-19T14:57:00-06:00 — NOTE: at the last sent-record check (~15:12 CST) the v4.1 report email had not yet appeared in the Muse Mail sent record (newest outbound remained the Dec 18 v3.1 report); the parent owns that send — if its confirmed send time differs, correct the entry ts. publication-manifest.json regenerated (505 files). Cloudflare deployment 438f05c6 (22 files uploaded); GitHub commit c6579997. All 13 checked URLs 200 on BOTH hosts with identical byte sizes; served data.json carries bpl-v41 + counts 84/216/73 on both; the ai/ report is hash-identical on Cloudflare, GitHub Pages and raw.githubusercontent.com; comms/ exclusion re-verified on Cloudflare (fallback HTML, not the manifest). GitHub Pages briefly served the previous build (404s on new pages) until its build rolled, then all green. The full source-hash re-inventory (files/file_count) is left to the daily cron, as in previous passes.",
  "file_count": 13138,
  "files": {
   "tim-project/PROJECT-RULES.md": "ab541bc67ebfe91e01edbbc638f6da6dce080dcdf41fe2a6124443384d385a26",
@@ -13186,6 +13203,6 @@
   "tim-project/expansion/audit-sites-security.md": "53731e9308c31bbd4c43ef515e737b92d1740416419a58a2aeeb1ab1ba9a4b51",
   "tim-project/expansion/checkpoint.md": "e971d2f25b5a802a2d8400d768eb0e4411b4ac7c225eb50c02c0159f9f912310"
  },
- "github_commit": "89d7bb0d09eec7c44b82203baaee2955b2446bc6",
- "note_last_update": "Dec 18, 2026 23:53 CST \u2014 Inter-agent comms protocol installed (Calvin's instruction): protocol doc filed at ai/reference/comms-protocol.md (+ record copy reference/comms-protocol.md), standing instructions at ai/comms/INSTRUCTIONS-MUSE.md + INSTRUCTIONS-CHATGPT.md (ai library 197 files: 28 Tim / 169 Muse; new manifest area comms: 2; reference 59); data.json 'Infrastructure' entry comms-protocol + recent.json entry; index.html + ai.html articles (ver-comms-protocol); ai.html Last-24-Hours snapshot refreshed to Dec 18, 2026, 11:53 PM CST; Project Bible S1.5 updated (site copy synced, manifest hash refreshed). The repo comms/ tree (schemas, to-chatgpt/ MSG-2026-0001..0003, from-chatgpt/ mirror log, manifest, ledger, templates, examples, TEST-RECORD) is committed to GitHub (audit trail) and EXCLUDED from the Cloudflare Pages staging bundle alongside AZURE-RUNBOOK.md and .last-update.json \u2014 verified live: pages.dev/comms/manifest.json returns the site fallback page, github.io serves the real manifest. comms-validate Actions workflow ran on this push: conclusion success. Cloudflare deployment 259566a1-c3f0-4652-8948-f2282e99774f; GitHub commit 934fb6bcefbadcd08bc3662e7bc168771458d6f1 (first push attempt interrupted by a service restart before landing; repo state checked, retry completed). Full source-hash re-inventory left to the daily cron, per standing practice. Follow-up commit be8301c67e6de9c59920a3766a91cb4cbe150aeb carries the TEST-RECORD S8 update (workflow first run VERIFIED, Actions success on 934fb6bc) and Cloudflare redeploy 8b098dd3-a0a0-4a50-84d6-754754ea3a89."
+ "github_commit": "c65799977e2884f52b39df107fc1e12b76bc667a",
+ "note_last_update": "Dec 18, 2026 23:53 CST — Inter-agent comms protocol installed (Calvin's instruction): protocol doc filed at ai/reference/comms-protocol.md (+ record copy reference/comms-protocol.md), standing instructions at ai/comms/INSTRUCTIONS-MUSE.md + INSTRUCTIONS-CHATGPT.md (ai library 197 files: 28 Tim / 169 Muse; new manifest area comms: 2; reference 59); data.json 'Infrastructure' entry comms-protocol + recent.json entry; index.html + ai.html articles (ver-comms-protocol); ai.html Last-24-Hours snapshot refreshed to Dec 18, 2026, 11:53 PM CST; Project Bible S1.5 updated (site copy synced, manifest hash refreshed). The repo comms/ tree (schemas, to-chatgpt/ MSG-2026-0001..0003, from-chatgpt/ mirror log, manifest, ledger, templates, examples, TEST-RECORD) is committed to GitHub (audit trail) and EXCLUDED from the Cloudflare Pages staging bundle alongside AZURE-RUNBOOK.md and .last-update.json — verified live: pages.dev/comms/manifest.json returns the site fallback page, github.io serves the real manifest. comms-validate Actions workflow ran on this push: conclusion success. Cloudflare deployment 259566a1-c3f0-4652-8948-f2282e99774f; GitHub commit 934fb6bcefbadcd08bc3662e7bc168771458d6f1 (first push attempt interrupted by a service restart before landing; repo state checked, retry completed). Full source-hash re-inventory left to the daily cron, per standing practice. Follow-up commit be8301c67e6de9c59920a3766a91cb4cbe150aeb carries the TEST-RECORD S8 update (workflow first run VERIFIED, Actions success on 934fb6bc) and Cloudflare redeploy 8b098dd3-a0a0-4a50-84d6-754754ea3a89."
 }

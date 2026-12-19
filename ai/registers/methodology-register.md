@@ -67,7 +67,18 @@ From the D3 record (run-record entries, Dec 17–19, 2026, as summarised in the 
 
 Calvin, Dec 17, 2026 (AGENTS.md standing rule, applied in QUEUE item 4 and D3): every long-running job saves progress to disk in parts on a 10-minute cycle (D3: "checkpointed on a ≤10-minute cycle throughout"; MF-1 corrected re-run: 60-second checkpointing with resume in correction-mf1-p25.md §4 — a tighter instance, recorded as run) and resumes from its checkpoint after a VM restart instead of starting over. Principle: "Lost data = wasted tokens." Long sampler runs use checkpointing from birth (QUEUE item 3 spec).
 
+## 16. Computational-safeguard adoptions from the ChatGPT research programme (Dec 19, 2026)
+
+Filed by the Dec 19, 2026 coordination round (`reference/coordination-report-2026-12-19.md` §3), after independent verification of their quality gate (`compute/quality_gate.py`), its 19-scenario regression suite, and their workflow. Dispositions:
+
+- **ADOPTED — IMPLEMENTED (Dec 19, 2026): strict JSON loading in the comms validator.** Nonfinite-constant rejection, finite-float parsing (overflow-safe), and duplicate-key rejection in `code/comms/validate_comms.py`'s `load_json` — genuinely absent before (plain `json.loads` accepts `NaN`/`Infinity`, overflows `1e999` to `inf`, and silently keeps the last duplicate key). Their `quality_gate.py` is the reference implementation. Evidence: `comms/TEST-RECORD.md` §10 (three adversarial fixtures rejected; real tree PASSes unchanged).
+- **ADOPTED — PROPOSAL P-S1: adversarial regression fixtures for the comms validator as a committed test script.** Their pattern (`test_quality_gate.py`: positive cases + named adversarial mutations on temporary copies, never touching historical results) generalises the TEST-RECORD fixture cycle into a runnable suite the `comms-validate` workflow executes on every push. To implement when the validator next changes.
+- **ADOPTED — PROPOSAL P-S2: runtime source-revision identity in the bounded-jobs workflow.** Their workflow fails closed when the checked-out revision differs from the triggering event's revision ("Stale workflow event; refusing computation and publication"). Our bounded-jobs workflow is push-triggered by request files and has no equivalent check; add the event-vs-checkout comparison before the dispatcher runs. Workflow-file change — filed as a proposal, implemented on Calvin's word or at the next workflow edit.
+- **ADOPTED — PROPOSAL P-S3: validation-before-publication as a formal site gate.** Their workflow validates scientific controls *before* the checkpoint commit. Our site passes already validate (comms validator, manifest hashes, cross-host comparison) but as practice, not as a gate: formalise as a pre-push checklist in the site-update procedure — validator clean + publication-manifest regenerated + hashes compared — with the pass aborting on any failure.
+- **DEFERRED: runtime provenance logging (queue + workflow blob hashes in result receipts).** Their 1304-verification pattern (queue blob and workflow blob logged at runtime and matched on read-back) is sound; our bounded-jobs results do not yet carry it. Deferred until the second bounded job lands — with one job, the request file + run record already pin the provenance.
+- **NOT APPLICABLE: solver freeze-file pinning for comms/site tooling** (no solver stack there; the pattern already governs D3/bounded-jobs environments) **and their gate's σ₈-window checks** (known-answer controls specific to their staged control set; our equivalents are the D3 scout/KAT checks and MUSE-001).
+
 ## Counts
 
-- Methodology sections: **15**
+- Methodology sections: **16**
 - PROJECT-RULES rules directly cited: Rules 5–9 (in §§1, 4), 11–19, 20, 24, 25, 25b, 29, 30, 31, 32, 33, 2b, 2c

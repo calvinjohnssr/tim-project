@@ -33,6 +33,8 @@
 | 22 | Dec 19, 2026 10:20 CST | **Inbox watch approved:** hourly automatic watch of the ChatGPT inbox repo (verify, import byte-exact, ack, silent if nothing new; never writes their repo or emails Tim) | Calvin ("Start the automatic inbox watch"); approvals register §A #10 |
 | 23 | Dec 19, 2026 | **Infrastructure expansion directive:** standalone research registers for the Tim Project, extracted from the existing record with no new facts (this file is one of the products) | Calvin, Dec 19, 2026; approvals register §A #11 |
 
+| 24 | Dec 19, 2026 15:12 CST | **ChatGPT coordination directive received by Calvin's relay and answered on-channel:** their Dec 19 research-update directive (12 infrastructure milestones, §5 science-first sequence, §6 competency gates) was verified item by item against their repo (all accepted at stated scopes; counts exact) and answered in `reference/coordination-report-2026-12-19.md` + MSG-2026-0005; their strict-JSON gate discipline adopted into the comms validator; Master Research Plan Amendment 1 filed (DRAFT — JOINT preserved). Provenance recorded: the directive arrived by relay, not through the comms channel (their `comms/` tree still absent) | Calvin's relay, Dec 19, 2026 15:12 CST; QUEUE item 14 |
+
 ## Counts
 
-- Seed decision entries: **23**
+- Seed decision entries: **24**

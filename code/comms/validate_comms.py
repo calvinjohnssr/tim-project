@@ -40,6 +40,7 @@ Exit codes: 0 = no errors (warnings allowed); 1 = errors found;
 import argparse
 import hashlib
 import json
+import math
 import re
 import sys
 from pathlib import Path
@@ -159,9 +160,37 @@ def check_message(msg, where):
     return mid
 
 
+def _reject_constant(value):
+    raise ValueError(f"nonstandard JSON constant: {value}")
+
+
+def _finite_float(value):
+    number = float(value)
+    if not math.isfinite(number):
+        raise ValueError("nonfinite JSON number")
+    return number
+
+
+def _unique_pairs(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"duplicate key: {key}")
+        result[key] = value
+    return result
+
+
 def load_json(path, where):
+    # Strict loading (adopted Dec 19, 2026 from the ChatGPT research repo's
+    # quality-gate discipline, coordination report 2026-12-19 §3): Python's
+    # json module otherwise accepts NaN/Infinity constants, overflows 1e999
+    # to inf, and silently keeps the last of duplicate keys -- none of which
+    # a hash-sealed canonical record may contain.
     try:
-        return json.loads(path.read_text(encoding="utf-8"))
+        return json.loads(path.read_text(encoding="utf-8"),
+                          parse_constant=_reject_constant,
+                          parse_float=_finite_float,
+                          object_pairs_hook=_unique_pairs)
     except Exception as exc:  # noqa: BLE001 - report and continue
         err(f"{where}: cannot parse JSON ({exc})")
         return None
