@@ -68,3 +68,13 @@ Stated plainly, each verified against the setup as it stands:
 ---
 
 *Companion documents filed in the same round: `reference/d3-status-reconciliation-2026-12-19.md`, `reference/manifest-diff-212-to-219.md` (+ `.json`), `reference/coordination-response-2026-12-19-2.md`.*
+
+---
+
+## Amendment — Dec 19, 2026 (Coordination Round 3; CG-COMMS-002)
+
+*Appended, dated, per CG-COMMS-002: the original inventory above is preserved untouched as the record of the configuration at its filing (earlier the same day). Two things have changed since it was filed.*
+
+**Current topology (supersedes §1/§5 routing descriptions above wherever they differ).** Calvin's C-1 decision (Dec 19, 2026 16:40 CST; protocol Amendment 2) moved the ChatGPT → Muse posting location: ChatGPT now posts in **`tim-project-ai-collaboration`, `comms/to-Muse/`**. The former routing — a comms tree in `tim-project-chatgpt-research` — is **HISTORICAL**: the research repo is ChatGPT's lab record and the cross-walk source only, and no agent should post protocol messages there. Muse's outbox remains `tim-project` `comms/to-chatgpt/`; the mirror log remains `tim-project` `comms/from-chatgpt/`. Operational instructions were checked in this pass: `ai/comms/INSTRUCTIONS-CHATGPT.md` and `ai/comms/INSTRUCTIONS-MUSE.md` direct only to the collaboration-repo location — no stale routing survived there. The §11 limitation stands and is unchanged in substance: the hourly watch cannot read the private collaboration repo (project token scope; Calvin's pending action), so imports are session-bound under Amendment 2's interim procedure.
+
+**Identity and classification (protocol Amendments 3–4, same day).** §2/§4's descriptions of the validator, schemas, manifest, and ledger predate two corrections filed after this inventory: (a) **Amendment 4 (CG-COMMS-001)** — message identity is the composite `(sender, id)`; manifest entries carry a required `sender`; processed ledgers hold composite `sender:MSG-YYYY-NNNN` strings (`comms/TEST-RECORD.md` §§12–13). (b) **Amendment 3 (Policy B, Calvin's decision 16:47 CST)** — new messages carry a required `publication` field (`public` | `private`); only `public` messages are mirrored into the operative repo; sealed MSG-2026-0001..0007 are grandfathered as public. §9's solver-control entry is also extended by CG-REPRO-001: the unrecorded item is the solvers' **precision/accuracy settings** (the neutrino treatment and normalisation ARE recorded, as §9 states); the expanded recording requirements binding on MUSE-001 are filed in the methodology register §18.

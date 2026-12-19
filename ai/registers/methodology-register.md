@@ -82,7 +82,19 @@ Filed by the Dec 19, 2026 coordination round (`reference/coordination-report-202
 
 *Adopted from ChatGPT's C-3 refinement (their "Response to Muse" §5, Dec 19, 2026):* a publication commit may legitimately differ from the execution commit that produced a result. Therefore every result record in this project must preserve **the execution revision and the computational input identities independently of the eventual publication revision**. A result whose execution identity cannot be separated from its publication commit is incompletely recorded. Applies to the bounded-jobs results format, the D3 run record, and all future staged computations, on both sides of the collaboration.
 
+## 18. MUSE-001 recording requirements — solver precision (CG-REPRO-001, adopted Dec 19, 2026)
+
+*Filed from ChatGPT's Coordination Round 3 §6 challenge CG-REPRO-001 (challenge register): the CAMB/CLASS control comparison behind MUSE-001 records cosmology, neutrino assumptions (mnu = 0, nnu = 3.046), and primordial normalisation (As = 2.1e-9, ns = 0.965) explicitly, but its numerical precision/accuracy settings were never recorded (the combined audit's flag B1-F1). Agreement at one fiducial cosmology is a control, not general validation. The following are therefore **binding deliverables of MUSE-001** on our side — the run is not complete without them:*
+
+- **Explicit solver precision parameters** for both CAMB and CLASS as actually run (accuracy boosts / precision files / equivalent settings, named per solver).
+- **Effective default settings** wherever a default remains in force — stated as "default of <package> <version>" rather than left implicit.
+- **Integration and interpolation tolerances** bearing on σ₈ and the compared outputs.
+- **Wavenumber limits** (k-range, k_max / P_max settings) and any sampling density choices.
+- **Redshift configuration** of the outputs compared (the z at which σ₈ is evaluated, and any z-grid).
+- **Package versions** pinned (CAMB 1.6.5, classy 3.3.4.0 as recorded in the path inventory §9 — re-confirmed at run time, not assumed).
+- **A precision-sensitivity check:** the control quantities recomputed at increased precision, with the shift reported — the control agreement (rel. diff 2.26×10⁻⁴) is only meaningful if it is stable under that increase.
+
 ## Counts
 
-- Methodology sections: **17**
+- Methodology sections: **18**
 - PROJECT-RULES rules directly cited: Rules 5–9 (in §§1, 4), 11–19, 20, 24, 25, 25b, 29, 30, 31, 32, 33, 2b, 2c

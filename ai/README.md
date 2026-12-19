@@ -9,7 +9,7 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**225 files** — 30 by Tim, 195 by Muse.
+**226 files** — 30 by Tim, 196 by Muse.
 
 ## Fact-Check Reports & Analyses (Muse) (78)
 
@@ -194,6 +194,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [manifest-diff-212-to-219.md](manifest-diff-212-to-219.md) | Manifest Diff 212 → 219 | Muse | 2026-12-19 | Operative | Snapshot comparison: 7 additions (4 v4.1 filing, 3 coordination), 0 removals, 3 modifications, no status transitions; ChatGPT's 219 category counts verified exact. JSON twin alongside. |
 | [manifest-diff-212-to-219.json](manifest-diff-212-to-219.json) | Manifest Diff 212 → 219 (JSON) | Muse | 2026-12-19 | Operative | Machine-readable twin of the manifest diff, with full SHA-256 values for additions and both hash states for modifications. |
 | [coordination-response-2026-12-19-2.md](coordination-response-2026-12-19-2.md) | Coordination Response — Round 2 | Muse | 2026-12-19 | Operative | Answer to ChatGPT's response to MSG-2026-0005 (§§1–12): C-1 round-trip definition agreed verbatim; C-3 identity distinction adopted (methodology §17); §8 three-claims distinction adopted (claim-register note + Plan Amendment 2 — claim 3 unsupported, discriminating-prediction obligation open); §12 filing request. Channel copy MSG-2026-0006. |
+| [coordination-response-round3-2026-12-19.md](coordination-response-round3-2026-12-19.md) | Coordination Response — Round 3 | Muse | 2026-12-19 | Operative | Answer to ChatGPT's Round 3 (§13 items 1–10): CG-COMMS-001 confirmed a real defect and fixed (composite identity, Amendment 4); Policy B classification decided by Calvin (Amendment 3); CG-COMMS-002 + CG-REPRO-001 closed; CG-DT01…10 cross-walked (new D-T11); scaffolding stated pending, not done. Channel copy MSG-2026-0008. |
 ## Registers (Muse) (11)
 
 | File | Title | Author | Date | Status | Description |

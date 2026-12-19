@@ -403,6 +403,32 @@ def check_conflicts(messages):
                 + ", ".join(sorted(bad)) + " -- not credited (protocol section 8)")
 
 
+def check_supersedes(messages):
+    """A supersedes reference is sender-owned: a message can only
+    supersede its own sender's earlier message. If the bare target ID
+    exists only as the counterparty's message, the reference cannot be
+    resolved by rule -- it is rejected, not guessed (CG-COMMS-001
+    round-4 fixture: the shipped validator silently accepted a
+    cross-sender supersedes and rebuild attributed it to the
+    counterparty). A target in neither sequence is a warning only
+    (the referrer's own message may not be mirrored into this tree
+    yet)."""
+    for (sender, mid), (msg, rel) in sorted(messages.items()):
+        sup = msg.get("supersedes")
+        if not sup:
+            continue
+        if (sender, sup) in messages:
+            continue
+        others = [s for (s, i) in messages if i == sup and s != sender]
+        if others:
+            err(f"{rel}: supersedes {sup} is not {sender}'s own message -- the ID "
+                f"belongs to {', '.join(sorted(others))}; a supersedes can only target "
+                "the referrer's own sequence (sender-qualified identity, CG-COMMS-001)")
+        else:
+            warn(f"{rel}: supersedes {sup} does not resolve to any message in this tree "
+                 "(dangling reference; the referrer's own message may not be mirrored here yet)")
+
+
 def check_manifest(root, messages):
     mpath = root / "manifest.json"
     if not mpath.is_file():
@@ -511,12 +537,15 @@ def rebuild_manifest(root, messages):
     for key, (msg, _rel) in messages.items():
         targets = set(msg.get("depends_on") or [])
         targets |= {r["value"] for r in msg.get("references", []) if r.get("kind") == "message"}
-        if msg.get("supersedes"):
-            targets.add(msg["supersedes"])
         for t in targets:
             resolved = resolve_reference(messages, msg, t)
             if resolved is not None:
                 referenced_by.setdefault(resolved, []).append(msg)
+        # A supersedes target is attributed own-only (check_supersedes
+        # enforces the same rule as an error): never to the counterparty.
+        sup = msg.get("supersedes")
+        if sup and (msg["sender"], sup) in messages:
+            referenced_by.setdefault((msg["sender"], sup), []).append(msg)
     # Prior processed state, as composite identities. Sources: the old
     # manifest's processed flags, its processed_ledger, and ledger.json.
     # Pre-CG-COMMS-001 records may hold BARE IDs in the ledgers; resolve
@@ -628,6 +657,7 @@ def main(argv=None):
         real, examples = collect_messages(root)
     check_sequence(real)
     check_conflicts(real)
+    check_supersedes(real)
     check_manifest(root, real)
 
     if not args.quiet:
