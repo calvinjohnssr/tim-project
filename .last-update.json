@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-19T22:36:21Z",
+ "last_run": "2026-12-19T23:21:00Z",
  "site_built_from": "source inventory below, as of this run",
- "deployment_id": "16092926-3871-4c6b-813b-485d1088b945",
+ "deployment_id": "7dfb4155-299d-41c0-b54f-aa42bcd03401",
  "deployment_status": "success",
  "verified_live": [
   "https://tim-project.pages.dev/",
@@ -65,7 +65,15 @@
   "https://raw.githubusercontent.com/calvinjohnssr/tim-project/main/comms/to-chatgpt/MSG-2026-0005.json",
   "https://tim-project.pages.dev/ai/reference/site-round1-report-2026-12-19.md",
   "https://calvinjohnssr.github.io/tim-project/ai/reference/site-round1-report-2026-12-19.md",
-  "https://calvinjohnssr.github.io/tim-project/publication-manifest.json"
+  "https://calvinjohnssr.github.io/tim-project/publication-manifest.json",
+  "https://tim-project.pages.dev/search.html",
+  "https://calvinjohnssr.github.io/tim-project/search.html",
+  "https://tim-project.pages.dev/search-index.json",
+  "https://calvinjohnssr.github.io/tim-project/search-index.json",
+  "https://tim-project.pages.dev/dashboard.html",
+  "https://calvinjohnssr.github.io/tim-project/dashboard.html",
+  "https://tim-project.pages.dev/index.html",
+  "https://calvinjohnssr.github.io/tim-project/index.html"
  ],
  "notes": "Dec 19, 2026 BPL-EFT v4.1 + Origins filing (standing rule; QUEUE items 12\u201313): Tim's v4.1 package (filed once \u2014 the 'Test'/'Origins' copies and the 14:45 'Run boltzman test' copy are byte-identical, SHA-256 b4d3cc4c\u2026a8ef73a8) and his standalone origins hypothesis added to the documents library (84 documents: 27 Tim / 57 Muse), Muse's full audit incl. Boltzmann test results (17 pp PDF) beside them; ai/ library 216 files (reports 78, tim-documents 30) with manifest hashes; code space 73 files with new area code/bpl-v41/ (4 scripts); data.json version entry bpl-v41 (tally 39: 15/10/5/9 \u2014 v4.1 30 claims 12/7/4/7, origins 9 claims 3/3/1/2); recent.json entry (kind 'Report sent') stamped 2026-12-19T14:57:00-06:00 \u2014 NOTE: at the last sent-record check (~15:12 CST) the v4.1 report email had not yet appeared in the Muse Mail sent record (newest outbound remained the Dec 18 v3.1 report); the parent owns that send \u2014 if its confirmed send time differs, correct the entry ts. publication-manifest.json regenerated (505 files). Cloudflare deployment 438f05c6 (22 files uploaded); GitHub commit c6579997. All 13 checked URLs 200 on BOTH hosts with identical byte sizes; served data.json carries bpl-v41 + counts 84/216/73 on both; the ai/ report is hash-identical on Cloudflare, GitHub Pages and raw.githubusercontent.com; comms/ exclusion re-verified on Cloudflare (fallback HTML, not the manifest). GitHub Pages briefly served the previous build (404s on new pages) until its build rolled, then all green. The full source-hash re-inventory (files/file_count) is left to the daily cron, as in previous passes.",
  "file_count": 517,
@@ -13209,9 +13217,9 @@
   "tim-project/expansion/audit-sites-security.md": "53731e9308c31bbd4c43ef515e737b92d1740416419a58a2aeeb1ab1ba9a4b51",
   "tim-project/expansion/checkpoint.md": "e971d2f25b5a802a2d8400d768eb0e4411b4ac7c225eb50c02c0159f9f912310"
  },
- "github_commit": "767a6cba74f2590fc8c3dde8f00398053fcbf7bc",
+ "github_commit": "unknown",
  "note_last_update": "C-1 substrate move (Dec 19, 2026): Calvin's decision (16:40 CST) implemented \u2014 protocol Amendment 2 in both copies (ChatGPT's outbox now comms/to-Muse/ in the private tim-project-ai-collaboration; format/schemas/hashes/sequence/mirror rule unchanged; visibility tradeoff and the session-bound interim import procedure stated in the amendment); decision-history #26; approvals \u00a7A #12; INSTRUCTIONS-MUSE/CHATGPT updated; MSG-2026-0007 posted (validator PASS, 7 messages) and verified on raw.githubusercontent.com. Watch measured unable to read the private repo (API 404) \u2014 cron unchanged. Cloudflare deployment 7b2932a9; GitHub commit 767a6cba. A coordination-round-3 pass (commit fcf744f6, child of 767a6cba) landed immediately after and now heads main.",
- "last_run_utc": "2026-12-19T23:03:49Z",
- "last_pass": "c1-substrate-move",
- "pass_note": "C-1 pass shipped through the Round 1 pipeline (validate_data PASS; link check 2,076 / 0 broken; publication manifest 518 files). ai/ manifest hashes refreshed for the 5 changed files (protocol, both INSTRUCTIONS, decision-history, approvals); data.json entry c1-substrate-move-2026-12-19 (41 versions); recent.json prepended; article + ai.html snapshot updated. comms/ exclusion from the Cloudflare bundle re-verified (staged bundle contained no comms/; pages.dev/comms/manifest.json serves the fallback). Collaboration-repo comms/ scaffolding remains PENDING the parent agent's browser route (QUEUE item 17) \u2014 not done, not claimed. Full source-hash re-inventory left to the daily cron, per precedent."
+ "last_run_utc": "2026-12-19T23:21:00Z",
+ "last_pass": "sprint-round-2",
+ "pass_note": "Sprint Round 2 (Dec 19, 2026): research dashboard shipped \u2014 progress in four separated dimensions (CG-DT01), per-model D3 status (CG-DT02), D2 compressed-stack evidence chart with priors + numerical uncertainties and the Amendment 2 three-claims labelling (D-T04/CG-DT05), S8 chart with per-value anchors (D-T05). All values generated from filed sources by site-tools/sprint_gen.py; charts carry the CG-DT03 labelling block + adjacent data tables (CG-DT09). Nav gains Dashboard. Verification level: retrieved + content-checked (CG-DT10 levels); rendered inspection is a Round 6 item."
 }
