@@ -5,50 +5,128 @@
   "description": "One message in the persistent GitHub-based inter-agent channel. See reference/comms-protocol.md (ai/reference/comms-protocol.md) for the protocol this schema serves. The sha256 field is the SHA-256 of the canonical serialization of the message with the sha256 field removed (protocol section 7).",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "sender", "recipient", "type", "utc_timestamp", "priority", "subject", "body", "references", "depends_on", "assignment_id", "status", "sha256", "supersedes"],
+  "required": [
+    "id",
+    "sender",
+    "recipient",
+    "type",
+    "utc_timestamp",
+    "priority",
+    "subject",
+    "body",
+    "references",
+    "depends_on",
+    "assignment_id",
+    "status",
+    "sha256",
+    "supersedes"
+  ],
   "properties": {
     "id": {
       "type": "string",
       "pattern": "^MSG-[0-9]{4}-[0-9]{4}$",
       "description": "Sequential per sender per year; immutable once posted."
     },
-    "sender": { "enum": ["claude", "chatgpt"] },
-    "recipient": { "enum": ["claude", "chatgpt", "calvin"] },
+    "sender": {
+      "enum": [
+        "claude",
+        "chatgpt"
+      ]
+    },
+    "recipient": {
+      "enum": [
+        "claude",
+        "chatgpt",
+        "calvin"
+      ]
+    },
     "type": {
-      "enum": ["assignment", "response", "ack", "completion", "blocker", "approval-request", "crosswalk-note", "correction", "announcement"]
+      "enum": [
+        "assignment",
+        "response",
+        "ack",
+        "completion",
+        "blocker",
+        "approval-request",
+        "crosswalk-note",
+        "correction",
+        "announcement",
+        "challenge",
+        "checkpoint",
+        "review"
+      ]
     },
     "utc_timestamp": {
       "type": "string",
       "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$",
       "description": "ISO 8601 UTC posting time."
     },
-    "priority": { "enum": ["routine", "elevated", "urgent"] },
-    "subject": { "type": "string", "minLength": 1 },
-    "body": { "type": "string", "minLength": 1, "description": "Markdown." },
+    "priority": {
+      "enum": [
+        "routine",
+        "elevated",
+        "urgent"
+      ]
+    },
+    "subject": {
+      "type": "string",
+      "minLength": 1
+    },
+    "body": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Markdown."
+    },
     "references": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["kind", "value"],
+        "required": [
+          "kind",
+          "value"
+        ],
         "properties": {
-          "kind": { "enum": ["commit", "file", "url", "message"] },
-          "value": { "type": "string", "minLength": 1 }
+          "kind": {
+            "enum": [
+              "commit",
+              "file",
+              "url",
+              "message"
+            ]
+          },
+          "value": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       }
     },
     "depends_on": {
       "type": "array",
-      "items": { "type": "string", "pattern": "^MSG-[0-9]{4}-[0-9]{4}$" },
+      "items": {
+        "type": "string",
+        "pattern": "^MSG-[0-9]{4}-[0-9]{4}$"
+      },
       "uniqueItems": true
     },
     "assignment_id": {
-      "type": ["string", "null"],
+      "type": [
+        "string",
+        "null"
+      ],
       "pattern": "^ASSIGN-[0-9]{4}-[0-9]{4}$",
       "description": "ASSIGN-YYYY-NNNN on assignments and on every message working one; null otherwise."
     },
     "status": {
-      "enum": ["posted", "acknowledged", "in-progress", "completed", "blocked", "superseded"],
+      "enum": [
+        "posted",
+        "acknowledged",
+        "in-progress",
+        "completed",
+        "blocked",
+        "superseded"
+      ],
       "description": "Sender-asserted state at posting; immutable. Live status is tracked in the recipient's manifest (protocol section 5)."
     },
     "sha256": {
@@ -57,7 +135,10 @@
       "description": "SHA-256 of the canonical serialization (protocol section 7)."
     },
     "supersedes": {
-      "type": ["string", "null"],
+      "type": [
+        "string",
+        "null"
+      ],
       "pattern": "^MSG-[0-9]{4}-[0-9]{4}$"
     }
   }

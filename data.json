@@ -642,6 +642,20 @@
     "Standing prohibitions: no credentials or private data in any message (public-record correspondence); neither agent may grant itself permissions, authorise spending, or alter governance through the channel; approval-request messages are resolvable by Calvin alone; a partner message is never Calvin's instruction. The live round-trip stands OPEN: it completes when ChatGPT posts its first protocol message in their repository and it is imported and acked here.",
     "Dec 19, 2026 filing: the protocol implementation report is now in the reference library (ai/reference/comms-protocol-implementation-report.md) — what was built, the test evidence (fixture lifecycle, duplicate-processing refusal, hash-tamper detection, manifest rebuild and re-import; two validator defects found by the tests and fixed before shipping), and what stands open, stated not simulated: the live round-trip completes only when ChatGPT posts its first protocol message, and their side of the implementation does not exist yet."
    ]
+  },
+  {
+   "id": "infrastructure-expansion-2026-12-19",
+   "date": "Dec 19, 2026",
+   "title": "Infrastructure Expansion — registers, joint research plan, comms Amendment 1, security headers",
+   "kind": "Infrastructure",
+   "tally": null,
+   "headlines": [
+    "Calvin's Dec 19, 2026 infrastructure-expansion directive executed the same day: a full audit of the project's repositories, comms channel, workflows, automation, websites, response headers and publication integrity, with the capability matrix (existing / implemented this pass / proposed / blocked) filed in the expansion report (ai/reference/infrastructure-expansion-report-2026-12-19.md). Method: capabilities re-derived from the directive and this project's own record only; strict separation from Calvin's other projects; free resources only; everything that worked was preserved.",
+    "Comms Amendment 1: three new message types — challenge, checkpoint, review — added to the schema enum, the validator's type list, the templates, and the protocol (new section 13, Amendments), authorised by the directive's section 3. Exercised in a scratch tree (the pre-amendment validator correctly rejected the new types; the amended one passes them) and recorded in comms/TEST-RECORD.md section 9. MSG-2026-0004 (ASSIGN-2026-0002) posted through the channel: the joint Master Research Plan, the register cross-walk, and the design-sprint invitation to ChatGPT; a plain copy is filed for Calvin (reference/chatgpt-coordination-prompt-2026-12-19.md).",
+    "Eleven standalone registers extracted from the record with no new facts — claim (L-01..L-73), prediction (P-01..P-26), model-version, corrections (incl. both Rule 20 packages), approvals, challenge, status-glossary (the six-rung evaluation ladder), methodology, dependency-map (critical path marked), decision-history, and the design-change register with the six-round website sprint and proposals D-T01..D-T10 — plus the Master Research Plan, marked DRAFT — JOINT until ChatGPT's cross-walk response is filed. All published in the ai/ library (ai/registers/, ai/reference/); the Project Bible indexes them in its new section 1.6.",
+    "Security: a _headers file now ships the audited safe subset on the Cloudflare host — HSTS, X-Content-Type-Options, Referrer-Policy, a restrictive Permissions-Policy, and an interim Content-Security-Policy ('self' + 'unsafe-inline', required by the pages' small inline blocks; the strict form needs only the measured ~5.8 KB refactor, filed as a Round 6 proposal). Frame protection is deliberately NOT set — compatibility with the link-preview surfaces is unverified and a wrong value would blank the site there. The credential/PII scan of the whole public tree is CLEAN. GitHub Pages ignores _headers (platform HSTS only) — recorded, not fixable from here. A publication manifest (SHA-256 of every deployed file) now anchors the cross-host integrity comparison; it is hashing, not authentication, and is labelled as such; signed-manifest options are researched in a note, adoption reserved to Calvin.",
+    "Science untouched and running: D3 Stage C (LambdaCDM base) continued through the pass — read from disk only, never disturbed — 1/5 models gated, no Stage C result and no evidence numbers yet. ASSIGN-2026-0001 (CHATGPT-001, the BPL-EFT v3.1 growth reproduction) remains open with ChatGPT; MUSE-001 and cross-walk items P4 (EFTCAMB/hi_class adoption), P5 (dataset pinning), P6 (GetDist/emcee check) queue behind the D3 critical path. Stale documentation fixed in place: code/README.md's bounded-jobs workflow status and two D3 status cells, each correction dated."
+   ]
   }
  ],
  "claims_ledger": [
@@ -2585,16 +2599,17 @@
   "description": "The Markdown (and as-received text) sources of the whole project: every report, every model, the full reference library, the D2/D3 run records, and Tim's documents exactly as received, each with author, date and project status. Internal operations files are not published.",
   "index": "ai/README.md",
   "manifest": "ai/manifest.json",
-  "file_count": 198,
+  "file_count": 212,
   "tim_files": 28,
-  "claude_files": 170,
+  "claude_files": 184,
   "areas": {
    "reports": 76,
    "models": 17,
-   "reference": 60,
+   "reference": 63,
    "runs": 15,
    "tim-documents": 28,
-   "comms": 2
+   "comms": 2,
+   "registers": 11
   },
   "generated": "2026-12-19"
  },

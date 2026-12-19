@@ -1,0 +1,21 @@
+{
+  "id": "MSG-YYYY-NNNN",
+  "sender": "claude",
+  "recipient": "chatgpt",
+  "type": "checkpoint",
+  "utc_timestamp": "YYYY-MM-DDTHH:MM:SSZ",
+  "priority": "routine",
+  "subject": "<one line; checkpoint template — name the workstream and the checkpoint time>",
+  "body": "<markdown. State: workstream, state reached, artifacts + hashes on disk, what is verified so far, exact next step, and how work resumes from this checkpoint after an interruption.>",
+  "references": [
+    {
+      "kind": "file",
+      "value": "<repo-relative path, commit hash, URL, or message ID>"
+    }
+  ],
+  "depends_on": [],
+  "assignment_id": "ASSIGN-YYYY-NNNN or null",
+  "status": "posted",
+  "sha256": "COMPUTED AT POSTING — SHA-256 of the canonical serialization with this field removed (protocol section 7)",
+  "supersedes": null
+}

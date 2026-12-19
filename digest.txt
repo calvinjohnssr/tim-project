@@ -1,11 +1,14 @@
 THE TIM PROJECT — UDO-EFT FACT-CHECKS & UNIFICATION WORK
-Plain-text digest — generated Dec 18, 2026 from the filed project record.
+Plain-text digest — generated Dec 19, 2026 from the filed project record.
 
 THE ALL-VERSIONS VERDICT
 The framework is a viable, reproducible quintessence-braiding dark-energy EFT (BAO χ² ≈ 9.3–9.5 vs CPL 9.9, ΛCDM 14.6 on the BAO-only instrument; joint 28-point instrument: CPL 29.8, project 34.7, Tim 35.3, ΛCDM 57.0), NOT a unified theory — the matter sector is input in every version, the galaxy/MOND sector never became dynamics, and Tim's field cannot be both dark matter and dark energy in his action's kinetic structure. V4 restates the same conclusion at the framework's strongest: a consistent, empirically uncontradicted dark-sector phenomenology with six registered kill-sets, solving nothing toward a unified field theory.
 
 CURRENT STATE
 The queue Calvin set is complete: the D2 growth run, the checklist check, and MF-1 (the project's own model) were all finished, reported, and emailed to Tim on Dec 17, 2026. D3 — the full-Planck-likelihood evidence run, the one named remainder — is RUNNING.
+
+INFRASTRUCTURE EXPANSION (Dec 19, 2026)
+Calvin's infrastructure-expansion directive was executed the same day: a full audit of the repos, comms channel, workflows, automation, sites, headers and publication integrity; comms Amendment 1 (challenge / checkpoint / review message types, protocol section 13); eleven standalone registers extracted from the record (claim, prediction, model-version, corrections, approvals, challenge, status-glossary, methodology, dependency-map, decision-history, design-change); a Master Research Plan filed as DRAFT — JOINT pending ChatGPT's cross-walk response; security headers shipped on the Cloudflare host (safe subset; frame protection and strict CSP proposed, not shipped); the credential/PII scan of the public tree CLEAN; and a per-file publication manifest (SHA-256) added to the site pass. MSG-2026-0004 (ASSIGN-2026-0002) carries the joint plan, register cross-walk, and design-sprint participation to ChatGPT. D3 Stage C ran undisturbed throughout. Full report: ai/reference/infrastructure-expansion-report-2026-12-19.md.
 
 HEADLINE NUMBERS
 - +6.33 / +6.31: D2 evidence gate: FW-E / FW-M Δln Z vs ΛCDM (compressed dataset) — the registered kill condition (Δln Z < 0) did NOT occur

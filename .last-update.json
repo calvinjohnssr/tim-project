@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-18T23:53:00-06:00",
+ "last_run": "2026-12-19T08:18:00-06:00",
  "site_built_from": "source inventory below, as of this run",
- "deployment_id": "259566a1-c3f0-4652-8948-f2282e99774f",
+ "deployment_id": "27d95750-ef51-4b6e-ade3-31709d8095b4",
  "deployment_status": "success",
  "verified_live": [
   "https://tim-project.pages.dev/",
@@ -33,9 +33,12 @@
   "https://tim-project.pages.dev/ai/comms/INSTRUCTIONS-CHATGPT.md",
   "https://calvinjohnssr.github.io/tim-project/ai/reference/comms-protocol.md",
   "https://calvinjohnssr.github.io/tim-project/ai/comms/INSTRUCTIONS-CHATGPT.md",
-  "https://calvinjohnssr.github.io/tim-project/comms/manifest.json"
+  "https://calvinjohnssr.github.io/tim-project/comms/manifest.json",
+  "https://tim-project.pages.dev/ai/reference/comms-protocol-implementation-report.md",
+  "https://calvinjohnssr.github.io/tim-project/ai/reference/comms-protocol-implementation-report.md",
+  "https://raw.githubusercontent.com/calvinjohnssr/tim-project/main/data.json"
  ],
- "notes": "Dec 18, 2026 BPL-EFT v3.1 pass: Tim's two evening documents (the 'Fixed!' standing revision, superseded by v3.1 same-evening; and BPL-EFT v3.1 itself, operative) plus Muse's full audit filed on both hosts. Documents library 78->81 (tim 23->25, Muse 55->56; slugs tim-bpl-v31, tim-standing-revised, claude-bpl-v31-report — viewer pages + originals). New data.json version entry bpl-v31 (kind 'Master framework audit (Rule 33)', 11 headlines) mirrored as ver-bpl-v31 articles in index.html + ai.html and as entries in digest.txt. ai/ library 190->194 files (tim 26->28, Muse 164->166; reports 74->76, tim-documents 26->28): both Tim txts in ai/tim-documents/, report.md + run-record.md in ai/reports/friend-paper-bpl-v31/, manifest hashes added; ai/README counts + rows updated. Code space 67->69 files: new area code/bpl-v31/ (checks_arithmetic.py, growth_mu.py) with a README section. recent.json: BPL-EFT entry prepended (2026-12-18T21:03:00-06:00, kind 'Report sent'); ai.html Last-24-Hours snapshot refreshed (as of Dec 18, 2026, 9:03 PM CST) with the new entry on top; data.json last_24_hours bookkeeping synced (seeded_entries 14 in the trailing 24 h at the new generated time). Cloudflare deployment 5d9d0d3d success (19 new assets); GitHub commit 6fd070a5; all 25 checked URLs 200 on BOTH hosts with content checks (data.json carries bpl-v31 + counts 81/194/69 on both; docs.html shows '81 documents' on both; the ai/ report serves hash-identical to the manifest on Cloudflare, GitHub Pages and raw.githubusercontent). Source-hash inventory NOT regenerated this pass (new/changed sources: friend-paper-bpl-v31/*, the two muse-mail attachments — left for the daily cron's full re-inventory). No email sent — the report email to Tim is the parent's send (Muse mailbox route). D3 and MF-1 content untouched.",
+ "notes": "Dec 19, 2026 daily update: two changes since the Dec 18 23:53 watermark. (1) D3 status corrected on both sites from Stage B to Stage C: the LCDM emulator gate artefact (d3/results/emu_lcdm.json, filed Dec 18 14:33 CST) shows gate PASSED (best rbf_local, held-out RMS 0.0364 vs 0.1 target, maxabs 0.1132 vs 0.5, 3,998 train + 255 valid, 4,573 points total); chain entered Stage C (LCDM base), still RUNNING at the Dec 19 08:15-08:17 watchdog check (relaunched 08:16:01 CST via systemd after a VM wipe, resumed from the 08:00 checkpoint, zero lost); 1/5 models gated, no stageC_*.json, NO evidence numbers published. Updated data.json (d3_status + ver-d3), index.html (banner, stat, ver-d3, footer note), ai.html (ver-d3), digest.txt, recent.json (new top entry). D3-P4 was NOT scored on the site: the source predictions ledger itself has not scored it yet. (2) New reference document filed: reference/comms-protocol-implementation-report.md (landed Dec 19 01:41 CST) added to ai/reference/ with manifest entry; ai library 197->198 files (Tim 28 / Muse 170; reference 59->60); ai/README counts + row updated; data.json ai_markdown_library synced to the manifest reality (was stale at 194/58 after the comms pass) and comms-protocol version entry gained the filing headline; recent.json + ai.html Last-24-Hours snapshot refreshed (as of Dec 19, 2026, 8:18 AM CST; 15 entries in the trailing 24 h). QUEUE.md and project-bible.md hashes refreshed (their Dec 18 23:53 changes were already deployed in the comms pass; site bible copy verified identical to source). Cloudflare deployment 27d95750-ef51-4b6e-ade3-31709d8095b4 success; GitHub commit fb87d07b1e9fecb0734918b0c229fa882d2e2077, Pages build 'built'. Verified live on BOTH hosts: /, /ai.html, /docs.html, /data.json (Stage C text present; GitHub Pages data.json first fetch was a stale crawler cache, confirmed new via raw.githubusercontent and the fresh Pages pages/report file), and the new report .md on both hosts. No email sent. Update script: ~/workspace/goals/tim-reynolds-reply-to-fact-checks/hidden_files/daily-update-2026-12-19.py",
  "file_count": 13118,
  "files": {
   "tim-project/PROJECT-RULES.md": "88d965ef6f5654c0ea092825bcb780d2633ba1b2dfe2950d619d87e0e095049f",
@@ -51,7 +54,7 @@
   "tim-project/fact-check-v23.1-report.pdf": "ccabba15433adc6d6ea3040014bfbc8f5c2833b09a7161b0768101f00568a29c",
   "tim-project/core-philosophy.md": "1a2866c5b6aa37ad4d0ced5c1b0e1e4141b4b97f8b9be50570a1d11d6f4210e8",
   "tim-project/udo-eft-v4-technical-checklist.txt": "2c62bc91bd4a0721ff12c3e7aecbf8ff9eda1bebffe3e67abcb4437bf5cbee9f",
-  "tim-project/QUEUE.md": "b6fb9902290238cc751830f03cc6731e65f7c9b522fc06599bc4b338ddc7adfc",
+  "tim-project/QUEUE.md": "8b9431b95307338eedd2a8f0318034c76e31073b0c8c33083f70c5f62d5b3460",
   "tim-project/udo-eft-philosophy-to-action-roadmap.txt": "ee12a499042df9aa1862a5fa8dce282d129d95e773b0b42e95007c85d93e49b4",
   "tim-project/COMPARISON-REGISTRY.md": "055bf8fc1707aee7c8d7fd640ff4fd3a6ec209b1daf5aacc6d0cfdff53481e38",
   "tim-project/analysis-rhoa-table-snippet-2026-12-17.md": "1d1f951412159a6bc7e89cb2469c6c34bc1ec37fab04a2cf0b27a8bc8814292c",
@@ -75,7 +78,7 @@
   "tim-project/reference/.nasa-research-notes.md": "1f15959dd58d8f4849463be49c3a8ccdb1a2c04bb39abeb0af95ae0b82efdde7",
   "tim-project/reference/.cern-research-notes.md": "3712d36a73677274dd489dbdf1a4c5f9c450edf3deecdf64453511e6d16558a8",
   "tim-project/reference/nasa-cern-benchmark.md": "0661d6fc2fb3408f79405a1c8429ca3e1f1205298785bf79d17da2b5c3ae8c13",
-  "tim-project/reference/project-bible.md": "2e4379138250e2edf0af0d078d432e074e160c626dd0a94c536625e9bd2a5fda",
+  "tim-project/reference/project-bible.md": "1ac9109287a1c1ec4ccf3aec0919d0b08964004de753702b4283cadba2d5092a",
   "tim-project/reference/own-model-sources.md": "29fc23a8ddeb4c4b49cbaffabb76b7139665324cee6e895f615200c0e1c01f52",
   "tim-project/reference/hydrophobicity-interfaces.md": "b8b06d1dea42fa03a9b87c647aeebad239b787a3b3b1e88455fbef3ababdd450",
   "tim-project/reference/sweep/phd2-01-modified-gravity-scalar-tensor.md": "49940d229184589c15e737d8c0d9eac207f262b7fc7c897df6da5dc21b15826c",
@@ -11507,7 +11510,7 @@
   "tim-project/incoming-2026-12-17-1553/ANALYSIS.md": "a8dcf6c8a854ab827bd42764904b50542823a66bf9886a4a74e890f22708cbe4",
   "tim-project/d3/design.md": "356b9db25d354e49f383a8e9e0ff46fcfdfb6d3d0c387b129e3bfd7f0ad365f3",
   "tim-project/d3/predictions-ledger.md": "d643dd922127065a5eb5e5baaa5a1d336a0f88cd5d4e2174c9a0ace873798eb8",
-  "tim-project/d3/run-record.md": "ab2245b17368ecef17f997840ac912fc5fe5bd9db3ce3b417fc0a1cbc1b5bcd3",
+  "tim-project/d3/run-record.md": "7cca5ee2257770a9125eb6f8ef9e6787edaa68a2ca2409dcb9b8e46de0d792c1",
   "tim-project/d3/code/pilot_gen.py": "bd99cdb86cedbbe6084b7b837b4ecdddc07b856ace0af2252d9dbbcaa195cba9",
   "tim-project/d3/code/pilot_like_timing.py": "abd88d153150b452f9c20006b191200748d3dfb57d4d1a19ff2ceea28ea69a25",
   "tim-project/d3/code/fixedcl.py": "ad967b3e578b66c608992b59e7458cfc50bd73c08787bf344997034f6005c96f",
@@ -13155,8 +13158,10 @@
   "friend-paper-neon2/recompute.py": "be7c69c638f0e42019b57405212b757ed4e1c35d780ddd8965deb902f768ee8c",
   "friend-paper-neon2/recompute-output.txt": "b08f86fc46f934b237e17cb4922b1ac9fe68b4c1e6973d7d52920a604dd7ac33",
   "friend-paper-neon2/run-record.md": "03f87b2d2ebbbba3e9d164a649a61d748a94ef5934e238e3ed9dd4dec7345835",
-  "tim-project/reference/chatgpt-research-crosswalk.md": "7f3efa41844383ec5d16d721ebbe11efdc9b98f3056cf7ce7ba3e69a32535856"
+  "tim-project/reference/chatgpt-research-crosswalk.md": "7f3efa41844383ec5d16d721ebbe11efdc9b98f3056cf7ce7ba3e69a32535856",
+  "tim-project/reference/comms-protocol-implementation-report.md": "16559a86d6243f0df179b577ee96c9e436ce81e8ebb4bea43c086e2a17754375",
+  "tim-project/d3/results/emu_lcdm.json": "a3ccd2c0d07d245d911f9e248c8b897561dfc3a13faaf001e18bcda999a5a967"
  },
- "github_commit": "be8301c67e6de9c59920a3766a91cb4cbe150aeb",
+ "github_commit": "fb87d07b1e9fecb0734918b0c229fa882d2e2077",
  "note_last_update": "Dec 18, 2026 23:53 CST — Inter-agent comms protocol installed (Calvin's instruction): protocol doc filed at ai/reference/comms-protocol.md (+ record copy reference/comms-protocol.md), standing instructions at ai/comms/INSTRUCTIONS-MUSE.md + INSTRUCTIONS-CHATGPT.md (ai library 197 files: 28 Tim / 169 Muse; new manifest area comms: 2; reference 59); data.json 'Infrastructure' entry comms-protocol + recent.json entry; index.html + ai.html articles (ver-comms-protocol); ai.html Last-24-Hours snapshot refreshed to Dec 18, 2026, 11:53 PM CST; Project Bible S1.5 updated (site copy synced, manifest hash refreshed). The repo comms/ tree (schemas, to-chatgpt/ MSG-2026-0001..0003, from-chatgpt/ mirror log, manifest, ledger, templates, examples, TEST-RECORD) is committed to GitHub (audit trail) and EXCLUDED from the Cloudflare Pages staging bundle alongside AZURE-RUNBOOK.md and .last-update.json — verified live: pages.dev/comms/manifest.json returns the site fallback page, github.io serves the real manifest. comms-validate Actions workflow ran on this push: conclusion success. Cloudflare deployment 259566a1-c3f0-4652-8948-f2282e99774f; GitHub commit 934fb6bcefbadcd08bc3662e7bc168771458d6f1 (first push attempt interrupted by a service restart before landing; repo state checked, retry completed). Full source-hash re-inventory left to the daily cron, per standing practice. Follow-up commit be8301c67e6de9c59920a3766a91cb4cbe150aeb carries the TEST-RECORD S8 update (workflow first run VERIFIED, Actions success on 934fb6bc) and Cloudflare redeploy 8b098dd3-a0a0-4a50-84d6-754754ea3a89."
 }

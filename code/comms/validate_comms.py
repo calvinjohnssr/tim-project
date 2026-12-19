@@ -47,6 +47,11 @@ from pathlib import Path
 MESSAGE_TYPES = {
     "assignment", "response", "ack", "completion", "blocker",
     "approval-request", "crosswalk-note", "correction", "announcement",
+    # Added by protocol Amendment 1 (Dec 19, 2026 — Calvin's infrastructure
+    # expansion directive, section 3): scientific challenges, research
+    # checkpoints, independent reviews. Keep in step with
+    # comms/schema/message.schema.json.
+    "challenge", "checkpoint", "review",
 }
 SENDERS = {"claude", "chatgpt"}
 RECIPIENTS = {"claude", "chatgpt", "calvin"}

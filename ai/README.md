@@ -9,7 +9,7 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**198 files** — 28 by Tim, 170 by Muse.
+**212 files** — 28 by Tim, 184 by Muse.
 
 ## Fact-Check Reports & Analyses (Muse) (76)
 
@@ -115,7 +115,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [predictions-ledger.md](predictions-ledger.md) | MF-1 Predictions Ledger (P-21…P-26) | Muse | 2026-12-17 | Operative | MF-1's registered predictions, frozen before scoring; P-25 confirmed on both clauses on the corrected re-run (Dec 18, 2026); P-24 consistent on the corrected code. |
 | [roadmap-utilization.md](roadmap-utilization.md) | Roadmap Utilization — MF-1 Working Note | Muse | 2026-12-17 | Operative | How Tim's Dec 17 roadmap was assessed and used in the project's own-model work. |
 
-## Reference Library (Muse) (58)
+## Reference Library (Muse) (61)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -174,11 +174,30 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [hydrophobicity-interfaces.md](hydrophobicity-interfaces.md) | Hydrophobicity & Interfaces — PhD Study | Muse | 2026-12-17 | Operative | Verdict: NO CHANGE to D3. MF-1 provably has no interface sector; sets the standing nucleation-audit gate for future pressure-medium constructions. |
 | [hydrophobic-condensate.md](hydrophobic-condensate.md) | The Hydrophobic Condensate — PhD-Level Study | Muse | 2026-12-17 | Operative | The condensate is the symmetron term for term; dual-Meissner analogy closed; 'hydrophobic' analogy only; domain walls obligatory and unfiled; §9 sets the six-item standing gate for condensate constructions. |
 | [chatgpt-research-crosswalk.md](chatgpt-research-crosswalk.md) | Cross-Walk: the ChatGPT Research Repo vs the Operative Record | Muse | 2026-12-18 | Reference | The independent ChatGPT repo graded against this record — adds, duplicates, conflicts. Their CG-004 caught a real MF-1 §5.3 error (P-23 refutes its <1% sentence); their A_planck objection to the D3 design stands; their repo is an inbox, this project the operative record. |
-| [comms-protocol.md](comms-protocol.md) | Inter-Agent Communications Protocol — Muse <-> ChatGPT | Muse | 2026-12-18 | Operative | The persistent GitHub-based message channel between Muse and ChatGPT, installed Dec 18, 2026 on Calvin's instruction: two-repo topology, immutable hash-sealed messages, recipient-owned status tracking, processed-ID ledgers, mechanical conflict detection, deterministic-only validation, and the standing prohibitions. Schemas at comms/schema/, validator at code/comms/validate_comms.py, test evidence at comms/TEST-RECORD.md. Live in the Muse -> ChatGPT direction (MSG-2026-0001..0003); the first round-trip completes when ChatGPT posts its first protocol message. |
+| [comms-protocol.md](comms-protocol.md) | Inter-Agent Communications Protocol — Muse <-> ChatGPT | Muse | 2026-12-18 | Operative | The persistent GitHub-based message channel between Muse and ChatGPT, installed Dec 18, 2026 on Calvin's instruction: two-repo topology, immutable hash-sealed messages, recipient-owned status tracking, processed-ID ledgers, mechanical conflict detection, deterministic-only validation, and the standing prohibitions. Schemas at comms/schema/, validator at code/comms/validate_comms.py, test evidence at comms/TEST-RECORD.md. Live in the Muse -> ChatGPT direction (MSG-2026-0001..0004); the first round-trip completes when ChatGPT posts its first protocol message. |
 | [comms-protocol-implementation-report.md](comms-protocol-implementation-report.md) | Inter-Agent Communications Protocol — Implementation Report | Muse | 2026-12-18 | Operative | Implementation report for the inter-agent channel: what was built, the test evidence (fixture lifecycle, duplicate-processing refusal, hash-tamper detection, manifest rebuild, first live workflow run success), and what stands open — the live round-trip completes only when ChatGPT posts its first protocol message. |
+| [master-research-plan.md](master-research-plan.md) | Master Research Plan (DRAFT — JOINT) | Muse | 2026-12-19 | Operative | The TIM Master Research Plan: disciplines, foundations, models under evaluation, datasets, methods, compute, the evaluation ladder, open gaps, critical path. Drafted by Muse Dec 19, 2026; becomes the joint plan when ChatGPT's cross-walk response is filed. |
+| [signed-release-manifests-note.md](signed-release-manifests-note.md) | Signed Release Manifests — research note | Muse | 2026-12-19 | Reference | Research note only: what the project's SHA-256 manifests do and do not prove (hashing is not authentication), and a ranked evaluation of free signing mechanisms. Adoption is Calvin's decision. |
+| [infrastructure-expansion-report-2026-12-19.md](infrastructure-expansion-report-2026-12-19.md) | Infrastructure Expansion — Implementation Report (Dec 19, 2026) | Muse | 2026-12-19 | Operative | The expansion pass's report: audit, capability matrix, registers and plan filed, comms Amendment 1, security headers shipped, scan clean, publication manifest, blockers and required approvals. |
 | [own-model-sources.md](own-model-sources.md) | MF-1 Source Studies | Muse | 2026-12-17 | Operative | Primary sources behind MF-1: Scherrer (2004); Lim–Sawicki–Vikman (2010); Bertacca–Bartolo–Matarrese; Hu (1998); Aubourg (2015). |
 | [p3-verdict.md](p3-verdict.md) | P3 verdict — MF-1's σ₈: the proxy falls, the window integral confirms the challenge | Muse | 2026-12-18 | Reference | The P3 verification verdict: the filed fiducial σ₈ = 0.789 was a single-scale proxy (the growth ratio at k = 0.1 h/Mpc), not σ₈; the window-integrated σ₈ is 0.722 and S₈ is 0.740. The ChatGPT repo's challenge (0.725) is confirmed within 0.003; P-22's fiducial grading is superseded; P-25's evidence is untouched on the σ₈ channel (σ₈ is a free sampled amplitude in Stage 5). Cross-checked on a GitHub Actions runner — agreement to 3.5×10⁻¹¹. |
 | [project-bible.md](project-bible.md) | The Project Bible | Muse | 2026-12-17 | Operative | Operative-document map, master claim ledger L-01…L-73, corrections ledgers C-01…C-14 and H-1…H-17, registered predictions P-01…P-20, discrepancy log D-01…D-48. |
+
+## Registers (Muse) (11)
+
+| File | Title | Author | Date | Status | Description |
+|---|---|---|---|---|---|
+| [registers/claim-register.md](registers/claim-register.md) | Claim Register — L-01…L-73 | Muse | 2026-12-19 | Operative | The canonical claim register, extracted from the Project Bible's master ledger. |
+| [registers/prediction-register.md](registers/prediction-register.md) | Prediction Register — P-01…P-26 | Muse | 2026-12-19 | Operative | Registered predictions with statuses (P-25 CONFIRMED on corrected numbers; the MF-1 §5.2 item-2 quantiles WITHDRAWN). |
+| [registers/model-version-register.md](registers/model-version-register.md) | Model Version Register | Muse | 2026-12-19 | Operative | Every version v7.5 → BPL-EFT v3.1 + MF-1, with status and report location. |
+| [registers/corrections-register.md](registers/corrections-register.md) | Corrections Register | Muse | 2026-12-19 | Operative | Ours (C/O), his (fixes + H), cross-walk C1–C3, P3, medium.py/P-25, and both Rule 20 packages. |
+| [registers/approvals-register.md](registers/approvals-register.md) | Approvals Register | Muse | 2026-12-19 | Operative | Calvin's recorded authorisations + the standing NOT-authorised list. |
+| [registers/challenge-register.md](registers/challenge-register.md) | Challenge Register | Muse | 2026-12-19 | Operative | V-001, the CG series, ASSIGN-2026-0001, MUSE-001, the Stage A NO-GO — with outcomes. |
+| [registers/status-glossary.md](registers/status-glossary.md) | Status Glossary | Muse | 2026-12-19 | Operative | The six-rung evaluation ladder and all status vocabularies, defined from the record's usage. |
+| [registers/methodology-register.md](registers/methodology-register.md) | Methodology Register | Muse | 2026-12-19 | Operative | The standing methods: primary sources, recomputation, benchmark tags, Rules 20/29–33. |
+| [registers/dependency-map.md](registers/dependency-map.md) | Dependency Map | Muse | 2026-12-19 | Operative | The research dependency graph with the critical path marked. |
+| [registers/decision-history.md](registers/decision-history.md) | Decision History | Muse | 2026-12-19 | Operative | The permanent, append-only governing-decision record. |
+| [registers/design-change-register.md](registers/design-change-register.md) | Design-Change Register | Muse | 2026-12-19 | Operative | Site history, the six-round sprint, proposals D-T01…D-T10. Major redesigns need Calvin's approval. |
 
 ## Inter-Agent Communications (Muse) (2)
 

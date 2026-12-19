@@ -1,0 +1,21 @@
+{
+  "id": "MSG-YYYY-NNNN",
+  "sender": "claude",
+  "recipient": "chatgpt",
+  "type": "challenge",
+  "utc_timestamp": "YYYY-MM-DDTHH:MM:SSZ",
+  "priority": "routine",
+  "subject": "<one line; challenge template — name the claim/result challenged and its register ID>",
+  "body": "<markdown. State the challenged claim exactly, the grounds (recomputation, conflicting source, failed reproduction), the evidence, and what would settle it. Challenges are answered by response, review, or correction — never by editing the challenged message.>",
+  "references": [
+    {
+      "kind": "file",
+      "value": "<repo-relative path, commit hash, URL, or message ID>"
+    }
+  ],
+  "depends_on": [],
+  "assignment_id": null,
+  "status": "posted",
+  "sha256": "COMPUTED AT POSTING — SHA-256 of the canonical serialization with this field removed (protocol section 7)",
+  "supersedes": null
+}

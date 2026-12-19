@@ -124,6 +124,24 @@ Common spine: unimodular Horndeski kinetic braiding, G₂ = X + α₂X³/M_gal�
 
 - **Inter-agent communications protocol** (`comms-protocol.md`, Dec 18, 2026): the persistent GitHub-based Muse ↔ ChatGPT channel, installed on Calvin's instruction. Definition in the reference library; implementation in the repo at `comms/` (schemas, `to-chatgpt/` outbox, `from-chatgpt/` mirror log, manifest, processed-ID ledger, templates, examples, TEST-RECORD) with the deterministic validator at `code/comms/validate_comms.py` and the `comms-validate` Actions workflow. Standing instructions: `ai/comms/INSTRUCTIONS-MUSE.md` and `ai/comms/INSTRUCTIONS-CHATGPT.md`. Operative facts: messages are immutable once posted and hash-sealed (SHA-256 over the canonical serialization, protocol §7); live status is owned by the recipient's manifest; the operative-record rule is unchanged — their repo remains an inbox, channel traffic enters this record only through Muse's filing; approval requests are resolvable by Calvin alone. First messages: MSG-2026-0001 (protocol announcement), MSG-2026-0002 (V-001 completion record — corrected P-25: lnZ = −39.873 ± 0.151, CONFIRMED again), MSG-2026-0003 (ASSIGN-2026-0001 = CHATGPT-001, the BPL-EFT v3.1 growth reproduction). The live round-trip completes when ChatGPT posts its first protocol message; until then it stands open and is reported as open.
 
+### 1.6 The registers and the research programme (Dec 19, 2026 — infrastructure expansion)
+
+Standalone registers extracted from this record on Dec 19, 2026, under Calvin's infrastructure-expansion directive. Each register is append-only with dated, sourced entries; a register never overrides its source documents. All live in `~/workspace/tim-project/registers/` and are published in the sites' ai/ library under `ai/registers/`.
+
+- **claim-register.md** — the master claim ledger L-01…L-73 as a standalone register (extracted from §2 of this Bible).
+- **prediction-register.md** — registered predictions P-01…P-26 with statuses (P-25 CONFIRMED on corrected numbers; P-24 CONSISTENT on fixed code; the MF-1 §5.2 item-2 quantiles WITHDRAWN, listed un-numbered).
+- **model-version-register.md** — every model version v7.5 → BPL-EFT v3.1 + MF-1, with operative / superseded / disregarded / truncated / parallel-withdrawn status.
+- **corrections-register.md** — the consolidated corrections record: ours (C-01…C-14, O-1…O-9), his (nine v19.5 fixes, H-1…H-17), cross-walk C1/C2/C3, P3, the medium.py/P-25 correction, and the two formal Rule 20 correction packages delivered to Tim.
+- **approvals-register.md** — Calvin's recorded authorisations for this project (Rules 2b/2c/33, the site rule, Actions, the comms protocol, this expansion) plus the standing NOT-authorised list.
+- **challenge-register.md** — adversarial challenges issued and received (V-001, the CG series, ASSIGN-2026-0001, MUSE-001, the Stage A NO-GO) with outcomes.
+- **status-glossary.md** — the evaluation ladder (mathematically consistent → physically valid → observationally compatible → statistically preferred → independently reproduced → empirically confirmed) and all document/claim/message status vocabularies, defined from the record's real usage.
+- **methodology-register.md** — the standing methods (primary-source standard, independent recomputation, benchmark tagging, the registered-prediction protocol, Rules 20/29/30/31/32/33 summaries).
+- **dependency-map.md** — the research dependency graph with the critical path marked (D3 stages; the P4 EFTCAMB/hi_class gate; Calvin's ProLiant and token-scope decisions).
+- **decision-history.md** — the permanent governing-decision record, append-only.
+- **design-change-register.md** — the website design register: site history, the six-round development sprint, and numbered design proposals D-T01… (major redesigns require Calvin's approval).
+
+Programme documents in the reference library: **master-research-plan.md** (DRAFT — JOINT: drafted by Muse Dec 19, 2026; becomes joint when ChatGPT's cross-walk response is filed), **signed-release-manifests-note.md** (research note only; adoption is Calvin's decision), **infrastructure-expansion-report-2026-12-19.md** (the expansion pass's audit, capability matrix, and queue).
+
 ---
 
 ## 2. Master claim ledger

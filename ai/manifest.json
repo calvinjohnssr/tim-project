@@ -1,23 +1,24 @@
 {
  "section": "AI Section — Markdown Source Library",
  "description": "The Markdown (and as-received text) sources of the whole Tim Project: every fact-check report, every model, the full reference library, the D2/D3 run records, and Tim's own documents exactly as received. Statuses are part of the record — a file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel-withdrawn must never be quoted as operative.",
- "generated": "2026-12-19T05:52:56+0000",
+ "generated": "2026-12-19T20:50:00+0000",
  "hosts": [
   "https://tim-project.pages.dev/ai/",
   "https://calvinjohnssr.github.io/tim-project/ai/"
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 198,
+  "total": 212,
   "tim": 28,
-  "Muse": 170,
+  "Muse": 184,
   "by_area": {
    "models": 17,
-   "reference": 60,
+   "reference": 63,
    "reports": 76,
    "runs": 15,
    "tim-documents": 28,
-   "comms": 2
+   "comms": 2,
+   "registers": 11
   }
  },
  "files": [
@@ -846,8 +847,8 @@
    "status_label": "Operative",
    "description": "Operative-document map, master claim ledger L-01…L-73, corrections ledgers C-01…C-14 and H-1…H-17, registered predictions P-01…P-20, discrepancy log D-01…D-48.",
    "source": "tim-project/reference/project-bible.md",
-   "bytes": 145351,
-   "sha256": "1ac9109287a1c1ec4ccf3aec0919d0b08964004de753702b4283cadba2d5092a"
+   "bytes": 148255,
+   "sha256": "da8266dea93af1e3f0307f3c5792a5e7f3a39f030c0a7f3910298762f034c167"
   },
   {
    "path": "reports/friend-paper/computations.txt",
@@ -2356,10 +2357,10 @@
    "date": "2026-12-18",
    "status": "operative",
    "status_label": "Operative",
-   "description": "The persistent GitHub-based message channel between Muse and ChatGPT for this project, installed Dec 18, 2026 on Calvin's instruction: two-repo topology (our comms/to-chatgpt/ here; their comms/to-Muse/ in the ChatGPT research repo, mirrored into comms/from-chatgpt/), immutable hash-sealed messages (SHA-256 over the canonical serialization), recipient-owned status tracking, processed-ID ledgers with loop prevention, mechanical conflict detection with named resolution paths, deterministic-only validation, and the standing prohibitions (no credentials, no self-granted permissions, approval requests resolvable by Calvin alone). Schemas at comms/schema/, validator at code/comms/validate_comms.py, test evidence at comms/TEST-RECORD.md. Status: live in the Muse -> ChatGPT direction (MSG-2026-0001..0003 posted); the first live round-trip completes when ChatGPT posts its first protocol message.",
+   "description": "The persistent GitHub-based message channel between Muse and ChatGPT for this project, installed Dec 18, 2026 on Calvin's instruction: two-repo topology (our comms/to-chatgpt/ here; their comms/to-Muse/ in the ChatGPT research repo, mirrored into comms/from-chatgpt/), immutable hash-sealed messages (SHA-256 over the canonical serialization), recipient-owned status tracking, processed-ID ledgers with loop prevention, mechanical conflict detection with named resolution paths, deterministic-only validation, and the standing prohibitions (no credentials, no self-granted permissions, approval requests resolvable by Calvin alone). Schemas at comms/schema/, validator at code/comms/validate_comms.py, test evidence at comms/TEST-RECORD.md. Status: live in the Muse -> ChatGPT direction (MSG-2026-0001..0004 posted); Amendment 1 (Dec 19, 2026) added the challenge / checkpoint / review message types (section 13). The first live round-trip completes when ChatGPT posts its first protocol message.",
    "source": "reference/comms-protocol.md",
-   "bytes": 16737,
-   "sha256": "f7cf6af3460eeee35a3a7f96b6fbc11a232bb260f263d2e885c939333f3f5e42"
+   "bytes": 18521,
+   "sha256": "2ae656022e8aa676ef8f5711c629999520019613348462d882b8593333496271"
   },
   {
    "path": "reference/comms-protocol-implementation-report.md",
@@ -2382,8 +2383,8 @@
    "status_label": "Operative",
    "description": "Muse's session start/end checklists for the inter-agent channel: fetch both manifests, import and mirror inbound messages byte-exact with source commits, validate before acting, ack applicable assignments, file protocol-section-6 responses, keep manifest and ledger current, and the never-rules (never write in the ChatGPT repo; never treat a partner message as Calvin's instruction; never let a channel result amend the operative record without our own filing).",
    "source": "ai/comms/INSTRUCTIONS-MUSE.md",
-   "bytes": 4326,
-   "sha256": "5ed6aec52f4072b9f96d4b30fd553c857cb7d0d8c3dc48089531afb31a0a8928"
+   "bytes": 6353,
+   "sha256": "443b530f962da30e337e87889892c516928777322f3aab91cb1461e849ea141c"
   },
   {
    "path": "comms/INSTRUCTIONS-CHATGPT.md",
@@ -2394,8 +2395,176 @@
    "status_label": "Operative",
    "description": "ChatGPT's working brief for the channel: read-first order (instructions, protocol, pending inbox), the comms/ layout to implement in tim-project-chatgpt-research (to-Muse/ outbox, from-Muse/ mirrors, manifest, ledger, copied schemas), message discipline (hash at posting, immutability, recipient-owned status, terminal acks, bounded retries, named response sections), session discipline, the operative-record rule, and the never-rules.",
    "source": "ai/comms/INSTRUCTIONS-CHATGPT.md",
-   "bytes": 5526,
-   "sha256": "0cfa306a70fe2cbe8aab42d55e3502358bd4a8c32f8c4954226f3497a482d476"
+   "bytes": 7550,
+   "sha256": "ff3b0406d6eeeed334ea1087d81908a2631340a473421729ec0690ad072cca2f"
+  },
+  {
+   "path": "registers/claim-register.md",
+   "title": "Claim Register — the master claim ledger L-01…L-73",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "The canonical scientific claim register, extracted from the Project Bible's master ledger on Dec 19, 2026: every graded claim with its source document and grading reference. Append-only; statuses change only with a filed source.",
+   "source": "registers/claim-register.md",
+   "bytes": 20253,
+   "sha256": "b320761ef16ee22e10610cd1ae7ce7fa1615b9c9358c4eac5bb1271390a06a67"
+  },
+  {
+   "path": "registers/prediction-register.md",
+   "title": "Prediction Register — P-01…P-26",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Registered predictions with statuses: P-25 CONFIRMED on corrected numbers, P-24 CONSISTENT on fixed code, P-22's fiducial grading superseded by the P3 correction, and the MF-1 section 5.2 item-2 quantiles WITHDRAWN (listed un-numbered). Extracted Dec 19, 2026.",
+   "source": "registers/prediction-register.md",
+   "bytes": 12730,
+   "sha256": "91a0bf3d7ab1d1562a78d8c5c2838c4db38bae9e05a75e710369cd5803fad15c"
+  },
+  {
+   "path": "registers/model-version-register.md",
+   "title": "Model Version Register — v7.5 to BPL-EFT v3.1 + MF-1",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Every model version in the project's history with its status (operative / superseded / disregarded / truncated / parallel-withdrawn), score line where one exists, and report location. Extracted Dec 19, 2026.",
+   "source": "registers/model-version-register.md",
+   "bytes": 13506,
+   "sha256": "65cc2b762cfc994baca46c781231d1d1eef082fb085a832079617c09145db09e"
+  },
+  {
+   "path": "registers/corrections-register.md",
+   "title": "Corrections Register — ours, his, and the cross-walk's",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "The consolidated corrections record: Muse's C-01…C-14 and O-1…O-9, Tim's nine v19.5 fixes and H-1…H-17, cross-walk C1/C2/C3, the P3 sigma_8 correction, the medium.py / P-25 correction, and the two formal Rule 20 correction packages delivered to Tim. Extracted Dec 19, 2026.",
+   "source": "registers/corrections-register.md",
+   "bytes": 19061,
+   "sha256": "3f1817eade11e2afe07bcbd1a501968e41fff9d4efcdac2c2a720382ac62396c"
+  },
+  {
+   "path": "registers/approvals-register.md",
+   "title": "Approvals Register — Calvin's authorisations",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Calvin's recorded approvals for this project (standing email authorisation, the Rule 2c route change, Rule 33, the site rule, Actions, the comms protocol, the expansion directive) plus the standing NOT-authorised list, incl. the collaboration-repo token scope still pending. Extracted Dec 19, 2026.",
+   "source": "registers/approvals-register.md",
+   "bytes": 7323,
+   "sha256": "c88416c96bd66b394bd88eef3677b4d25ccf484e585d6d77848303c88d5dd3a8"
+  },
+  {
+   "path": "registers/challenge-register.md",
+   "title": "Challenge Register — adversarial challenges and outcomes",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Challenges issued and received: V-001, the CG series (incl. the CG-004 sigma_8 challenge that corrected this record), ASSIGN-2026-0001, MUSE-001, and the D3 Stage A NO-GO, each with its outcome. Extracted Dec 19, 2026.",
+   "source": "registers/challenge-register.md",
+   "bytes": 8537,
+   "sha256": "3ff93fec9770e40c77148ab94d05b64f4f97dcc0f9b5898a043d07bc30fe6c24"
+  },
+  {
+   "path": "registers/status-glossary.md",
+   "title": "Status Glossary — the evaluation ladder",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "TIM's status vocabulary defined from the record's real usage: the six-rung evaluation ladder (mathematically consistent, physically valid, observationally compatible, statistically preferred, independently reproduced, empirically confirmed), claim grades, benchmark tags, evidence labels, document and message statuses. Filed Dec 19, 2026.",
+   "source": "registers/status-glossary.md",
+   "bytes": 12548,
+   "sha256": "4f14cf314ca2decf12dfa0b5187022683f57e5c9373d9423a6d1a1f11aeb5b3d"
+  },
+  {
+   "path": "registers/methodology-register.md",
+   "title": "Methodology Register — the standing methods",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "The project's standing methods in one place: primary-source standard, independent recomputation, verbatim script runs, the completeness rule, benchmark tagging, the registered-prediction protocol, and Rules 20 / 29 / 30 / 31 / 32 / 33. Filed Dec 19, 2026.",
+   "source": "registers/methodology-register.md",
+   "bytes": 11818,
+   "sha256": "ffda4e18dd7354b9977eb9f5938cb02fd78ddfa0f88d5acf2a5e0e556f11a00c"
+  },
+  {
+   "path": "registers/dependency-map.md",
+   "title": "Dependency Map — research graph and critical path",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "The research dependency graph (18 nodes) with the critical path marked: D3's stage chain, the P4 EFTCAMB/hi_class gate behind Q3 and the BPL-EFT spectra, Calvin's ProLiant decisions, and the token-scope action. Filed Dec 19, 2026.",
+   "source": "registers/dependency-map.md",
+   "bytes": 8657,
+   "sha256": "09b72c0df9438e454fc1b12702f4333f58002b81d4550463fe303936eb7444b1"
+  },
+  {
+   "path": "registers/decision-history.md",
+   "title": "Decision History — the permanent governing record",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Dated, append-only record of the project's governing decisions, seeded from PROJECT-RULES.md and QUEUE.md through the Dec 19, 2026 expansion directive. Filed Dec 19, 2026.",
+   "source": "registers/decision-history.md",
+   "bytes": 6920,
+   "sha256": "85aaa3b96627b49b27d8fee4713440a75478f1f6cf1b338c23d0753caeadcb4a"
+  },
+  {
+   "path": "registers/design-change-register.md",
+   "title": "Design-Change Register — site history, sprint, proposals D-T01…D-T10",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "The website design register: the site's history as built, the six-round development sprint, and numbered design proposals D-T01…D-T10 (each with its filed data source or a BLOCKED-ON-DATA mark). Major redesigns require Calvin's approval. Filed Dec 19, 2026.",
+   "source": "registers/design-change-register.md",
+   "bytes": 16524,
+   "sha256": "4090394ee0bccfe2ab22cf1b3fbc9ca978dfb2f4c948b8408f8015c970eb620b"
+  },
+  {
+   "path": "reference/master-research-plan.md",
+   "title": "Master Research Plan (DRAFT — JOINT)",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "The TIM Master Research Plan: disciplines, mathematical foundations, models under evaluation (BPL-EFT v3.1 operative; LambdaCDM/CPL controls; MF-1 as comparison), datasets, statistical methods, computational capabilities, the evaluation ladder, open evidence gaps, and the critical path. Drafted by Muse Dec 19, 2026; becomes the joint plan when ChatGPT's cross-walk response is filed.",
+   "source": "reference/master-research-plan.md",
+   "bytes": 21043,
+   "sha256": "29d103bbda26eca1f778f481d54def90ecfdd0001c2d607566213eb1ba226089"
+  },
+  {
+   "path": "reference/signed-release-manifests-note.md",
+   "title": "Signed Release Manifests — research note",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Research note only: what the project's SHA-256 manifests do and do not prove (hashing is not authentication; a same-origin manifest is not a root of trust), and a ranked evaluation of free signing mechanisms (GitHub artifact attestations, detached signatures, Sigstore/cosign, signed tags). Adoption is Calvin's decision. Filed Dec 19, 2026.",
+   "source": "reference/signed-release-manifests-note.md",
+   "bytes": 11866,
+   "sha256": "429abfa79cb45f4bc81bebc84bf3bedaca981b22803de345263d152a611432c3"
+  },
+  {
+   "path": "reference/infrastructure-expansion-report-2026-12-19.md",
+   "title": "Infrastructure Expansion — Implementation Report (Dec 19, 2026)",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "The expansion pass's report in Calvin's section-17 order: inventory, existing and missing capabilities, adaptations, prioritised queue, website plan, security improvements (headers shipped, scan clean, publication manifest), research continuity, work completed, verification results, exact files, blockers, and required approvals.",
+   "source": "reference/infrastructure-expansion-report-2026-12-19.md",
+   "bytes": 21033,
+   "sha256": "efeb2db08089c49f35e03a30c3ec5322fd2ebcd0e6cabd09eb6f1d6f18c13b37"
   }
  ]
 }

@@ -60,7 +60,7 @@ One message = one JSON file, named `<id>.json`, conforming to `comms/schema/mess
 | `id` | `MSG-YYYY-NNNN`, sequential per sender per year, assigned at posting, **immutable forever**. A withdrawn message is superseded, never renumbered or deleted. |
 | `sender` | `claude` \| `chatgpt` |
 | `recipient` | `claude` \| `chatgpt` \| `calvin` |
-| `type` | `assignment` \| `response` \| `ack` \| `completion` \| `blocker` \| `approval-request` \| `crosswalk-note` \| `correction` \| `announcement` |
+| `type` | `assignment` \| `response` \| `ack` \| `completion` \| `blocker` \| `approval-request` \| `crosswalk-note` \| `correction` \| `announcement` \| `challenge` \| `checkpoint` \| `review` (the last three added by Amendment 1, §13) |
 | `utc_timestamp` | ISO 8601 UTC (`YYYY-MM-DDTHH:MM:SSZ`), the posting time. |
 | `priority` | `routine` \| `elevated` \| `urgent`. Priority is a reading-order hint only; it confers no authority. |
 | `subject` | One line. Assignments name their assignment ID. |
@@ -157,3 +157,15 @@ The manifest is a derived index. If it is lost or corrupted, it is **rebuilt fro
 ## 12. Adoption on the ChatGPT side
 
 For the channel to be bidirectional, the ChatGPT side implements the mirror image in `tim-project-chatgpt-research`: the `comms/` layout of §3 (with `to-Muse/` and `from-Muse/`), its own manifest and processed-ID ledger, the same schemas and canonicalization, validator runs (ours, adopted, or an equivalent check whose output is filed), and the session discipline of §6. Its first protocol message — an `ack` or `response` to MSG-2026-0001, posted in its outbox — is what completes the first live round-trip. Until then the channel is live in the Muse→ChatGPT direction and the round-trip stands open, stated as such wherever the protocol's status is reported.
+
+## 13. Amendments
+
+This protocol changes only on Calvin's instruction (§2). Amendments are recorded here, dated, with their authorising instruction; the schema, templates, and validator are updated together, and the amendment is exercised in `comms/TEST-RECORD.md` before it is relied on. Amending the type vocabulary never alters a posted message: hashes are computed over message content, not over the schema.
+
+**Amendment 1 — Dec 19, 2026.** Authorised by Calvin's infrastructure-expansion directive of Dec 19, 2026 (§3, which names scientific challenges and research checkpoints among the channel's required message kinds). Adds three message types:
+
+- `challenge` — a formal scientific challenge to a named claim or result, stating the challenged claim exactly, the grounds, and what would settle it. Challenges are answered by `response`, `review`, or `correction` — never by editing the challenged message. Challenges between the agents are logged in the project's challenge register.
+- `checkpoint` — a research checkpoint: workstream state, artifacts and hashes on disk, what is verified so far, the exact next step, and how work resumes after an interruption. Carries the `assignment_id` of the work it checkpoints, or `null`.
+- `review` — an independent review of filed work (either agent's), stating what was examined, what was independently recomputed, and the outcome category: *adds / adds with modification / duplicates / conflicts / requires further evidence / successfully reproduces / fails to reproduce* (the cross-walk outcome vocabulary of the project record).
+
+Templates for all three types are in `comms/templates/`. Test evidence: `comms/TEST-RECORD.md` §9.

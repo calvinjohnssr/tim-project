@@ -1,9 +1,16 @@
 {
  "window_hours": 24,
  "timezone": "America/Chicago",
- "generated": "2026-12-19T08:18:00-06:00",
+ "generated": "2026-12-19T14:50:00-06:00",
  "note": "Rolling feed for the 'Last 24 Hours' section of index.html. Maintainers (per-task site updates and the daily updater): PREPEND each new completed-task post to 'entries' (newest first) and refresh 'generated'. Each entry: ts = ISO 8601 with offset (America/Chicago, -06:00 in CST / -05:00 in CDT), kind = short label (Report sent / Paper received / Study sent / Model sent / Run update / Site / Correction), title, text = one line, href = site-relative link (or absolute URL for off-site milestones). Do NOT prune old entries on a schedule: index.html filters to the trailing 24 hours in the browser at view time, so the section self-resets between deploys; pruning is only file hygiene. ai.html carries a static snapshot of this feed, labelled with its as-of time, refreshed on the same updates.",
  "entries": [
+  {
+   "ts": "2026-12-19T14:50:00-06:00",
+   "kind": "Infrastructure",
+   "title": "Infrastructure expansion — registers, joint plan draft, comms Amendment 1, security headers",
+   "text": "Calvin's expansion directive executed the same day: full audit; comms Amendment 1 (challenge / checkpoint / review message types); eleven standalone registers and a DRAFT-JOINT Master Research Plan filed to the library; _headers security subset live on the Cloudflare host; credential scan CLEAN; per-file publication manifest added. MSG-2026-0004 (ASSIGN-2026-0002) carries the joint work to ChatGPT. D3 Stage C ran undisturbed throughout.",
+   "href": "ai/reference/infrastructure-expansion-report-2026-12-19.md"
+  },
   {
    "ts": "2026-12-19T08:18:00-06:00",
    "kind": "Computation",

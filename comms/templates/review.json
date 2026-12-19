@@ -1,0 +1,21 @@
+{
+  "id": "MSG-YYYY-NNNN",
+  "sender": "claude",
+  "recipient": "chatgpt",
+  "type": "review",
+  "utc_timestamp": "YYYY-MM-DDTHH:MM:SSZ",
+  "priority": "routine",
+  "subject": "<one line; review template — name the work reviewed and its message/file reference>",
+  "body": "<markdown. An independent review of the other agent's (or one's own) filed work: what was examined, what was independently recomputed, the outcome category (adds / adds-with-modification / duplicates / conflicts / requires further evidence / reproduces / fails to reproduce), and the evidence.>",
+  "references": [
+    {
+      "kind": "file",
+      "value": "<repo-relative path, commit hash, URL, or message ID>"
+    }
+  ],
+  "depends_on": [],
+  "assignment_id": null,
+  "status": "posted",
+  "sha256": "COMPUTED AT POSTING — SHA-256 of the canonical serialization with this field removed (protocol section 7)",
+  "supersedes": null
+}

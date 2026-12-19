@@ -8,11 +8,11 @@ Every script that produced a number in this project's record, in source form. Th
 
 | File | What it is | Produced / status |
 |---|---|---|
-| `run_chain.sh` | The master chain: scout → focused generation (escalating tranches) → emulator gate → Stage C, per model, fully resumable from per-point checkpoints | Running since Dec 17, 2026; Stage B in progress |
+| `run_chain.sh` | The master chain: scout → focused generation (escalating tranches) → emulator gate → Stage C, per model, fully resumable from per-point checkpoints | Running since Dec 17, 2026; Stage C (ΛCDM base) in progress since Dec 18, 2026 — ΛCDM emulator gate PASSED Dec 18, 2026 14:33 CST (held-out RMS 0.0364); 1/5 models gated; corrected Dec 19, 2026 (this entry previously said Stage B) |
 | `scout.py` | Posterior scout per model: MAP + Hessian at the Planck peak, defining the ~5σ training ellipsoid (Alt A) | ΛCDM scout complete (MAP χ² = 1001.73); CPL scout run Dec 17 |
 | `gen_focused.py` | Focused training-point generation: draws the ellipsoid pool once, computes CLASS spectra point by point, one file per point (the checkpointing unit). Carries the Dec 17 sharding switch (`D3_SHARD`/`D3_STRIDE`) for parallel workers | ΛCDM tranche 1 in progress (1,908+ of 4,256 points at last filing) |
 | `train_emu.py` | Emulator training + the validation gate: PCA + competing regressors, held-out ΔlogL RMS ≤ 0.1 / max ≤ 0.5 or the model gets no evidence number | Written; first gate pending the ΛCDM tranche |
-| `stageC.py` | Stage C evidence: dynesty (nlive = 600, checkpointed) over the frozen priors, plik_lite stack on the validated emulator. **Refuses to run without a passed-gate artefact** | Written; not yet run |
+| `stageC.py` | Stage C evidence: dynesty (nlive = 600, checkpointed) over the frozen priors, plik_lite stack on the validated emulator. **Refuses to run without a passed-gate artefact** | Running since Dec 18, 2026 (ΛCDM base, plik_lite stack, evidence conditional on A_planck = 1.0); no stageC result file yet; corrected Dec 19, 2026 (this entry previously said "not yet run") |
 | `emu_common.py` | Shared emulator/likelihood plumbing for the D3 code | Support module |
 | `theory_routes.py` | The five models' theory routes into CLASS (ΛCDM, CPL, FW-E, FW-M, MF-1) | Support module |
 | `fixedcl.py` | Fixed-spectra likelihood evaluation helpers (carries the pilot's unit-conversion fixes: FIRAS μK², ℓ to 2508) | Support module |
@@ -63,10 +63,10 @@ Small, self-contained checks that run on GitHub Actions — one bounded objectiv
 | File | What it is | Produced / status |
 |---|---|---|
 | `run_job.py` | The dispatcher: runs the job named by the newest `*.request` file (or `--job <name>`), captures its log, writes `meta.json` | Working; tested locally and in scratch |
-| `p3_sigma8.py` | Cross-walk P3: MF-1's σ₈ — the filed single-scale proxy vs the top-hat window integral of the linear P(k) with MF-1's own k-dependent growth | **Ran locally Dec 18, 2026: the proxy falls** — integrated σ₈ = 0.722, S₈ = 0.740 at log₁₀n = 6 (verdict: `reference/p3-verdict.md`); the Actions cross-check run is pending the workflow enablement below |
+| `p3_sigma8.py` | Cross-walk P3: MF-1's σ₈ — the filed single-scale proxy vs the top-hat window integral of the linear P(k) with MF-1's own k-dependent growth | **Ran locally Dec 18, 2026: the proxy falls** — integrated σ₈ = 0.722, S₈ = 0.740 at log₁₀n = 6 (verdict: `reference/p3-verdict.md`); the Actions cross-check run completed Dec 18, 2026 (run 50358005837, SUCCESS; integrated σ₈ agrees with the local run to 3.5×10⁻¹¹; results in `code/results/p3_sigma8/2026-12-18/`) |
 | `<date>-<job>.request` | Trigger files: pushing one to `main` runs the job (the project token can push files but cannot call `workflow_dispatch`) | Convention; first request held with the workflow file |
 
-**Workflow status:** `.github/workflows/bounded-jobs.yml` is written but **not yet in the repo** — GitHub refuses workflow-file creation from this project's Contents-only fine-grained token (403 on both the git-trees and contents APIs, measured Dec 18, 2026). The canonical file is held at `~/workspace/tim-project/github-workflows/` on the project machine; enablement steps are in `jobs/README.md`. Results, when jobs run on Actions, land in `code/results/<job>/<date>/` as bot commits — **sync that folder into the local site tree before any `push-site`**, or the next site push drops them from the tree.
+**Workflow status (corrected Dec 19, 2026):** `.github/workflows/bounded-jobs.yml` **is in the repo and live** — Calvin added the Workflows permission to the project token on Dec 18, 2026, the workflow was placed the same day, and the first Actions run (p3_sigma8, run 50358005837) succeeded Dec 18, 2026, reproducing the local integrated σ₈ to 3.5×10⁻¹¹. (This paragraph previously said "not yet in the repo", describing the state before the Dec 18, 2026 token fix.) The canonical file is also held at `~/workspace/tim-project/github-workflows/` on the project machine. Results land in `code/results/<job>/<date>/` as bot commits — **sync that folder into the local site tree before any `push-site`**, or the next site push drops them from the tree.
 
 ## audits/ — the per-paper recomputation scripts
 

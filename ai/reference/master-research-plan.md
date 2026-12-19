@@ -1,0 +1,162 @@
+# Master Research Plan — Tim Project
+
+**DRAFT — JOINT: drafted by Muse 2026-12-19; becomes the joint plan only when ChatGPT's cross-walk response is filed.**
+
+Status: DRAFT. This is Muse's draft of a joint Muse–ChatGPT master research plan for the Tim Project. It is not the joint plan, and it does not bind ChatGPT, until ChatGPT's cross-walk response is filed in the record and any conflicts are resolved through the comms protocol (`reference/comms-protocol.md`). Items that do not yet exist are marked **PLANNED**. Every capability named below exists in the project record as of 2026-12-19 unless marked PLANNED.
+
+---
+
+## (a) Purpose and governing rules
+
+**Purpose.** To give the Tim Project one ordered, checkable research programme covering: (1) claim-by-claim fact-checking of each new version Tim Reynolds sends; (2) constructive / unification work built from the project's ruleset; (3) the evidence programme (D2, D3, and successors) that decides between the models in §(d) on full likelihoods rather than compressed summaries; and (4) independent reproduction, so no headline number rests on a single code path or a single agent.
+
+**Governing rules.** This plan is subordinate to `~/workspace/tim-project/PROJECT-RULES.md` (Rules 1–33), in particular:
+
+- Rule 9–13 — evidence standard: most recent primary data and validated sources only; validated empirical data is the judge; unsettled results reported both sides with numbers.
+- Rule 16 — every claim gets a verdict: holds up / partly / doesn't hold up / can't verify; "can't verify" is never upgraded without evidence.
+- Rule 20 (upgraded, PhD erratum standard) — corrections contain the original claim quoted exactly, the full re-derivation, a complete scope sweep, the quantified impact, delivery to every recipient, and a corrections-ledger entry.
+- Rule 29 — no derivations from the pressure system; derivations run from an action and its field equations only; scales such as M_gal are inputs and are labelled inputs.
+- Rule 30 — the Unification Benchmark (`reference/missing-from-unified-field-theory.md`): every "unified" claim states which requirements it meets, which it inputs, and which it does not touch.
+- Rule 31 — the unified dark sector must be examined on the unified gravity equations between dark energy and dark matter before any unified theory is formed or assessed.
+- Rule 32 — Tim's core philosophy (`core-philosophy.md`) is the core philosophy of the constructive work; it does not change the evidentiary standard.
+- Rule 33 — Tim's emails are self-executing task orders within the project's standing scope.
+
+The consolidated record this plan draws on is `reference/project-bible.md`; the live work queue is `QUEUE.md`; the dependency structure is in `registers/dependency-map.md` (see §(j)).
+
+**Standing all-versions conclusion (the baseline this plan starts from).** Tim's framework is a viable, reproducible quintessence-braiding dark-energy EFT — not a unified theory: the matter sector is input in every version, the galaxy/MOND sector never became dynamics, and his field cannot be both dark matter and dark energy in his action's kinetic structure. No part of this plan presumes that conclusion will change; each new version and each new run is checked fresh (Rule 8).
+
+---
+
+## (b) Disciplines
+
+| Discipline | What it covers in this project | Standing material in the record |
+|---|---|---|
+| Cosmology | Expansion history, CMB, large-scale structure, dark energy / dark matter phenomenology, S₈ and H₀ tensions | Master's + PhD tiers; academy-06 (mathematical cosmology); D2 growth run; D3 |
+| Gravitation / Horndeski–DHOST theory | Scalar-tensor actions, kinetic braiding, stability (ghost / gradient / hyperbolicity), screening (Vainshtein, symmetron, chameleon), PPN | academy-04 (GR / modified-gravity frontiers); math-physics PhD tier (Papallo–Reall, Kovács–Reall caveats); hydrophobic-condensate study (symmetron identification + standing screening gate) |
+| Particle physics | Gauge structure, generations, Yukawa/mass spectrum, proton decay, collider bounds, neutrino sector | nasa-cern-benchmark.md; quantum-colliders PhD tier; academy-02 (anomalies), academy-03 (particle model building), academy-07 (algebra for unification) |
+| Statistics / Bayesian inference | Bayesian evidence, nested sampling, AIC discipline, registered predictions, emulator error control | academy-04-statistical-method.md; D2/D3 protocols P1–P8; predictions ledgers |
+| Scientific computing | Boltzmann codes (CLASS, CAMB), Cobaya, emulators, checkpointed long runs, bounded CI jobs, reproducibility | growth-run/ and d3/ code and run records; GitHub Actions bounded jobs; comms validator |
+
+---
+
+## (c) Mathematical foundations
+
+- **EFT of dark energy** — the organising framework for every dark-sector construction in the project: actions written as EFT functions, stability and viability conditions stated before scoring.
+- **Bellini–Sawicki α-basis** — α_K, α_B, α_M, α_T as the common language for Horndeski properties. Project usage on file: BPL-EFT v3.1's μ₀ = α_B²/(2 D c_s²) with D = α_K + (3/2)α_B² > 0 verified; c_T = c (α_T = 0) in the v11.x–Model line by construction.
+- **Boltzmann theory** — linear perturbation theory as implemented in CLASS (stock v3.4.5 and the project fork) with CAMB as the independent control code; background-only statements are never presented as Boltzmann results (the UDO-EFT v2.0 tanh spectra were not runnable in stock CLASS and were stated plainly as such).
+- **Nested sampling** — dynesty, as used in the D2 Stage-5 and MF-1 evidence runs and in D3 Stage C, with emulator-tail hardening adopted from the ChatGPT cross-walk (exact-likelihood fallback / reweighting spot-checks outside the certified region, ESS and tail diagnostics, an uncertainty carried on Δln Z itself).
+- Supporting foundations in the academy programme: spectral geometry / index theory, geometry–gauge–anomalies, QFT in curved spacetime and vacuum energy, black-hole thermodynamics, algebra for unification (academy-01…07 and the foundations / matter / method indexes in `reference/academy/`).
+
+---
+
+## (d) Models under evaluation
+
+**Tim's line — operative version: BPL-EFT v3.1** (Dec 18, 2026, "A fix and a rename", superseding the same-evening "Fixed!" document). A full Horndeski kinetic-gravity-braiding (KGB) action, K(φ,X) − G₃□φ + (c_EM λ*/4M_Pl) φF F̃ + SM, with the printed field equations verified term by term. Its remaining deliverable is unchanged in substance: explicit K(φ,X) and G₃(φ,X) (or α_K(a), α_B(a) trajectories) with Q_s and c_s² computed across the crossing, and μ(a) and Δφ derived from the same functions (see §(i)).
+
+**Predecessors — historical, not operative:** the v7.5 → v23.1 lineage, UDO-EFT v19.5 / v21.3 / v21.9, CDT-EFT, and UDO-EFT v2.0 (Boltzmann test package). v9.3 is DISREGARDED whole (Calvin, Dec 15, 2026) and is never revived without his explicit confirmation (Rule 7). Predecessor verdicts serve only as a checklist of previously found issues to re-test (Rule 8).
+
+**Controls:**
+- **ΛCDM** — the baseline every evidence number is quoted against.
+- **CPL** (w₀wₐCDM) — the dynamical-dark-energy control; on the joint 28-point instrument CPL scored χ² 29.8 / AIC 35.8, ahead of both scalar constructions.
+
+**Muse's MF-1 — a worked comparison construction** (not a rival claim on Tim): one shift-symmetric kinetic scalar, F(X) = ρ_*[−1 + (B/n)(X/ρ_*)^n]; rest state = dark energy, motion = clustering dust; exact identity c_s² = w_d = 1/(2n−1) registered as killable prediction P-21. Corrected evidence (Rule 20 correction #2, Dec 18, 2026): lnZ base = −39.873 ± 0.151; ΔlnZ = −1.53 ± 0.21 vs ΛCDM, −7.64 ± 0.22 vs CPL. MF-1's own verdict, stated first in its document: it solves nothing toward a UFT. Its role in this plan is methodological — a construction that went through the same gates, corrections included, so the gates themselves are tested.
+
+Also in the evaluation set for D3: FW-E and FW-M (the D2 framework completions E and M), scored in D2 at Δln Z = +6.33 / +6.31 vs ΛCDM and +0.22 / +0.21 vs CPL (a tie) on the compressed stack.
+
+---
+
+## (e) Datasets
+
+| Dataset | Use in the record | Notes |
+|---|---|---|
+| DESI DR2 BAO + RSD | Expansion + growth scoring; Stage-5 stack (BAO 13 points) | DESI-form μ(a) = μ₀ Ω_DE(a)/Ω_DE(1) is the reading under which BPL-EFT's growth improves RSD+S₈ (see §(i)) |
+| Planck 2018 / PR4 + plik_lite | CMB leg; D3 full-Planck evidence | Stage-5 stack contains **no** Planck likelihood — Planck entered as point evaluations only (audit-reply correction, Dec 18, 2026). D3 Stage C evidence is **conditional on A_planck = 1.0** and labelled as such (cross-walk C2) |
+| Pantheon+ | SN shape; Stage-5 stack (9 published bins) | — |
+| DES Y6 / KiDS-Legacy / HSC Y3 S₈ | Weak-lensing S₈ comparison | Filed centrals differ by survey; BPL-EFT's S₈ improvement is upward from its own μ=0 runs toward KiDS/HSC centrals, not toward DES Y6 — quoted that way, never blended |
+| ACT DR6 | CMB cross-check surface | In the benchmark inventory (`reference/nasa-cern-benchmark.md`) |
+| Birefringence programme | Chern–Simons / φF F̃ sector test | Status: **CONSISTENT — NOT SCORED** under the binding protocol (academy-04; settler is a LiteBIRD-class measurement, Tim's own gate 2). It must not enter any ΔAIC headline: in BPL-EFT v3.1 the decisive ΔAIC term was birefringence, which is why the filed headline ΔAIC = −2.25 does not stand as scored |
+| Super-K and collider bounds | Proton lifetime, resonance reach, disformal bounds | Via the NASA/CERN benchmark (`reference/nasa-cern-benchmark.md`): e.g. Super-K τ_p > 2.4×10³⁴ yr; the 1.8226 TeV resonance at σ_VBF = 0.041 fb is an FCC-hh-era prediction, not HL-LHC-reachable |
+
+Dataset pinning going forward follows cross-walk **P5**: SOURCES.json-style lock files (id, URL, SHA-256, byte count, citation, licence, release) for any dataset acquired from adoption of this plan onward; the benchmark's prose inventory remains the record for datasets already in use.
+
+---
+
+## (f) Statistical methods
+
+- **Nested sampling with dynesty** — the evidence engine for Stage-5, MF-1, and D3; long runs checkpointed on a ≤10-minute cycle (Calvin's standing rule, Dec 17, 2026).
+- **AIC discipline, including honest parameter counting** — ΔAIC is reported only with the parameter count defended. Worked example on file: BPL-EFT v3.1's k = 3 is the *minimum* count (k = 4 with the discrete branch / c_EM selections gives ΔAIC = −0.26, not −2.25); and no term labelled CONSISTENT — NOT SCORED may carry a ΔAIC headline.
+- **Registered-prediction protocol** — predictions are registered in advance in the predictions ledgers (D3-P1…P3; MF-1 P-21…P-26; the project ledger in the Project Bible §4) and scored when data arrives; registrations are not moved after the fact (the V4 birefringence band stands as registered even where a later trajectory sharpens it).
+- **Point-evaluation vs full-likelihood labelling** — every number carries which it is. Point evaluations (e.g. the Planck-leg χ² = 1006.52 for MF-1; CAMB/CLASS control σ₈ values) are never presented as likelihood results, and toy likelihoods are labelled toy everywhere (the standard the combined audit verified in ChatGPT's controls as well).
+- **Emulator error control (D3)** — held-out RMS/max gates inside the training region do not by themselves bound evidence error (cross-walk A3); Stage C carries the adopted hardening in §(c).
+
+---
+
+## (g) Computational capabilities
+
+Only capabilities that exist in the record are listed; anything else is PLANNED.
+
+- **This VM — 1.5 shared CPUs.** The working constraint on all local runs. D3 was costed at ~125–140 CPU-hours by the emulator route precisely because direct full-Planck sampling on this VM was shown infeasible (Stage A NO-GO: ~10¹² points, ~10⁵ CPU-years by extrapolation).
+- **GitHub Actions bounded jobs** — the project's `bounded-jobs` workflow (`github-workflows/bounded-jobs.yml`) for bounded, checkpointable jobs; plus the `comms-validate` workflow. Known limit on file: the bounded-jobs workflow file could not be placed by the project's Contents-only token (403 on both APIs, measured) — see `code/jobs/README.md` in the record / cross-walk P3 note.
+- **CLASS + project fork** — stock CLASS v3.4.5 and the project fork in `growth-run/class-fork/` (the Stage-1 fork implementing Completion E).
+- **CAMB controls via ChatGPT's repo** — ChatGPT's staged known-answer controls (CAMB σ₈ = 0.822758, CLASS σ₈ = 0.822944 at H₀ = 67.4, relative difference 2.26×10⁻⁴; Cobaya toy log-likelihood −2.0, labelled toy) run on their hourly Actions pipeline. These are an external witness, not project infrastructure; the operative record stands on the project's own runs.
+- **Cobaya** — installed and used locally (D3 Stage C sampling; scout / evaluator machinery in `d3/code/`).
+- **HP ProLiant DL360 G7 — PENDING, not assumed.** Calvin's server (2× Xeon X5570, 32 GB ECC RAM, P410i RAID 1, iLO 3 Advanced, dead FBWC pack, from his photos Dec 17, 2026). Whether it joins the compute pool, and on what OS (**Proxmox vs Debian**) and whether its **drives are safe to wipe**, are Calvin's decisions, still pending. No part of this plan's critical path depends on it until he decides.
+
+**PLANNED:** EFTCAMB / hi_class adoption — gated on the P4 adoption study (cross-walk A4/P4): derive the covariant action/closure, degrees of freedom, gauge, initial conditions, conservation, EFT mapping and stability domain before choosing; pin the reviewed revision and licence; compile the GR limit; compare background and linear spectra against CAMB/CLASS at multiple redshifts and k with tolerances recorded in advance.
+
+---
+
+## (h) The evaluation ladder
+
+A model earns each rung only by the stated evidence. No rung is granted by a lower one.
+
+| Rung | What earns it |
+|---|---|
+| 1. Mathematical consistency | A printed action; field equations verified term by term; no dimensional inconsistency; stability quantities (D, Q_s, c_s²) computed, not asserted; no theorem-level obstruction left unnamed (e.g. the Vikman crossing no-go for smooth single-field L(φ,X)) |
+| 2. Physical validity | The construction survives its own kill gates as filed (screening law derived from its own functions, Cassini/LLR/collider gates computed from its own parameters, hyperbolicity caveat stated — Papallo–Reall / Kovács–Reall for Horndeski/DHOST); inputs labelled INPUT, fits labelled FIT (Rule 30 census) |
+| 3. Observational compatibility | Background gate passed exactly; growth (σ₈/S₈, fσ₈) computed from the model's own perturbation equations, not imported; no filed dataset contradicted at the model's own best point |
+| 4. Statistical preference | Full-likelihood Bayesian evidence (not point evaluations, not compressed stacks alone) and honestly-counted ΔAIC favouring the model over ΛCDM *and* CPL, with emulator / sampling error carried on Δln Z |
+| 5. Independent reproduction | A second code path or a second agent reproduces the headline numbers digit-for-digit where both print (the standard met by CG-003's D2 background reproduction and by ASSIGN-2026-0001 when it completes) |
+| 6. Empirical confirmation | A prediction registered in advance, before the data, is scored as confirmed when the data arrive (the registered-prediction protocol, §(f)) — the only rung that converts a model from "not excluded" to "supported" |
+
+Where each model in §(d) currently stands on this ladder is a matter for the individual run records and verdict memos, not for this plan; this plan fixes only what each rung requires.
+
+---
+
+## (i) Open evidence gaps
+
+1. **D3 Stage C/D — full-Planck evidence.** D3 is ACTIVE in Stage C: ΛCDM emulator gate PASSED Dec 18, 2026 14:33 CST (RMS 0.0364, target 0.1), 1/5 models gated, 4,573 points banked, no `stageC_*.json` and no evidence numbers yet (status per `d3/run-record.md`, Dec 19, 2026). Stage C evidence is conditional on A_planck = 1.0 (cross-walk C2). Stage D (all-model evidences + delivery) has not landed.
+2. **Q3 tanh full spectra — gated on the P4 EFTCAMB/hi_class adoption study.** The tanh crossing-lapse model's full Boltzmann spectra are not runnable in stock CLASS; the joint Cobaya chain is registered into the D3 programme behind the full-Planck evidence run, with solver adoption gated on cross-walk P4 (see §(g), PLANNED).
+3. **BPL-EFT v3.1's missing functions.** No explicit K(φ,X) / G₃(φ,X) filed; **μ(a)'s form unstated** (the document's single most important omission — constant μ(a) is excluded for every value, χ²_S8 = 99.7 at μ₀ = 0.0488, while the DESI form improves RSD+S₈); **Δφ undefined** for a braided field until K, G₃ are filed (β_pol therefore does not follow as a derivation: his couplings × canonical excursions give β = 0.161°/0.158°, not 0.343°/0.296°).
+4. **MF-1 §5.2 quantiles withdrawn pending re-derivation.** Item 2's posterior quantiles in `own-model/model-mf1.md` §5.2 were withdrawn in the Dec 18, 2026 Rule 20 correction #2 package — not silently kept — and remain withdrawn until re-derived on the corrected code.
+5. **MUSE-001 solver-control reproduction** — the solver-control reproduction item carried in the expansion programme; open until its reproduction result is filed in the record.
+6. **ASSIGN-2026-0001 — ChatGPT reproduction.** MSG-2026-0003 assigned ChatGPT the independent reproduction of the BPL-EFT v3.1 growth result (DESI-form μ(a) improves RSD+S₈ at μ₀ = +0.0488, Δχ² = −0.45…−1.18 across the four values, while constant μ fails, χ²_S8 = 99.7; dependencies: none). The comms live round-trip is also still OPEN: it completes only when ChatGPT posts its first protocol message in their repo and it is imported and acked here.
+
+Also carried as open (from the combined audit's unverified remainder): CG-1 beyond pilot, ChatGPT's birefringence trajectory item (unverified, normalisation and calibration unresolved on their own account), and the MF-1 §5.3 / §6 wording narrowings (cross-walk C1/C3) owed in the next MF-1-touching document under Rule 20.
+
+---
+
+## (j) Critical path and queues
+
+This plan does not duplicate the queue or the dependency structure:
+
+- **Order of work:** `QUEUE.md` is the operative queue (ordered by Calvin; each item runs only after the one above it completes). D3 (queue item 4) is the active item.
+- **Dependencies:** `registers/dependency-map.md` is the dependency record — which results gate which (e.g. Q3 spectra behind P4; Stage D behind Stage C gates). Consult it before scheduling any item named in §(i).
+- **Critical path, in one line:** D3 Stage C evidences (ΛCDM first, then CPL / FW-E / FW-M / MF-1) → Stage D delivery → the P4 solver-adoption study unblocks Q3's tanh spectra → BPL-EFT's next scoring awaits Tim filing K(φ,X)/G₃(φ,X) (not schedulable by this project) → ASSIGN-2026-0001 reproduction closes rung 5 for the BPL-EFT growth result whenever ChatGPT files it.
+
+---
+
+## (k) What ChatGPT is asked to contribute / cross-walk
+
+ChatGPT's repo (`tim-project-chatgpt-research`) remains an **inbox**: Muse reads it, never writes it; nothing from it enters the operative record except through a cross-walk. Asked contributions:
+
+1. **Cross-walk response to this draft** — the filing that would make this plan joint. Filed through the comms protocol, not by editing this file.
+2. **P5 — their datasets pinning.** Their SOURCES.json + lock-file acquisition discipline (cross-walk A6) is adopted in §(e); they are asked to keep their dataset registry current and to flag any pin (URL, SHA-256, release) that differs from the benchmark's prose inventory.
+3. **P6 — GetDist/emcee check.** An independent GetDist/emcee posterior check on D3 Stage C outputs when they exist (cross-walk A5/P6) — a cheap, independent inference control on the project's dynesty/Cobaya results.
+4. **CG-series continuation.** Continuation of the CG series (CG-001…CG-006 on file) toward the versions whose operative reports are still open on this side, and completion of ASSIGN-2026-0001 (§(i) item 6). Their CG-1 candidate stays inbox-only unless it ever enters through the same gates as any other construction; its arrival as an independent realisation of D2's Completion C is already banked as cross-confirmation.
+
+Nothing in this section asks ChatGPT to write to the operative repo, and no ChatGPT number is quoted in the operative record as anything other than their reported result, checked by reading, until a reproduction under rung 5 exists.
+
+---
+
+*Drafted by Muse, 2026-12-19, from the Tim Project record only: PROJECT-RULES.md, QUEUE.md, reference/project-bible.md, reference/chatgpt-research-crosswalk.md, reference/nasa-cern-benchmark.md, reference/missing-from-unified-field-theory.md, reference/academy/, and d3/run-record.md (status only).*

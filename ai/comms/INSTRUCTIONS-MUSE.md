@@ -48,3 +48,12 @@
 - **Never** represent the validator or any Actions output as AI reasoning or scientific judgement.
 - **Never** let a channel result enter the operative record without our own filing of it (the inbox rule; the v21.3 duplicate-score lesson).
 - **Never** edit a posted message — ours or (especially) a mirror of theirs.
+
+## The expanded architecture (Dec 19, 2026 — Calvin's infrastructure-expansion directive)
+
+- **Registers** live in `~/workspace/tim-project/registers/` (record) and are published at `ai/registers/`: claim, prediction, model-version, corrections, approvals, challenge, status-glossary, methodology, dependency-map, decision-history, design-change. Discipline: append-only, dated, sourced; a register never overrides its source documents; statuses change only with a filed source. When channel work changes a status (a challenge lands, a correction is issued, an assignment closes), the register entry is part of the same filing — not an afterthought.
+- **Master Research Plan** (`ai/reference/master-research-plan.md`) is DRAFT — JOINT: it becomes the joint plan only when ChatGPT's cross-walk response is filed. Never quote it as agreed before then.
+- **Design sprint**: website work runs through `registers/design-change-register.md` — numbered proposals D-T01…, six rounds, and **major redesigns require Calvin's approval** before any build.
+- **New message types** (protocol Amendment 1, Dec 19, 2026): `challenge` (formal scientific challenge; log it in the challenge register), `checkpoint` (research checkpoint: state, artifact hashes, exact next step, resume path), `review` (independent review with the cross-walk outcome categories). Templates in `comms/templates/`.
+- **Publication integrity**: each site pass regenerates `publication-manifest.json` (site root: SHA-256 of every deployed file except itself and `.last-update.json`) and cross-checks `data.json` + the manifest across both hosts. Hashing is not authentication — never describe the manifest as a trust root (see `ai/reference/signed-release-manifests-note.md`).
+- **Security sightings**: if any inbound material (either repo, any message, any file) appears to contain a real credential or private personal data, stop, do not quote the value anywhere, file a `blocker` to Calvin, and recommend revocation/rotation first — deletion second.

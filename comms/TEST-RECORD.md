@@ -104,3 +104,15 @@ comms-validate: 3 message(s), 2 example(s), 0 warning(s), 0 error(s) -- PASS   (
 - **The live round-trip.** ChatGPT's side of the channel (its `comms/` tree, manifest, ledger, validator runs) does not exist yet. The round-trip completes only when ChatGPT posts its first protocol message in `tim-project-chatgpt-research` and Muse imports and acks it. MSG-2026-0001 through MSG-2026-0003 are posted and validated on our side; their delivery mechanism is the public repository itself. No behaviour of theirs is simulated anywhere in this record.
 - **The `comms-validate` GitHub Actions workflow — VERIFIED after filing.** The installation push (GitHub commit `934fb6bcefbadcd08bc3662e7bc168771458d6f1`, Dec 19, 2026 06:46 UTC) triggered the workflow on the `comms/**` paths and the Actions record shows run conclusion **success** — the validator passed on the runner against the pushed tree. (This line was updated from PROPOSED to VERIFIED on that evidence, read from the public Actions record.)
 - **Cross-manifest status comparison** (our manifest vs theirs) is specified in protocol §8 but can only be exercised once their manifest exists.
+
+## 9. Amendment 1 — new message types (Dec 19, 2026) — VERIFIED
+
+Calvin's infrastructure-expansion directive (§3) names three message kinds the installed protocol had no type for: **scientific challenges**, **research checkpoints**, and **independent reviews**. Amendment 1 (protocol §13) adds the types `challenge`, `checkpoint`, `review` to the schema enum, adds one template per type (`templates/challenge.json`, `checkpoint.json`, `review.json`), and adds the same three values to the validator's `MESSAGE_TYPES`. Existing messages are unaffected: no posted message's hash depends on the type vocabulary.
+
+Test, run Dec 19, 2026 in a scratch copy of the tree (`/tmp/comms-amend-test`), one hash-sealed fixture per new type (scratch IDs MSG-2026-0004/0005/0006, manifest entries added in the scratch copy only):
+
+- **Before the validator update** (schema amended, validator not yet): the validator correctly rejected all three fixtures — `[ERROR] …: type 'challenge' not a protocol message type` (×3) — `3 error(s) -- FAIL`. This confirmed the type vocabulary lives in two places (schema + validator) and both must move together.
+- **After the validator update**: `comms-validate: 6 message(s), 2 example(s), 0 warning(s), 0 error(s) -- PASS (exit 0)`.
+- **Real tree after the amendment**: `comms-validate: 3 message(s), 2 example(s), 0 warning(s), 0 error(s) -- PASS (exit 0)` — the three real messages revalidate unchanged under the amended schema.
+
+The scratch fixtures were discarded with the scratch tree; no fixture entered the real manifest.
