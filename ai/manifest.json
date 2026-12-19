@@ -8,12 +8,12 @@
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 197,
+  "total": 198,
   "tim": 28,
-  "Muse": 169,
+  "Muse": 170,
   "by_area": {
    "models": 17,
-   "reference": 59,
+   "reference": 60,
    "reports": 76,
    "runs": 15,
    "tim-documents": 28,
@@ -2360,6 +2360,18 @@
    "source": "reference/comms-protocol.md",
    "bytes": 16737,
    "sha256": "f7cf6af3460eeee35a3a7f96b6fbc11a232bb260f263d2e885c939333f3f5e42"
+  },
+  {
+   "path": "reference/comms-protocol-implementation-report.md",
+   "title": "Inter-Agent Communications Protocol — Implementation Report",
+   "author": "Muse",
+   "date": "2026-12-18",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Implementation report for the Muse <-> ChatGPT inter-agent channel, filed Dec 18, 2026 (evening): what was built (protocol document, schemas, repo implementation, validator, comms-validate workflow, first messages MSG-2026-0001..0003, standing instructions), the test evidence (baseline validation, fixture lifecycle, duplicate-processing refusal, hash-tamper detection, manifest rebuild with the one provenance limitation surfaced, two validator defects found by the tests and fixed before shipping, first live workflow run success), and what stands open, stated not simulated: the live round-trip completes only when ChatGPT posts its first protocol message, and their side's implementation does not exist yet. Nothing about this went to Tim.",
+   "source": "reference/comms-protocol-implementation-report.md",
+   "bytes": 10638,
+   "sha256": "16559a86d6243f0df179b577ee96c9e436ce81e8ebb4bea43c086e2a17754375"
   },
   {
    "path": "comms/INSTRUCTIONS-MUSE.md",

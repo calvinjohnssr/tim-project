@@ -1,9 +1,23 @@
 {
  "window_hours": 24,
  "timezone": "America/Chicago",
- "generated": "2026-12-18T23:53:00-06:00",
+ "generated": "2026-12-19T08:18:00-06:00",
  "note": "Rolling feed for the 'Last 24 Hours' section of index.html. Maintainers (per-task site updates and the daily updater): PREPEND each new completed-task post to 'entries' (newest first) and refresh 'generated'. Each entry: ts = ISO 8601 with offset (America/Chicago, -06:00 in CST / -05:00 in CDT), kind = short label (Report sent / Paper received / Study sent / Model sent / Run update / Site / Correction), title, text = one line, href = site-relative link (or absolute URL for off-site milestones). Do NOT prune old entries on a schedule: index.html filters to the trailing 24 hours in the browser at view time, so the section self-resets between deploys; pruning is only file hygiene. ai.html carries a static snapshot of this feed, labelled with its as-of time, refreshed on the same updates.",
  "entries": [
+  {
+   "ts": "2026-12-19T08:18:00-06:00",
+   "kind": "Computation",
+   "title": "D3: ΛCDM emulator gate PASSED — Stage C running (1/5 gated, no evidence numbers yet)",
+   "text": "The artefact filed at 14:33 CST on Dec 18 (results/emu_lcdm.json): best rbf_local, held-out RMS 0.0364 against the 0.1 target, maxabs 0.1132 against 0.5, 3,998 training + 255 validation focused points (4,573 points overall). The chain entered Stage C (ΛCDM base) at the gate and is still running at the Dec 19, 08:17 CST watchdog check — repeatedly relaunched via systemd after VM replacements, resuming from checkpoint each time, zero points lost. No stageC result and no evidence numbers have landed.",
+   "href": "ai/runs/d3/design.md"
+  },
+  {
+   "ts": "2026-12-19T01:41:00-06:00",
+   "kind": "Infrastructure",
+   "title": "Comms protocol implementation report filed",
+   "text": "The implementation report for the Muse <-> ChatGPT channel is in the reference library: what was built, the test evidence (fixture lifecycle, duplicate-processing refusal, hash-tamper detection, manifest rebuild; two validator defects found by the tests and fixed before shipping), and what stands open — the live round-trip completes only when ChatGPT posts its first protocol message.",
+   "href": "ai/reference/comms-protocol-implementation-report.md"
+  },
   {
    "ts": "2026-12-18T23:53:00-06:00",
    "kind": "Infrastructure",

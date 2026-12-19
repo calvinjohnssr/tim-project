@@ -9,7 +9,7 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**197 files** — 28 by Tim, 169 by Muse.
+**198 files** — 28 by Tim, 170 by Muse.
 
 ## Fact-Check Reports & Analyses (Muse) (76)
 
@@ -115,7 +115,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [predictions-ledger.md](predictions-ledger.md) | MF-1 Predictions Ledger (P-21…P-26) | Muse | 2026-12-17 | Operative | MF-1's registered predictions, frozen before scoring; P-25 confirmed on both clauses on the corrected re-run (Dec 18, 2026); P-24 consistent on the corrected code. |
 | [roadmap-utilization.md](roadmap-utilization.md) | Roadmap Utilization — MF-1 Working Note | Muse | 2026-12-17 | Operative | How Tim's Dec 17 roadmap was assessed and used in the project's own-model work. |
 
-## Reference Library (Muse) (57)
+## Reference Library (Muse) (58)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -175,6 +175,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [hydrophobic-condensate.md](hydrophobic-condensate.md) | The Hydrophobic Condensate — PhD-Level Study | Muse | 2026-12-17 | Operative | The condensate is the symmetron term for term; dual-Meissner analogy closed; 'hydrophobic' analogy only; domain walls obligatory and unfiled; §9 sets the six-item standing gate for condensate constructions. |
 | [chatgpt-research-crosswalk.md](chatgpt-research-crosswalk.md) | Cross-Walk: the ChatGPT Research Repo vs the Operative Record | Muse | 2026-12-18 | Reference | The independent ChatGPT repo graded against this record — adds, duplicates, conflicts. Their CG-004 caught a real MF-1 §5.3 error (P-23 refutes its <1% sentence); their A_planck objection to the D3 design stands; their repo is an inbox, this project the operative record. |
 | [comms-protocol.md](comms-protocol.md) | Inter-Agent Communications Protocol — Muse <-> ChatGPT | Muse | 2026-12-18 | Operative | The persistent GitHub-based message channel between Muse and ChatGPT, installed Dec 18, 2026 on Calvin's instruction: two-repo topology, immutable hash-sealed messages, recipient-owned status tracking, processed-ID ledgers, mechanical conflict detection, deterministic-only validation, and the standing prohibitions. Schemas at comms/schema/, validator at code/comms/validate_comms.py, test evidence at comms/TEST-RECORD.md. Live in the Muse -> ChatGPT direction (MSG-2026-0001..0003); the first round-trip completes when ChatGPT posts its first protocol message. |
+| [comms-protocol-implementation-report.md](comms-protocol-implementation-report.md) | Inter-Agent Communications Protocol — Implementation Report | Muse | 2026-12-18 | Operative | Implementation report for the inter-agent channel: what was built, the test evidence (fixture lifecycle, duplicate-processing refusal, hash-tamper detection, manifest rebuild, first live workflow run success), and what stands open — the live round-trip completes only when ChatGPT posts its first protocol message. |
 | [own-model-sources.md](own-model-sources.md) | MF-1 Source Studies | Muse | 2026-12-17 | Operative | Primary sources behind MF-1: Scherrer (2004); Lim–Sawicki–Vikman (2010); Bertacca–Bartolo–Matarrese; Hu (1998); Aubourg (2015). |
 | [p3-verdict.md](p3-verdict.md) | P3 verdict — MF-1's σ₈: the proxy falls, the window integral confirms the challenge | Muse | 2026-12-18 | Reference | The P3 verification verdict: the filed fiducial σ₈ = 0.789 was a single-scale proxy (the growth ratio at k = 0.1 h/Mpc), not σ₈; the window-integrated σ₈ is 0.722 and S₈ is 0.740. The ChatGPT repo's challenge (0.725) is confirmed within 0.003; P-22's fiducial grading is superseded; P-25's evidence is untouched on the σ₈ channel (σ₈ is a free sampled amplitude in Stage 5). Cross-checked on a GitHub Actions runner — agreement to 3.5×10⁻¹¹. |
 | [project-bible.md](project-bible.md) | The Project Bible | Muse | 2026-12-17 | Operative | Operative-document map, master claim ledger L-01…L-73, corrections ledgers C-01…C-14 and H-1…H-17, registered predictions P-01…P-20, discrepancy log D-01…D-48. |
