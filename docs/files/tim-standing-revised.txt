@@ -1,0 +1,103 @@
+====================================================================
+UDO-EFT: CURRENT MODEL STANDING, OPEN QUESTIONS & TEST PLAN
+Date: 2026-12-18
+Status: Pure Drag Retired | Attractive Screened Wind + Universal EM/GW Metric
+====================================================================
+
+1. WHERE THE MODEL STANDS RIGHT NOW
+--------------------------------------------------------------------
+What Survived & Upgraded (Active Baseline):
+  - Zero Velocity Drag (Conservative Euler Sector): xi_drag = 0.
+    Prevents late-time f*sigma8 over-damping.
+  - Attractive High-to-Low Pressure Wind (Fifth Force, mu_0 > 0):
+    Empty cosmic voids act as high-pressure sources and mass wells
+    act as low-pressure sinks, producing an inward wind:
+      * DESI-like CPL best fit:  mu_0 = +0.114 (S8 = 0.7975)
+      * tanh Primary best fit:   mu_0 = +0.143 (S8 = 0.7970)
+    Improves RSD + S8 on the DESI base (Omega_m = 0.2989) while
+    staying inside DESI 2024 VII bounds (mu_0 = 0.04 +/- 0.22).
+    Note: Requires a lower-Omega_m (DESI-like) universe; an inward
+    wind fails on a high-Omega_m Planck base (Omega_m = 0.3152).
+  - Vainshtein Screening (Void-to-Halo Threshold):
+    For Hubble-scale crossover r_c ~ 4424 Mpc and mu_0 = +0.143:
+      * Cosmic voids (> 2 Mpc):   Unscreened (full pressure wind)
+      * Milky Way halo (10^12 Mo): Transition wall at r_V = 1.23 Mpc
+      * Solar System (1 Mo):      r_V = 123.3 pc; at 1 AU, leakage
+        drops to |gamma - 1| ~ 1.1 x 10^-12 (over 20 million times
+        safer than the Cassini limit of 2.3 x 10^-5).
+  - Universal EM & GW Atmosphere Rule:
+    Electromagnetism and gravitational waves propagate on the SAME
+    metric g_uv, naturally solving GW170817 (c_gamma = c_T).
+    The pressure wind couples universally to all energy-momentum
+    T_uv (preventing MICROSCOPE free-fall violations, eta < 1.5e-15,
+    and fine-structure constant drift, d_alpha/alpha < 1e-6).
+    Direct EM-to-atmosphere signatures are restricted to the
+    parity-odd magnetic-helicity / Chern-Simons channel (phi F F~).
+  - Background Expansion / Lapse Sector:
+    DESI-like CPL (w0 = -0.838, wa = -0.620) or smooth tanh crossing
+    (dw = 0.527, a_c = 0.739, width = 0.800 refitted to X(a) within
+    1.91%). Confirmed relative ISW sign flip in dg/d(ln a).
+
+What Is Retired / Falsified:
+  - Pure Euler Drag (xi_drag = 0.442): Retired. Over-damps f*sigma8
+    by -5.06% to -5.37% (z=0.51) and -11.51% to -11.98% (z=0).
+  - Fixed-Lambda Repulsive Gravity (mu_0 <= -0.3): Retired. Contradicts
+    the high-to-low void-to-mass pressure rule.
+  - Lapse-Tangent CPL (-0.807, -0.354): Dropped. Overshoots X_tanh(a)
+    by up to +23% at a ~ 0.5; shifts theta_s by +0.91% vs reference.
+  - Direct Unscreened phi*F^2 Coupling: Ruled out by MICROSCOPE and
+    fine-structure constant bounds even with Vainshtein screening.
+
+Fixed Technical Details (Ready for CLASS / Cobaya):
+  - Removed "Omega_Lambda = 0" from .ini so stock CLASS v3.4.5
+    closes flatness automatically with the 0.06 eV massive neutrino
+    (eliminating the silent -0.00149 Omega_Lambda residue).
+  - Acoustic scale (100*theta_s) split into two columns: relative
+    to identical LCDM base vs. Planck-anchored base.
+
+2. THE OPEN QUESTIONS WE ARE ASKING
+--------------------------------------------------------------------
+Q1. Master Coupling Test (Unification vs. Stitched Modules):
+    Can a single coupling constant (lambda_*) link the background
+    field excursion Delta_phi(z) and void wind (mu_0 ~ +0.11-0.14)
+    to cosmic birefringence (Delta_beta_pol ~ lambda_* * Delta_phi)
+    without breaking GW170817 or MICROSCOPE bounds?
+
+Q2. Background Stability Across w = -1:
+    Can the tanh crossing-lapse curve + Vainshtein screening come
+    from one ghost-free, gradient-stable Horndeski / kinetic-braiding
+    action, or must w(a) remain an effective PPF fluid closure?
+
+Q3. Full Boltzmann Spectra & Joint Posteriors:
+    Does the DESI-base + attractive screened wind (mu_0 ~ +0.14)
+    hold up in full hi_class/EFTCAMB spectra (C_l^TT, C_l^EE,
+    C_l^phi_phi, C_l^Tg) and a joint Cobaya chain (DESI DR2 BAO +
+    Planck PR4 + Supernovae)?
+
+3. HOW EACH QUESTION CAN BE SOLVED
+--------------------------------------------------------------------
+- To solve Q1 (Master Coupling):
+  Tie the void wind coupling beta = sqrt(mu_0/2) ~ 0.24-0.27 and
+  background excursion Delta_phi(z) to the Chern-Simons channel
+  Delta_beta_pol = (g_gg / 2) * Delta_phi, then test against
+  Planck PR4, ACT, and SPIDER polarization data.
+
+- To solve Q2 (Stability):
+  Write the explicit Horndeski/braiding kinetic matrix for
+  L_lapse + L_Vainshtein and verify c_s^2 > 0 and Q_s > 0 across
+  a_c ~ 0.73-0.74 while keeping c_T = c_gamma = 1.
+
+- To solve Q3 (Full Spectra & Posteriors):
+  Run hi_class or EFTCAMB with the fixed v2.1 neutrino-closed
+  budget, tanh w(a), and mu_0 ~ +0.11-0.14, then run Cobaya with
+  DESI DR2 BAO, Planck PR4 + lensing, and Pantheon+/Union3/DES Y5.
+
+4. HONEST BOTTOM LINE
+--------------------------------------------------------------------
+UDO-EFT now has a physically consistent mechanism: a high-to-low
+pressure wind (mu_0 ~ +0.11-0.14) that is active in cosmic voids,
+Vainshtein-screened in the Solar System (|gamma - 1| ~ 10^-12),
+and shares a universal metric for both EM and GWs (c_gamma = c_T).
+Solving Q1-Q3 is what tests whether this becomes a true unified
+theory overdetermined by data.
+====================================================================

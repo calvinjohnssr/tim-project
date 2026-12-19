@@ -9,9 +9,9 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**190 files** — 26 by Tim, 164 by Muse.
+**194 files** — 28 by Tim, 166 by Muse.
 
-## Fact-Check Reports & Analyses (Muse) (74)
+## Fact-Check Reports & Analyses (Muse) (76)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -90,6 +90,8 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [friend-paper-boltzmann/run-record.md](friend-paper-boltzmann/run-record.md) | Boltzmann Test Run — Run Record | Muse | 2026-12-18 | Operative | Environment, what ran, the five failures-and-fixes, what was not run (the Cobaya chain joins the D3 queue), and the headline results of the v2.0 Boltzmann test. |
 | [friend-paper-open-questions/report.md](friend-paper-open-questions/report.md) | UDO-EFT Standing & Open Questions — Validation and Answers | Muse | 2026-12-18 | Operative | Tim's 'Equations' document executed under Rule 33: the standing claims validate exactly (drag-retirement bracket; ISW +0.0088/−0.0171; tangent θ_s +0.91%); the refit '1.91%' is an RMS (1.89%), max 9.95% at a = 0.1, and the tanh family's infimum is the CPL itself (his set gates at Δχ² = −3.14, S₈ = 0.790); the .ini fix, completed by setting Ω_fld to the closure remainder, closes exactly. Q2: single-field crossing proved NO-GO (Vikman); Q1 inherits it; Q4 conditional pass; Q3's tanh spectra + joint chain registered into D3. Emailed to Tim Dec 18, 2026. |
 | [friend-paper-open-questions/run-record.md](friend-paper-open-questions/run-record.md) | Open-Questions Validation — Run Record | Muse | 2026-12-18 | Operative | Run record for the open-questions validation: environment (stock CLASS v3.4.5 via classy, the Boltzmann run's integrator), what ran (the tanh refit and gates, the closure-corrected .ini runs incl. the two-column 100θ_s table, the Q1 excursion integrals), the analytic parts (Q2 no-go, Q4 bounds, Q3 registration into D3), and the headline results. |
+| [friend-paper-bpl-v31/report.md](friend-paper-bpl-v31/report.md) | BPL-EFT v3.1 — Full Audit: Equations, Coupling Lock, Growth, Empirical Matrix | Muse | 2026-12-18 | Operative | The v3.1 framework (and the 'Fixed!' document it superseded) audited in full under Rule 33: the Horndeski KGB field equations verify term by term; the lock μ₀ = 2λ*² is exact but β_pol does not follow (implied Δφ = 0.230/0.207 M_Pl; computable excursions give β = 0.161°/0.158°); constant μ(a) excluded at every value (χ²_S8 = 99.7 at the CPL value), DESI-form μ(a) improves RSD+S₈ at all four values; stability underdetermined; the ΔAIC = −2.25 headline barred (birefringence CONSISTENT — NOT SCORED; k=4 → −0.26). Q2 answered in class, open in construction. Emailed to Tim Dec 18, 2026. |
+| [friend-paper-bpl-v31/run-record.md](friend-paper-bpl-v31/run-record.md) | BPL-EFT v3.1 Audit — Run Record | Muse | 2026-12-18 | Operative | Run record for the v3.1 audit: sources, environment (analytic + ODE computations on held outputs; no new CLASS runs), code (checks_arithmetic.py, growth_mu.py), conventions, the internal finite-difference catch and fix, and the headline results. |
 
 ## Models & Algorithms (Muse) (17)
 
@@ -196,7 +198,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [growth-run/results/model-fwM.md](growth-run/results/model-fwM.md) | Model FW-M — Stage 5 Evidence Card (D2 growth run) | Muse | 2026-12-17 | Operative | Model FW-M — Stage 5 Evidence Card (D2 growth run). |
 | [growth-run/verdict-memo.md](growth-run/verdict-memo.md) | D2 Growth Run — Verdict Memo (Final) | Muse | 2026-12-17 | Operative | Stage 2 proved the printed action contains no term that generates Q; Completions E and M implemented, scored, and independently verified. |
 
-## Tim's Documents — As Received (26)
+## Tim's Documents — As Received (28)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -226,3 +228,5 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [udo-eft-v4-technical-checklist.txt](udo-eft-v4-technical-checklist.txt) | UDO-EFT V4 — Prioritized Technical Checklist (as received) | Tim | 2026-12-16 | Operative | Tim's checklist for V4, as received; checked point by point in the checklist report. |
 | [code.c](code.c) | code.c — CLASS Table-Swap Snippet (as received) | Tim | 2026-12-17 | Operative | Tim's CLASS background.c snippet, exactly as received Dec 17, 2026. |
 | [udo-eft-philosophy-to-action-roadmap.txt](udo-eft-philosophy-to-action-roadmap.txt) | Philosophy-to-Action Bridge & Post-D2 Repair Roadmap (as received) | Tim | 2026-12-17 | Operative | Tim's Dec 17 roadmap responding to the D2 growth run, as received. |
+| [bpl-eft-v3-1-master-framework-field-equations.txt](bpl-eft-v3-1-master-framework-field-equations.txt) | BPL-EFT v3.1 — Master Framework & Field Equations (as received) | Tim | 2026-12-18 | Operative | Tim's operative new version ('A fix and a rename', Dec 18, 2026): UDO-EFT renamed BPL-EFT — a Horndeski kinetic-braiding action with a Chern–Simons photon coupling, the lock μ₀ = 2λ*² (μ₀ = +0.0488 / +0.0199), kill gates, quarantined appendix; K, G₃ never specified. Audited in full the same evening. |
+| [udo-eft-current-standing-open-questions-revised.txt](udo-eft-current-standing-open-questions-revised.txt) | UDO-EFT — Current Model Standing, Open Questions & Test Plan, revised (as received) | Tim | 2026-12-18 | Superseded by v3.1 | The 'Fixed!' revision (Dec 18, 2026, 20:13 CST): attractive screened wind at μ₀ = +0.114/+0.143, S₈ = 0.7975/0.7970 claimed. Superseded the same evening by BPL-EFT v3.1; graded on its own terms in the v3.1 audit (partly). |

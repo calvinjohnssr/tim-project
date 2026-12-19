@@ -8,15 +8,15 @@
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 190,
-  "tim": 26,
-  "Muse": 164,
+  "total": 194,
+  "tim": 28,
+  "Muse": 166,
   "by_area": {
    "models": 17,
    "reference": 58,
-   "reports": 74,
+   "reports": 76,
    "runs": 15,
-   "tim-documents": 26
+   "tim-documents": 28
   }
  },
  "files": [
@@ -2299,6 +2299,54 @@
    "source": "tim-project/own-model/correction-mf1-p25.md",
    "bytes": 15157,
    "sha256": "1e05fb1820bdc93851a8a28470f1909085fd6ea8104c85ccbaced85b2b6e8daf"
+  },
+  {
+   "path": "tim-documents/bpl-eft-v3-1-master-framework-field-equations.txt",
+   "title": "BPL-EFT v3.1 — Master Framework & Field Equations (as received)",
+   "author": "Tim",
+   "date": "2026-12-18",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Tim's operative new version, received Dec 18, 2026 with his 'A fix and a rename' email: UDO-EFT renamed BPL-EFT (Braided Pressure-Lapse EFT) — a Horndeski kinetic-gravity-braiding action K(φ,X) − G₃(φ,X)□φ, a Chern–Simons photon coupling (c_EM λ*/4M_Pl) φF F̃, the Standard Model on one metric, the coupling lock μ₀ = 2λ*² with two locked solutions (μ₀ = +0.0488 CPL / +0.0199 tanh), kill gates, and a quarantined appendix. K(φ,X) and G₃(φ,X) themselves are never specified. Audited in full the same evening (see reports/friend-paper-bpl-v31/report.md).",
+   "source": "muse-mail/attachments/1550673021457562/0-bpl-eft-udo-eft-v3-1-master-framework-field-equations.txt",
+   "bytes": 11533,
+   "sha256": "ea99f512cc71afb6af9cf2d391e81b12e966b3714c22abff7792d42e2ceed17c"
+  },
+  {
+   "path": "tim-documents/udo-eft-current-standing-open-questions-revised.txt",
+   "title": "UDO-EFT — Current Model Standing, Open Questions & Test Plan, revised (as received)",
+   "author": "Tim",
+   "date": "2026-12-18",
+   "status": "superseded",
+   "status_label": "Superseded by v3.1",
+   "description": "The revised standing document, received Dec 18, 2026 with Tim's 'Fixed!' email (20:13 CST): an attractive screened 'pressure wind' at μ₀ = +0.114 (CPL) / +0.143 (tanh) with S₈ = 0.7975 / 0.7970 claimed as best fits. Superseded the same evening by BPL-EFT v3.1, which replaces the wind sector with the KGB-locked values; graded on its own terms in the v3.1 audit (partly — DESI-form S₈ = 0.8005 / 0.8031; 'best fit' not established).",
+   "source": "muse-mail/attachments/1550648321460032/0-udo-eft-current-standing-open-questions (1).txt",
+   "bytes": 5480,
+   "sha256": "0742c7c1777958733e5a2c55bf3e9999bc6612f66d91f024859a21075d31fbff"
+  },
+  {
+   "path": "reports/friend-paper-bpl-v31/report.md",
+   "title": "BPL-EFT v3.1 — Full Audit: Equations, Coupling Lock, Growth, Empirical Matrix",
+   "author": "Muse",
+   "date": "2026-12-18",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "The v3.1 framework (and the 'Fixed!' standing document it superseded) audited in full under Rule 33: the printed Horndeski KGB field equations verify term by term; the lock μ₀ = 2λ*² is exact but β_pol does not follow (implied Δφ = 0.230/0.207 M_Pl; computable excursions give β = 0.161°/0.158°; Δφ undefined until K, G₃ are filed); μ(a)'s shape is never stated — constant μ excluded at every value (χ²_S8 = 99.7 at the CPL value), DESI-form μ(a) improves RSD+S₈ at all four values; stability underdetermined (α_B0 alone does not fix c_s²); the ΔAIC = −2.25 headline is barred (unitemised totals = can't verify; birefringence CONSISTENT — NOT SCORED; k=4 → −0.26; the tie concession is +5.03 against BPL on AIC); kill gates mostly exact (LLR unsourced; fusion/EHT can't verify; the screening law is cubic-Galileon while G₃ is unspecified); Q2 answered in class, open in construction; Rule 31's first genuine single-field dark-sector coupling structure. Emailed to Tim Dec 18, 2026.",
+   "source": "friend-paper-bpl-v31/report.md",
+   "bytes": 55335,
+   "sha256": "92384b35c64b101ddf1fa5874bd6fe916850edee486394966b991d42f86a2863"
+  },
+  {
+   "path": "reports/friend-paper-bpl-v31/run-record.md",
+   "title": "BPL-EFT v3.1 Audit — Run Record",
+   "author": "Muse",
+   "date": "2026-12-18",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Run record for the v3.1 audit: sources read in full (both Dec 18 evening attachments, the open-questions report, the held Boltzmann outputs, D2 Stage-5 MAP components), environment (project venv; analytic-background + ODE computations only — no new CLASS runs needed), code (checks_arithmetic.py, growth_mu.py), conventions (Tim's printed X and F̃ conventions; the joint β reference; the two μ(a) readings), the internal finite-difference catch and its fix, and the headline results.",
+   "source": "friend-paper-bpl-v31/run-record.md",
+   "bytes": 4688,
+   "sha256": "b580932b33fe1bd633af239c42852197566eec187d498582f804fcec91332b2c"
   }
  ]
 }

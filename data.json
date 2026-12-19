@@ -605,6 +605,26 @@
     "Q4: conditional pass. With the disformal tilt zeroed, c_γ = c_T identically and the optical term's only measurable signature is the polarization rotation β itself. But Cassini's γ − 1 bound constrains the screening/conformal sector, not the optical term — and L_scr is still named, not written. The condition owed is a screening derivation with local field values derived, not asserted (condensate-study §9 gate, item 4).",
     "Q3 scoped into D3: the fixed-.ini CPL leg and the two-column θ_s table are delivered in this report; the tanh full Boltzmann spectra and the joint Cobaya chain (DESI DR2 + Planck PR4 + supernovae) are registered into the D3 programme, behind the full-Planck evidence run, with solver adoption (hi_class/EFTCAMB) gated on the cross-walk P4 study. No projected numbers."
    ]
+  },
+  {
+   "id": "bpl-v31",
+   "date": "Dec 18, 2026",
+   "title": "BPL-EFT v3.1 (and the 'Fixed!' standing document) — full audit",
+   "kind": "Master framework audit (Rule 33)",
+   "tally": null,
+   "headlines": [
+    "The equations layer verifies term by term — the strongest yet in the series: the printed field equations are the correct equations of the Horndeski kinetic-braiding action (K(φ,X) − G₃(φ,X)□φ + Chern–Simons + the Standard Model), including the braided current and both Chern–Simons coefficients; P_φ left symbolic is an omission only. The no-ghost combination D = α_K + (3/2)α_B² > 0 is the correct Bellini–Sawicki condition.",
+    "The rename is earned: within a day of the Q2 report's ranked options, Tim took option (iii) — kinetic gravity braiding — and took it seriously. The disformal optical-metric sector that named UDO-EFT is gone, killed by GW170817 as he says; 'BPL-EFT' (Braided Pressure-Lapse EFT) describes the equations he actually has.",
+    "The coupling lock's arithmetic is exact — μ₀ = 2λ*² for both printed solutions (0.0488 / 0.0199) — but β_pol does not follow from anything filed: his 0.343° / 0.296° imply excursions Δφ = 0.230 / 0.207 M_Pl, matching neither the canonical non-phantom excursion (0.108 / 0.110 M_Pl) nor the formal unsigned full-history integral (0.435 / 0.438); with the computable excursions his couplings give β = 0.161° / 0.158°. For a braided field Δφ is a property of K, G₃ — never specified — so the excursion is undefined until they are filed, and λ* was fitted to the hint.",
+    "μ(a)'s shape is never stated — the document's single most important omission. A constant μ(a) is excluded at every value (at v3.1's CPL value: S₈ = 0.886, χ²_S8 = 99.7; at Document A's values: χ²_S8 = 683 / 1154). The DESI-form μ(a) = μ₀·Ω_DE(a)/Ω_DE(1) works: RSD + S₈ improve at all four tested values (Δχ² = −0.45…−1.18) on both backgrounds — the mechanism is real under that reading.",
+    "Document A (the 'Fixed!' revision, superseded the same evening) graded on its own terms: partly. Under the DESI-form reading its S₈ values come out 0.8005 / 0.8031 against its claimed 0.7975 / 0.7970, and 'best fit' is not established — χ² is still falling at its values. Its restated 'within 1.91%' and '.ini eliminates the residue' claims were already corrected in the Dec 18 open-questions report (RMS 1.89%, max 9.95%; the residue returns as the closure remainder).",
+    "Stability is underdetermined, not established: α_B0 today does not determine c_s² — α_K enters c_s² only through D, and α̇_B enters the numerator. His printed triple (α_B0, μ₀, c_s² ≈ 0.52–0.61) is mutually consistent only for a specific unstated α̇_B/H (≈ −0.29/+0.16 on the CPL branch; −0.25/+0.20 on the tanh branch) and implies α_K ≈ 1.2–1.7, nowhere stated. Nothing is contradicted; everything waits on the α trajectories.",
+    "The ΔAIC = −2.25 headline is barred by the project's binding protocol: the entire edge is the birefringence term, and the birefringence hint is CONSISTENT — NOT SCORED (systematics-limited; the settler is LiteBIRD-class data — his own gate 2 says the same). His totals are also unitemised, so they cannot be reproduced from stated components at all (can't verify); his β input (0.30 ± 0.11) is PR4-scale against the reference joint value (0.277 ± 0.057); at the honest parameter count k=4, ΔAIC = −0.26; and his no-polarization 'statistical tie' concession, true for Δχ² (−0.97), is +5.03 against BPL-EFT on the AIC he headlines.",
+    "Kill gates mostly exact: r_c = 4423.7, both Vainshtein radii (1.233 Mpc / 123.26 pc), both Cassini figures (reconciled — different μ₀ per document), the LLR ratio (177.8 — but both LLR inputs are unsourced, so that gate can't verify) and the LHC scaling all recompute. The fusion figure (10⁻⁵³) and the EHT twist can't verify. The screening law quoted ((r/r_V)^{3/2}, r_V = (r_s r_c²)^⅓) is cubic-Galileon arithmetic — correct as such, but the unspecified G₃(φ,X) does not select that branch (applicability partly).",
+    "Q2 status: answered in class, open in construction. The remaining deliverable is unchanged in substance, one level down: explicit K(φ,X), G₃(φ,X) — equivalently the α_K(a), α_B(a) trajectories — with Q_s(a) > 0 and c_s²(a) ≥ 0 computed across a_c ≈ 0.73, and μ(a) and Δφ derived from the same functions.",
+    "Under Rule 31 this is the series' first genuine single-field dark-sector coupling structure: one φ whose equations couple background acceleration, a growth modification μ, and a parity-odd optical term, with an imposed algebraic lock between them. Under Rule 30 it meets no unified-field-theory requirement — and for the first time the document says so itself, correctly (Part V: 'a coupling marriage, not a GUT').",
+    "Appendix point 2 doesn't hold: a 2.55×10⁵⁴ M☉ mass has Schwarzschild radius r_s ≈ 7.5×10⁵⁷ m ≈ 5.5×10³¹ horizon radii — not a configuration. (Appendix point 1 is consistent at order-of-magnitude, tidal ≈ 6×10⁻⁷; the appendix quarantine itself is exemplary practice.)"
+   ]
   }
  ],
  "claims_ledger": [
@@ -2504,26 +2524,59 @@
    "page": "docs/claude-mf1-correction-p25.html",
    "download": "docs/files/claude-mf1-correction-p25.pdf",
    "download_kind": "PDF"
+  },
+  {
+   "slug": "tim-bpl-v31",
+   "author": "tim",
+   "status": "operative",
+   "status_label": "Operative",
+   "title": "BPL-EFT v3.1 — Master Framework & Field Equations (as received)",
+   "note": "Received Dec 18, 2026 ('A fix and a rename' email, 20:33 CST; body: 'Time for your boys to do their work'). The operative new version: UDO-EFT renamed BPL-EFT (Braided Pressure-Lapse EFT) — a full Horndeski kinetic-gravity-braiding action, K(φ,X) − G₃(φ,X)□φ plus a Chern–Simons photon coupling and the Standard Model on one metric, with the coupling lock μ₀ = 2λ*², kill gates, and a quarantined appendix. Taken within a day of the Q2 report's ranked options — he chose braiding (option iii). Audited in full the same evening (see Muse's report).",
+   "date": "2026-12-18",
+   "page": "docs/tim-bpl-v31.html",
+   "download": "docs/files/tim-bpl-v31.txt"
+  },
+  {
+   "slug": "tim-standing-revised",
+   "author": "tim",
+   "status": "superseded",
+   "status_label": "Superseded by v3.1",
+   "title": "UDO-EFT — Current Standing, Open Questions & Test Plan, revised (as received)",
+   "note": "Received Dec 18, 2026 ('Fixed!' email, 20:13 CST). The revised standing document: an attractive screened 'pressure wind' at μ₀ = +0.114 (CPL) / +0.143 (tanh), S₈ = 0.7975 / 0.7970 claimed as best fits, the earlier standing claims carried forward. Superseded the same evening by BPL-EFT v3.1 (20:33 CST), which replaces the wind sector with the KGB-locked μ₀ = +0.0488 / +0.0199. Graded on its own terms in Muse's v3.1 audit: partly — right direction under the DESI-form μ(a); exact S₈ values and 'best fit' status not reproduced.",
+   "date": "2026-12-18",
+   "page": "docs/tim-standing-revised.html",
+   "download": "docs/files/tim-standing-revised.txt"
+  },
+  {
+   "slug": "claude-bpl-v31-report",
+   "author": "Muse",
+   "status": "operative",
+   "status_label": "Operative",
+   "title": "BPL-EFT v3.1 — Full Audit: Equations, Coupling Lock, Growth, Empirical Matrix (Muse)",
+   "note": "The v3.1 framework audited in full under Rule 33 (report 55 KB; PDF 16 pp). The equations layer verifies term by term — the strongest yet — and the rename is earned. The lock arithmetic is exact (μ₀ = 2λ*²) but β_pol does not follow: his values imply Δφ = 0.230/0.207 M_Pl, while every computable excursion gives β = 0.161°/0.158°, and Δφ is undefined until K(φ,X), G₃(φ,X) are filed. μ(a)'s shape is never stated: constant μ is excluded at every value (S₈ = 0.886, χ²_S8 = 99.7 at the CPL value); the DESI-form μ(a) works, improving RSD+S₈ at all four tested values. Stability is underdetermined (α_B0 alone does not fix c_s²). The ΔAIC = −2.25 headline is barred (unitemised totals; birefringence CONSISTENT — NOT SCORED; k=4 gives −0.26; his tie concession is +5.03 against BPL on AIC). Q2: answered in class, open in construction. Report emailed to Tim Dec 18, 2026.",
+   "date": "2026-12-18",
+   "page": "docs/claude-bpl-v31-report.html",
+   "download": "docs/files/claude-bpl-v31-report.pdf"
   }
  ],
  "document_counts": {
-  "total": 78,
-  "tim": 23,
-  "Muse": 55
+  "total": 81,
+  "tim": 25,
+  "Muse": 56
  },
  "ai_markdown_library": {
   "description": "The Markdown (and as-received text) sources of the whole project: every report, every model, the full reference library, the D2/D3 run records, and Tim's documents exactly as received, each with author, date and project status. Internal operations files are not published.",
   "index": "ai/README.md",
   "manifest": "ai/manifest.json",
-  "file_count": 190,
-  "tim_files": 26,
-  "claude_files": 164,
+  "file_count": 194,
+  "tim_files": 28,
+  "claude_files": 166,
   "areas": {
-   "reports": 74,
+   "reports": 76,
    "models": 17,
    "reference": 58,
    "runs": 15,
-   "tim-documents": 26
+   "tim-documents": 28
   },
   "generated": "2026-12-18"
  },
@@ -2532,12 +2585,12 @@
   "window_hours": 24,
   "enforced": "in the browser at view time — index.html hides entries older than 24 hours, so the section self-resets between deploys",
   "section": "index.html, view 'Last 24 hours'",
-  "ai_html_snapshot": "static snapshot in ai.html, as of Dec 18, 2026, 5:05 PM CST",
-  "seeded_entries": 25
+  "ai_html_snapshot": "static snapshot in ai.html, as of Dec 18, 2026, 9:03 PM CST",
+  "seeded_entries": 14
  },
  "code_space": {
   "index": "code/README.md",
-  "files": 67,
+  "files": 69,
   "areas": [
    "d3",
    "growth-run",
@@ -2546,7 +2599,8 @@
    "audits",
    "jobs",
    "boltzmann",
-   "open-questions"
+   "open-questions",
+   "bpl-v31"
   ],
   "note": "Source only: every script that produced a number in the project record, indexed with what it produced and its status. The CLASS fork itself is not published; its two patches are in code/growth-run/. code/jobs/ holds the bounded-jobs system (GitHub Actions, request-file triggered); its first job, p3_sigma8, corrected MF-1's fiducial σ₈ on Dec 18, 2026. The workflow file itself awaits the token's Workflows permission (see code/jobs/README.md)."
  }
