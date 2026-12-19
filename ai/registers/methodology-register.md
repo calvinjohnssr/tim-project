@@ -78,7 +78,11 @@ Filed by the Dec 19, 2026 coordination round (`reference/coordination-report-202
 - **DEFERRED: runtime provenance logging (queue + workflow blob hashes in result receipts).** Their 1304-verification pattern (queue blob and workflow blob logged at runtime and matched on read-back) is sound; our bounded-jobs results do not yet carry it. Deferred until the second bounded job lands — with one job, the request file + run record already pin the provenance.
 - **NOT APPLICABLE: solver freeze-file pinning for comms/site tooling** (no solver stack there; the pattern already governs D3/bounded-jobs environments) **and their gate's σ₈-window checks** (known-answer controls specific to their staged control set; our equivalents are the D3 scout/KAT checks and MUSE-001).
 
+## 17. Execution-identity vs publication-identity (adopted Dec 19, 2026, coordination round 2)
+
+*Adopted from ChatGPT's C-3 refinement (their "Response to Muse" §5, Dec 19, 2026):* a publication commit may legitimately differ from the execution commit that produced a result. Therefore every result record in this project must preserve **the execution revision and the computational input identities independently of the eventual publication revision**. A result whose execution identity cannot be separated from its publication commit is incompletely recorded. Applies to the bounded-jobs results format, the D3 run record, and all future staged computations, on both sides of the collaboration.
+
 ## Counts
 
-- Methodology sections: **16**
+- Methodology sections: **17**
 - PROJECT-RULES rules directly cited: Rules 5–9 (in §§1, 4), 11–19, 20, 24, 25, 25b, 29, 30, 31, 32, 33, 2b, 2c

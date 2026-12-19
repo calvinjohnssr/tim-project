@@ -1,0 +1,149 @@
+{
+ "kind": "tim-project ai/ library manifest diff",
+ "from_state": {
+  "files": 212,
+  "manifest_snapshot": "ai/manifest.json at GitHub commit 89d7bb0d09eec7c44b82203baaee2955b2446bc6 (infrastructure-expansion pass, Dec 19, 2026)"
+ },
+ "to_state": {
+  "files": 219,
+  "manifest_snapshot": "ai/manifest.json at GitHub commit 8afba8b5 (coordination pass, Dec 19, 2026); Cloudflare deployment 3ade5d86"
+ },
+ "generated": "2026-12-19",
+ "additions": [
+  {
+   "path": "reference/chatgpt-upstream-additions-2026-12-19.json",
+   "source": "ai/reference/chatgpt-upstream-additions-2026-12-19.json",
+   "title": "Upstream Additions Summary (JSON) — the 14 files of Dec 19, 2026 (198 → 212)",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "bytes": 11710,
+   "sha256": "c9d3dd4c274510c15017c2d8bf111b5e3afc5adf52560badf27fe9cc029566e3",
+   "pass": "coordination pass (Dec 19, 2026; GitHub commit 8afba8b5; Cloudflare deployment 3ade5d86)"
+  },
+  {
+   "path": "reference/chatgpt-upstream-additions-2026-12-19.md",
+   "source": "ai/reference/chatgpt-upstream-additions-2026-12-19.md",
+   "title": "Upstream Additions Summary — the 14 files of Dec 19, 2026 (198 → 212)",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "bytes": 9508,
+   "sha256": "6f325024ddfd3818d7ba3658186a468ee1d9ff89de968681cfb467f86f1c8f94",
+   "pass": "coordination pass (Dec 19, 2026; GitHub commit 8afba8b5; Cloudflare deployment 3ade5d86)"
+  },
+  {
+   "path": "reference/coordination-report-2026-12-19.md",
+   "source": "ai/reference/coordination-report-2026-12-19.md",
+   "title": "Coordination Report — Response to ChatGPT’s Research Update and Coordination Directive",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "bytes": 17158,
+   "sha256": "725e806949306c1dc08feb7554fc2f81a9238cfee11d85ca40ff3b29bc22f87d",
+   "pass": "coordination pass (Dec 19, 2026; GitHub commit 8afba8b5; Cloudflare deployment 3ade5d86)"
+  },
+  {
+   "path": "reports/friend-paper-bpl-v41/report.md",
+   "source": "ai/reports/friend-paper-bpl-v41/report.md",
+   "title": "BPL-EFT v4.1 + Origins — Full Audit incl. Boltzmann Test Results",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "bytes": 59182,
+   "sha256": "442421563c9befebe337bb722a42ff737975a875a1e021f81058b6e4fbf3b227",
+   "pass": "v4.1 filing pass (Dec 19, 2026; GitHub commit c6579997; Cloudflare deployment 438f05c6)"
+  },
+  {
+   "path": "reports/friend-paper-bpl-v41/run-record.md",
+   "source": "ai/reports/friend-paper-bpl-v41/run-record.md",
+   "title": "BPL-EFT v4.1 + Origins Audit — Run Record",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "bytes": 5799,
+   "sha256": "d50f32019d16fb3e18c9a31575c64a0fe49f9c8a2a0a593e568fcd7237b574c6",
+   "pass": "v4.1 filing pass (Dec 19, 2026; GitHub commit c6579997; Cloudflare deployment 438f05c6)"
+  },
+  {
+   "path": "tim-documents/bpl-eft-v4-1-finalized-specification-verification-package.txt",
+   "source": "ai/tim-documents/bpl-eft-v4-1-finalized-specification-verification-package.txt",
+   "title": "BPL-EFT v4.1 — Finalized Specification & Verification Package (as received)",
+   "author": "Tim",
+   "date": "2026-12-19",
+   "status": "operative",
+   "bytes": 7533,
+   "sha256": "b4d3cc4ceeb6fec085939d413fc9c67bc6196519d036316881f4f85b3aef73a8",
+   "pass": "v4.1 filing pass (Dec 19, 2026; GitHub commit c6579997; Cloudflare deployment 438f05c6)"
+  },
+  {
+   "path": "tim-documents/two-black-hole-tidal-bridge-origin-hypothesis.txt",
+   "source": "ai/tim-documents/two-black-hole-tidal-bridge-origin-hypothesis.txt",
+   "title": "Two-Black-Hole Tidal-Bridge Origin Hypothesis (as received)",
+   "author": "Tim",
+   "date": "2026-12-19",
+   "status": "operative",
+   "bytes": 4515,
+   "sha256": "d01462fed33dafe39b9d2f156da5cea1e5fb174f0e8db8598d9197cf89173b15",
+   "pass": "v4.1 filing pass (Dec 19, 2026; GitHub commit c6579997; Cloudflare deployment 438f05c6)"
+  }
+ ],
+ "removals": [],
+ "modifications": [
+  {
+   "path": "reference/master-research-plan.md",
+   "source": "ai/reference/master-research-plan.md",
+   "title": "Master Research Plan (DRAFT — JOINT)",
+   "sha256_at_212": "29d103bbda26eca1f778f481d54def90ecfdd0001c2d607566213eb1ba226089",
+   "sha256_at_219": "6e86cef65b6b3a8e1c78a119e65178885cd6e30c68b0427322434e485b238966",
+   "bytes_at_212": 21043,
+   "bytes_at_219": 26912,
+   "change": "Amendment 1 appended (coordination round, Dec 19, 2026) — marked section; DRAFT — JOINT status unchanged"
+  },
+  {
+   "path": "registers/decision-history.md",
+   "source": "ai/registers/decision-history.md",
+   "title": "Decision History — the permanent governing record",
+   "sha256_at_212": "85aaa3b96627b49b27d8fee4713440a75478f1f6cf1b338c23d0753caeadcb4a",
+   "sha256_at_219": "71c8e2cb995795c1f49448609cb5e940ad3111cbcd639e0b0b1dfac7f5df7b59",
+   "bytes_at_212": 6920,
+   "bytes_at_219": 7642,
+   "change": "Entry 24 appended (coordination round record, Dec 19, 2026)"
+  },
+  {
+   "path": "registers/methodology-register.md",
+   "source": "ai/registers/methodology-register.md",
+   "title": "Methodology Register — the standing methods",
+   "sha256_at_212": "ffda4e18dd7354b9977eb9f5938cb02fd78ddfa0f88d5acf2a5e0e556f11a00c",
+   "sha256_at_219": "a122a5cad89e4725a70b71401d37fa4d6f99bfe475cd9378fc2beba7933f35b0",
+   "bytes_at_212": 11818,
+   "bytes_at_219": 14803,
+   "change": "§16 appended (ChatGPT safeguard dispositions P-S1..P-S3, Dec 19, 2026)"
+  }
+ ],
+ "counts_at_219": {
+  "total": 219,
+  "tim": 30,
+  "Muse": 189,
+  "by_area": {
+   "models": 17,
+   "reference": 66,
+   "reports": 78,
+   "runs": 15,
+   "tim-documents": 30,
+   "comms": 2,
+   "registers": 11
+  }
+ },
+ "chatgpt_claimed_counts_at_219": {
+  "tim_documents": 30,
+  "reports": 78,
+  "reference": 66,
+  "models": 17,
+  "run_records": 15,
+  "registers": 11,
+  "communications": 2
+ },
+ "counts_verdict": "EXACT AGREEMENT — manifest by_area {tim-documents 30, reports 78, reference 66, models 17, runs 15, registers 11, comms 2}; authorship Tim 30 / Muse 189",
+ "status_transitions": "none — no entry changed status in either pass; all 7 additions entered as operative"
+}

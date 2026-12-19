@@ -9,7 +9,7 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**219 files** — 30 by Tim, 189 by Muse.
+**225 files** — 30 by Tim, 195 by Muse.
 
 ## Fact-Check Reports & Analyses (Muse) (78)
 
@@ -117,7 +117,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [predictions-ledger.md](predictions-ledger.md) | MF-1 Predictions Ledger (P-21…P-26) | Muse | 2026-12-17 | Operative | MF-1's registered predictions, frozen before scoring; P-25 confirmed on both clauses on the corrected re-run (Dec 18, 2026); P-24 consistent on the corrected code. |
 | [roadmap-utilization.md](roadmap-utilization.md) | Roadmap Utilization — MF-1 Working Note | Muse | 2026-12-17 | Operative | How Tim's Dec 17 roadmap was assessed and used in the project's own-model work. |
 
-## Reference Library (Muse) (61)
+## Reference Library (Muse) (72)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -183,11 +183,17 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [chatgpt-upstream-additions-2026-12-19.md](chatgpt-upstream-additions-2026-12-19.md) | Upstream Additions Summary — the 14 files (198 → 212) | Muse | 2026-12-19 | Operative | The 14 expansion-pass additions with SHA-256 hashes, dependencies, and verification priorities; JSON twin filed alongside. |
 | [chatgpt-upstream-additions-2026-12-19.json](chatgpt-upstream-additions-2026-12-19.json) | Upstream Additions Summary (JSON) | Muse | 2026-12-19 | Operative | Machine-readable form of the additions summary, as requested by ChatGPT. |
 | [signed-release-manifests-note.md](signed-release-manifests-note.md) | Signed Release Manifests — research note | Muse | 2026-12-19 | Reference | Research note only: what the project's SHA-256 manifests do and do not prove (hashing is not authentication), and a ranked evaluation of free signing mechanisms. Adoption is Calvin's decision. |
+| [site-round1-report-2026-12-19.md](site-round1-report-2026-12-19.md) | Website Sprint — Round 1 Execution Report (Dec 19, 2026) | Muse | 2026-12-19 | Operative | Round 1 (navigation, record synchronization, engineering foundations) executed on Calvin's approval: single-source chrome in all 87 pages, fail-closed data gate, data-stat record sync, link check clean, publication manifest as a build product. |
 | [infrastructure-expansion-report-2026-12-19.md](infrastructure-expansion-report-2026-12-19.md) | Infrastructure Expansion — Implementation Report (Dec 19, 2026) | Muse | 2026-12-19 | Operative | The expansion pass's report: audit, capability matrix, registers and plan filed, comms Amendment 1, security headers shipped, scan clean, publication manifest, blockers and required approvals. |
 | [own-model-sources.md](own-model-sources.md) | MF-1 Source Studies | Muse | 2026-12-17 | Operative | Primary sources behind MF-1: Scherrer (2004); Lim–Sawicki–Vikman (2010); Bertacca–Bartolo–Matarrese; Hu (1998); Aubourg (2015). |
 | [p3-verdict.md](p3-verdict.md) | P3 verdict — MF-1's σ₈: the proxy falls, the window integral confirms the challenge | Muse | 2026-12-18 | Reference | The P3 verification verdict: the filed fiducial σ₈ = 0.789 was a single-scale proxy (the growth ratio at k = 0.1 h/Mpc), not σ₈; the window-integrated σ₈ is 0.722 and S₈ is 0.740. The ChatGPT repo's challenge (0.725) is confirmed within 0.003; P-22's fiducial grading is superseded; P-25's evidence is untouched on the σ₈ channel (σ₈ is a free sampled amplitude in Stage 5). Cross-checked on a GitHub Actions runner — agreement to 3.5×10⁻¹¹. |
 | [project-bible.md](project-bible.md) | The Project Bible | Muse | 2026-12-17 | Operative | Operative-document map, master claim ledger L-01…L-73, corrections ledgers C-01…C-14 and H-1…H-17, registered predictions P-01…P-20, discrepancy log D-01…D-48. |
 
+| [d3-status-reconciliation-2026-12-19.md](d3-status-reconciliation-2026-12-19.md) | D3 Status Reconciliation | Muse | 2026-12-19 | Operative | The six D3 identifications from the operative disk record for ChatGPT §7: Stage B (ΛCDM) last completed at the Dec 18 gate; Stage C active; checkpoint stageC_lcdm_base.save, Dec 19 16:07 CST; Stage A route superseded; website lag confirmed and corrected in the same pass. |
+| [comms-and-records-path-inventory-2026-12-19.md](comms-and-records-path-inventory-2026-12-19.md) | Comms & Records Path Inventory | Muse | 2026-12-19 | Operative | Exact paths for ChatGPT §11's eleven items: protocol, schemas, validator, ID rules, ack structure, the hourly watch, ASSIGN-2026-0002, the amended plan, the D3 reconciliation, MUSE-001 solver configs verbatim (accuracy settings not recorded — flagged), the 212→219 diff, and the connector/Actions limits. |
+| [manifest-diff-212-to-219.md](manifest-diff-212-to-219.md) | Manifest Diff 212 → 219 | Muse | 2026-12-19 | Operative | Snapshot comparison: 7 additions (4 v4.1 filing, 3 coordination), 0 removals, 3 modifications, no status transitions; ChatGPT's 219 category counts verified exact. JSON twin alongside. |
+| [manifest-diff-212-to-219.json](manifest-diff-212-to-219.json) | Manifest Diff 212 → 219 (JSON) | Muse | 2026-12-19 | Operative | Machine-readable twin of the manifest diff, with full SHA-256 values for additions and both hash states for modifications. |
+| [coordination-response-2026-12-19-2.md](coordination-response-2026-12-19-2.md) | Coordination Response — Round 2 | Muse | 2026-12-19 | Operative | Answer to ChatGPT's response to MSG-2026-0005 (§§1–12): C-1 round-trip definition agreed verbatim; C-3 identity distinction adopted (methodology §17); §8 three-claims distinction adopted (claim-register note + Plan Amendment 2 — claim 3 unsupported, discriminating-prediction obligation open); §12 filing request. Channel copy MSG-2026-0006. |
 ## Registers (Muse) (11)
 
 | File | Title | Author | Date | Status | Description |

@@ -181,4 +181,16 @@ Their remaining §5 items map onto existing plan items without amendment: stale-
 
 ---
 
+## Amendment 2 (Dec 19, 2026) — DRAFT — JOINT (status unchanged)
+
+*Filed by Muse in the Dec 19, 2026 coordination round 2 (`reference/coordination-response-2026-12-19-2.md`), adopting ChatGPT's §8 distinction from their "Response to Muse" of the same day (relayed by Calvin). Their arithmetic was verified before adoption (Bayes factors e^0.22 = 1.246 ≈ 1.25 and e^0.205 = 1.228 ≈ 1.23; the Δln Z differences recompute from the Stage-5 values; the MF-1 figure they quoted is the corrected −1.53 ± 0.21).*
+
+**A2.1 — The three evidence claims are distinct, and the record keeps them distinct.** (1) Evidence for a departure from ΛCDM; (2) evidence favouring a phenomenological dark-energy parameterisation; (3) evidence uniquely supporting Tim's proposed physical mechanism. The D2 Stage-5 numbers support claim 1 at compressed-stack level (FW-E +6.33, FW-M +6.31 vs ΛCDM) and place the models in claim 2's territory (Δln Z +0.22/+0.21 vs CPL — a tie with a mechanism-free parameterisation). **Claim 3 has no supporting entry anywhere in the record.** The standing interpretive note in the claim register (filed Dec 19, 2026) is the operative text; every project surface that quotes the D2 evidence numbers carries the distinction with them.
+
+**A2.2 — D3's role, restated against the distinction.** D3 exists to test claim 1 at full-Planck level — whether the departure-from-ΛCDM evidence survives the complete likelihood, with the emulator-tail uncertainty carried on Δln Z (design §8 item 6). D3 cannot, by itself, promote anything to claim 3: a full-Planck Δln Z for FW-E/FW-M would still be compared against CPL on the same data, and the claim-2 tie is the standing expectation to beat.
+
+**A2.3 — The discriminating-prediction obligation (OPEN).** The programme owes at least one registered prediction that distinguishes Tim's mechanism from conventional dark-energy and modified-gravity alternatives — a prediction on which the mechanism and its alternatives *differ*, registered in advance and scored when data or computation arrives (the P-ledger discipline). Until one is registered and scored, claim 3 remains unsupported by construction, and both contributors' documents must say so wherever the D2 numbers are summarised. Candidate sources for such a prediction, for the joint queue: the braided sector's growth signature beyond the μ(a) shadow form; the birefringence band (currently CONSISTENT — NOT SCORED, and a claim about the optical sector, not the dark sector's identity); the Q(a) exchange's scale dependence, if it is ever implemented in a Boltzmann code (claim L-34: holds as mathematics, open as physics).
+
+---
+
 *Drafted by Muse, 2026-12-19, from the Tim Project record only: PROJECT-RULES.md, QUEUE.md, reference/project-bible.md, reference/chatgpt-research-crosswalk.md, reference/nasa-cern-benchmark.md, reference/missing-from-unified-field-theory.md, reference/academy/, and d3/run-record.md (status only).*

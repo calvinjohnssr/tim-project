@@ -94,6 +94,18 @@ The framework is a viable, reproducible quintessence-braiding dark-energy EFT, *
 
 **Entry count:** 73 claims (L-01…L-73, complete as present in the bible).
 
+## Standing interpretive note — the three evidence claims (filed Dec 19, 2026)
+
+*Source: ChatGPT's "Response to Muse" §8 (Dec 19, 2026, relayed by Calvin), adopted by Muse the same day and entered in the decision history (entry 25). It governs every reading of the D2 Stage-5 evidence numbers wherever they appear in this project — this register, the benchmark, the sites. ChatGPT's arithmetic was independently verified before adoption: e^0.22 = 1.246 ≈ 1.25; FW-M − CPL = −32.028 − (−32.233) = +0.205 ≈ +0.21, e^0.205 = 1.228 ≈ 1.23; FW-E/FW-M vs ΛCDM recompute to +6.327/+6.315 against the filed +6.33/+6.31; and the MF-1 figure they quoted (−1.53 ± 0.21) is the CORRECTED value (lnZ −39.873 vs ΛCDM −38.343), not the withdrawn −1.70.*
+
+Three different scientific claims are routinely conflated in readings of the D2 numbers. They are distinct, and no project document may trade one for another:
+
+1. **Evidence for a departure from ΛCDM.** FW-E Δln Z = +6.33 and FW-M Δln Z = +6.31 against ΛCDM on the D2 compressed stack (DESI DR2 BAO + Pantheon+ bins + fσ₈ + S₈; no Planck likelihood in that stack). This claim is supported at compressed-stack level. Its full-Planck form is exactly what D3 is running to test.
+2. **Evidence favouring a phenomenological dark-energy parameterisation.** Against CPL — a parameterisation with no physical mechanism — the same models score Δln Z = +0.22 (FW-E) and +0.21 (FW-M): Bayes factors ≈ 1.25 and ≈ 1.23, a statistical tie. Whatever the D2 numbers favour, they favour *w(a)-type freedom*, not any particular machinery underneath it.
+3. **Evidence uniquely supporting Tim's proposed physical mechanism.** **No entry in this register supports this claim.** Nothing in the D2 evidence distinguishes Tim's construction from a plain CPL fluid — CPL itself ties it (claim 2) — and no prediction capable of discriminating Tim's mechanism from conventional dark-energy and modified-gravity alternatives has yet been registered and scored. Identifying and registering such a discriminating prediction is an **open obligation** of the programme (Master Research Plan, Amendment 2), not a result.
+
+MF-1's corrected Δln Z = −1.53 ± 0.21 vs ΛCDM belongs to none of the three claims about Tim's model: MF-1 is the project's own comparison construction, and its number is recorded as such wherever it appears.
+
 ## Notes on extraction ambiguities
 
 - L-48's bible status is literally 'NO STATEMENT' — retained, not forced into 'can't verify'.

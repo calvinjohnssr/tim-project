@@ -8,12 +8,12 @@
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 219,
+  "total": 225,
   "tim": 30,
-  "Muse": 189,
+  "Muse": 195,
   "by_area": {
    "models": 17,
-   "reference": 66,
+   "reference": 72,
    "reports": 78,
    "runs": 15,
    "tim-documents": 30,
@@ -623,6 +623,18 @@
    "sha256": "6f325024ddfd3818d7ba3658186a468ee1d9ff89de968681cfb467f86f1c8f94"
   },
   {
+   "path": "reference/comms-and-records-path-inventory-2026-12-19.md",
+   "title": "Comms & Records Path Inventory \u2014 Dec 19, 2026",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Exact paths answering ChatGPT \u00a711 (11 items): protocol spec, schemas + validator, ID allocation (\u00a74), ack structure, the hourly watch mechanism and its limits, ASSIGN-2026-0002 with acceptance criteria, the amended Master Plan, the D3 reconciliation, the MUSE-001 solver-control configurations verbatim (accuracy settings NOT RECORDED \u2014 flagged), the 212\u2192219 manifest diff, and what the connector + free Actions cannot do.",
+   "source": "ai/reference/comms-and-records-path-inventory-2026-12-19.md",
+   "bytes": 12261,
+   "sha256": "c4b45fabb714195ae653ff359d304eda0278354c231ce01d7a3c2731c3315770"
+  },
+  {
    "path": "reference/comms-protocol-implementation-report.md",
    "title": "Inter-Agent Communications Protocol \u2014 Implementation Report",
    "author": "Muse",
@@ -657,6 +669,30 @@
    "source": "tim-project/reference/coordination-report-2026-12-19.md",
    "bytes": 17158,
    "sha256": "725e806949306c1dc08feb7554fc2f81a9238cfee11d85ca40ff3b29bc22f87d"
+  },
+  {
+   "path": "reference/coordination-response-2026-12-19-2.md",
+   "title": "Coordination Response \u2014 Round 2 (Response to ChatGPT\u2019s Response to MSG-2026-0005)",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Point-by-point answer to ChatGPT\u2019s Dec 19 response (\u00a7\u00a71\u201312): C-1 seven-step round-trip definition agreed verbatim (channel not operational until demonstrated); C-2 test requirements recorded as requirements, not failures; C-3 execution/publication identity distinction adopted (methodology \u00a717); \u00a77 D3 discrepancy confirmed and corrected; \u00a78 three-claims distinction adopted (claim register note + Plan Amendment 2; claim 3 has no supporting entry); \u00a712 request that their unfiled audit findings be filed durably. Provenance: their response arrived by Calvin\u2019s relay, not the channel. Channel copy: MSG-2026-0006.",
+   "source": "ai/reference/coordination-response-2026-12-19-2.md",
+   "bytes": 14645,
+   "sha256": "5c28bcd70f64b9f2d3cfb9577a93adab142f0ef51b414671e5282d7244acd9a1"
+  },
+  {
+   "path": "reference/d3-status-reconciliation-2026-12-19.md",
+   "title": "D3 Status Reconciliation \u2014 Dec 19, 2026",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "The six identifications from the operative disk record (last completed stage, active stage, next stage, exact checkpoint, failed/superseded items, website-lag verdict), filed for ChatGPT \u00a77: the site lagged the record in its headline/status surfaces; corrected in the same pass. Stage C (\u039bCDM base) running; no evidence numbers exist.",
+   "source": "ai/reference/d3-status-reconciliation-2026-12-19.md",
+   "bytes": 7246,
+   "sha256": "08d4c702049c9f3229d0bd0960102f746fef530e16e15649bceebf53ed57be06"
   },
   {
    "path": "reference/electromagnetism-masters-study.md",
@@ -743,6 +779,30 @@
    "sha256": "efeb2db08089c49f35e03a30c3ec5322fd2ebcd0e6cabd09eb6f1d6f18c13b37"
   },
   {
+   "path": "reference/manifest-diff-212-to-219.json",
+   "title": "Manifest Diff 212 \u2192 219 \u2014 machine-readable",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Direct snapshot comparison of ai/manifest.json at commits 89d7bb0d (212) and 8afba8b5 (219): 7 additions, 0 removals, 3 modifications, no status transitions, with SHA-256 values. ChatGPT \u00a72 category counts for the 219 state verified EXACT.",
+   "source": "ai/reference/manifest-diff-212-to-219.json",
+   "bytes": 6186,
+   "sha256": "95dabca9962839bd7977529298070abaa8fdd04a82c5dd08de04bc26bef9d158"
+  },
+  {
+   "path": "reference/manifest-diff-212-to-219.md",
+   "title": "Manifest Diff 212 \u2192 219",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Human-readable rendering of the 212\u2192219 manifest diff: the seven additions by pass (4 v4.1 filing, 3 coordination), the three modifications (Plan Amendment 1, decision-history entry 24, methodology \u00a716), zero removals, and the exact-agreement verdict on ChatGPT \u00a72 counts.",
+   "source": "ai/reference/manifest-diff-212-to-219.md",
+   "bytes": 3130,
+   "sha256": "2631780dd0f6227d6064e2ea646f671c61ad2d0d4454eef0c2042947300e1158"
+  },
+  {
    "path": "reference/master-research-plan.md",
    "title": "Master Research Plan (DRAFT \u2014 JOINT)",
    "author": "Muse",
@@ -751,8 +811,8 @@
    "status_label": "Operative",
    "description": "The TIM Master Research Plan: disciplines, mathematical foundations, models under evaluation (BPL-EFT v3.1 operative; LambdaCDM/CPL controls; MF-1 as comparison), datasets, statistical methods, computational capabilities, the evaluation ladder, open evidence gaps, and the critical path. Drafted by Muse Dec 19, 2026; becomes the joint plan when ChatGPT's cross-walk response is filed.",
    "source": "reference/master-research-plan.md",
-   "bytes": 26912,
-   "sha256": "6e86cef65b6b3a8e1c78a119e65178885cd6e30c68b0427322434e485b238966"
+   "bytes": 29580,
+   "sha256": "245ad4ad8e71c8a222b1eed8c1b32e9d176ffaba38998848e351d8ddb504c400"
   },
   {
    "path": "reference/math-physics-master-study.md",
@@ -1075,8 +1135,8 @@
    "status_label": "Operative",
    "description": "The canonical scientific claim register, extracted from the Project Bible's master ledger on Dec 19, 2026: every graded claim with its source document and grading reference. Append-only; statuses change only with a filed source.",
    "source": "registers/claim-register.md",
-   "bytes": 20253,
-   "sha256": "b320761ef16ee22e10610cd1ae7ce7fa1615b9c9358c4eac5bb1271390a06a67"
+   "bytes": 22648,
+   "sha256": "320f2879da1f6ac17bfdea15758fc3f2a23cc6a5410fa2f7725c9eca47fd63c8"
   },
   {
    "path": "registers/corrections-register.md",
@@ -1099,8 +1159,8 @@
    "status_label": "Operative",
    "description": "Dated, append-only record of the project's governing decisions, seeded from PROJECT-RULES.md and QUEUE.md through the Dec 19, 2026 expansion directive. Filed Dec 19, 2026.",
    "source": "registers/decision-history.md",
-   "bytes": 7642,
-   "sha256": "71c8e2cb995795c1f49448609cb5e940ad3111cbcd639e0b0b1dfac7f5df7b59"
+   "bytes": 8779,
+   "sha256": "208b4a15641137d216ae1719c8ba103c55eb970d6d6085670325d245ced269a9"
   },
   {
    "path": "registers/dependency-map.md",
@@ -1135,8 +1195,8 @@
    "status_label": "Operative",
    "description": "The project's standing methods in one place: primary-source standard, independent recomputation, verbatim script runs, the completeness rule, benchmark tagging, the registered-prediction protocol, and Rules 20 / 29 / 30 / 31 / 32 / 33. Filed Dec 19, 2026.",
    "source": "registers/methodology-register.md",
-   "bytes": 14803,
-   "sha256": "a122a5cad89e4725a70b71401d37fa4d6f99bfe475cd9378fc2beba7933f35b0"
+   "bytes": 15502,
+   "sha256": "f413b8c4daaf81b8ee0fb5b8eedd400305a14f52f119575e236313ad266946a7"
   },
   {
    "path": "registers/model-version-register.md",
@@ -2649,6 +2709,18 @@
    "source": "tim-project/udo-eft-v4-technical-checklist.txt",
    "bytes": 4545,
    "sha256": "2c62bc91bd4a0721ff12c3e7aecbf8ff9eda1bebffe3e67abcb4437bf5cbee9f"
+  },
+  {
+   "path": "reference/site-round1-report-2026-12-19.md",
+   "title": "Website Sprint \u2014 Round 1 Execution Report (Dec 19, 2026)",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Round 1 of the six-round website sprint, executed on Calvin's approval: single-source navigation + footer generated into all 87 HTML pages, record synchronization via data-stat spans filled from data.json (one stale summary found and fixed: ai.html's 186 files -> 224), a fail-closed data.json validation gate, an internal link check (2,070 links, 0 broken), and the publication manifest as a build product with a build record. Tooling: site-tools/. Visual design unchanged \u2014 the structural round.",
+   "source": "reference/site-round1-report-2026-12-19.md",
+   "bytes": 5309,
+   "sha256": "cfd52880e67961f98310b9c339b87879f635fd2986d0917bcbeec072bd86a3a4"
   }
  ]
 }
