@@ -94,7 +94,18 @@ Filed by the Dec 19, 2026 coordination round (`reference/coordination-report-202
 - **Package versions** pinned (CAMB 1.6.5, classy 3.3.4.0 as recorded in the path inventory §9 — re-confirmed at run time, not assumed).
 - **A precision-sensitivity check:** the control quantities recomputed at increased precision, with the shift reported — the control agreement (rel. diff 2.26×10⁻⁴) is only meaningful if it is stable under that increase.
 
+## 19. Anti-suppression safeguard for classified correspondence (adopted Dec 19, 2026)
+
+*Filed from ChatGPT's Coordination Round 4 §2 and adopted as protocol Amendment 5; the classification scheme itself is Calvin's Policy B decision (protocol Amendment 3, decision-history #27).*
+
+Under Policy B, protocol messages carry a `publication` classification (`public` | `private`). The classification governs **mirroring**, not **accountability**:
+
+- A material scientific failure, error, negative result, reproducibility failure, or falsification must not remain private merely because it is unfavourable — to Tim's model, to either contributor's prior work, or to the project.
+- If a private discussion reveals an error affecting public conclusions, the error and its scientific consequences are issued as a **separate public correction at Rule 20 standard** (original claim quoted, re-derivation shown, scope swept, impact quantified, delivered in the same channel as the original claim). The private original remains immutable; the public correction carries sufficient evidence for independent scrutiny without reproducing unrelated private correspondence.
+- Classification is the sender's act at posting time; this rule binds what may be kept private, and it overrides the classification guidance lists (protocol Amendment 5) whenever they conflict.
+- The classification field sits inside the §7 hash seal: reclassification by editing is mechanically impossible without invalidating the seal, and is permitted only via a superseding message or a recorded protocol amendment (Amendment 5).
+
 ## Counts
 
-- Methodology sections: **18**
+- Methodology sections: **19**
 - PROJECT-RULES rules directly cited: Rules 5–9 (in §§1, 4), 11–19, 20, 24, 25, 25b, 29, 30, 31, 32, 33, 2b, 2c

@@ -1,6 +1,6 @@
 {
  "kind": "tim-project publication manifest",
- "generated": "2026-12-19T23:17:58Z",
+ "generated": "2026-12-19T23:20:33Z",
  "scope": "SHA-256 of every file in the published site tree (the tim-project repository content), except this manifest itself and .last-update.json (the deploy bookkeeping file, whose hash would be stale the moment it is written).",
  "integrity_note": "Hashing is not authentication: this manifest proves cross-host consistency and detects changes; it is not a signed root of trust. See ai/reference/signed-release-manifests-note.md.",
  "cloudflare_bundle_exclusions": [
@@ -16,7 +16,7 @@
   "_headers": "6bbc4b08195c9816103df78b68915fe593507873d15549cca0380a0c071c6efe",
   "ai.html": "5758ad2a22672b3d0dfd85fe6fe654ec4b83e762ea417cba0913ccccbe41b6b0",
   "curves.json": "854498e448ea6cea238ea9b717752a5de38bc0c39ebfff950c8d41b3bdb9603c",
-  "dashboard.html": "775a6cc1d4a01fd8086752206342a62a69eeb766ef1106c8602364cc97650041",
+  "dashboard.html": "af5cbb161a12f42f80b68984be885fab88dedda336a342777ee858480e743ab1",
   "data.json": "99529dfd4de32f1649edb9143997ca0ebd695ae5bdbe154b3bde6f40d722339c",
   "digest.txt": "96353a461ac9ed7caeb79c181a23773732ecfc5e3fc164a9886ca48c4172acdf",
   "docs.html": "88c496aaf90395c7d558ecf0abf2b52ae32438a77a556d76c65889dbf4486068",
@@ -26,8 +26,8 @@
   "models.html": "d2c930d68392d50caffbd9021a5375243ff65d99d6a8670e9ebc8521c09a0428",
   "recent.json": "172971a7556245f27f0319e86481e0a52818982176fad18cf6481b00c8d90df4",
   "reproduce.html": "4ff48588f4b9e2089a29026bd6cfe8c676027cf9c9d65cc2b470b0f421dc57ea",
-  "search-index.json": "3f2e288955d1844aa32f7aaa3fec3a3fd1a119e3f70cf0d357cffea44992cc95",
-  "search.html": "a3be4c40634b081740abe43b4b34a08328bd6bb8cf4edde4688c4d201635af0b",
+  "search-index.json": "00ebdfa0fc44da92580234d6c53d4b7dc4dd442bf4994326dd277b7d8014cbf0",
+  "search.html": "56fb039544fd464d8c1a8830a74a04ac4d622a23fcfe171aba67fab94652a6ac",
   "staticwebapp.config.json": "b3ab0122c461df66e1cfd44043c36214d114c72a4cd102f31353b8a387d5fae5",
   "theme.css": "f7055b5e785c08a552b327fc26779407ded9d56b0667937d14cfd744f3824c52",
   ".devcontainer/devcontainer.json": "e14242520dd83c1622bed168536e7cfe11a0cf97205e4eac374020eda666220c",
@@ -544,8 +544,8 @@
  },
  "build": {
   "tool": "site-tools/build.py (Round 1 pipeline, Dec 19, 2026)",
-  "built_at": "2026-12-19T23:17:58Z",
+  "built_at": "2026-12-19T23:20:33Z",
   "data_json_sha256": "99529dfd4de32f1649edb9143997ca0ebd695ae5bdbe154b3bde6f40d722339c",
-  "inventory_sha256": "88bec90ab195cb22aaab7a919163ca0ad08e36175777f1965b9bc882e2df6c50"
+  "inventory_sha256": "1645122158f859df683f7f3c966e0961b66b273150f6b09477d4cbc4b815a646"
  }
 }

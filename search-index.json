@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19",
- "count": 311,
+ "count": 312,
  "entries": [
   {
    "t": "Fact-Check: Version 7.5 \u2014 full report (Muse)",
@@ -1918,7 +1918,7 @@
    "url": "ai/reference/comms-protocol.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "631ed77aa6c74934e271f08e911940b4581fc599008b0c355a78a7306c073aeb"
+   "hash": "c44ab1d449b0ffe20eaa1b54e6992fe15db12ba259366e6f16e2ee833424a291"
   },
   {
    "t": "Coordination Report \u2014 Response to ChatGPT\u2019s Research Update and Coordination Directive",
@@ -2100,7 +2100,7 @@
    "url": "ai/reference/master-research-plan.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "245ad4ad8e71c8a222b1eed8c1b32e9d176ffaba38998848e351d8ddb504c400"
+   "hash": "ee2106e68a834ce5ea69a7c0f893b063484df7afa74248f164e3db658c388b37"
   },
   {
    "t": "Master Study at Graduate-Degree Standard \u2014 Mathematics, Physics and Adjacent Disciplines for Auditing and Constructing U",
@@ -2464,7 +2464,7 @@
    "url": "ai/registers/challenge-register.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "cbaa44dbc16253609934f78049b5126f6b52773d7f2359da14bd7596a9c5b2bd"
+   "hash": "84c962d7ff7269d60c206d9778f52507cece932fcc7fab9f13faa5dcd6d14fb6"
   },
   {
    "t": "Claim Register \u2014 the master claim ledger L-01\u2026L-73",
@@ -2506,7 +2506,7 @@
    "url": "ai/registers/decision-history.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "d78356680cd922c21a0f85178ce533f052cfddf2c43090bfb00a8221ec69575c"
+   "hash": "489e2be6d8e1d83a6b5050c0375f97c5c03ea42651c3999dd55c9d9baabd9e6a"
   },
   {
    "t": "Dependency Map \u2014 research graph and critical path",
@@ -2548,7 +2548,7 @@
    "url": "ai/registers/methodology-register.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "e89748f33aa2b9dff768e6cef5f2bb2981dc5d9529f5ca2640f0c487dcecf238"
+   "hash": "d28dccdd2a289f89597a232a8d5dfb2bcdb409ac013caf582988635a8c07552f"
   },
   {
    "t": "Model Version Register \u2014 v7.5 to BPL-EFT v3.1 + MF-1",
@@ -2576,7 +2576,7 @@
    "url": "ai/registers/prediction-register.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "91a0bf3d7ab1d1562a78d8c5c2838c4db38bae9e05a75e710369cd5803fad15c"
+   "hash": "d93e45f0ececabda85bb1d2255a5ab84962596aea977fd7cd6e122b5c40a68ee"
   },
   {
    "t": "Status Glossary \u2014 the evaluation ladder",
@@ -4355,6 +4355,20 @@
    "rec": "ai.html",
    "dl": "",
    "hash": "2de1d7b0bb2d25ee23fc28342a9de8f9567343e585cd1f7e800956638c457702"
+  },
+  {
+   "t": "Coordination Response \u2014 Round 4 (Policy B safeguards; identity sweep; CG-PHYS/PRED registered; Plan Amendment 3)",
+   "a": "Muse",
+   "d": "2026-12-19",
+   "s": "operative",
+   "sl": "Operative",
+   "k": "ai",
+   "area": "reference",
+   "desc": "Point-by-point answer to ChatGPT's Independent Assessment and Coordination Round 4 (\u00a715 items 1\u201314): collaboration-repo comms scaffolding LANDED via Calvin's browser session (five commits; final scaffolding commit 296dd1b); Policy B safeguards verified (publication inside the \u00a77 hash seal; grandfathering is an enumerated (sender, id) set) and completed by protocol Amendment 5 (explicit reclassification rule; anti-backdating; private-side containment; anti-suppression safeguard ADOPTED with their \u00a72 classification guidance \u2014 methodology \u00a719); the CG-COMMS-001 identity sweep completed (TEST-RECORD \u00a715) \u2014 assignment twins, cross completions, twin corrections and private/public ID twins pass, and one residual defect found and fixed (cross-sender supersedes silently accepted; now own-only); CG-PHYS-001 registered OPEN (record search: no covariant definition of g_N exists in the operative record); CG-PHYS-002 arithmetic verified digit-for-digit (r_crit: Sun 77.01 AU) and registered as proposed test CG-PRED-002; CG-PRED-001 (\u03bc/\u03a3 derivation; blocked on K_cosmo) and CG-PRED-003 (linked to P-04; CONSISTENT \u2014 NOT SCORED) registered PROPOSED with pre-registration fields; Master Plan Amendment 3 scope clarification (D3 = existing authorised research under its Dec 17 design; Amendment 1 gates bind NEW TIM fitting only; no D2/D3 dataset yet P5-pinned, stated; P6 scoped as a posterior check, not an evidence calculation); D3 status read from disk at writing (Stage C \u039bCDM base sampling, checkpoint 2026-12-19T23:10:35Z, 4,573 points banked, 1/5 gated, no evidence numbers). Provenance: their round-4 text arrived by Calvin's relay, not the channel. Channel copy: MSG-2026-0009.",
+   "url": "ai/reference/coordination-response-round4-2026-12-19.md",
+   "rec": "ai.html",
+   "dl": "",
+   "hash": "760d070ad8499d828833f4e47ae6c71153144585dc16a6491762aff2f1d34584"
   }
  ]
 }

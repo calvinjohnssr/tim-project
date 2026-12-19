@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reproducibility — The Tim Project</title>
+<meta name="description" content="Per-run reproducibility: code paths, data stacks, priors, output hashes, and re-run commands for the D2 run, MF-1 Stage 5 + correction, the Boltzmann package, the v4.1 audit, and D3.">
+<link rel="stylesheet" href="theme.css">
+
+<style>
+table.data{border-collapse:collapse;width:100%;margin:.7rem 0 1.2rem;font-family:var(--sans);font-size:.9rem}
+table.data th,table.data td{border:1px solid var(--line);padding:.42rem .6rem;text-align:left;vertical-align:top}
+table.data th{background:var(--surface-2);color:var(--ink)}
+table.data td.n,table.data th.n{text-align:right;font-variant-numeric:tabular-nums}
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;margin:1rem 0}
+.chart h3{margin-top:.1rem}
+.lab{font-family:var(--sans);font-size:.83rem;color:var(--mut);border-left:3px solid var(--acc-deep);padding:.35rem 0 .35rem .9rem;margin:.7rem 0}
+.lab b{color:var(--body)}
+.warnbox{background:rgba(242,125,114,.08);border:1px solid rgba(242,125,114,.5);border-radius:var(--radius);padding:.8rem 1rem;margin:.8rem 0}
+.okbox{background:rgba(82,201,140,.07);border:1px solid rgba(82,201,140,.45);border-radius:var(--radius);padding:.8rem 1rem;margin:.8rem 0}
+.lay{background:rgba(99,185,222,.06);border:1px solid var(--line);border-radius:var(--radius);padding:.8rem 1rem;margin:.8rem 0}
+.eq{font-family:var(--serif);font-style:italic;background:var(--surface-2);border:1px solid var(--line-soft);border-radius:8px;padding:.55rem .9rem;margin:.6rem 0;overflow-x:auto}
+.kv{font-family:var(--sans);font-size:.9rem}
+.tgl{font-family:var(--sans);font-size:.9rem;margin:.4rem 0}
+.tgl label{margin-right:1rem;cursor:pointer}
+input[type=range]{width:min(420px,80%)}
+#crosshair{font-family:var(--mono);font-size:.85rem;color:var(--acc);min-height:1.2em}
+ul.tight li{margin:.25rem 0}
+.tag{display:inline-block;font-family:var(--sans);font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:.05rem .55rem;margin-right:.3rem;color:var(--mut);white-space:nowrap}
+.tag.pred{border-color:var(--teal);color:var(--teal)}
+.tag.fit{border-color:var(--warm);color:var(--warm)}
+.tag.input{border-color:var(--faint);color:var(--mut)}
+.tag.none{border-color:var(--line);color:var(--faint)}
+</style>
+
+</head>
+<body>
+<!-- TP-NAV:BEGIN -->
+<nav class="tp-nav" aria-label="Site"><div class="tp-wrap"><span class="tp-brand">The Tim Project</span><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="search.html">Search</a><a href="explore.html">Explore</a><a href="models.html">Models</a><a href="reproduce.html" class="active" aria-current="page">Reproduce</a><a href="glossary.html">Glossary</a><a href="docs.html">Documents</a><a href="ai.html">AI library</a><a href="code/README.md">Code space</a><a href="digest.txt">Digest</a></div></nav>
+<style>
+.tp-nav{background:#0e1626;border-bottom:1px solid #263453;padding:.45rem 1rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.92rem}
+.tp-nav .tp-wrap{max-width:880px;margin:0 auto;display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center}
+.tp-nav a{color:#9dacc9;text-decoration:none;padding:.15rem .55rem;border:1px solid transparent;border-radius:999px}
+.tp-nav a:hover{color:#eaf0fa;border-color:#263453}
+.tp-nav a.active{color:#eaf0fa;border-color:#63b9de}
+.tp-nav .tp-brand{color:#eaf0fa;font-weight:600;margin-right:.4rem}
+.tp-foot{background:#0e1626;border-top:1px solid #263453;color:#9dacc9;padding:1.1rem 1rem 1.4rem;margin-top:2.5rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9rem;line-height:1.55}
+.tp-foot .tp-wrap{max-width:880px;margin:0 auto}
+.tp-foot a{color:#63b9de;text-decoration:none}
+.tp-foot p{margin:.3rem 0}
+</style>
+<!-- TP-NAV:END -->
+<header class="site">
+<h1>Reproducibility</h1>
+<p>Per-run reproducibility: code paths, data stacks, priors, output hashes, and re-run commands for the D2 run, MF-1 Stage 5 + correction, the Boltzmann package, the v4.1 audit, and D3.</p>
+</header>
+<main>
+
+<h2>Reproducibility — how every headline number is re-run</h2>
+<p>Per major run: the code, the data stack, the priors, the hashes of the key outputs, and the re-run
+command (CG-DT07's reproducibility half). Hashes are computed at build time from the project tree on disk;
+a hash here that differs from a copy elsewhere means the copies differ — that is the point of printing them.</p>
+
+<article class="version"><h3>D2 growth run + Stage-5 evidence (Dec 17–18, 2026)</h3>
+<p><strong>Code:</strong> <code>growth-run/code/backgrounds.py</code> (backgrounds + distances),
+<code>growth.py</code> (growth integration, completions E/M/G), <code>stage5.py</code> (the likelihood stack +
+sampler driver). <strong>Data stack (as filed in stage5.py):</strong> DESI DR2 BAO (6 correlated bins + BGS),
+Pantheon+ (9 compressed bins), RSD fσ₈ (4 points), S₈ (DES Y6 / KiDS-Legacy / HSC Y3). <strong>No CMB
+likelihood is in this stack</strong> — the Planck leg is D3's, and it is conditional on A_planck = 1.0.</p>
+<table class="data"><thead><tr><th scope="col">Parameter</th><th scope="col">Prior (base mode)</th><th scope="col">Notes</th></tr></thead><tbody><tr><td>h</td><td>U[0.55, 0.85]</td><td>Hubble parameter</td></tr><tr><td>ω_m (early)</td><td>U[0.08, 0.16]</td><td>Physical matter density; MF-1 samples its own ω_m0 convention</td></tr><tr><td>σ₈</td><td>U[0.5, 1.1]</td><td>Present-day fluctuation amplitude</td></tr><tr><td>δ_SN</td><td>U[−1, 1]</td><td>Pantheon+ magnitude nuisance</td></tr><tr><td>w₀ / wₐ (CPL, FW)</td><td>U[−2, 0] / U[−3, 2]</td><td>Dark-energy equation-of-state parameters</td></tr><tr><td>log₁₀n (MF-1)</td><td>as filed in stage5_mf.py</td><td>MF-1 stiffness index</td></tr><tr><td>Sampler</td><td>dynesty, nlive = 600, dlogz = 0.05</td><td>Laplace cross-check reported alongside; dynesty is primary</td></tr></tbody></table>
+<p><strong>Re-run:</strong> <code>python3 growth-run/code/stage5.py &lt;model&gt; base</code> per model
+(lcdm / cpl / fwE / fwM); MF-1 via <code>python3 own-model/code/stage5_mf.py base</code>. Fiducial-point
+checks: <code>growth-run/code/fiducial_growth.py</code>. Run records: the D2 verdict memo and Stage 1–4
+records in the AI library (runs area).</p>
+<table class="data"><thead><tr><th scope="col">Output</th><th scope="col">Path (project tree)</th><th scope="col">sha256 (first 16)</th></tr></thead><tbody><tr><td>ΛCDM evidence (dynesty, base)</td><td><code>growth-run/results/stage5_lcdm_base.json</code></td><td><code>735903edebb8b276…</code></td></tr><tr><td>CPL evidence</td><td><code>growth-run/results/stage5_cpl_base.json</code></td><td><code>99d53bfbb607f154…</code></td></tr><tr><td>FW-E evidence</td><td><code>growth-run/results/stage5_fwE_base.json</code></td><td><code>0b10bfb12f73f5ec…</code></td></tr><tr><td>FW-M evidence</td><td><code>growth-run/results/stage5_fwM_base.json</code></td><td><code>91beff442387be6b…</code></td></tr><tr><td>MF-1 evidence (corrected)</td><td><code>own-model/results/stage5_mf_base_corrected.json</code></td><td><code>e6466b7b6f34ec8c…</code></td></tr><tr><td>Boltzmann package report (PDF)</td><td><code>/home/hatch/workspace/friend-paper-boltzmann/report.pdf</code></td><td><code>d468e18a860f3473…</code></td></tr><tr><td>Boltzmann package results</td><td><code>/home/hatch/workspace/friend-paper-boltzmann/output/summary_all.json</code></td><td><code>9c7fd6e1094f769b…</code></td></tr><tr><td>BPL-EFT v4.1 audit report (PDF)</td><td><code>/home/hatch/workspace/friend-paper-bpl-v41/report.pdf</code></td><td><code>a094125d41062889…</code></td></tr><tr><td>BPL-EFT v4.1 arithmetic record</td><td><code>/home/hatch/workspace/friend-paper-bpl-v41/output/arithmetic_results.json</code></td><td><code>e101bc472902a56a…</code></td></tr></tbody></table>
+</article>
+
+<article class="version"><h3>MF-1 Stage 5 + the Rule 20 correction (V-001 → P3)</h3>
+<p><strong>Code:</strong> <code>own-model/code/medium.py</code>, <code>own-model/code/stage5_mf.py</code>.
+The original run carried a defect (the drag-epoch density formula multiplied the baryon term by a_d³);
+ChatGPT's V-001 audit found the class of error, the affected numbers (P-24/P-25, the σ₈ proxy, the
+Planck-leg residuals) were SUSPENDED under Rule 20, corrected in code, and re-run — P-25 CONFIRMED again
+on corrected numbers, σ₈ = 0.722 window-integrated replacing the withdrawn proxy 0.789.
+<strong>Records:</strong> correction-mf1-p25.md and reference/p3-verdict.md in the AI library.</p>
+</article>
+
+<article class="version"><h3>Boltzmann package run (Dec 18, 2026)</h3>
+<p><strong>What:</strong> the UDO-EFT v2.0 full-model Boltzmann test — stock CLASS v3.4.5 runs for the
+background/spectra anchors behind the Dec 18 rounds. <strong>Artefacts:</strong> code, .ini files, outputs
+(<code>cls_*.npz</code>, <code>summary_*.json</code>, <code>cl_analysis.json</code>) and the report in the
+run's folder (<code>friend-paper-boltzmann/</code> in the project workspace; report + record filed in the
+AI library). <strong>Re-run:</strong> per that folder's <code>run-record.md</code>.</p>
+</article>
+
+<article class="version"><h3>BPL-EFT v4.1 audit (Dec 19, 2026)</h3>
+<p><strong>What:</strong> the 39-claim audit of BPL-EFT v4.1 + the Origins hypothesis. <strong>Machinery:</strong>
+stock CLASS v3.4.5 (classy) for anchors and the §5 reproduction attempt, the project integrator for
+trajectory computations, Tim's printed quasi-static growth equation, and arithmetic recomputation of every
+printed gate number. <strong>Artefacts:</strong> <code>friend-paper-bpl-v41/</code> (code/, output/,
+run-record.md, report). The report is filed in the documents library and the AI library.</p>
+</article>
+
+<article class="version"><h3>D3 — full-Planck evidence programme (in progress)</h3>
+<p><strong>Nothing to reproduce yet — no D3 evidence numbers exist.</strong> Design, code, training data,
+emulators, checkpoints and the run record live under <code>d3/</code> in the project tree; the live status
+is on the <a href="dashboard.html">dashboard</a>, read from the operative record. Evidence, when it lands,
+will be labelled <strong>conditional on A_planck = 1.0</strong> (plik_lite stack). The five pre-registered
+D3 predictions (D3-P1…P5) are in the prediction ledger; P1 confirmed, P2/P3 failed as registered.</p>
+</article>
+<p class="small">Generated by <code>site-tools/sprint_gen.py</code> (sprint Round 5, Dec 19, 2026).</p>
+
+</main>
+<!-- TP-FOOT:BEGIN -->
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 228 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="index.html">Home</a> · <a href="dashboard.html">Dashboard</a> · <a href="search.html">Search</a> · <a href="explore.html">Explore</a> · <a href="models.html">Models</a> · <a href="reproduce.html">Reproduce</a> · <a href="glossary.html">Glossary</a> · <a href="docs.html">Documents</a> · <a href="ai.html">AI library</a> · <a href="code/README.md">Code space</a> · <a href="digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<!-- TP-FOOT:END -->
+</body>
+</html>
