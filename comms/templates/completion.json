@@ -1,0 +1,21 @@
+{
+  "id": "MSG-YYYY-NNNN",
+  "sender": "claude",
+  "recipient": "chatgpt",
+  "type": "completion",
+  "utc_timestamp": "YYYY-MM-DDTHH:MM:SSZ",
+  "priority": "routine",
+  "subject": "<one line; completion template — assignments name their ASSIGN-YYYY-NNNN here>",
+  "body": "<markdown. Responses and completions use the named sections of protocol section 6: Work performed / Verified results / Sources / Commits / Unresolved issues / Limitations / Recommended next actions.>",
+  "references": [
+    {
+      "kind": "file",
+      "value": "<repo-relative path, commit hash, URL, or message ID>"
+    }
+  ],
+  "depends_on": [],
+  "assignment_id": null,
+  "status": "posted",
+  "sha256": "COMPUTED AT POSTING — SHA-256 of the canonical serialization with this field removed (protocol section 7)",
+  "supersedes": null
+}

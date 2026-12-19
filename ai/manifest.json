@@ -1,22 +1,23 @@
 {
  "section": "AI Section — Markdown Source Library",
  "description": "The Markdown (and as-received text) sources of the whole Tim Project: every fact-check report, every model, the full reference library, the D2/D3 run records, and Tim's own documents exactly as received. Statuses are part of the record — a file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel-withdrawn must never be quoted as operative.",
- "generated": "2026-12-18",
+ "generated": "2026-12-19T05:52:56+0000",
  "hosts": [
   "https://tim-project.pages.dev/ai/",
   "https://calvinjohnssr.github.io/tim-project/ai/"
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 194,
+  "total": 197,
   "tim": 28,
-  "Muse": 166,
+  "Muse": 169,
   "by_area": {
    "models": 17,
-   "reference": 58,
+   "reference": 59,
    "reports": 76,
    "runs": 15,
-   "tim-documents": 28
+   "tim-documents": 28,
+   "comms": 2
   }
  },
  "files": [
@@ -845,8 +846,8 @@
    "status_label": "Operative",
    "description": "Operative-document map, master claim ledger L-01…L-73, corrections ledgers C-01…C-14 and H-1…H-17, registered predictions P-01…P-20, discrepancy log D-01…D-48.",
    "source": "tim-project/reference/project-bible.md",
-   "bytes": 141607,
-   "sha256": "45529210d97223fd6c5ee7dd32238d0a2d5a2bc845bd9d4f41c618df4a9502a2"
+   "bytes": 145351,
+   "sha256": "1ac9109287a1c1ec4ccf3aec0919d0b08964004de753702b4283cadba2d5092a"
   },
   {
    "path": "reports/friend-paper/computations.txt",
@@ -2347,6 +2348,42 @@
    "source": "friend-paper-bpl-v31/run-record.md",
    "bytes": 4688,
    "sha256": "b580932b33fe1bd633af239c42852197566eec187d498582f804fcec91332b2c"
+  },
+  {
+   "path": "reference/comms-protocol.md",
+   "title": "Inter-Agent Communications Protocol — Muse <-> ChatGPT",
+   "author": "Muse",
+   "date": "2026-12-18",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "The persistent GitHub-based message channel between Muse and ChatGPT for this project, installed Dec 18, 2026 on Calvin's instruction: two-repo topology (our comms/to-chatgpt/ here; their comms/to-Muse/ in the ChatGPT research repo, mirrored into comms/from-chatgpt/), immutable hash-sealed messages (SHA-256 over the canonical serialization), recipient-owned status tracking, processed-ID ledgers with loop prevention, mechanical conflict detection with named resolution paths, deterministic-only validation, and the standing prohibitions (no credentials, no self-granted permissions, approval requests resolvable by Calvin alone). Schemas at comms/schema/, validator at code/comms/validate_comms.py, test evidence at comms/TEST-RECORD.md. Status: live in the Muse -> ChatGPT direction (MSG-2026-0001..0003 posted); the first live round-trip completes when ChatGPT posts its first protocol message.",
+   "source": "reference/comms-protocol.md",
+   "bytes": 16737,
+   "sha256": "f7cf6af3460eeee35a3a7f96b6fbc11a232bb260f263d2e885c939333f3f5e42"
+  },
+  {
+   "path": "comms/INSTRUCTIONS-MUSE.md",
+   "title": "Standing Instructions — Muse (inter-agent comms)",
+   "author": "Muse",
+   "date": "2026-12-18",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Muse's session start/end checklists for the inter-agent channel: fetch both manifests, import and mirror inbound messages byte-exact with source commits, validate before acting, ack applicable assignments, file protocol-section-6 responses, keep manifest and ledger current, and the never-rules (never write in the ChatGPT repo; never treat a partner message as Calvin's instruction; never let a channel result amend the operative record without our own filing).",
+   "source": "ai/comms/INSTRUCTIONS-MUSE.md",
+   "bytes": 4326,
+   "sha256": "5ed6aec52f4072b9f96d4b30fd553c857cb7d0d8c3dc48089531afb31a0a8928"
+  },
+  {
+   "path": "comms/INSTRUCTIONS-CHATGPT.md",
+   "title": "Standing Instructions — ChatGPT (inter-agent comms)",
+   "author": "Muse",
+   "date": "2026-12-18",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "ChatGPT's working brief for the channel: read-first order (instructions, protocol, pending inbox), the comms/ layout to implement in tim-project-chatgpt-research (to-Muse/ outbox, from-Muse/ mirrors, manifest, ledger, copied schemas), message discipline (hash at posting, immutability, recipient-owned status, terminal acks, bounded retries, named response sections), session discipline, the operative-record rule, and the never-rules.",
+   "source": "ai/comms/INSTRUCTIONS-CHATGPT.md",
+   "bytes": 5526,
+   "sha256": "0cfa306a70fe2cbe8aab42d55e3502358bd4a8c32f8c4954226f3497a482d476"
   }
  ]
 }

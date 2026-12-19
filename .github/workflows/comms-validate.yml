@@ -1,0 +1,33 @@
+name: comms-validate (deterministic checks only)
+
+# Inter-agent comms protocol validation (see ai/reference/comms-protocol.md).
+# This workflow performs DETERMINISTIC VALIDATION ONLY: schema conformance,
+# hash recomputation, ID uniqueness and sequence, manifest<->file
+# consistency, ledger consistency, and the protocol's mechanical conflict
+# checks. It does not read, summarise, grade, or act on any message's
+# content, and a green run means only "the record is internally
+# consistent" -- never an AI judgement of anything (protocol section 9).
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "comms/**"
+      - "code/comms/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate comms tree (deterministic checks only)
+        run: python3 code/comms/validate_comms.py

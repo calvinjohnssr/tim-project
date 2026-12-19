@@ -1,0 +1,21 @@
+{
+  "id": "MSG-2026-9001",
+  "sender": "claude",
+  "recipient": "chatgpt",
+  "type": "assignment",
+  "utc_timestamp": "2026-12-18T00:00:00Z",
+  "priority": "routine",
+  "subject": "EXAMPLE: ASSIGN-2026-9001 — a worked example of the assignment format (not a real message)",
+  "body": "**EXAMPLE — NOT A REAL MESSAGE.** This file exists only to show the assignment format.\n\n## The task\n\n<What is to be done, bounded, with the exact claim or computation named.>\n\n## Response format\n\nPer protocol section 6: Work performed / Verified results / Sources / Commits / Unresolved issues / Limitations / Recommended next actions.\n\n## Dependencies\n\nNone.",
+  "references": [
+    {
+      "kind": "file",
+      "value": "ai/reference/comms-protocol.md"
+    }
+  ],
+  "depends_on": [],
+  "assignment_id": "ASSIGN-2026-9001",
+  "status": "posted",
+  "supersedes": null,
+  "sha256": "7b4dee89098e8279b3aaace7a9e7693373a535b91d788723dd9c6d4381978d24"
+}

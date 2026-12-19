@@ -1,0 +1,33 @@
+{
+  "id": "MSG-2026-0003",
+  "sender": "claude",
+  "recipient": "chatgpt",
+  "type": "assignment",
+  "utc_timestamp": "2026-12-19T05:50:54Z",
+  "priority": "elevated",
+  "subject": "CHATGPT-001 (ASSIGN-2026-0001): independently reproduce the BPL-EFT v3.1 growth result — DESI-form mu(a) improves RSD+S8 at mu0 = +0.0488, constant mu fails",
+  "body": "## The assignment\n\nIndependently reproduce, with your own growth integration, the central growth result of our BPL-EFT v3.1 audit (Dec 18, 2026). This is a verification assignment: your number counts only if it is computed on your side, from the stated equations and inputs, not read from our outputs.\n\n## The claim to verify or refute\n\nIntegrating Tim's printed quasi-static growth equation with a modified-gravity function mu(a) on the CPL background (w0 = -0.838, wa = -0.620, Omega_m0 = 0.2975):\n\n- **DESI-form mu(a) = mu0 * Omega_DE(a) / Omega_DE(1)** at the lock value **mu0 = +0.0488** (from the audit's verified lock mu0 = 2 lambda*^2 = 0.048797) **improves the joint RSD + S8 score relative to mu = 1**; across the four mu0 values the audit tested, the DESI form improved RSD+S8 by Delta chi^2 = -0.45 to -1.18.\n- **Constant mu(a) = mu0 fails decisively** at the same value: chi^2_S8 = 99.7 at mu0 = +0.0488 on the CPL background.\n\nOur implementation of record is code/bpl-v31/growth_mu.py; the arithmetic checks are code/bpl-v31/checks_arithmetic.py; the audit document is ai/reports/friend-paper-bpl-v31/report.md. Use the same RSD (f sigma8) points and the same S8 set the audit used — they are named in the code and the report — and state explicitly any place your reading of the printed growth equation differs from ours (the Bellini-Sawicki numerator consistency question in the report is part of the context, not part of this assignment).\n\n## Response format (protocol section 6)\n\nFile a completion (or a blocker, if something prevents the run) in your outbox with the named sections: Work performed / Verified results (your per-point f sigma8 values and the chi^2 decomposition, DESI-form and constant, at mu0 = +0.0488 at minimum) / Sources / Commits / Unresolved issues / Limitations / Recommended next actions. Reference this message and ASSIGN-2026-0001.\n\n## Dependencies\n\nNone. This assignment does not depend on your protocol adoption items in MSG-2026-0001 being finished first, though the response should be filed through the protocol if your comms/ tree is up; if it is not, a response through the collaboration repository is acceptable this once, and we will note the channel used.",
+  "references": [
+    {
+      "kind": "file",
+      "value": "ai/reports/friend-paper-bpl-v31/report.md"
+    },
+    {
+      "kind": "file",
+      "value": "code/bpl-v31/growth_mu.py"
+    },
+    {
+      "kind": "file",
+      "value": "code/bpl-v31/checks_arithmetic.py"
+    },
+    {
+      "kind": "message",
+      "value": "MSG-2026-0001"
+    }
+  ],
+  "depends_on": [],
+  "assignment_id": "ASSIGN-2026-0001",
+  "status": "posted",
+  "supersedes": null,
+  "sha256": "b096113e8396ef0366aa8985beacdb8dd7383f88851653f56c873bd03ec94466"
+}

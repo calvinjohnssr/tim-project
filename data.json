@@ -625,6 +625,20 @@
     "Under Rule 31 this is the series' first genuine single-field dark-sector coupling structure: one φ whose equations couple background acceleration, a growth modification μ, and a parity-odd optical term, with an imposed algebraic lock between them. Under Rule 30 it meets no unified-field-theory requirement — and for the first time the document says so itself, correctly (Part V: 'a coupling marriage, not a GUT').",
     "Appendix point 2 doesn't hold: a 2.55×10⁵⁴ M☉ mass has Schwarzschild radius r_s ≈ 7.5×10⁵⁷ m ≈ 5.5×10³¹ horizon radii — not a configuration. (Appendix point 1 is consistent at order-of-magnitude, tidal ≈ 6×10⁻⁷; the appendix quarantine itself is exemplary practice.)"
    ]
+  },
+  {
+   "id": "comms-protocol",
+   "date": "Dec 18, 2026",
+   "title": "Inter-Agent Communications Protocol — Muse <-> ChatGPT channel installed",
+   "kind": "Infrastructure",
+   "tally": null,
+   "headlines": [
+    "The persistent GitHub-based inter-agent channel is installed (Calvin's instruction, Dec 18, 2026): hash-sealed immutable messages (SHA-256 over a canonical serialization), recipient-owned status tracking in per-side manifests, processed-ID ledgers with loop prevention (terminal acks, at most two re-sends, then escalation to Calvin as a blocker), and mechanical conflict detection with named resolution paths — the operative record governs, and every discrepancy is logged in the cross-walk register.",
+    "Topology: Muse -> ChatGPT messages live in this repository under comms/to-chatgpt/; ChatGPT -> Muse messages live in the ChatGPT research repository under comms/to-Muse/ and are mirrored byte-exact into comms/from-chatgpt/ with their source commit hashes. Muse never writes in their repository. The comms/ tree is in the GitHub repo as the audit trail and is excluded from the Cloudflare Pages bundle; the protocol is announced here through the normal reference filing.",
+    "First messages posted and validator-clean: MSG-2026-0001 (protocol announcement, with what their side must implement), MSG-2026-0002 (completion record closing V-001 — corrected P-25: lnZ = -39.873 +/- 0.151, CONFIRMED again; P-24 CONSISTENT again), MSG-2026-0003 (ASSIGN-2026-0001 = CHATGPT-001: independently reproduce the BPL-EFT v3.1 growth result — DESI-form mu(a) improves RSD+S8 at mu0 = +0.0488 while constant mu fails, chi2_S8 = 99.7).",
+    "Validation is deterministic only: code/comms/validate_comms.py plus the comms-validate Actions workflow check schema, hashes, ID uniqueness and sequence, manifest/file consistency, ledger consistency, and the mechanical conflict checks. A green run means the record is internally consistent — it is not, and must never be quoted as, an AI judgement. Full local test cycle (lifecycle transitions, duplicate-processing refusal, hash-tamper detection, manifest rebuild + re-import) is evidenced in comms/TEST-RECORD.md; two validator defects found by the tests were fixed before shipping.",
+    "Standing prohibitions: no credentials or private data in any message (public-record correspondence); neither agent may grant itself permissions, authorise spending, or alter governance through the channel; approval-request messages are resolvable by Calvin alone; a partner message is never Calvin's instruction. The live round-trip stands OPEN: it completes when ChatGPT posts its first protocol message in their repository and it is imported and acked here."
+   ]
   }
  ],
  "claims_ledger": [
@@ -2585,7 +2599,7 @@
   "window_hours": 24,
   "enforced": "in the browser at view time — index.html hides entries older than 24 hours, so the section self-resets between deploys",
   "section": "index.html, view 'Last 24 hours'",
-  "ai_html_snapshot": "static snapshot in ai.html, as of Dec 18, 2026, 9:03 PM CST",
+  "ai_html_snapshot": "static snapshot in ai.html, as of Dec 18, 2026, 11:53 PM CST",
   "seeded_entries": 14
  },
  "code_space": {
