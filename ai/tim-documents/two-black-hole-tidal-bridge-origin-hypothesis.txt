@@ -1,0 +1,85 @@
+====================================================================
+THE TWO-BLACK-HOLE TIDAL BRIDGE ORIGIN HYPOTHESIS
+External Boundary-Condition Scenario for BPL-EFT
+Author: Timothy Reynolds
+Date: December 19, 2026
+Status: SPECULATIVE / QUARANTINED (Separate from Tested EFT Equations)
+====================================================================
+
+1. CORE PREMISE
+--------------------------------------------------------------------
+The Two-Black-Hole Tidal Bridge Hypothesis proposes a physical
+origin story for the initial conditions of our observable universe
+(93 billion light-years across) without invoking a "something from
+nothing" singularity.
+
+In this scenario, our entire observable universe sits inside a
+localized, high-energy tidal stream pulled between two colossal,
+pre-existing supermassive black holes that passed near each other.
+Because these parent objects sit far beyond our cosmic horizon and
+exert only a tiny residual tidal shear across our pocket, they are
+directly invisible to current telescopes.
+
+Once our localized pocket inside the tidal stream began expanding,
+early expansion washed out the strong directional shear of the
+bridge, handing off to the nearly uniform, expanding medium governed
+by the Braided Pressure-Lapse Effective Field Theory (BPL-EFT).
+
+====================================================================
+2. MATHEMATICAL & OBSERVATIONAL BOUNDARIES
+--------------------------------------------------------------------
+Any external parent system must satisfy the strict isotropy of the
+Cosmic Microwave Background (CMB). If two massive objects were
+pulling strongly on our observable pocket today, they would stretch
+the CMB into an observable quadrupole (oval) distortion.
+
+  - Hard Observational Limit:  CMB isotropy requires midpoint tidal
+                               shear Delta_Phi / c^2 < 10^-5.
+  - Coherent Constraint Point: External masses >= 7.65 x 10^18 M_sun
+                               at 93 Gly separation yield a midpoint
+                               tidal distortion of:
+                                 Delta_Phi / c^2 ~ 6 x 10^-7 < 10^-5
+  - Horizon Compatibility:     Event horizons remain tiny relative
+                               to the 93 Gly separation, keeping
+                               the system consistent with observed
+                               large-scale isotropy.
+  - Retired Constraint:        Earlier extreme-mass point
+                               (2.55 x 10^54 M_sun) is formally
+                               struck as physically unviable.
+
+====================================================================
+3. WHAT THIS ORIGIN SCENARIO EXPLAINS
+--------------------------------------------------------------------
+1. Replaces the Initial Singularity:
+   Instead of the universe snapping into existence from an infinitely
+   dense point with no prior cause, the Big Bang is framed as a
+   high-energy expansion pocket within a pre-existing tidal stream.
+
+2. Supplies the Initial Roll of the Atmospheric Field (Delta_phi):
+   In BPL-EFT v3.2 / v4.1, the scalar pressure-lapse field must be
+   rolling (|Delta_phi / M_Pl| = 0.4339) to drive DESI's evolving
+   dark energy w(z) and the 0.277 deg cosmic birefringence twist.
+   A tidal bridge naturally provides that initial kinetic kick and
+   pressure gradient rather than leaving it as an arbitrary dial.
+
+3. Establishes a Physical Arrow of Time:
+   One-way energy flow from a compressed tidal neck into an expanding,
+   lower-density pocket provides a physical mechanism for a low-
+   entropy starting state and forward-running time.
+
+4. Faint Large-Scale CMB Quadrupole Alignment:
+   A tidal bridge naturally predicts a tiny preferred axis across
+   the largest angular scales of the sky. At Delta_Phi / c^2 ~ 6e-7,
+   this signal sits below cosmic variance—consistent with current
+   data, though beyond definitive detection by DESI or Euclid.
+
+====================================================================
+4. SCIENTIFIC QUARANTINE NOTE
+--------------------------------------------------------------------
+This hypothesis is intentionally archived separately from the
+BPL-EFT v3.2 and v4.1 field equations. Because parent objects beyond
+the cosmic horizon cannot be directly observed, quarantining this
+origin story protects the testable cosmology, SPARC galactic, and
+Solar-System predictions of BPL-EFT during Boltzmann (hi_class) and
+peer-review verification.
+====================================================================

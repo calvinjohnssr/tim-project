@@ -1,22 +1,22 @@
 {
  "section": "AI Section — Markdown Source Library",
  "description": "The Markdown (and as-received text) sources of the whole Tim Project: every fact-check report, every model, the full reference library, the D2/D3 run records, and Tim's own documents exactly as received. Statuses are part of the record — a file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel-withdrawn must never be quoted as operative.",
- "generated": "2026-12-19T20:50:00+0000",
+ "generated": "2026-12-19T20:56:07+0000",
  "hosts": [
   "https://tim-project.pages.dev/ai/",
   "https://calvinjohnssr.github.io/tim-project/ai/"
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 212,
-  "tim": 28,
-  "Muse": 184,
+  "total": 216,
+  "tim": 30,
+  "Muse": 186,
   "by_area": {
    "models": 17,
    "reference": 63,
-   "reports": 76,
+   "reports": 78,
    "runs": 15,
-   "tim-documents": 28,
+   "tim-documents": 30,
    "comms": 2,
    "registers": 11
   }
@@ -2565,6 +2565,54 @@
    "source": "reference/infrastructure-expansion-report-2026-12-19.md",
    "bytes": 21033,
    "sha256": "efeb2db08089c49f35e03a30c3ec5322fd2ebcd0e6cabd09eb6f1d6f18c13b37"
+  },
+  {
+   "path": "tim-documents/bpl-eft-v4-1-finalized-specification-verification-package.txt",
+   "title": "BPL-EFT v4.1 — Finalized Specification & Verification Package (as received)",
+   "author": "Tim",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Tim's operative new version, received Dec 19, 2026 twice — 'Test' (08:04 CST) and 'Origins' (08:23 CST, operative) — byte-identical copies (SHA-256 b4d3cc4c…a8ef73a8), filed once; a third identical copy arrived with 'Run boltzman test' (14:45 CST). 'Unified Braided Pressure-Lapse & Two-Phase Superfluid EFT — Finalized Mathematical Specification & Multi-Scale Verification': G₃ = X/Λ₃³ explicit (cubic Galileon), α trajectories filed (α_B = −0.280·Ω_DE(a), α_K = 1.400·Ω_DE(a)), itemised §5 table, birefringence labelled CONSISTENT — NOT SCORED in his own header, a two-phase superfluid DM sector (Berezhiani–Khoury, unnamed), K_cosmo still unwritten. Audited in full the same day (see reports/friend-paper-bpl-v41/report.md).",
+   "source": "muse-mail/attachments/1551625314695666/0-bpl-eft-v4-1-finalized-specification-verification-package.txt (byte-identical copy: muse-mail/attachments/1551595384698659/)",
+   "bytes": 7533,
+   "sha256": "b4d3cc4ceeb6fec085939d413fc9c67bc6196519d036316881f4f85b3aef73a8"
+  },
+  {
+   "path": "tim-documents/two-black-hole-tidal-bridge-origin-hypothesis.txt",
+   "title": "Two-Black-Hole Tidal-Bridge Origin Hypothesis (as received)",
+   "author": "Tim",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Tim's origin hypothesis as a standalone document, received Dec 19, 2026 with his 'Origins' email: the two-black-hole tidal bridge — previously the quarantined appendix of BPL-EFT v3.1 — proposing the observable universe as a pocket / mass stream between two supermassive black holes. Filed as the hypothesis document it is, under his own quarantine practice. The document itself strikes the 2.55×10⁵⁴ M☉ configuration the v3.1 audit showed was not a configuration. Graded as its own submission in Part 9 of the v4.1 audit: 9 claims — 3 hold / 3 partly / 1 doesn't / 2 can't verify.",
+   "source": "muse-mail/attachments/1551625314695666/1-two-black-hole-tidal-bridge-origin-hypothesis.txt",
+   "bytes": 4515,
+   "sha256": "d01462fed33dafe39b9d2f156da5cea1e5fb174f0e8db8598d9197cf89173b15"
+  },
+  {
+   "path": "reports/friend-paper-bpl-v41/report.md",
+   "title": "BPL-EFT v4.1 + Origins — Full Audit incl. Boltzmann Test Results",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "BPL-EFT v4.1 and the origins hypothesis audited in full under Rule 33, incl. the Boltzmann test Tim requested: 30 claims — 12 hold / 7 partly / 4 don't / 7 can't verify (origins: 9 — 3/3/1/2). G₃ = X/Λ₃³ explicit and α trajectories filed; stability COMPUTED across the crossing — D > 0, c_s² > 0, both numerator forms, both bases (first computed pass; caveats: trajectories miss /Ω_DE(1), c_s² ≈ 2.8×10³ and Q_s → ~4×10⁻⁵ early, c_s²(1) form-dependent). Solar-System table 16/16 exact; growth at his point approximate (S₈ 0.794 vs 0.7897). §5 fit can't verify (stack undefined; standard reconstruction 223/197/137 vs his 33.86/24.36/21.92, minimised ordering reversed; his S₈ column inconsistent with his own base, 0.863–0.868 not 0.783–0.790); SPARC doesn't hold (formula 121.4/47.5 below the deep-MOND ceilings 128.3/48.6; printed 135.6/49.6 unreachable); lock still imposed (μ(1) = 0.042–0.045 vs printed 0.0488); β exact only at the adopted old-base excursion with c_EM retuned 1/3 → 0.143 (own base 0.266–0.273°); Σ₀/ISW/lensing/clusters can't verify; hi_class block over-closes by ≈0.025, spectra gated on P4. Origins: point-2 retirement absorbed; point 1 convention-dependent (6.18×10⁻⁷ vs 5.14×10⁻⁵); pocket outweighs parents ~200,000:1; arrow of time doesn't hold. UFT: 0 of 7 derived; DM now a named candidate (superfluid = Berezhiani–Khoury prior art). Emailed to Tim Dec 19, 2026.",
+   "source": "friend-paper-bpl-v41/report.md",
+   "bytes": 59182,
+   "sha256": "442421563c9befebe337bb722a42ff737975a875a1e021f81058b6e4fbf3b227"
+  },
+  {
+   "path": "reports/friend-paper-bpl-v41/run-record.md",
+   "title": "BPL-EFT v4.1 + Origins Audit — Run Record",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Run record for the v4.1 + Origins audit: sources read in full (both Dec 19 morning emails; the two v4.1 copies byte-identical, SHA-256 b4d3cc4c…a8ef73a8; origins SHA-256 d01462fe…89173b15), code (arithmetic.py, excursion_fix.py, stability_growth.py, fit_attempt.py) and outputs, conventions, the disclosed own-side environment note (this build's classy mishandles explicit m_ncdm = 0.06 — the first fit run was discarded in full and re-run on the standard background), record searches (no v3.2 or v4.0 anywhere; no hi_class in the environment), and the headline results.",
+   "source": "friend-paper-bpl-v41/run-record.md",
+   "bytes": 5799,
+   "sha256": "d50f32019d16fb3e18c9a31575c64a0fe49f9c8a2a0a593e568fcd7237b574c6"
   }
  ]
 }

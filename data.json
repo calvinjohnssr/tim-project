@@ -656,6 +656,28 @@
     "Security: a _headers file now ships the audited safe subset on the Cloudflare host — HSTS, X-Content-Type-Options, Referrer-Policy, a restrictive Permissions-Policy, and an interim Content-Security-Policy ('self' + 'unsafe-inline', required by the pages' small inline blocks; the strict form needs only the measured ~5.8 KB refactor, filed as a Round 6 proposal). Frame protection is deliberately NOT set — compatibility with the link-preview surfaces is unverified and a wrong value would blank the site there. The credential/PII scan of the whole public tree is CLEAN. GitHub Pages ignores _headers (platform HSTS only) — recorded, not fixable from here. A publication manifest (SHA-256 of every deployed file) now anchors the cross-host integrity comparison; it is hashing, not authentication, and is labelled as such; signed-manifest options are researched in a note, adoption reserved to Calvin.",
     "Science untouched and running: D3 Stage C (LambdaCDM base) continued through the pass — read from disk only, never disturbed — 1/5 models gated, no Stage C result and no evidence numbers yet. ASSIGN-2026-0001 (CHATGPT-001, the BPL-EFT v3.1 growth reproduction) remains open with ChatGPT; MUSE-001 and cross-walk items P4 (EFTCAMB/hi_class adoption), P5 (dataset pinning), P6 (GetDist/emcee check) queue behind the D3 critical path. Stale documentation fixed in place: code/README.md's bounded-jobs workflow status and two D3 status cells, each correction dated."
    ]
+  },
+  {
+   "id": "bpl-v41",
+   "date": "Dec 19, 2026",
+   "title": "BPL-EFT v4.1 + Origins — Boltzmann test and full audit",
+   "kind": "Boltzmann test + full audit (Rule 33)",
+   "tally": {
+    "total": 39,
+    "hold": 15,
+    "partly": 10,
+    "dont": 5,
+    "cant": 9
+   },
+   "headlines": [
+    "Score lines: the v4.1 package — 30 claims: 12 hold / 7 partly / 4 don't / 7 can't verify; the origins document, graded as its own submission — 9 claims: 3 / 3 / 1 / 2 (round total 39: 15 / 10 / 5 / 9). Both documents complete and untruncated; the v4.1 package arrived twice (and a third time at 14:45 CST) byte-identical — SHA-256 b4d3cc4c…a8ef73a8 — and was audited once. Tim's asks are answered head-on: the Boltzmann test is run (Parts 3–8 of the report) and the unified-field-theory gap is itemised against the Rule 30 benchmark (Part 10).",
+    "His biggest delivery yet: G₃ = X/Λ₃³ is now an explicit function — the cubic Galileon, so the screening branch v3.1 left unselected is selected and the (r/r_V)^{3/2} law has a filed theory under it (Λ₃ = 1.72×10⁻¹³ eV recomputes exactly) — and the α trajectories are filed: α_B(a) = −0.280·Ω_DE(a), α_K(a) = 1.400·Ω_DE(a). The stability computation the v3.1 audit demanded was run across the crossing: D(a) > 0 and c_s²(a) > 0 at every point, in both Bellini–Sawicki numerator forms, on both bases — the series' first COMPUTED stability pass. Caveats: the printed trajectories miss the /Ω_DE(1) normalisation (a literal reading gives α_B(1) = −0.189, contradicting his own block); c_s² ≈ 2.8×10³ at a = 0.1 and Q_s ∝ D falls to ~4×10⁻⁵ of its present value early — a superluminal, strongly coupled past, undisclosed; c_s²(1) is form-dependent (0.581/0.618 vs 0.285/0.297).",
+    "What holds: the Solar-System kill-gate table entire — all 16 numbers recompute to his printed precision (incl. Neptune a_SF 1.65e-29, Pluto 1.29e-16; Saturn margin 13.65×; g_crit = 3,497× the reference; cutoff radius 77 AU). The §5 empirical table is itemised per model per block — the exact fix the v3.1 audit named — and its internal arithmetic and ΔAIC values recompute to rounding; the RSD blocks reproduce approximately; growth at his BPL point reproduces approximately with the trajectory-implied μ(a) (χ²_RSD = 2.22 vs his 2.17; S₈ = 0.794 vs his 0.7897). Birefringence is labelled CONSISTENT — NOT SCORED in his own header: the project's protocol, adopted. The hi_class block carries our corrected closure value (0.701008).",
+    "The §5 fit does not reproduce, and its S₈ column is inconsistent with its own printed points. The stack's definitions are still not filed (which Planck compression, what A_s treatment, what r_d treatment); under the standard reconstruction (Planck (R, l_A, ω_b) priors; DESI DR2 BAO; the 4-point RSD set; the three-survey S₈ set; A_s = 2.10×10⁻⁹) his printed points give totals of 223 / 197 / 137 against his 33.86 / 24.36 / 21.92, and minimising the same stack REVERSES his ordering: ΛCDM 25.47 < CPL 28.95 < BPL 29.64. At his printed (h, Ω_m), CLASS gives S₈ = 0.863–0.868 — his table prints 0.783–0.790; no single A_s makes his triples and his blocks true at once. His ΔAIC = −5.94 is therefore can't verify — not barred this time (birefringence is properly unscored) — and the S₈ column as printed doesn't hold.",
+    "SPARC doesn't hold: his printed phonon formula at his stated masses and radii gives 121.4 / 47.5 km/s, not his printed 135.6 / 49.6 — both printed values exceed even the deep-MOND ceilings for the stated masses (128.3 / 48.6 km/s), so no interpolation function with a₀ = 1.2×10⁻¹⁰ reaches them; the single-point 'RMS dex' figures are a category error. The lock remains an input: the filed trajectories imply μ(1) = 0.0445 (record base) / 0.0418 (his base) in the standard numerator form — 9–14% below the printed μ₀ = 0.0488 (the other form gives 0.087–0.091) — approximately consistent, not an output; and the implied μ(a) is far more late-concentrated than the DESI form (μ(0.5)/μ(1) = 0.04 vs 0.30). β_pol is arithmetically exact (0.143 × 0.1562/2 × 0.4339 = 0.2777°) only at the ADOPTED old-base unsigned excursion, with c_EM silently retuned 1/3 → 0.143; at v4.1's own base the same integral gives β = 0.266–0.273°, and K_cosmo(θ, X) is still unwritten, so no excursion is derived.",
+    "Can't verify: Σ₀ = +0.0447 — no derivation filed, and it equals DESI's measured central value (0.044) to 0.0007 while his μ₀ does not equal DESI's μ₀ central; the ISW (−3.34%) and CMB-lensing (+2.49%) figures — outputs of the Boltzmann run his own §6 lists as still owed; the cluster claims (Bullet Cluster, '2026 cluster-infall tests'), which carry no numbers; and the cited v3.2 and v4.0, which exist nowhere in the project record. The hi_class block is partly: right model class and our corrected closure adopted, but its Ω_DE0 entry is inconsistent with the block's own omegas by ≈ 0.025 (closure there is 0.6747), hi_class exists nowhere in the project environment, and the spectra run remains gated on the cross-walk P4 adoption study.",
+    "Origins (Part 9 of the report): the point-2 retirement is absorbed — the document itself strikes the 2.55×10⁵⁴ M☉ configuration. Point 1 is convention-dependent: ΔΦ/c² = 6.18×10⁻⁷ on the v3.1 audit's route (his 6×10⁻⁷ ✓), 4.93×10⁻⁶ with the midpoint geometry and Hubble lever arm, and 5.14×10⁻⁵ — over the 10⁻⁵ isotropy limit — at the pocket-radius (46.5 Gly) lever arm; the '≥' in his constraint is the scenario's need while isotropy imposes '≤'. Timescales are safe (free-fall ≈ 9,176 Gyr; orbital period ≈ 115,303 Gyr) but the mass budget inverts the causal story: the pocket's mass-energy (≈1.5×10²⁴ M☉) outweighs each parent (7.65×10¹⁸ M☉) by ~200,000:1 — the parents are isotropy-consistent scenery, not the pocket's cause. The arrow-of-time claim doesn't hold as stated (no entropy accounting). Rule 30, answering his 'Test' email directly: nothing is solved toward a unified field theory — 0 of 7 requirements derived; the one advance is dark matter going from unnamed input to a named candidate, the superfluid — the Berezhiani–Khoury construction, unnamed in the document. His own §6 concedes the scope."
+   ]
   }
  ],
  "claims_ledger": [
@@ -2588,26 +2610,59 @@
    "date": "2026-12-18",
    "page": "docs/claude-bpl-v31-report.html",
    "download": "docs/files/claude-bpl-v31-report.pdf"
+  },
+  {
+   "slug": "tim-bpl-v41",
+   "author": "tim",
+   "status": "operative",
+   "status_label": "Operative",
+   "title": "BPL-EFT v4.1 — Finalized Specification & Verification Package (as received)",
+   "note": "Received Dec 19, 2026 — twice: email 'Test' (08:04 CST; body: 'Back towards the unified field theory. This test needs run and check what's missing from an actual unified field theory.') and email 'Origins' (08:23 CST, operative); the two copies are byte-identical (SHA-256 b4d3cc4c…a8ef73a8) and are filed once (a third identical copy arrived with his 'Run boltzman test' email, 14:45 CST). 'BPL-EFT v4.1: Unified Braided Pressure-Lapse & Two-Phase Superfluid EFT — Finalized Mathematical Specification & Multi-Scale Verification': G₃ = X/Λ₃³ now explicit (cubic Galileon), the α trajectories filed (α_B = −0.280·Ω_DE(a), α_K = 1.400·Ω_DE(a)), an itemised §5 empirical table, birefringence labelled CONSISTENT — NOT SCORED in his own header, and a two-phase superfluid dark-matter sector (the Berezhiani–Khoury construction, unnamed). Audited in full the same day (see Muse's report).",
+   "date": "2026-12-19",
+   "page": "docs/tim-bpl-v41.html",
+   "download": "docs/files/tim-bpl-v41.txt"
+  },
+  {
+   "slug": "tim-origins",
+   "author": "tim",
+   "status": "operative",
+   "status_label": "Operative",
+   "title": "Two-Black-Hole Tidal-Bridge Origin Hypothesis (as received)",
+   "note": "Received Dec 19, 2026 as the second attachment to Tim's 'Origins' email (08:23 CST; body: 'We can add this after we verify the boltzmann's test. This is most likely the true universal origins of what we know of our universe.'). Filed as what it is: Tim's origin HYPOTHESIS document — the two-black-hole tidal bridge, previously the quarantined appendix of BPL-EFT v3.1, now a standalone submission, graded as its own item in Part 9 of Muse's v4.1 report (9 claims — 3 hold / 3 partly / 1 doesn't / 2 can't verify). The document itself formally strikes the 2.55×10⁵⁴ M☉ configuration the v3.1 audit showed was not a configuration. Quarantine practice exemplary, as before.",
+   "date": "2026-12-19",
+   "page": "docs/tim-origins.html",
+   "download": "docs/files/tim-origins.txt"
+  },
+  {
+   "slug": "claude-bpl-v41-report",
+   "author": "Muse",
+   "status": "operative",
+   "status_label": "Operative",
+   "title": "BPL-EFT v4.1 + Origins — Full Audit incl. Boltzmann Test Results (Muse)",
+   "note": "BPL-EFT v4.1 and the origins hypothesis audited in full under Rule 33, including the Boltzmann test Tim requested (report 59 KB; PDF 17 pp). Score lines: v4.1 package 30 claims — 12 hold / 7 partly / 4 don't / 7 can't verify; origins 9 claims — 3 / 3 / 1 / 2. His biggest delivery yet: G₃ = X/Λ₃³ explicit and the α trajectories filed; the stability computation v3.1 demanded now runs and passes the sign tests (D > 0, c_s² > 0 across the crossing, both numerator forms, both bases) — with caveats (the printed trajectories miss the /Ω_DE(1) normalisation; c_s² ≈ 2.8×10³ and Q_s → ~4×10⁻⁵ in the past, undisclosed). Solar-System table 16/16 exact. What doesn't hold: the §5 fit totals can't verify and reverse under the standard reconstruction (223/197/137 vs his 33.86/24.36/21.92), and his S₈ column is inconsistent with his own base (0.863–0.868, not 0.783–0.790); the SPARC velocities are unreachable from his own formula; the lock remains imposed (trajectories give μ(1) = 0.042–0.045 vs printed 0.0488); β is exact only at the adopted old-base excursion with c_EM silently retuned 1/3 → 0.143. Origins: point 1 is convention-dependent (6.18×10⁻⁷ vs 5.14×10⁻⁵ — over the limit at the pocket-radius lever arm) and the pocket outweighs each parent ~200,000:1, so the parents are scenery, not cause. Toward a UFT: 0 of 7 requirements derived; dark matter is now a named candidate (the superfluid — Berezhiani–Khoury prior art). Report emailed to Tim Dec 19, 2026.",
+   "date": "2026-12-19",
+   "page": "docs/claude-bpl-v41-report.html",
+   "download": "docs/files/claude-bpl-v41-report.pdf"
   }
  ],
  "document_counts": {
-  "total": 81,
-  "tim": 25,
-  "Muse": 56
+  "total": 84,
+  "tim": 27,
+  "Muse": 57
  },
  "ai_markdown_library": {
   "description": "The Markdown (and as-received text) sources of the whole project: every report, every model, the full reference library, the D2/D3 run records, and Tim's documents exactly as received, each with author, date and project status. Internal operations files are not published.",
   "index": "ai/README.md",
   "manifest": "ai/manifest.json",
-  "file_count": 212,
-  "tim_files": 28,
-  "claude_files": 184,
+  "file_count": 216,
+  "tim_files": 30,
+  "claude_files": 186,
   "areas": {
-   "reports": 76,
+   "reports": 78,
    "models": 17,
    "reference": 63,
    "runs": 15,
-   "tim-documents": 28,
+   "tim-documents": 30,
    "comms": 2,
    "registers": 11
   },
@@ -2618,12 +2673,12 @@
   "window_hours": 24,
   "enforced": "in the browser at view time — index.html hides entries older than 24 hours, so the section self-resets between deploys",
   "section": "index.html, view 'Last 24 hours'",
-  "ai_html_snapshot": "static snapshot in ai.html, as of Dec 19, 2026, 8:18 AM CST",
-  "seeded_entries": 15
+  "ai_html_snapshot": "static snapshot in ai.html, as of Dec 19, 2026, 2:57 PM CST",
+  "seeded_entries": 16
  },
  "code_space": {
   "index": "code/README.md",
-  "files": 69,
+  "files": 73,
   "areas": [
    "d3",
    "growth-run",
@@ -2633,7 +2688,8 @@
    "jobs",
    "boltzmann",
    "open-questions",
-   "bpl-v31"
+   "bpl-v31",
+   "bpl-v41"
   ],
   "note": "Source only: every script that produced a number in the project record, indexed with what it produced and its status. The CLASS fork itself is not published; its two patches are in code/growth-run/. code/jobs/ holds the bounded-jobs system (GitHub Actions, request-file triggered); its first job, p3_sigma8, corrected MF-1's fiducial σ₈ on Dec 18, 2026. The workflow file itself awaits the token's Workflows permission (see code/jobs/README.md)."
  }

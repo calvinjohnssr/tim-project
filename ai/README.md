@@ -9,9 +9,9 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**212 files** — 28 by Tim, 184 by Muse.
+**216 files** — 30 by Tim, 186 by Muse.
 
-## Fact-Check Reports & Analyses (Muse) (76)
+## Fact-Check Reports & Analyses (Muse) (78)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -92,6 +92,8 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [friend-paper-open-questions/run-record.md](friend-paper-open-questions/run-record.md) | Open-Questions Validation — Run Record | Muse | 2026-12-18 | Operative | Run record for the open-questions validation: environment (stock CLASS v3.4.5 via classy, the Boltzmann run's integrator), what ran (the tanh refit and gates, the closure-corrected .ini runs incl. the two-column 100θ_s table, the Q1 excursion integrals), the analytic parts (Q2 no-go, Q4 bounds, Q3 registration into D3), and the headline results. |
 | [friend-paper-bpl-v31/report.md](friend-paper-bpl-v31/report.md) | BPL-EFT v3.1 — Full Audit: Equations, Coupling Lock, Growth, Empirical Matrix | Muse | 2026-12-18 | Operative | The v3.1 framework (and the 'Fixed!' document it superseded) audited in full under Rule 33: the Horndeski KGB field equations verify term by term; the lock μ₀ = 2λ*² is exact but β_pol does not follow (implied Δφ = 0.230/0.207 M_Pl; computable excursions give β = 0.161°/0.158°); constant μ(a) excluded at every value (χ²_S8 = 99.7 at the CPL value), DESI-form μ(a) improves RSD+S₈ at all four values; stability underdetermined; the ΔAIC = −2.25 headline barred (birefringence CONSISTENT — NOT SCORED; k=4 → −0.26). Q2 answered in class, open in construction. Emailed to Tim Dec 18, 2026. |
 | [friend-paper-bpl-v31/run-record.md](friend-paper-bpl-v31/run-record.md) | BPL-EFT v3.1 Audit — Run Record | Muse | 2026-12-18 | Operative | Run record for the v3.1 audit: sources, environment (analytic + ODE computations on held outputs; no new CLASS runs), code (checks_arithmetic.py, growth_mu.py), conventions, the internal finite-difference catch and fix, and the headline results. |
+| [friend-paper-bpl-v41/report.md](friend-paper-bpl-v41/report.md) | BPL-EFT v4.1 + Origins — Full Audit incl. Boltzmann Test Results | Muse | 2026-12-19 | Operative | BPL-EFT v4.1 and the origins hypothesis audited in full under Rule 33, incl. the requested Boltzmann test: 30 claims — 12 hold, 7 partly, 4 don't, 7 can't verify (origins 9: 3/3/1/2). G₃ = X/Λ₃³ explicit, α trajectories filed, stability COMPUTED across the crossing (D > 0, c_s² > 0; caveats filed); Solar-System table 16/16 exact; §5 fit can't verify and reverses under the standard reconstruction, its S₈ column inconsistent with its own base; SPARC unreachable from his formula; lock still imposed (μ(1) = 0.042–0.045 vs 0.0488); β exact only at the adopted excursion with c_EM retuned 1/3 → 0.143. UFT: 0 of 7 derived. Emailed to Tim Dec 19, 2026. |
+| [friend-paper-bpl-v41/run-record.md](friend-paper-bpl-v41/run-record.md) | BPL-EFT v4.1 + Origins Audit — Run Record | Muse | 2026-12-19 | Operative | Run record for the v4.1 + Origins audit: sources (both Dec 19 morning emails; package copies byte-identical), code (arithmetic.py, excursion_fix.py, stability_growth.py, fit_attempt.py), outputs, the classy m_ncdm environment disclosure (first fit run discarded in full), and headline results. |
 
 ## Models & Algorithms (Muse) (17)
 
@@ -226,7 +228,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [growth-run/results/model-fwM.md](growth-run/results/model-fwM.md) | Model FW-M — Stage 5 Evidence Card (D2 growth run) | Muse | 2026-12-17 | Operative | Model FW-M — Stage 5 Evidence Card (D2 growth run). |
 | [growth-run/verdict-memo.md](growth-run/verdict-memo.md) | D2 Growth Run — Verdict Memo (Final) | Muse | 2026-12-17 | Operative | Stage 2 proved the printed action contains no term that generates Q; Completions E and M implemented, scored, and independently verified. |
 
-## Tim's Documents — As Received (28)
+## Tim's Documents — As Received (30)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -258,3 +260,5 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [udo-eft-philosophy-to-action-roadmap.txt](udo-eft-philosophy-to-action-roadmap.txt) | Philosophy-to-Action Bridge & Post-D2 Repair Roadmap (as received) | Tim | 2026-12-17 | Operative | Tim's Dec 17 roadmap responding to the D2 growth run, as received. |
 | [bpl-eft-v3-1-master-framework-field-equations.txt](bpl-eft-v3-1-master-framework-field-equations.txt) | BPL-EFT v3.1 — Master Framework & Field Equations (as received) | Tim | 2026-12-18 | Operative | Tim's operative new version ('A fix and a rename', Dec 18, 2026): UDO-EFT renamed BPL-EFT — a Horndeski kinetic-braiding action with a Chern–Simons photon coupling, the lock μ₀ = 2λ*² (μ₀ = +0.0488 / +0.0199), kill gates, quarantined appendix; K, G₃ never specified. Audited in full the same evening. |
 | [udo-eft-current-standing-open-questions-revised.txt](udo-eft-current-standing-open-questions-revised.txt) | UDO-EFT — Current Model Standing, Open Questions & Test Plan, revised (as received) | Tim | 2026-12-18 | Superseded by v3.1 | The 'Fixed!' revision (Dec 18, 2026, 20:13 CST): attractive screened wind at μ₀ = +0.114/+0.143, S₈ = 0.7975/0.7970 claimed. Superseded the same evening by BPL-EFT v3.1; graded on its own terms in the v3.1 audit (partly). |
+| [bpl-eft-v4-1-finalized-specification-verification-package.txt](bpl-eft-v4-1-finalized-specification-verification-package.txt) | BPL-EFT v4.1 — Finalized Specification & Verification Package (as received) | Tim | 2026-12-19 | Operative | Tim's operative new version, received twice on Dec 19, 2026 ('Test' 08:04 CST; 'Origins' 08:23 CST, operative) — byte-identical copies, filed once: G₃ = X/Λ₃³ explicit (cubic Galileon), α trajectories filed, itemised §5 table, birefringence labelled CONSISTENT — NOT SCORED in his own header, two-phase superfluid DM sector; K_cosmo still unwritten. Audited in full the same day. |
+| [two-black-hole-tidal-bridge-origin-hypothesis.txt](two-black-hole-tidal-bridge-origin-hypothesis.txt) | Two-Black-Hole Tidal-Bridge Origin Hypothesis (as received) | Tim | 2026-12-19 | Operative | Tim's origin hypothesis as a standalone document ('Origins', Dec 19, 2026): the two-black-hole tidal bridge, formerly v3.1's quarantined appendix. The document itself strikes the 2.55×10⁵⁴ M☉ configuration. Graded as its own submission in Part 9 of the v4.1 audit (9 claims: 3/3/1/2). |

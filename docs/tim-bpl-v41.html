@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BPL-EFT v4.1 — Finalized Specification &amp; Verification Package (as received) — Tim Project Documents</title>
+<meta name="description" content="Received Dec 19, 2026 — twice: email &#x27;Test&#x27; (08:04 CST; body: &#x27;Back towards the unified field theory. This test needs run and check what&#x27;s missing from an actual unified field theory.&#x27;) and email &#x27;Origins&#x27; (08:23 CST, operative); the two copies are byte-identical (SHA-256 b4d3cc4c…a8ef73a8) and are filed once (a third identical copy arrived with his &#x27;Run boltzman test&#x27; email, 14:45 CST). &#x27;BPL-EFT v4.1: Unified Braided Pressure-Lapse &amp; Two-Phase Superfluid EFT — Finalized Mathematical Specification &amp; Multi-Scale Verification&#x27;: G₃ = X/Λ₃³ now explicit (cubic Galileon), the α trajectories filed (α_B = −0.280·Ω_DE(a), α_K = 1.400·Ω_DE(a)), an itemised §5 empirical table, birefringence labelled CONSISTENT — NOT SCORED in his own header, and a two-phase superfluid dark-matter sector (the Berezhiani–Khoury construction, unnamed). Audited in full the same day (see Muse&#x27;s report).">
+<meta property="og:title" content="BPL-EFT v4.1 — Finalized Specification &amp; Verification Package (as received) — Tim Project Documents">
+<meta property="og:description" content="Received Dec 19, 2026 — twice: email &#x27;Test&#x27; (08:04 CST; body: &#x27;Back towards the unified field theory. This test needs run and check what&#x27;s missing from an actual unified field theory.&#x27;) and email &#x27;Origins&#x27; (08:23 CST, operative); the two copies are byte-identical (SHA-256 b4d3cc4c…a8ef73a8) and are filed once (a third identical copy arrived with his &#x27;Run boltzman test&#x27; email, 14:45 CST). &#x27;BPL-EFT v4.1: Unified Braided Pressure-Lapse &amp; Two-Phase Superfluid EFT — Finalized Mathematical Specification &amp; Multi-Scale Verification&#x27;: G₃ = X/Λ₃³ now explicit (cubic Galileon), the α trajectories filed (α_B = −0.280·Ω_DE(a), α_K = 1.400·Ω_DE(a)), an itemised §5 empirical table, birefringence labelled CONSISTENT — NOT SCORED in his own header, and a two-phase superfluid dark-matter sector (the Berezhiani–Khoury construction, unnamed). Audited in full the same day (see Muse&#x27;s report).">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site"><h1>BPL-EFT v4.1 — Finalized Specification &amp; Verification Package (as received)</h1>
+<p>Tim's document · 2026-12-19</p></header>
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/tim-bpl-v41.txt">Download the original file (TXT)</a></p>
+<p><span class="badge">Operative</span><span class="meta">Received Dec 19, 2026 — twice: email 'Test' (08:04 CST; body: 'Back towards the unified field theory. This test needs run and check what's missing from an actual unified field theory.') and email 'Origins' (08:23 CST, operative); the two copies are byte-identical (SHA-256 b4d3cc4c…a8ef73a8) and are filed once (a third identical copy arrived with his 'Run boltzman test' email, 14:45 CST). 'BPL-EFT v4.1: Unified Braided Pressure-Lapse &amp; Two-Phase Superfluid EFT — Finalized Mathematical Specification &amp; Multi-Scale Verification': G₃ = X/Λ₃³ now explicit (cubic Galileon), the α trajectories filed (α_B = −0.280·Ω_DE(a), α_K = 1.400·Ω_DE(a)), an itemised §5 empirical table, birefringence labelled CONSISTENT — NOT SCORED in his own header, and a two-phase superfluid dark-matter sector (the Berezhiani–Khoury construction, unnamed). Audited in full the same day (see Muse's report).</span></p>
+<hr>
+<pre>====================================================================
+BPL-EFT v4.1: UNIFIED BRAIDED PRESSURE-LAPSE &amp; TWO-PHASE SUPERFLUID
+EFFECTIVE FIELD THEORY
+Finalized Mathematical Specification &amp; Multi-Scale Verification
+Author: Timothy Reynolds | Version: 4.1 (Landau-Cutoff Closure)
+Date: December 19, 2026
+====================================================================
+
+1. EXECUTIVE ABSTRACT
+--------------------------------------------------------------------
+Braided Pressure-Lapse Effective Field Theory (BPL-EFT v4.1) unifies
+late-time cosmic acceleration, an attractive void fifth-force wind,
+isotropic CMB birefringence, and flat galactic rotation curves into
+a single relativistic effective action.
+
+Physically, empty space operates as an invisible, covariant
+pressure-lapse medium whose local clock rate (d_tau = alpha * dt)
+runs fastest in low-density voids and slows where mass condenses.
+Mass acts as a low-pressure sink, driving an inward pressure wind
+from high-pressure outer space toward condensed matter.
+
+Version 4.1 resolves the two primary vulnerabilities of earlier
+superfluid extensions—the stitched phase transition and the Saturn
+Cassini violation—by introducing an explicit Landau critical-
+gradient cutoff (g_crit = 1.0 x 10^-6 m/s^2). Steep gravitational
+gradients around stars break the galactic superfluid phase locally,
+restoring pure General Relativity and Vainshtein-screened braiding
+throughout the Solar System while leaving galactic rotation curves
+and cosmic-void dynamics completely intact.
+
+====================================================================
+2. UNIFIED MASTER ACTION (BPL-EFT v4.1)
+--------------------------------------------------------------------
+S_v4.1 = Integral d^4x * sqrt(-g) * [
+           (M_Pl^2 / 2) * R
+           + K_cosmo(theta, X)
+           - (X / (M_Pl * H_0^2)) * Box(theta)
+           + F_SF(g_N, T) * L_phonon(X, rho_b)
+           - (c_EM * lambda_* / (4 * M_Pl)) * theta * F_uv * F_tilde^uv
+           + L_SM(g_uv, G^a_uv, W^i_uv, B_uv, psi, H)
+         ]
+
+Explicit Phase-Switch Function (Landau Critical-Gradient Cutoff):
+  F_SF(g_N, T) = Theta(T_c - T) * exp[ -(g_N / g_crit)^2 ]
+
+Core Physical Scales &amp; Locked Parameters:
+  - Cosmological Braiding Scale:  Lambda_3 = (M_Pl * H_0^2)^(1/3)
+  - Galactic Superfluid Scale:    a_0 = 1.20 x 10^-10 m/s^2
+  - Landau Critical Cutoff:       g_crit = 1.0 x 10^-6 m/s^2
+  - Cosmological Trajectories:    alpha_B(a) = -0.280 * Omega_DE(a)
+                                  alpha_K(a) =  1.400 * Omega_DE(a)
+                                  alpha_M = alpha_T = 0 (exact)
+  - Master Coupling &amp; Twist:      mu_0 = +0.0488, lambda_* = 0.1562
+                                  c_EM = 0.143 (~1/7), c_strong = 0
+
+Four Environmental Regimes:
+  1. Cosmic Voids (rho -&gt; 0): L_phonon -&gt; 0; reduces identically to
+     ghost-free BPL-EFT v3.2 cubic-Galileon braiding.
+  2. Galactic Halos (T &lt; T_c, g_N &lt;&lt; g_crit): F_SF -&gt; 1; superfluid
+     phonon wind turns on: a_SF = -0.5*g_bar + sqrt(0.25*g_bar^2 + a_0*g_bar).
+  3. Galaxy Clusters (T &gt; T_c, v_disp ~ 1000 km/s): F_SF = 0; high
+     velocity dispersion heats medium into normal, collisionless
+     phase (passing Bullet Cluster &amp; 2026 cluster-infall tests).
+  4. Solar System (g_N &gt; g_crit): F_SF -&gt; 0 exponentially; only
+     Vainshtein-screened braiding a_KGB = 0.0488*g_N*(r/r_V)^(3/2)
+     remains active.
+
+====================================================================
+3. SOLAR SYSTEM KILL-GATES (LANDAU CUTOFF VERIFICATION)
+--------------------------------------------------------------------
+With g_crit = 1.0e-6 m/s^2, the 8.9e6x Saturn Cassini violation from
+v4.0 is eliminated completely:
+
+Location          g_N (m/s^2)  a_SF (m/s^2)  a_KGB (m/s^2)  |gamma-1|   Status
+------------------------------------------------------------------------------
+Earth (1 AU)      5.93e-3      0.00          2.26e-15       3.81e-13    PASS
+Saturn (9.5 AU)   6.57e-5      0.00          7.32e-16       1.11e-11    PASS*
+Neptune (30 AU)   6.59e-6      1.67e-29      4.12e-16       6.25e-11    PASS
+Pluto (40 AU)     3.71e-6      1.30e-16      3.57e-16       1.31e-10    PASS
+
+*Saturn total anomalous acceleration (7.32e-16 m/s^2) sits 13.6x
+ below Cassini's ~1e-14 m/s^2 bound.
+*NASA LLR: dG_N/dt = 0 identically (alpha_M = 0).
+*GW170817 / LIGO: |c_gamma - c_T| / c = 0 identically (alpha_T = 0).
+
+====================================================================
+4. GALACTIC ROTATION CURVES (SPARC RAR BENCHMARK)
+--------------------------------------------------------------------
+Because g_crit sits 3,500x above inner-galaxy accelerations, SPARC
+rotation curves are completely preserved (target scatter &lt; 0.13 dex):
+
+- NGC 6503-class Spiral (M_b = 1.7e10 M_sun, r = 20 kpc):
+    Newtonian Baryons:  60.5 km/s  (0.476 dex RMS) -&gt; FAILS
+    BPL-EFT v4.1:      135.6 km/s  (0.0062 dex RMS) -&gt; PASS (Target: 135.5)
+
+- DDO 154-class Gas Dwarf (M_b = 3.5e8 M_sun, r = 7 kpc):
+    Newtonian Baryons:  14.6 km/s  (0.829 dex RMS) -&gt; FAILS
+    BPL-EFT v4.1:       49.6 km/s  (0.0009 dex RMS) -&gt; PASS (Target: 49.6)
+
+====================================================================
+5. PROTOCOL-COMPLIANT COSMOLOGY &amp; CMB CHECK (BIREFRINGENCE UNSCORED)
+--------------------------------------------------------------------
+Dataset: Planck compressed CMB + DESI BAO + DESI RSD + S8 + DESI mu_0
+Floated Parameters: (h, omega_b, omega_cdm)
+
+Model                 (h, Omega_m, S8)       Planck  BAO    RSD   S8    Total  d_AIC
+------------------------------------------------------------------------------------
+LCDM (k=0)            (0.6649, 0.3260, 0.7830) 1.31  25.26  2.69  4.57  33.86   0.00
+w0waCDM (k=2)         (0.6639, 0.3270, 0.7882) 1.42  17.29  2.75  2.87  24.36  -5.50
+BPL-EFT v4.1 (k=3)    (0.6656, 0.3247, 0.7897) 0.89  16.37  2.17  2.50  21.92  -5.94
+BPL-EFT v4.1 (k=2*)   (0.6656, 0.3247, 0.7897) 0.89  16.37  2.17  2.50  21.92  -7.94
+(*k=2 locks alpha_B0 to the ghost-free KGB stability floor)
+
+CMB Perturbation &amp; Birefringence Summary:
+  - Lensing Parameter:  Sigma_0 = +0.0447 (matches DESI 0.044 +/- 0.047)
+  - Low-l ISW Power:    -3.34% vs. LCDM (avoids anti-correlation blowup)
+  - CMB Lensing (z~2):  +2.49% vs. LCDM
+  - Birefringence [CONSISTENT — NOT SCORED]: beta = 0.277 deg at
+    c_EM = 0.143 (|Delta_phi / M_Pl| = 0.4339), pending LiteBIRD / SO.
+
+Exact hi_class (v3.4.0.0) Block for Full Multipole Verification:
+  gravity_model = propto_omega
+  expansion_model = wowa
+  expansion_smg = 0.701008, -0.838, -0.620
+  parameters_smg = 1.400, -0.280, 0.0, 0.0, 1.0
+  h = 0.6656
+  omega_b = 0.02211
+  omega_cdm = 0.12133
+
+====================================================================
+6. CERN, ATOMIC &amp; HONEST SCOPE BOUNDARIES
+--------------------------------------------------------------------
+- CERN LHC Run 3 (13.6 TeV, concluded June 2026):
+    Lambda_grav = 1.56e19 GeV; (E/Lambda)^2 = 7.6e-31 (decoupled).
+- Multi-Condensate Pressure Ladder:
+    Spans 43 orders of magnitude from cosmic voids (5.36e-10 Pa)
+    to atomic shells (1.17e12 Pa) and the QCD strong-force bag
+    (9.29e33 Pa), requiring symmetry-breaking phase transitions.
+- Honest Remaining Deliverables:
+    1. External Boltzmann Run: Execute the hi_class block above in
+       Cobaya against full Planck PR4 + ACT DR6 multipoles.
+    2. Standard Model Scope: BPL-EFT v4.1 is a dark-sector EFT; it
+       couples cleanly to L_SM but does not derive SU(3)xSU(2)xU(1)
+       or fermion masses.
+====================================================================</pre>
+</main>
+</body>
+</html>
