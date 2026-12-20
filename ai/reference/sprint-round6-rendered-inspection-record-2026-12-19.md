@@ -214,3 +214,13 @@ Rendered inspection by the parent session in the device browser (540 px, device 
 **Closing step — still open (fifth).** The parent session's **fifth narrow-width device re-inspection** is the closing step for this defect. This pass does **not** claim the phone-width rendering is fixed. Wide width remains uninspected and unclaimed.
 
 *Fifth fix pass filed Dec 19, 2026. Ship outcome appended below.*
+
+### Ship outcome (fifth fix pass)
+
+Shipped through the Round 1 pipeline (`sprint_ship.py`): build gate PASS (build OK; publication manifest regenerated, 580 files). **Cloudflare deployment `2a306089-af89-43be-a2e0-88da3087addf` — success. GitHub push COMPLETE — commit `0cc658630ab7116b98478f4e36a2b3b8f4d92887`** (the API rate limit that blocked the third and fourth passes' GitHub legs had cleared; this pass's push landed in full). The ship tool advanced the watermark to this pass (`.last-update.json` `last_pass` = "Round 6 inspection — fifth fix pass (S8 anchor column)").
+
+**Served-byte verification.** At the ship's own verify step, github.io still served the previous generation (Pages build lag: dashboard 29,384 B vs the local 29,296 B; the record at its pre-pass hash) while pages.dev already matched the local tree. Re-verified after the Pages build settled: **`dashboard.html`, this record, and the design-change register are sha256-identical across the local tree, pages.dev, and github.io** (dashboard `5f6168b985…`, record `1a7976de79…`, register `26de13e146…`), and the github.io-served dashboard carries the fix (zero `class=n` on the Anchor header; the de-classed header present). Both hosts serve the fixed tree.
+
+**Closing step — unchanged.** The parent session's **fifth narrow-width device re-inspection** remains the closing verification for this defect, including the two latent instances flagged above (the D2 evidence table's Reading column and the reproduce priors table's Notes column). This pass does not claim the phone-width rendering is fixed. Wide width remains uninspected and unclaimed.
+
+*Ship addendum filed Dec 19, 2026.*

@@ -1,6 +1,6 @@
 {
  "kind": "tim-project publication manifest",
- "generated": "2026-12-20T02:57:31Z",
+ "generated": "2026-12-20T03:03:23Z",
  "scope": "SHA-256 of every file in the published site tree (the tim-project repository content), except this manifest itself and .last-update.json (the deploy bookkeeping file, whose hash would be stale the moment it is written).",
  "integrity_note": "Hashing is not authentication: this manifest proves cross-host consistency and detects changes; it is not a signed root of trust. See ai/reference/signed-release-manifests-note.md.",
  "cloudflare_bundle_exclusions": [
@@ -36,7 +36,7 @@
   ".github/workflows/bounded-jobs.yml": "e7475c4321c3d8b3489bbb98c51a65e7260301506652b7c985e0b61fa2fee907",
   ".github/workflows/comms-validate.yml": "7e769cf644b2efebbdf228d46b2f1a323c6821bf97a60190b7246a0bd9094eef",
   "ai/README.md": "0546767d5356cbf2e7920853bc1716a03efb8fb065d9a6bce2707df9c6e28036",
-  "ai/manifest.json": "a0730b4271d852b50e674fd334a67e9bdd2e55c37414eedce641adcfc9c2f653",
+  "ai/manifest.json": "34ccf9b1052883dae7ae5b854b64d38caa7a0a1d14d5c13a880e50f3c9b94773",
   "ai/comms/INSTRUCTIONS-CHATGPT.md": "bfe06479f056b685ef1fd92f4408cbdb5324f8dc06223630416d2db22b52ea8b",
   "ai/comms/INSTRUCTIONS-MUSE.md": "7292baadded53173788a7d1e55cf34bda6f22e833cf5d9db0dc5c0df7e52c608",
   "ai/models/correction-mf1-p25.md": "1e05fb1820bdc93851a8a28470f1909085fd6ea8104c85ccbaced85b2b6e8daf",
@@ -111,7 +111,7 @@
   "ai/reference/site-sprint-rounds2-6-report-2026-12-19.md": "7f5132b4d025c4ca6e933480f59a10618e848630f06e8943835a8fb37ee3d3fc",
   "ai/reference/sprint-round4-curves-run-record.md": "2de1d7b0bb2d25ee23fc28342a9de8f9567343e585cd1f7e800956638c457702",
   "ai/reference/sprint-round6-rendered-inspection-pack.md": "3493ba2824d14e8d064080dd0fed12315eb984a476354306f7245822d1b06768",
-  "ai/reference/sprint-round6-rendered-inspection-record-2026-12-19.md": "1a7976de795ff28fa67b57e1a906472f874d4db192cd343bb520d0fb6d6ae182",
+  "ai/reference/sprint-round6-rendered-inspection-record-2026-12-19.md": "a88df2533a54f99a64feb93a072a4bd95ec71dd7a6355e3e3093aba27ed049d7",
   "ai/reference/unification-gaps-phd.md": "c6d3373fd8ccc34195c0deb7104d997fd155f2b70ff8d49b46180b6a441947db",
   "ai/reference/academy/academy-01-computational-cosmology.md": "d517697d8cccf9e6028a01ac179e73b89e741974409ea27da46d408ee15919e3",
   "ai/reference/academy/academy-01-spectral-geometry-index-theory.md": "31818684dd11c469eb597e38fa8d1945776a78929f1b49f978c50911a0c78d30",
@@ -156,7 +156,7 @@
   "ai/registers/corrections-register.md": "3f1817eade11e2afe07bcbd1a501968e41fff9d4efcdac2c2a720382ac62396c",
   "ai/registers/decision-history.md": "3ab401e55f1dbe528fb6515cfacd3794346c29fbfc77be445452a2d83d139014",
   "ai/registers/dependency-map.md": "09b72c0df9438e454fc1b12702f4333f58002b81d4550463fe303936eb7444b1",
-  "ai/registers/design-change-register.md": "26de13e1467b4bf25ae51abeecdf7240edc361a1437c4734b8b15bd846f73ec2",
+  "ai/registers/design-change-register.md": "a395f87db1e65ebd656f313da4b231986bed4579447c294214b9d06f40995f96",
   "ai/registers/methodology-register.md": "14532e8560cae81a02717f9a079e14c70e3c6da1c446f85361d95bfc7af1b12b",
   "ai/registers/model-version-register.md": "65cc2b762cfc994baca46c781231d1d1eef082fb085a832079617c09145db09e",
   "ai/registers/prediction-register.md": "d93e45f0ececabda85bb1d2255a5ab84962596aea977fd7cd6e122b5c40a68ee",
@@ -593,8 +593,8 @@
  },
  "build": {
   "tool": "site-tools/build.py (Round 1 pipeline, Dec 19, 2026)",
-  "built_at": "2026-12-20T02:57:31Z",
+  "built_at": "2026-12-20T03:03:23Z",
   "data_json_sha256": "6e82416f5f2783c0856699a8e2d112a0ecca48484f5089049718cf47fe4138de",
-  "inventory_sha256": "f3c09a8e635879e6480768333022685a09e69c67ee426dfc730ca6545130b946"
+  "inventory_sha256": "47e366f62a058fe6f33d5c6962326291de49692413d5814fb6110dbed0c1ff12"
  }
 }
