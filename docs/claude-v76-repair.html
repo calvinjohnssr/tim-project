@@ -636,7 +636,15 @@
     var boxes = document.querySelectorAll('.tblbox');
     for (var i = 0; i < boxes.length; i++) {
       var w = boxes[i].querySelector('.tblwrap');
-      if (w) boxes[i].setAttribute('data-overflow', w.scrollWidth > w.clientWidth + 1 ? '1' : '0');
+      if (!w) continue;
+      var ov = w.scrollWidth > w.clientWidth + 1 ? '1' : '0';
+      boxes[i].setAttribute('data-overflow', ov);
+      w.setAttribute('data-overflow', ov);
+      w.setAttribute('data-end', (w.scrollLeft + w.clientWidth >= w.scrollWidth - 2) ? '1' : '0');
+      if (!w.hasAttribute('data-tblbound')) {
+        w.setAttribute('data-tblbound', '1');
+        w.addEventListener('scroll', mark, {passive:true});
+      }
     }
   }
   window.addEventListener('load', mark);

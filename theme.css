@@ -48,9 +48,19 @@ html{-webkit-text-size-adjust:100%}
 body{
   font-family:var(--serif);
   color:var(--body);
-  background:
-    radial-gradient(1100px 480px at 50% -140px, rgba(58,102,178,.18), rgba(0,0,0,0) 70%),
-    var(--bg);
+  /* Third rendered-defect pass (Dec 19-20, 2026): the decorative
+     radial-gradient glow layer that used to sit over var(--bg) here
+     (1100px 480px at 50% -140px, rgba(58,102,178,.18)) is REMOVED.
+     It was the only source of rgb(58,102,178) in the design system,
+     and the iOS in-app WebKit painted that propagated root gradient
+     at full opacity as a hard-edged disc on /search — the one page
+     whose document overflowed (684px at a 540px viewport, from
+     nowrap result badges), putting the gradient's 50% anchor at
+     x=342, exactly the disc's observed straight left edge. Flat
+     background now: no propagated gradient layer exists for any
+     engine to mis-paint. Full evidence: reference/sprint-round6-
+     rendered-inspection-record-2026-12-19.md, third pass. */
+  background:var(--bg);
   background-color:var(--bg);
   margin:0;
   line-height:1.62;
@@ -186,6 +196,16 @@ article.version h3,article.corr h4{margin:.1rem 0 .3rem}
 }
 .badge.warn{border-color:var(--fails);color:var(--fails);background:rgba(242,125,114,.07)}
 .badge.grey{border-color:var(--faint);color:var(--mut);background:rgba(157,172,201,.06)}
+/* Search results only (third rendered-defect pass, Dec 19-20, 2026):
+   a result badge's full warning text is one long unbreakable line
+   under .badge's nowrap — up to 647px wide, protruding past its
+   article and widening the whole document to 684px at a 540px
+   viewport (measured in WebKit; every other page measures 540).
+   That page-wide overflow was the trigger condition for the iOS
+   blue-disc mis-paint described at the body rule, and is a layout
+   defect in its own right. Badges inside #results may wrap; badges
+   in tables keep nowrap (the .tblwrap scroller contains them). */
+#results .badge{white-space:normal}
 
 .running{
   background:rgba(236,185,90,.08);
@@ -225,28 +245,34 @@ tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
    caption block sits ABOVE the wrapper as normal wrapping text (a
    <caption> inside the scroller scrolled sideways with the table and
    rendered cut mid-word). The table sits in .tblwrap (the scroller),
-   which sits in .tblbox (position:relative, does not scroll) so the
-   right-edge gradient cue can be a positioned ::after overlay on the
-   box — an overlay inside the scroller would scroll away with the
-   content. The cue shows only when the table actually overflows: a
-   small per-page script (site-tools/fix_tables.py) sets
-   data-overflow="1" on overflowing boxes; with JS off at <=640px the
-   cue and the "Table scrolls sideways" hint show unconditionally
-   (see the phone media query). The first pass's background-attachment
-   scroll-shadow layers did not visibly render and are removed. */
+   which sits in .tblbox (position:relative, does not scroll). The cue
+   shows only when the table actually overflows: a small per-page
+   script (site-tools/fix_tables.py) sets data-overflow="1" on
+   overflowing boxes and wraps; with JS off at <=640px the cue and
+   the "Table scrolls sideways" hint show unconditionally (see the
+   phone media query). The first pass's background-attachment
+   scroll-shadow layers did not visibly render and are removed.
+   THIRD PASS (Dec 19-20, 2026): the cue mechanism changed. The
+   second pass's positioned ::after gradient overlay on .tblbox
+   rendered in Chromium but not at all in the device WebKit, so it
+   is replaced by a mask fade on the scroller itself: when a
+   .tblwrap overflows and is not scrolled to its end, its own
+   content fades out over the last 46px at the right edge
+   (mask-image, with the -webkit- prefix the device engine needs).
+   Fading the content itself cannot be painted over or under
+   anything — there is no overlay layer for an engine to drop.
+   The mask lifts at the scroll end (data-end="1") so the final
+   column is never faded once it is fully in view. */
 .tblcap{
   font-family:var(--sans);font-size:.88rem;color:var(--mut);text-align:left;
   margin:.7rem 0 .3rem;line-height:1.45;
 }
 .tblcap + .tblbox{margin-top:0}
 .tblbox{position:relative;margin:.7rem 0 1.2rem}
-.tblbox::after{
-  content:"";position:absolute;top:0;right:0;bottom:0;width:46px;
-  pointer-events:none;border-radius:0 8px 8px 0;
-  background:linear-gradient(90deg, rgba(14,22,38,0), rgba(14,22,38,.94) 80%);
-  opacity:0;transition:opacity .15s ease;
+.tblwrap[data-overflow="1"]:not([data-end="1"]){
+  -webkit-mask-image:linear-gradient(to right, black calc(100% - 46px), transparent 100%);
+  mask-image:linear-gradient(to right, black calc(100% - 46px), transparent 100%);
 }
-.tblbox[data-overflow="1"]::after{opacity:1}
 .tblwrap{
   overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;
   margin:0;border:1px solid var(--line);border-radius:8px;background:var(--surface);
@@ -324,11 +350,15 @@ footer a{color:var(--acc)}
   /* wide tables scroll inside their own box — page never scrolls sideways */
   table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
   .tblwrap>table{display:table;overflow-x:visible;max-width:none}
-  /* table scroll cue at phone width (fix F-2): with JS, the gradient
-     and the hint show only on boxes whose table actually overflows
-     (data-overflow set by the per-page script); without JS both show
+  /* table scroll cue at phone width (fix F-2; mechanism replaced in
+     the third pass): with JS, the mask fade and the hint show only on
+     wraps whose table actually overflows (data-overflow set by the
+     per-page script); without JS the mask and the hint apply
      unconditionally as the fallback */
-  html:not(.js) .tblbox::after{opacity:1}
+  html:not(.js) .tblwrap{
+    -webkit-mask-image:linear-gradient(to right, black calc(100% - 46px), transparent 100%);
+    mask-image:linear-gradient(to right, black calc(100% - 46px), transparent 100%);
+  }
   html:not(.js) .tblhint{display:block}
   .tblbox[data-overflow="1"] + .tblhint{display:block}
   th,td{padding:.4rem .5rem}
@@ -361,7 +391,7 @@ footer a{color:var(--acc)}
   nav.main{display:none}
   header.site{background:#fff;color:#111;padding:0 0 .6rem;overflow:visible}
   header.site::after{display:none}
-  .tblbox::after{display:none}
+  .tblwrap{-webkit-mask-image:none;mask-image:none}
   header.site h1{color:#111}
   header.site p{color:#444}
   header.site a{color:#20509e}
