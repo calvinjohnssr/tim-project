@@ -1,7 +1,7 @@
 {
  "section": "AI Section — Markdown Source Library",
  "description": "The Markdown (and as-received text) sources of the whole Tim Project: every fact-check report, every model, the full reference library, the D2/D3 run records, and Tim's own documents exactly as received. Statuses are part of the record — a file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel-withdrawn must never be quoted as operative.",
- "generated": "2026-12-19",
+ "generated": "2026-12-20T01:33:17Z",
  "hosts": [
   "https://tim-project.pages.dev/ai/",
   "https://calvinjohnssr.github.io/tim-project/ai/"
@@ -1063,8 +1063,8 @@
    "status_label": "Operative",
    "description": "The parent browser session's live rendered inspection of the redesigned site at 540 px (Dec 19, 2026): NOT CLEAN at narrow width — eight defects filed (wide-table containment, chart label clipping/legibility, search filter alignment and header decoration, glossary alignment), the S8 chart data question resolved by source check against the filed record, clean pages listed, wide width untested and unclaimed, and the narrow-width re-inspection named as the closing step.",
    "source": "tim-project/reference/sprint-round6-rendered-inspection-record-2026-12-19.md",
-   "bytes": 15296,
-   "sha256": "a32579f16023b6727f3f1df0dc76fc4e65c1d3f57c20c2ed445396c635cfb04e"
+   "bytes": 24436,
+   "sha256": "dc4c14f479501d7e37cd0d3733278f38f1c8d3befb788a1e5e5339181bb3dc73"
   },
   {
    "path": "reference/sweep/deeper-pass-computations-output.txt",
@@ -1327,8 +1327,8 @@
    "status_label": "Operative",
    "description": "The website design register: the site's history as built, the six-round development sprint, and numbered design proposals D-T01…D-T10 (each with its filed data source or a BLOCKED-ON-DATA mark). Major redesigns require Calvin's approval. Filed Dec 19, 2026.",
    "source": "registers/design-change-register.md",
-   "bytes": 49363,
-   "sha256": "2ddfe11021abe2f58c506fc938c31a66c26ea408f0380f3679fec143efe2470f"
+   "bytes": 54628,
+   "sha256": "cf1df2b24182e641e8b1348a06df3474282d04448af82c1827c3087e7d96681a"
   },
   {
    "path": "registers/methodology-register.md",
