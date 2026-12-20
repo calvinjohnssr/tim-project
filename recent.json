@@ -1,9 +1,16 @@
 {
  "window_hours": 24,
  "timezone": "America/Chicago",
- "generated": "2026-12-20T01:45:00-06:00",
+ "generated": "2026-12-20T07:30:00-06:00",
  "note": "Rolling feed for the 'Last 24 Hours' section of index.html. Maintainers (per-task site updates and the daily updater): PREPEND each new completed-task post to 'entries' (newest first) and refresh 'generated'. Each entry: ts = ISO 8601 with offset (America/Chicago, -06:00 in CST / -05:00 in CDT), kind = short label (Report sent / Paper received / Study sent / Model sent / Run update / Site / Correction), title, text = one line, href = site-relative link (or absolute URL for off-site milestones). Do NOT prune old entries on a schedule: index.html filters to the trailing 24 hours in the browser at view time, so the section self-resets between deploys; pruning is only file hygiene. ai.html carries a static snapshot of this feed, labelled with its as-of time, refreshed on the same updates.",
  "entries": [
+  {
+   "ts": "2026-12-20T07:30:00-06:00",
+   "kind": "Site",
+   "title": "Six-round development register filed — infrastructure evaluated against Calvin's six-round framework",
+   "href": "ai/reference/six-round-development-register-2026-12-20.md",
+   "text": "Filed (Dec 20, 2026): the development register from Calvin's Six-Round Development Directive — every round of the existing site and research infrastructure graded IN PLACE / PARTIAL / OPEN with evidence cited, and a nine-item execution order. Round 5's six visual narratives stand substantially met; Round 4 (parameter-adjustable scientific interactives) is the principal build frontier; the sharing/discovery kit heads the queue. ChatGPT's independent verification challenges are on the challenge register as CG-DEV-001…005 (31 rows, all five OPEN). Register SHA-256 f25c59b5…e73."
+  },
   {
    "ts": "2026-12-20T01:35:00-06:00",
    "kind": "Report filed",

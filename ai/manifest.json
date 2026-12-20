@@ -8,13 +8,13 @@
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 270,
+  "total": 271,
   "tim": 40,
-  "Muse": 230,
+  "Muse": 231,
   "by_area": {
    "comms": 2,
    "models": 17,
-   "reference": 94,
+   "reference": 95,
    "registers": 11,
    "reports": 91,
    "runs": 15,
@@ -3261,6 +3261,18 @@
    "source": "friend-paper-udo-eft-v243/source-udo-eft-v24-3.txt",
    "bytes": 17626,
    "sha256": "6bdd035f2a74f94616fb9beb0255149b9d4cd05ed94fa89affaf87bbb3256059"
+  },
+  {
+   "path": "reference/six-round-development-register-2026-12-20.md",
+   "title": "Six-Round Development Register — TIM Project Website & Research Infrastructure (Dec 20, 2026)",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "The development register established under Calvin's Six-Round Development Directive (Dec 20, 2026): the existing TIM infrastructure evaluated round by round against the six-round framework (architecture foundations; interactive dashboard; search & discovery; interactive scientific exploration; evidence presentation & visual storytelling; QA, verification & publication) — what is IN PLACE, PARTIAL or OPEN, with evidence cited per item and a consolidated nine-item execution order. Methodology only is shared with Calvin's other project; no content transferred. ChatGPT's independent verification response is filed as challenge-register rows CG-DEV-001…005 (all OPEN). SHA-256 f25c59b5…e73.",
+   "source": "reference/six-round-development-register-2026-12-20.md",
+   "bytes": 22748,
+   "sha256": "f25c59b5061ecfe7b54c6a925c8e9493b083d1790c00ab014aee159058c90e73"
   }
  ]
 }
