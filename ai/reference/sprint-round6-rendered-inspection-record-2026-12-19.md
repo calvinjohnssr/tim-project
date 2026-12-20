@@ -180,3 +180,37 @@ Shipped through the Round 1 pipeline (`sprint_ship.py`): build gate PASS (valida
 The parent session's **fourth narrow-width device re-inspection** is the closing step. This pass does **not** claim the phone-width rendering is fixed: the fault lived only in the device WebKit, the mask is gone, and the tables are now the plainest possible construction — but only the device render is the verdict. **Wide width remains uninspected and unclaimed.**
 
 *Fourth fix pass filed Dec 20, 2026.*
+
+---
+
+## Fourth device re-inspection (Dec 19, 2026, ~20:49–20:52 CST) — fix-pass-4 disposition VERIFIED; one residual defect
+
+Rendered inspection by the parent session in the device browser (540 px, device WebKit, Cloudflare host, cache-busted loads), following the fourth fix pass.
+
+- **The main defect is FIXED — the fourth-pass disposition is verified in the target engine.** The D3 status table, the D2 evidence table, and the S₈ table now **paint visibly on first load** at 540 px — no black rectangles, no drag needed. The wide tables cut **sharp at the right edge** (the fade is abandoned by design and stays abandoned). Captions are fully readable above their tables. The "Table scrolls sideways" hints are visible below the three overflowing tables, and **correctly absent** below the non-overflowing Visual 4 table (the `data-overflow` discrimination works as designed).
+- **RESIDUAL DEFECT — the S₈ table's Anchor column.** In the S₈ table, the Anchor column renders as an **empty dark rectangle for 9 of 10 rows**: the page data contains anchor text for those rows (e.g. "Survey measurement, as filed in the project benchmark") but no anchor text is painted in the visible part of the column. Only the last row (MF-1 0.740, "MF-1 fiducial point (log₁₀ n = 6)") paints. The defect is specific to this column of this table; every other cell of the three wide tables paints.
+
+*Fourth re-inspection filed Dec 19, 2026. The residual defect is worked as the fifth fix pass; its disposition is appended below. The closing verification remains a further device re-inspection — this record does not claim phone-width closure.*
+
+---
+
+## Fifth fix pass (Dec 19, 2026) — the S₈ table's Anchor column: numeric formatting on a prose column
+
+**Root cause — named from the code, not guessed.** Three facts combine:
+
+1. **The generator's blanket suffix rule.** `site-tools/sprint_gen.py::data_table()` applies `class=n` to **every** column with index ≥ `numeric_from`. The S₈ table is built with the default `numeric_from=1` on three columns — [Value, S₈, Anchor] — so the prose **Anchor column (index 2) inherits `class=n`**; only the S₈ column was meant to be numeric. (The sibling tables escape by construction: the D3 table call passes `numeric_from=99`, so no cell carries the class.)
+2. **What `class=n` means on these pages.** Numeric formatting: the dashboard's own `table.data` style block sets `td.n, th.n {text-align:right; font-variant-numeric:tabular-nums}`, and `theme.css` sets `td.n {white-space:nowrap}`.
+3. **The geometry that follows.** The Anchor column's width is set by its longest cell — the MF-1 0.740 row's ~183-character anchor, unbreakable under `nowrap`. Every other row's anchor is a single right-aligned line inside that column, so its text sits at the column's **far right end**. Measured on the pre-fix tree (Chromium, 540 px viewport, the same layout arithmetic): the `.tblwrap` viewport spans x = 15–525; the Anchor column spans x = 207–1148 (941 px wide); row 1's anchor text occupies x = 709–1137 and row 2's x = 811–1137 — **both start beyond the visible right edge (525)**, so the visible strip of the column is empty cell background: the dark rectangle the device inspection reported. The last row's text spans the full column width, reaches the column's left edge, and paints — exactly the one row the inspection saw.
+
+**Fix.** The Anchor column is prose and is now formatted as prose:
+
+- **`dashboard.html`:** `class=n` removed from the Anchor header cell and from all 10 Anchor body cells of the S₈ table. The S₈ value cells keep `class=n` (they are numeric; right-aligned tabular figures are correct there). No other table touched; **no mask rule reintroduced** — the fade stays abandoned.
+- **`site-tools/sprint_gen.py` (durability):** `data_table()` gains an exact `numeric_cols={...}` parameter (the suffix rule remains for genuinely all-numeric-tail tables), and the S₈ call passes `numeric_cols={1}` — regeneration now reproduces the fixed markup instead of reintroducing the defect. The helper's docstring records the mechanism.
+
+**Local verification (Chromium, 540×1097, fixed tree).** All 10 Anchor cells now compute `text-align:left`, `white-space:normal`, no class; the Anchor column is 309 px wide starting at x = 214, and **every row's anchor text starts at x = 224** (the column's left edge + padding) and wraps inside the column — all ten text rects lie within the visible scroller. The S₈ table's scroller no longer overflows at 540 px in Chromium (scroll width = client width = 508): the prose wraps, so the table fits. A consequence to read correctly at the next inspection: if the device agrees the table fits, the "Table scrolls sideways" hint under **this** table will correctly not show (the `data-overflow` discrimination doing its job), while the D3 and D2 tables — still overflowing — keep theirs. Chromium is not the failing engine; this establishes the mechanism and that the text now paints in the visible strip, not the device verdict.
+
+**Latent instances — recorded, deliberately not changed by this pass.** The same suffix rule puts `class=n` on two other prose columns: the D2 evidence table's "Reading under the Amendment 2 claim ladder" column (`ev_table`, generator line ~316, default `numeric_from=1`) and the reproduce page's priors-table "Notes" column (line ~1006). The fourth re-inspection verified the D2 table painting visibly at 540 px (its reading column's longest cell is shorter, so the effect is milder), and the priors table has not been device-inspected. They are flagged here for the fifth device re-inspection to check specifically; changing them in this pass would have shipped unverified changes to surfaces just verified.
+
+**Closing step — still open (fifth).** The parent session's **fifth narrow-width device re-inspection** is the closing step for this defect. This pass does **not** claim the phone-width rendering is fixed. Wide width remains uninspected and unclaimed.
+
+*Fifth fix pass filed Dec 19, 2026. Ship outcome appended below.*
