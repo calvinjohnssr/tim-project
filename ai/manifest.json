@@ -1,20 +1,20 @@
 {
  "section": "AI Section — Markdown Source Library",
  "description": "The Markdown (and as-received text) sources of the whole Tim Project: every fact-check report, every model, the full reference library, the D2/D3 run records, and Tim's own documents exactly as received. Statuses are part of the record — a file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel-withdrawn must never be quoted as operative.",
- "generated": "2026-12-20T01:39:54Z",
+ "generated": "2026-12-19",
  "hosts": [
   "https://tim-project.pages.dev/ai/",
   "https://calvinjohnssr.github.io/tim-project/ai/"
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 239,
+  "total": 242,
   "tim": 30,
-  "Muse": 209,
+  "Muse": 212,
   "by_area": {
    "comms": 2,
    "models": 17,
-   "reference": 86,
+   "reference": 89,
    "registers": 11,
    "reports": 78,
    "runs": 15,
@@ -751,8 +751,8 @@
    "status_label": "Operative",
    "description": "Point-by-point extraction of the D2 stack from growth-run/code/stage5.py (ChatGPT Round 6 S8): 13 DESI DR2 BAO observables with per-bin 2x2 covariances, 9 Pantheon+ bins (offsets vs the code's EdS H0=73 anchor, one sampled offset, diagonal errors), 4 fsigma8 points, 3 S8 values; priors, the internal Aubourg r_d, and covariance AS IMPLEMENTED. Header disclosure: the historical D2 likelihood is NOT fully source-locked; per-point fsigma8 survey provenance and fiducial cosmology NOT RECORDED; obligation D2-PROV-1 (source-table diff + independence-sensitivity assessment) registered as future work. No D2 number re-issued.",
    "source": "ai/reference/d2-observational-provenance-2026-12-19.md",
-   "bytes": 13957,
-   "sha256": "b9d6384414136e44881b713da913af139d8f3e60fc296351fc04770ef1f45265"
+   "bytes": 16836,
+   "sha256": "7b37fb20c63b4188c30d927449f45173cbcc3cc19f7f94b0977d784b1f93cb6d"
   },
   {
    "path": "reference/d3-status-reconciliation-2026-12-19.md",
@@ -1267,8 +1267,8 @@
    "status_label": "Operative",
    "description": "Challenges issued and received: V-001, the CG series (incl. the CG-004 sigma_8 challenge that corrected this record), ASSIGN-2026-0001, MUSE-001, and the D3 Stage A NO-GO, each with its outcome. Extracted Dec 19, 2026.",
    "source": "ai/registers/challenge-register.md",
-   "bytes": 38903,
-   "sha256": "f883d56040cbe1db2bb6be103fbfab2ab3cb42d56bcfda13c24c26d0a30078f5"
+   "bytes": 40765,
+   "sha256": "baade78afbc82c31f8ec8703663d6de89443639f756d5e6ebf90ab09c8c60a45"
   },
   {
    "path": "registers/claim-register.md",
@@ -2889,6 +2889,42 @@
    "source": "ai/reference/coordination-response-round9-2026-12-19.md",
    "bytes": 13527,
    "sha256": "6d993ea17c6195bc0475fd7cce70ae4a5a01493e71baf35c123c922c8a6e870b"
+  },
+  {
+   "path": "reference/cg-d2-002-source-tracing-2026-12-19.md",
+   "title": "CG-D2-002 Source Tracing — the nine D2 supernova bins against the Pantheon+ release",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "D2-PROV-1 steps 1–3 executed for the SN leg. The nine inline SN_BINS triples are identical to Nguyen 2026 (arXiv:2608.00806) Table D.1 (pre-ABC) at printed precision, and the table is reproduced from the official Pantheon+SH0ES release (pinned commit 82af1443) by its stated construction: zHD bins [0,0.1,…,0.7,1.0,2.3), per-SN offsets vs the EdS H0=73 anchor, STAT+SYS-diagonal inverse-variance weights, MU_SH0ES. Counts exact 9/9; <z> traced 9/9 within rounding; <Dmu> traced 6/9, partially traced bins 2/3/5 (+0.0012/+0.0012/+0.0007 mag); sigma traced 9/9 as the diagonal-only inverse-variance error — the original covariance was discarded at the compression stage itself (full-covariance errors ~10–45% larger per bin, diagnostic). No redshift-dependent transformation error. Step-7 control: filed SN chi2 at all four base-mode MAPs reproduces from the inline constants at difference 0.00e+00. Steps 4–6, 8–10 remain open; no D2 number re-issued.",
+   "source": "ai/reference/cg-d2-002-source-tracing-2026-12-19.md",
+   "bytes": 13295,
+   "sha256": "73246aecd4ac81eb8553699a27103ba2be80d11df20d2fd099194a406d70e6fd"
+  },
+  {
+   "path": "reference/pantheonplus-acquisition-note-2026-12-19.md",
+   "title": "Pantheon+ Source Acquisition Note — D2-PROV-1 steps 1–2",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Human-readable acquisition record for the official Pantheon+SH0ES DataRelease at pinned commit 82af1443540fa9e046c317545c9b93cbbad573f8: source location, revision identity, the acquired likelihood-relevant files (distance table + STAT+SYS and STATONLY covariances + release documentation), the absence of any official binned product in the release, the full table schema, the documented redshift conventions (zHD is the distance/binning redshift), and the covariance format, dimensions (1701x1701) and ordering. The repository carries no LICENSE file; the release names Brout et al. 2022 (arXiv:2202.04077) and Riess et al. 2022 (arXiv:2112.04510) as the data source.",
+   "source": "ai/reference/pantheonplus-acquisition-note-2026-12-19.md",
+   "bytes": 6017,
+   "sha256": "abcadaa5c15f11d4d98f2a173cc69baf91af7fd0b5eb8f13c4c14d6fa8e2649d"
+  },
+  {
+   "path": "reference/pantheonplus-source-lock-2026-12-19.json",
+   "title": "Pantheon+ Source Lock — immutable identities of the acquired release files",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "SOURCES-style lock file for D2-PROV-1 steps 1–2: repository, pinned commit 82af1443540fa9e046c317545c9b93cbbad573f8, and per-file git blob SHA-1, byte size, SHA-256 and role for the seven acquired release files, plus the captured Nguyen 2026 (arXiv:2608.00806v2) abstract and full-text copies with their SHA-256 hashes. Licence recorded as filed: no LICENSE file in the repository at the pinned commit.",
+   "source": "ai/reference/pantheonplus-source-lock-2026-12-19.json",
+   "bytes": 4534,
+   "sha256": "5516bd72df641960cf99b192ce3d670dd811c4fa2ce0fb022508adb48055e6b7"
   }
  ]
 }
