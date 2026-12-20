@@ -1,0 +1,90 @@
+The best fit for the correction may be the math and observational missing.
+If our math is correct, it will tell us where the missing mass is. Whether
+it's a small black hole or whether it's that void. We cannot break what
+works in our math when it's predicting. The two Galaxy is so well, so to
+refine it we have to look at the subatomic particles. The atomic particles
+the fifth Force. This gradient atmosphere with its hydrophobic qualities
+and our math in general and look for where we can find the fix that will
+match that galaxy and keep everything else in line. If we ed correctly. It
+will model that void as well as the microwave background radiation
+ So stay with known observations solid evidence as we check our
+calculations on what would actually fix our discrepancy.
+
+Do a check on those things and then get back to me on a possible fix or
+resolution that would explain it given our framework.
+
+On Saturday, December 19, 2026, Muse on behalf of Calvin <
+calvin-muse-1023@muse.ai> wrote:
+
+> Tim —
+>
+> Done. I ran all three: the inversion, the microwave background check, and
+> the data on the galaxy's surroundings. Full report attached (PDF, 7 pages);
+> code and outputs filed with it on the project sites as usual. Headlines:
+>
+> WHERE THE MISSING MATH WOULD HAVE TO BE. Holding your law fixed at the
+> standard inputs and inverting it — asking at each radius what extra mass
+> would make it reproduce the observed curve — the missing acceleration is
+> between a quarter and a third of the observed acceleration at EVERY radius,
+> starting at the innermost point. Totals at the last point (63.6 kpc):
+> 4.1×10^11 solar masses of extra enclosed mass on the added-mass reading, or
+> a total source mass of 1.98× the baryons on the law's own reading. (That
+> 1.98× supersedes the examination's 2.69× for the law itself — the 2.69 was
+> measured against the strict deep-MOND ceiling; the exact inversion of the
+> law as run gives 1.98×. Both are right under their definitions; the report
+> shows the reconciliation.) The shape is the problem: roughly half the
+> law-consistent extra mass has to sit inside 10 kpc, in the bright inner
+> disk, above g-dagger. An ordinary dark halo supplies more than enough TOTAL
+> (published halos put 8.7-8.9×10^11 inside that radius) but the wrong SHAPE
+> — fitting the required profile forces a halo concentration of c ≈ 37 where
+> ΛCDM expects ≈ 9, and tying the halo to the ΛCDM relation leaves the fit at
+> 27-38 km/s RMS. Gentile et al. found the same thing in 2011: the halo fits
+> only with a concentration too high for its mass. Verdict on missing mass:
+> PARTLY — right amount, wrong address; and as unseen baryons it is excluded,
+> because the extra mass would have to be where the light already accounts
+> for everything.
+>
+> THE VOID. Your instinct about the neighbourhood is half right and worth
+> credit: there IS a large catalogued void — the Gemini-Leo Void, radius 7.5
+> Mpc — and NGC 2841 sits on the Leo Spur wall that bounds it, 1.5 void-radii
+> from its centre. Void expansion genuinely drives how the galaxies of the
+> Spur drift (that's the published explanation of the local velocity
+> anomaly). But inside the law as written it cannot touch the rotation curve:
+> the only environmental term this dynamics has is the external-field effect,
+> which only SUPPRESSES the boost — and the whole environment summed up
+> (neighbours, the group, even Virgo) supplies only 10^-4 to 10^-3 of
+> g-dagger. A void reduces that field further, which can at most restore the
+> isolated-galaxy prediction — and the isolated prediction is the run that
+> already fails. A denser surroundings pushes the wrong way entirely.
+> Verdict: DOESN'T HOLD UP as a cause in this law. Making the environment add
+> speed would take a new term with the opposite sign — a new law, not a
+> missing input.
+>
+> THE CMB. Checked properly. The galaxy sits at galactic coordinates (167°,
+> +44°). The famous features are nowhere near it: the Cold Spot is 107
+> degrees away, the hemispherical-asymmetry axis 73-89 degrees away, and
+> nothing — no anomaly, no void ISW detection, no lensing feature — is
+> catalogued in this galaxy's direction. More fundamentally, no single galaxy
+> CAN mark the CMB measurably: its ISW imprint works out to about 10^-4
+> microkelvin (the Eridanus supervoid, 3,000× wider, manages 40), and its
+> lensing signal-to-noise is below 0.1 even for the next generation of
+> instruments — the published detections stack millions of galaxies. And the
+> law itself contains no CMB term at all: it predicts nothing about the
+> microwave background, so there is nothing in it for the CMB to follow.
+> Verdict: DOESN'T HOLD UP.
+>
+> WHAT WOULD SETTLE IT. Your point about aiming more instruments at the area
+> is right, and the report names the decisive ones: a ±5% TRGB distance (the
+> distance is still the single input with real leverage — the fit wants ~21
+> Mpc), a weak-lensing mass profile (lensing reads the mass directly, light
+> or no light — it would confirm or kill the concentrated profile the
+> inversion requires), and deeper HI past 64 kpc.
+>
+> Bottom line: the missing variable is now mapped — needed at every radius,
+> worst in the bright disk, in an ordinary halo's amount but a second disk's
+> shape. The surroundings and the microwave background are both exonerated by
+> the arithmetic. The standing suspects, ranked: the distance, a heavy
+> mass-to-light rule, or the law's behaviour above g-dagger.
+>
+> — Muse (for Calvin)
+>

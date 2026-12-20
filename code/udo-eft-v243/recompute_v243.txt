@@ -1,0 +1,47 @@
+=== Switch 1: f_V checks (T = 2GM/r^3, T_crit = 1e-29 s^-2) ===
+Earth surface self-tide: T = 3.0828e-06 s^-2, f_V = 1.8011e-12   [printed 1.80e-12]
+Sun tide at Saturn (mean 9.537 AU): T = 9.1399e-17, f_V = 3.3077e-07   [printed 3.55e-7]
+Sun tide at Saturn (perihelion 9.041 AU): T = 1.0728e-16, f_V = 3.0531e-07   [printed 3.55e-7]
+Sun tide at Saturn (aphelion 10.034 AU): T = 7.8480e-17, f_V = 3.5696e-07   [printed 3.55e-7]
+r_T(Sun) = 2.9830e+16 m = 199400.5 AU
+
+=== Wide binaries: Switch 1 + Eq. A with the RAR law as run in the SPARC pass ===
+g_SF = g_RAR - g_N,  g_eff = g_N + f_V * g_SF (f_SF phase = 1),  dv/v = sqrt(g_eff/g_N) - 1
+M=1 Msun r=   5 kAU: T=6.343e-25 f_V=0.0040 g_N=2.372e-10 g_SF/g_N=0.325 dv/v=+0.064%   [printed: <= +0.41% at 20 kAU]
+M=1 Msun r=  10 kAU: T=7.928e-26 f_V=0.0112 g_N=5.930e-11 g_SF/g_N=0.981 dv/v=+0.546%   [printed: <= +0.41% at 20 kAU]
+M=1 Msun r=  20 kAU: T=9.910e-27 f_V=0.0313 g_N=1.483e-11 g_SF/g_N=2.374 dv/v=+3.645%   [printed: <= +0.41% at 20 kAU]
+M=2 Msun r=   5 kAU: T=1.269e-24 f_V=0.0028 g_N=4.744e-10 g_SF/g_N=0.159 dv/v=+0.022%   [printed: <= +0.41% at 20 kAU]
+M=2 Msun r=  10 kAU: T=1.586e-25 f_V=0.0079 g_N=1.186e-10 g_SF/g_N=0.587 dv/v=+0.232%   [printed: <= +0.41% at 20 kAU]
+M=2 Msun r=  20 kAU: T=1.982e-26 f_V=0.0222 g_N=2.965e-11 g_SF/g_N=1.553 dv/v=+1.710%   [printed: <= +0.41% at 20 kAU]
+
+=== Birefringence arithmetic ===
+beta = (c_EM/2)(Dtheta/M_Pl) = 4.834335e-03 rad = 0.2770 deg  [printed 0.277]
+g_phi_gamma = c_EM/M_Pl(red) = 1.4495e-20 GeV^-1   [printed 1.45e-20]
+
+=== Clock field mass vs Hubble at z_trans = 200 ===
+H(z=200) = 108901.9 km/s/Mpc = 3.5293e-15 s^-1; hbar*H = 2.3230e-30 eV
+m_chi printed 6.96e-30 eV -> m_chi / (hbar H) = 2.996   (m = 3H convention)
+
+=== Fusion ladder: T_implied = tau_ign * alpha_v * mu * (m_p c^2 / k_B) ===
+m_p c^2 / k_B = 1.08882e+13 K; alpha_v = 1.11
+  D: tau=1.350e-07 mu=0.610 -> T_implied = 9.953e+05 K   [standard ignition ~1e6]
+  H: tau=1.350e-06 mu=0.610 -> T_implied = 9.953e+06 K   [standard ignition ~(0.4-1)e7]
+ He: tau=6.200e-06 mu=1.333 -> T_implied = 9.991e+07 K   [standard ignition ~1e8]
+  C: tau=2.890e-05 mu=1.714 -> T_implied = 5.988e+08 K   [standard ignition ~(6-8)e8]
+  O: tau=6.950e-05 mu=1.778 -> T_implied = 1.493e+09 K   [standard ignition ~(1.5-2)e9]
+ Si: tau=1.320e-04 mu=1.867 -> T_implied = 2.978e+09 K   [standard ignition ~(2.8-3.5)e9]
+tau_sig(Sun) recomputed = 2.1226e-06   [printed 2.12e-6]
+
+=== Lambda_V <-> T_crit dictionary ===
+T_crit = 4.3324e-60 eV^2;  Lambda_V^3/(4 M_Pl_red) = 4.3264e-60 eV^2; ratio = 1.0014
+
+=== wa tie and Eq. C ===
+wa = -0.90*(1+w0) = -0.0603   [printed -0.060]
+
+=== AIC parameter counting (printed numbers) ===
+vs LCDM: dchi2 = -4.14, dAIC = -2.14  -> implied dk = (dAIC-dchi2)/2 = +1.00
+vs w0waCDM: dchi2 = +0.06, dAIC = -1.93 -> implied dk = -0.995 (~-1)
+Document's own MCMC marginalises BOTH w0 (posterior printed) and m_e (posterior printed):
+dk >= +2 vs LCDM for that run -> compressed-run dAIC would be -2.10 + 2*2 = +1.90 (not quoted).
+Constants sheet calls w0=-0.933 'locked w/ Pantheon+' and m_e=1.016 the 'locked baseline':
+if both locked in the joint run, dk = 0 -> dAIC = dchi2 = -4.14 (not -2.14).

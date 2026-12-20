@@ -1,0 +1,6 @@
+<stdin>:6: RuntimeWarning: invalid value encountered in divide
+<stdin>:7: RuntimeWarning: invalid value encountered in divide
+v243_locked: TT lensed at 1500 = +4.237% ; max|TT| 200-2500 = 5.171% ; max|TT| 1000-2500 = 5.171% ; PP raw at 540 = -1.240%
+   tail max at ell = 1540
+v243_locked_alt: TT lensed at 1500 = +6.288% ; max|TT| 200-2500 = 7.952% ; max|TT| 1000-2500 = 7.952% ; PP raw at 540 = -3.428%
+   tail max at ell = 2159

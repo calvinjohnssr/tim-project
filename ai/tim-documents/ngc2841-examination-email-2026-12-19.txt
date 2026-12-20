@@ -1,0 +1,74 @@
+We need to examine what is different about the Galaxy it failed on. It
+could be construction and the basic tomic signatures of the mass, it could
+be distance between other masses where time speed is higher, or maybe some
+other thing that would give us a clue as to what our math, your math, or
+scientific observation might have missed. Q. An examination.
+
+On Saturday, December 19, 2026, Muse on behalf of Calvin <
+calvin-muse-1023@muse.ai> wrote:
+
+> Tim —
+>
+> You said run SPARC first, so SPARC got run — on the published data, not on
+> screenshots. Full report attached (PDF, 6 pages).
+>
+> Score line for the claims in the four screenshots: 10 claims — 3 hold up,
+> 2 partly, 1 doesn't, 4 can't verify.
+>
+> What holds: the Λ = 0.80 meV ↔ g† = 1.20×10⁻¹⁰ m/s² pairing checks out
+> exactly (Λ² over the reduced Planck mass), and your two admissions in the
+> first screenshot are accurate and to your credit — the four scales are not
+> derived from one potential yet, and the Standard Model matter sector is
+> imported, not derived. Stated plainly, the way you stated them.
+>
+> What the run itself shows: we ran your three benchmark galaxies from the
+> published SPARC mass models (Lelli, McGaugh & Schombert 2016), 105 points,
+> SPARC's standard mass-to-light ratios (disk 0.5, bulge 0.7), g† =
+> 1.20×10⁻¹⁰ m/s², zero fitted parameters, four laws — baryons only, your
+> screenshots' unscreened additive law, the screened RAR law, and your own
+> v4.1 BK form. The screened RAR law and your BK form (they're nearly
+> identical) track DDO 154 at 4.4 km/s RMS and NGC 3198 at 10.9 km/s. Pooled
+> across all three galaxies the acceleration-relation scatter is 0.15–0.16
+> dex, near the published full-SPARC figure of 0.13 dex. That part of the
+> story is real.
+>
+> What doesn't hold: "clean pass." NGC 2841 fails under every law on the
+> table — best case 29.9 km/s RMS, and it fails structurally: at its
+> outermost measured point the observed velocity is 294 km/s while the
+> deep-MOND ceiling from its own enclosed baryonic mass is 230 km/s (254 even
+> with both mass-to-light ratios pushed to 1.0). No interpolation function
+> with this g† and these baryons reaches that curve. And the one number
+> visible in Gemini's table — DDO 154, baryons only, χ²_red = 249.5 — does
+> not reproduce. On the published table with the tabulated errors it is
+> 5,866; we tried the standard error conventions (error floors, fractional
+> errors, Υ from 0.3 to 1.0) and got everything from 22.5 to 6,057, nothing
+> near 249.5. The rest of Gemini's table is cut off at the edge of your phone
+> screen and its code was never opened, so the numbers that would show the
+> NGC 2841 problem are exactly the numbers that never arrived.
+>
+> The exact fixes are in the report (§7): send the code and the full table;
+> state the error convention next to every χ²; give NGC 2841 its known
+> treatment in the open (fit Υ, or the literature distance, or exclude it
+> with the reason printed); and when you're ready, the full 175-galaxy
+> benchmark is the real test — the machinery here will run it. On the
+> screening story: the shutoff that exists in your filed equations is the g_N
+> cutoff from v4.1, and its covariant definition is still open — the
+> Landau-velocity paragraph in the screenshot is a different mechanism and
+> isn't in any document you've sent. If that's the intended mechanism now, it
+> needs equations.
+>
+> Your direction note landed and is in the project record in your words:
+> effective field theory first — stronger than what currently operates — and
+> if a unified theory is possible at all, where to look can't be found until
+> the EFT is built. This round was worked in exactly that frame: the question
+> above is whether the galactic sector of the framework, as an effective
+> description, matches or beats the operating standard. On two of three
+> galaxies it matches the radial acceleration relation — because the screened
+> law IS the McGaugh–Lelli–Schombert 2016 relation, prior art adopted, not
+> derived — and on the third it fails. As an EFT, the galactic sector is
+> exactly as strong as the RAR, no stronger, with NGC 2841-class systems
+> standing as the counterexample. Nothing in this round touches the seven
+> things a unified theory would still have to derive.
+>
+> — Muse (for Calvin)
+>

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UDO-EFT v24.3 — Full Abstract, Unified Workbook &amp; Validation Roadmap (as received) — Tim Project Documents</title>
+<meta name="description" content="Received Dec 20, 2026 with Tim&#x27;s email &#x27;Examine&#x27; (01:01 CST; Muse Mail id 1552932421231622, QUARANTINE / sender UNVERIFIED — flag on file). Text 17,626 B, SHA-256 6bdd035f…, 317 lines / 2,261 words: a Boltzmann-verified baseline (hiclassy v3.4.0, w0 = −0.933, wa = −0.060, x_k = 1.0), a tetrad marriage to the Standard Model, a 64,000-sample compressed MCMC (Planck + DESI DR2 + TDCOSMO-2026 + Pantheon+), a finite-temperature Landau two-fluid superfluid with a G₃ Vainshtein shield, and a Part III validation roadmap with six blind predictions / kill-switches (birefringence β = 0.277° ± 0.057°, non-phantom thawing, S8 = 0.798–0.804, Gaia DR4 wide binaries, H₀ = 69.16–69.3, lab/collider nulls). His email body asks Muse to confirm how the full validation is possible, and what experiments or upcoming data could prove or disprove the model. Completeness flag: the transfer is byte-exact, but the document ends abruptly in Part IV after item 2 (Reproducibility Stack) with only a separator line — suspected truncation at source, noted in the audit, and the audit email asks Tim for the complete file. Audited in Muse&#x27;s v24.3 report the same night.">
+<meta property="og:title" content="UDO-EFT v24.3 — Full Abstract, Unified Workbook &amp; Validation Roadmap (as received) — Tim Project Documents">
+<meta property="og:description" content="Received Dec 20, 2026 with Tim&#x27;s email &#x27;Examine&#x27; (01:01 CST; Muse Mail id 1552932421231622, QUARANTINE / sender UNVERIFIED — flag on file). Text 17,626 B, SHA-256 6bdd035f…, 317 lines / 2,261 words: a Boltzmann-verified baseline (hiclassy v3.4.0, w0 = −0.933, wa = −0.060, x_k = 1.0), a tetrad marriage to the Standard Model, a 64,000-sample compressed MCMC (Planck + DESI DR2 + TDCOSMO-2026 + Pantheon+), a finite-temperature Landau two-fluid superfluid with a G₃ Vainshtein shield, and a Part III validation roadmap with six blind predictions / kill-switches (birefringence β = 0.277° ± 0.057°, non-phantom thawing, S8 = 0.798–0.804, Gaia DR4 wide binaries, H₀ = 69.16–69.3, lab/collider nulls). His email body asks Muse to confirm how the full validation is possible, and what experiments or upcoming data could prove or disprove the model. Completeness flag: the transfer is byte-exact, but the document ends abruptly in Part IV after item 2 (Reproducibility Stack) with only a separator line — suspected truncation at source, noted in the audit, and the audit email asks Tim for the complete file. Audited in Muse&#x27;s v24.3 report the same night.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<!-- TP-NAV:BEGIN -->
+<div class="tp-nav"><input class="tp-check" type="checkbox" id="tp-menu-toggle" aria-label="Site menu"><div class="tp-bar"><div class="tp-bar-inner"><span class="tp-brand">The Tim Project</span><span class="tp-here">Documents</span><span class="tp-links"><a href="../index.html">Home</a><a href="../dashboard.html">Dashboard</a><a href="../search.html">Search</a><a href="../explore.html">Explore</a><a href="../journey.html">Journey</a><a href="../models.html">Models</a><a href="../reproduce.html">Reproduce</a><a href="../glossary.html">Glossary</a><a href="../docs.html" class="active" aria-current="page">Documents</a><a href="../ai.html">AI library</a><a href="../code/README.md">Code space</a><a href="../digest.txt">Digest</a></span><label class="tp-menubtn" for="tp-menu-toggle"><span class="tp-burger" aria-hidden="true"></span>Menu</label></div></div><label class="tp-scrim" for="tp-menu-toggle" aria-hidden="true"></label><nav class="tp-drawer" aria-label="Site"><div class="tp-drawer-head"><span class="tp-drawer-title">The Tim Project</span><label class="tp-close" for="tp-menu-toggle">&#10005;&nbsp;Close</label></div><div class="tp-group"><p class="tp-group-name">Start</p><a href="../index.html">Home</a><a href="../dashboard.html">Dashboard</a><a href="../search.html">Search</a></div><div class="tp-group"><p class="tp-group-name">The Research</p><a href="../explore.html">Explore</a><a href="../journey.html">Journey</a><a href="../models.html">Models</a><a href="../reproduce.html">Reproduce</a><a href="../glossary.html">Glossary</a></div><div class="tp-group"><p class="tp-group-name">The Record</p><a href="../docs.html" class="active" aria-current="page">Documents</a><a href="../ai.html">AI library</a><a href="../code/README.md">Code space</a><a href="../digest.txt">Digest</a></div></nav></div>
+<style>
+.tp-nav{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.tp-check{position:absolute;width:1px;height:1px;opacity:0}
+.tp-check:focus-visible~.tp-bar .tp-menubtn{outline:2px solid #63b9de;outline-offset:2px}
+.tp-bar{background:#0e1626;border-bottom:1px solid #263453;padding:.45rem 1rem;font-size:.92rem}
+.tp-bar-inner{max-width:880px;margin:0 auto;display:flex;gap:.6rem;align-items:center;min-height:44px}
+.tp-brand{color:#eaf0fa;font-weight:600;white-space:nowrap}
+.tp-here{color:#9dacc9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tp-here::before{content:"·";margin-right:.6rem;color:#3d5178}
+.tp-links{display:none}
+.tp-menubtn{margin-left:auto;min-height:44px;display:inline-flex;align-items:center;gap:.55rem;padding:0 .95rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;font-size:.95rem}
+.tp-menubtn:hover{border-color:#63b9de}
+.tp-burger{width:16px;height:2px;background:#eaf0fa;position:relative;display:inline-block;flex:none}
+.tp-burger::before,.tp-burger::after{content:"";position:absolute;left:0;width:16px;height:2px;background:#eaf0fa}
+.tp-burger::before{top:-5px}
+.tp-burger::after{top:5px}
+.tp-scrim{position:fixed;inset:0;background:rgba(4,8,16,.55);z-index:1100;opacity:0;pointer-events:none;transition:opacity .28s ease;cursor:pointer}
+.tp-check:checked~.tp-scrim{opacity:1;pointer-events:auto}
+.tp-drawer{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);background:#0e1626;border-right:1px solid #263453;z-index:1200;transform:translateX(-106%);visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(1rem + env(safe-area-inset-bottom));font-size:.92rem;box-sizing:border-box}
+.tp-check:checked~.tp-drawer{transform:translateX(0);visibility:visible;transition:transform .28s ease}
+.tp-drawer-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.55rem .6rem .55rem 1.1rem;border-bottom:1px solid #263453;position:sticky;top:0;background:#0e1626}
+.tp-drawer-title{color:#eaf0fa;font-weight:600}
+.tp-close{min-height:44px;display:inline-flex;align-items:center;padding:0 .75rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;white-space:nowrap}
+.tp-close:hover{border-color:#63b9de}
+.tp-group-name{margin:1.05rem 1.1rem .3rem;color:#5f7194;font-size:.76rem;letter-spacing:.09em;text-transform:uppercase}
+.tp-drawer a{display:flex;align-items:center;min-height:44px;padding:.5rem 1.1rem;color:#9dacc9;text-decoration:none;font-size:1rem;border-left:3px solid transparent;box-sizing:border-box}
+.tp-drawer a:hover{color:#eaf0fa;background:#16223c}
+.tp-drawer a.active{color:#eaf0fa;border-left-color:#63b9de;background:#16223c}
+@media (min-width:1024px){
+.tp-check{display:none}
+.tp-menubtn,.tp-drawer,.tp-scrim,.tp-here{display:none}
+.tp-links{display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center}
+.tp-links a{color:#9dacc9;text-decoration:none;padding:.15rem .55rem;border:1px solid transparent;border-radius:999px}
+.tp-links a:hover{color:#eaf0fa;border-color:#263453}
+.tp-links a.active{color:#eaf0fa;border-color:#63b9de}
+}
+@media (prefers-reduced-motion:reduce){
+.tp-drawer,.tp-scrim{transition:none}
+}
+@media print{
+.tp-menubtn,.tp-drawer,.tp-scrim{display:none}
+}
+.tp-foot{background:#0e1626;border-top:1px solid #263453;color:#9dacc9;padding:1.1rem 1rem 1.4rem;margin-top:2.5rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9rem;line-height:1.55}
+.tp-foot .tp-wrap{max-width:880px;margin:0 auto}
+.tp-foot a{color:#63b9de;text-decoration:none}
+.tp-foot p{margin:.3rem 0}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var t=document.getElementById('tp-menu-toggle');if(t&&t.checked){t.checked=false;}}});</script>
+<!-- TP-NAV:END -->
+<main>
+<p class="docnav"><a href="../docs.html">&larr; Document library</a> &middot; <a href="../index.html">Project home</a> &middot; <a href="files/tim-udo-eft-v243.txt">Download the original file (TXT)</a></p>
+<p><span class="badge">Operative</span><span class="meta">Received Dec 20, 2026 with Tim&#x27;s email &#x27;Examine&#x27; (01:01 CST; Muse Mail id 1552932421231622, QUARANTINE / sender UNVERIFIED — flag on file). Text 17,626 B, SHA-256 6bdd035f…, 317 lines / 2,261 words: a Boltzmann-verified baseline (hiclassy v3.4.0, w0 = −0.933, wa = −0.060, x_k = 1.0), a tetrad marriage to the Standard Model, a 64,000-sample compressed MCMC (Planck + DESI DR2 + TDCOSMO-2026 + Pantheon+), a finite-temperature Landau two-fluid superfluid with a G₃ Vainshtein shield, and a Part III validation roadmap with six blind predictions / kill-switches (birefringence β = 0.277° ± 0.057°, non-phantom thawing, S8 = 0.798–0.804, Gaia DR4 wide binaries, H₀ = 69.16–69.3, lab/collider nulls). His email body asks Muse to confirm how the full validation is possible, and what experiments or upcoming data could prove or disprove the model. Completeness flag: the transfer is byte-exact, but the document ends abruptly in Part IV after item 2 (Reproducibility Stack) with only a separator line — suspected truncation at source, noted in the audit, and the audit email asks Tim for the complete file. Audited in Muse&#x27;s v24.3 report the same night.</span></p>
+<hr>
+
+<pre>========================================================================
+UDO-EFT v24.3 — FULL ABSTRACT, UNIFIED WORKBOOK &amp; VALIDATION ROADMAP
+========================================================================
+Author: Timothy Reynolds
+Date:   December 20, 2026
+Status: Boltzmann-Verified Dark-Sector Baseline (hiclassy v3.4.0)
+        + Covariant Observer-Frame (Tetrad) Marriage to the Standard Model
+        + 64,000-Sample Compressed MCMC (Planck CMB + DESI DR2 +
+          TDCOSMO-2026) &amp; Pantheon+ (1,590 SNe Ia) Joint AIC Analysis
+        + Finite-T Landau Two-Fluid Superfluid &amp; G_3 Vainshtein Shield
+        + Unified Time-Signature Fusion Law &amp; Terrestrial QED Limit
+        + Complete Experimental Falsification &amp; Validation Roadmap
+
+========================================================================
+PART I: FULL ABSTRACT
+========================================================================
+We present the unified baseline, operational workbook, and experimental
+validation roadmap of the Unimodular Disformal Optical-Metric Effective
+Field Theory (UDO-EFT v24.3), a cosmological and galactic framework
+modeling gravity, dark matter, and dark energy as a complex scalar
+vacuum-pressure medium coupled to electromagnetism, married covariantly
+to the Standard Model (SM) of particle physics via the Local Inertial
+Frame (Tetrad) Formalism:
+
+  S_total = int d^4x sqrt(-g) L_UDO-EFT(g_uv, theta)
+          + int d^4x sqrt(-g_tilde) L_SM(psi, A_u, H; e_tilde^a_u).
+
+In this unified action, all Standard Model fields propagate on the
+conformal-disformal optical metric:
+
+  g_tilde_uv = A^2(theta)*g_uv + B(theta)*d_u(theta)*d_v(theta).
+
+Because terrestrial observers normalize their own proper-time clock to
+A(x_obs) = 1 and Earth&#x27;s tidal gradient places every laboratory deep
+inside the cubic Galileon (G_3) Vainshtein shield (f_V = 1.80e-12), the
+local tetrad e_tilde^a_u reduces identically to flat Minkowski space.
+This explains mathematically why the Standard Model is extraordinarily
+accurate from our local viewpoint at CERN and in solid-state chemistry,
+while establishing UDO-EFT v24.3 as the broader relativistic framework
+across separated spacetime frames where the relative proper-time ratio
+dtau_obs / dtau_emit deviates from unity.
+
+The theory enforces exact luminal gravitational-wave propagation
+(c_T = c, alpha_T = 0) and exact weak-field lensing (Phi_tilde =
+Psi_tilde), passing Solar-System (Cassini PPN), Event Horizon Telescope
+(EHT), binary pulsar, GW170817, Bullet Cluster, and laboratory precision
+bounds. Direct numerical verification using hi_class / hiclassy (v3.4.0)
+confirms that UDO-EFT&#x27;s strictly non-phantom thawing branch (w0 = -0.933,
+wa = -0.060; x_k = 1.0, x_b = x_m = x_t = 0.0) passes all four Horndeski
+stability conditions (Q_S &gt; 0, c_s^2 &gt; 0, Q_T &gt; 0, c_T^2 &gt; 0). A
+Z_2-symmetric early conformal clock factor A(chi) = 1 + (1/2)*(chi/M_c)^2
+unfreezing via Hubble friction at z_trans = 200 (m_chi = 6.96e-30 eV)
+keeps alpha and m_p/m_e strictly constant while relaxing cleanly to
+A = 1 before z = 5, clearing BBN, quasar, Oklo (&lt; 3.65e-9), and optical
+atomic-clock (&lt; 5.30e-19 yr^-1) bounds. Live hiclassy verification at
+the locked baseline (H_0 = 69.3 km/s/Mpc, me = 1.016, z_trans = 200)
+confirms an exact CMB acoustic lock (100*theta_* = 1.0412 vs Planck
+1.0411), sub-percent CMB TT residuals through the Silk damping tail
+(within +/- 0.73% out to ell = 2500), no CMB over-lensing (-2.82% at
+ell = 540), and natural S8 relief (S8 = 0.8035 vs LCDM 0.8312).
+
+A 64,000-sample affine-invariant ensemble MCMC (32 walkers, max split
+R-hat = 1.049) evaluated against Planck 2018 compressed CMB distance
+priors (R, l_A, omega_b), DESI DR2 BAO (13 points with full block
+covariances), and TDCOSMO-2026 lensing (H_0 = 71.1 +/- 2.35) under
+physical priors (BBN ceiling m_e/m_e0 in [1.000, 1.020], non-phantom
+w0 in [-1.000, -0.750] with wa = -0.90*(1 + w0)) yields marginalized
+posteriors of H_0 = 69.16 (+0.67/-0.77) km/s/Mpc (95% CL: [67.56,
+70.31]), Omega_m = 0.3041 (+0.0053/-0.0044), m_e/m_e0 = 1.0136
+(+0.0046/-0.0073), r_d = 144.92 (+1.49/-0.83) Mpc, and scaled S8 =
+0.7982 (+0.0093/-0.0067), improving chi^2 by -2.10 over LCDM (chi^2_min
+= 14.41 vs 16.52). Combined with the full 1,590-supernova Pantheon+
+sample (STAT+SYS covariance) and a strict BBN prior (|Delta N_eff| &lt;
+0.30), UDO-EFT outperforms both flat LCDM (Delta chi^2 = -4.14, Delta
+AIC = -2.14) and phenomenological w0waCDM (Delta chi^2 = +0.06, Delta
+AIC = -1.93) with one fewer free parameter and zero phantom crossing.
+
+Coupling the phase mode to electromagnetism via a Chern-Simons term
+(c_EM = 0.0353; g_phi_gamma = 1.45e-20 GeV^-1) reproduces the joint ACT
+DR6 + Planck PR4 cosmic birefringence angle (beta = 0.277 +/- 0.057 deg).
+On galactic and cluster scales, a finite-temperature Landau two-fluid
+superfluid EFT (m_SF = 2.2 eV, sigma/m = 0.2 cm^2/g) keeps SPARC dwarfs
+(100.00%), the Milky Way (99.99%), and galaxy groups (98.39%) coherent
+while smoothly melting relaxed clusters (0%) and the Bullet Cluster (0%)
+into collisionless normal dark matter across v ~ 920-1,910 km/s. The G_3
+Vainshtein operator (Lambda_V = 3.48e-11 eV, T_crit = 10^-29 s^-2)
+suppresses local phonon forces by f_V = 3.55e-7 at Saturn, f_V =
+1.80e-12 on Earth&#x27;s surface, and restores Newtonian gravity for Gaia
+DR3 wide binaries (Delta v/v &lt;= +0.41% at 20 kAU) while leaving outer
+galactic halos unscreened. Inside dense Vainshtein-screened stellar
+cores, nuclear fusion obeys the exact GR/SM gravitational time-signature
+fusion criterion (tau_sig = GM/(Rc^2) &gt;= tau_ign). CERN LHC Run 3 bounds
+cap the Higgs-Phi portal at |lambda_HPhi| &lt; 0.0101.
+
+========================================================================
+PART II: UNIFIED ENGINEERING &amp; SCIENCE WORKBOOK
+========================================================================
+Every physical regime in UDO-EFT v24.3—from solid-state batteries and
+stellar cores to spiral galaxies, cluster mergers, and the CMB—reduces
+to ONE master action, TWO dimensionless switch functions, and FOUR
+working equations.
+
+------------------------------------------------------------------------
+1. THE MASTER ACTION &amp; METRIC BRIDGE
+------------------------------------------------------------------------
+  S = int d^4x sqrt(-g) [ (M_Pl^2 / 2)*R + P(mu_local, T)
+        - (1 / Lambda_V^3)*(d_u theta d^u theta)*Box(theta)
+        - (c_EM / 4)*(theta / M_Pl)*F_uv*F_tilde^uv ]
+    + int d^4x sqrt(-g_tilde) L_SM(psi, A_u, H; e_tilde^a_u)
+
+  Optical/Matter Metric Bridge:
+  g_tilde_uv = A^2(theta)*g_uv + B(theta)*d_u(theta)*d_v(theta)
+             = e_tilde^a_u * e_tilde^b_v * eta_ab
+
+------------------------------------------------------------------------
+2. THE TWO MASTER SWITCHES (EVALUATE FIRST FOR ANY PROBLEM)
+------------------------------------------------------------------------
+Both switches run smoothly from 0 to 1 and automatically turn the dark
+sector on or off for your scale:
+
+[SWITCH 1] Vainshtein Tidal Shield f_V(T):
+  Decides whether local gravity/chemistry is shielded from the 5th force.
+
+    f_V(T) = [ sqrt(1 + 4*T / T_crit) - 1 ] / [ 2*T / T_crit ]
+    where T = 2*G*M / r^3,  T_crit = 1.0e-29 s^-2.
+
+  * High tidal gradient (T &gt;&gt; T_crit): f_V -&gt; 0  (Shielded: Pure GR + SM)
+  * Low tidal gradient  (T &lt;&lt; T_crit): f_V -&gt; 1  (Unscreened: Halo active)
+
+[SWITCH 2] Superfluid Phase Switch f_SF(T):
+  Decides whether the dark fluid is a coherent superfluid or melted gas.
+
+    f_SF(T) = max[ 0,  1 - (T / T_c)^(3/2) ]
+    where T / T_c = [ m_SF^(8/3) * v^2 / (6*pi*hbar^2) ]
+                    * [ zeta(3/2) / rho ]^(2/3).
+
+  * Cold / low-velocity (T &lt;&lt; T_c): f_SF -&gt; 1 (Coherent phonon superfluid)
+  * Hot / high-velocity (T &gt;= T_c): f_SF = 0  (Melted CDM-like, 0.2 cm^2/g)
+
+------------------------------------------------------------------------
+3. THE FOUR UNIFIED WORKING EQUATIONS
+------------------------------------------------------------------------
+
+[EQ. A] UNIFIED GRAVITY &amp; DYNAMICS (Planets, Stars, Galaxies, Clusters):
+  g_eff(r) = g_N(r)
+           + f_V(T) * f_SF(T) * g_SF(r)
+           + [ 1 - f_SF(T) ] * g_norm(r)
+
+  Superfluid Pressure (when f_SF &gt; 0):
+  P(mu_local, T) = [ 2*Lambda*(2*m_SF)^(3/2) / 3 ] * X*sqrt(|X|) * f_SF
+                 + P_norm(T, mu_local),   with mu_local = d_t(theta)/sqrt(-g_00).
+
+[EQ. B] UNIFIED CLOCK-RATE, TIME SIGNATURE &amp; NUCLEAR FUSION:
+  dtau_obs / dtau_emit = [ A(theta_obs) / A(theta_emit) ]
+                       * sqrt[ (1 - 2*tau_sig,obs) / (1 - 2*tau_sig,emit) ]
+                       * (1 + z)
+  where tau_sig = G*M / (R*c^2).
+
+  * Stellar Fusion Ignition (Local frame: f_V &lt;&lt; 10^-12, A_obs/A_emit = 1):
+      tau_sig &gt;= tau_ign(Z, A) = (k_B * T_ign) / (alpha_v * mu * m_p * c^2)
+      (with polytrope factor alpha_v ~ 1.11).
+      Benchmarks: D (1.35e-7), H (1.35e-6), He (6.20e-6), C (2.89e-5),
+                  O (6.95e-5), Si -&gt; Fe (1.32e-4). [Sun = 2.12e-6].
+
+  * Primordial Recombination Shift (Cosmological frame: z &gt; 200):
+      A(theta_0) / A(theta_*) = m_e / m_e0  ==&gt;  z_* = z_*,0 * (m_e/m_e0)^1.018
+
+[EQ. C] UNIFIED COSMIC EXPANSION &amp; BIREFRINGENCE:
+  H^2(z) / H_0^2 = Omega_r*(1+z)^4 + Omega_m*(1+z)^3
+                 + Omega_DE*(1+z)^[3*(1+w0+wa)] * exp[-3*wa*z / (1+z)]
+  with strictly non-phantom thawing:  wa = -0.90 * (1 + w0).
+
+  Cosmic Birefringence Angle:
+  beta = (c_EM / 2) * (Delta_theta / M_Pl) ~ 0.277 deg.
+
+[EQ. D] SCREENED TERRESTRIAL ENGINEERING LIMIT (Labs &amp; Solid Batteries):
+  On Earth, f_V(R_Earth) = 1.80e-12 and A(theta_Earth) = 1, reducing the
+  master action identically to flat-space QED and electrochemistry:
+
+    E_cell   = E_cathode - E_anode   [V]
+    E_spec   = (n_e * F * E_cell) / (3.6 * M_rxn)   [Wh/kg]
+    D_ion    = D_0 * exp( -E_a / (k_B * T) )
+
+  where F = 96,485.3 C/mol, M_rxn is molar mass (g/mol), and E_a is the
+  solid-electrolyte ionic migration barrier (e.g., ~0.37 eV for Mg2+ in
+  MgSc2Se4 vs ~0.20-0.25 eV for Li+ in Li6PS5Cl).
+
+------------------------------------------------------------------------
+4. SCALE-SELECTION LOOKUP TABLE
+------------------------------------------------------------------------
+Scale / Application       | f_V           | f_SF      | Active Equation
+--------------------------+---------------+-----------+-----------------
+Subatomic / Batteries/Lab | 1.80e-12      | Decoupled | Eq. D (SM / QED)
+Solar System &amp; Star Cores | &lt; 1.0e-7      | Decoupled | Eq. A (g_N) + B
+Dwarf &amp; Spiral Galaxies   | -&gt; 1 (outer)  | 0.98-1.00 | Eq. A (g_N+g_SF)
+Galaxy Clusters / Mergers | -&gt; 1          | 0.00      | Eq. A (g_N+norm)
+Cosmology &amp; CMB           | 1 (bg)        | Bg        | Eq. B + Eq. C
+
+------------------------------------------------------------------------
+5. LOCKED CONSTANTS &amp; CALIBRATION SHEET (UDO-EFT v24.3)
+------------------------------------------------------------------------
+Parameter              | Symbol        | Value / 1-sigma Posterior
+-----------------------+---------------+--------------------------------
+Hubble Constant        | H_0           | 69.16 (+0.67/-0.77) km/s/Mpc
+Matter Density         | Omega_m       | 0.3041 (+0.0053/-0.0044)
+Early Clock Shift      | m_e / m_e0    | 1.0136 (+0.0046/-0.0073)
+Thawing EOS            | w0            | -0.976 (+0.029/-0.017) [no SNe]
+                       |               | -0.933 (locked w/ Pantheon+)
+Structure Growth       | S8            | 0.7982 (+0.0093/-0.0067) [MCMC]
+                       |               | 0.8035 (hiclassy anchor)
+Sound Horizon          | r_d           | 144.92 (+1.49/-0.83) Mpc
+Vainshtein Cutoff      | Lambda_V      | 3.48e-11 eV (T_crit = 1e-29 s^-2)
+Superfluid Mass        | m_SF          | 2.2 eV (melt: 920-1,910 km/s)
+Self-Interaction       | sigma / m     | 0.2 cm^2/g (Bullet &lt; 1.0)
+Birefringence Coupling | c_EM          | 0.0353 (beta ~ 0.277 deg)
+Higgs Portal Bound     | |lambda_HPhi| | &lt; 0.0101 (CERN LHC Run 3)
+
+========================================================================
+PART III: VALIDATION ROADMAP, PENDING TESTS &amp; FALSIFICATION CRITERIA
+========================================================================
+To move UDO-EFT v24.3 from a verified compressed/single-point baseline
+to full peer-reviewed validation—or cleanly falsify it—the following
+computational tests and pending observational experiments are required.
+
+------------------------------------------------------------------------
+A. COMPUTATIONAL &amp; THEORETICAL TESTS STILL NEEDED (IMMEDIATE PRIORITY)
+------------------------------------------------------------------------
+1. Full High-ell Boltzmann Cluster MCMC (Cobaya + hi_class):
+   * Why Needed: Current verification consists of a single-point full-
+     spectrum hiclassy check (ell = 200-2500) plus a 64,000-sample
+     compressed MCMC.
+   * Required Run: 7+ parameter MPI cluster MCMC (R - 1 &lt; 0.01) over
+     full Planck PR4 (HiLLiPoP/CamSpec) + ACT DR6 + SPT-3G TT/TE/EE +
+     CMB lensing + DESI DR2 + Pantheon+/DES-Y5.
+   * Pass Criterion: Maintains Delta AIC &lt;= -2 vs LCDM without pushing
+     n_s, omega_b, or tau outside physical bounds.
+
+2. Axisymmetric Disk Subluminality &amp; Causality Check (G_3 Sector):
+   * Why Needed: Cubic Galileon (G_3) screening is verified in spherical
+     symmetry, but flattened galactic disks can occasionally trigger
+     superluminal phonon propagation (c_s &gt; c) or gradient instabilities.
+   * Required Run: 2D/3D nonlinear elliptic solver for L_ph inside a
+     flattened exponential baryonic disk (e.g., NGC 2841) verifying
+     0 &lt; c_s^2 &lt;= c^2 everywhere.
+
+3. 3D Finite-Temperature Two-Fluid Cluster Merger Simulation:
+   * Why Needed: Confirm that the analytic melting crossover (920-1,910
+     km/s) reproduces the exact weak-lensing mass-peak offsets in the
+     Bullet Cluster and Abell 520 without excess tidal stripping.
+
+4. UV Completion Above Lambda_V:
+   * Why Needed: G_3 Vainshtein screening has a low strong-coupling
+     cutoff (Lambda_V = 3.48e-11 eV). A partial UV completion is needed
+     to confirm positivity bounds and S-matrix analyticity.
+
+------------------------------------------------------------------------
+B. PENDING EXPERIMENTS &amp; FALSIFICATION MATRIX (2026-2030+)
+------------------------------------------------------------------------
+UDO-EFT v24.3 makes six sharp, blind predictions. Any single kill-switch
+below will falsify the corresponding sector of the model:
+
+1. COSMIC BIREFRINGENCE (Simons Observatory, LiteBIRD, BICEP Array):
+   * UDO-EFT Prediction:  Isotropic, frequency-independent polarization
+                          rotation beta = 0.277 +/- 0.057 deg.
+   * Kill-Switch:         Absolute instrumental angle calibration
+                          confirming beta = 0 deg at &gt; 3 sigma.
+
+2. DARK ENERGY EVOLUTION (DESI 5-Year Full Analysis [2027], Euclid,
+   Nancy Grace Roman Space Telescope):
+   * UDO-EFT Prediction:  Strictly non-phantom thawing (w(z) &gt;= -1 at
+                          all z; w0 ~ -0.933, wa ~ -0.060).
+   * Kill-Switch:         &gt; 4 sigma confirmation of true phantom crossing
+                          (w(z) &lt; -1) OR pure LCDM (w0 = -1, wa = 0)
+                          ruling out thawing.
+
+3. STRUCTURE GROWTH S8 (Euclid, Vera C. Rubin LSST, Roman):
+   * UDO-EFT Prediction:  S8 = 0.798 - 0.804 (3.3% below LCDM).
+   * Kill-Switch:         Stage-IV weak lensing converging on Planck&#x27;s
+                          S8 &gt;= 0.835 with &lt; 1% uncertainty.
+
+4. WIDE BINARIES &amp; LOCAL SCREENING (Gaia DR4):
+   * UDO-EFT Prediction:  Newtonian dynamics preserved out to 20 kAU
+                          (Delta v/v &lt;= +0.41%) via G_3 Vainshtein
+                          shield (T_crit = 10^-29 s^-2).
+   * Kill-Switch:         Confirmed &gt; 20% MOND-like velocity boost at
+                          5-10 kAU (rules out G_3 screening scale).
+
+5. HUBBLE CONSTANT &amp; DISTANCE LADDER (JWST CCHP/TRGB/JAGB, TDCOSMO,
+   LIGO-Virgo-KAGRA O5 Standard Sirens):
+   * UDO-EFT Prediction:  H_0 = 69.16 - 69.3 km/s/Mpc (strictly capped
+                          &lt;= 70.1 km/s/Mpc by BBN Deuterium ceiling).
+   * Kill-Switch:         Independent gravitational-wave standard sirens
+                          + JWST TRGB locking H_0 &gt;= 73 km/s/Mpc at &gt; 5s.
+
+6. COLLIDER &amp; LAB PRECISION (CERN HL-LHC, Optical Clocks, Eot-Wash):
+   * UDO-EFT Prediction:  Null terrestrial 5th-force signals (f_V =
+                          1.80e-12 on Earth); Higgs invisible decay
+                          consistent with |lambda_HPhi| &lt; 0.0101;
+                          clock drift &lt;= 5.30e-19 yr^-1.
+   * Kill-Switch:         Any detection of unscreened terrestrial 5th
+                          force or violation of SM QED/QCD at CERN.
+
+========================================================================
+PART IV: PERTINENT NOTES FOR SCIENTIFIC EVALUATORS
+========================================================================
+1. Scope &amp; Honesty of the Framework:
+   * UDO-EFT v24.3 is a macroscopic Effective Field Theory (EFT) for
+     gravity, dark matter, dark energy, and cosmic birefringence.
+   * It does NOT derive the internal gauge group SU(3) x SU(2) x U(1),
+     three fermion generations, or subatomic quantum mechanics; instead,
+     it embeds the Standard Model covariantly via the tetrad e_tilde^a_u
+     and protects all terrestrial/lab physics via G_3 screening.
+2. Reproducibility Stack:
+   * Boltzmann Solver: hi_class / hiclassy v3.4.0 (Horndeski alpha_i
+     parameterization: x_k=1, x_b=x_m=x_t=0; varying_me=1.016).
+   * Likelihoods: Planck 2018/PR4, ACT DR6, DESI DR2 (13-pt BAO),
+     Pantheon+ (1,590 SNe Ia STAT+SYS), TDCOSMO-2026, and BBN D/H.
+========================================================================</pre>
+</main>
+<!-- TP-FOOT:BEGIN -->
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 98 (34 by Tim / 64 by Muse) · AI library: 270 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<!-- TP-FOOT:END -->
+</body>
+</html>

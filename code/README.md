@@ -155,3 +155,37 @@ The provenance obligation's first execution: the official Pantheon+SH0ES release
 | `trace_sn.py` | Rebuilds the nine bins from the pinned release (zHD bins, per-SN EdS H₀=73 offsets, STAT+SYS-diagonal inverse-variance weights, MU_SH0ES) and tests the weight/redshift/σ variants against the published table | Counts exact 9/9; ⟨z⟩ within rounding 9/9; ⟨Δμ⟩ within rounding 6/9 (+0.0012/+0.0012/+0.0007 in bins 2/3/5); σ = diagonal inverse-variance error 9/9 — the full-covariance form misses by up to 0.020 |
 | `reproduce_sn.py` | Step-7 control: imports the operative `stage5.py` as-is and re-evaluates `chi2_blocks` at the four filed base-mode MAPs | Every block of every model reproduces the filed values at difference 0.00e+00 (SN: 29.1879682852 / 13.7657072102 / 13.7773960529 / 13.7890621988) |
 | `step4_hseq.py` | CG-D2-003 verification + step 4 (W and C_bin = W C Wᵀ with the full control battery) + CG-D2-004 (per-observation binned predictions for all four models) + H0/H1/H2 fixed-MAP evaluations with full normalisations | CG-D2-003 confirmed (propagated σ ≈19–86 % larger); C_bin positive-definite, diagonal cross-validated to 3.5e-18; CG-D2-004 max deviation 0.00764 mag (bin 9), Δχ² +0.38…+0.52; H1/H2 tables in `step4_hseq_results.json` |
+
+
+## ngc2841-examination/ — why NGC 2841 failed (Dec 19, 2026)
+
+Tim's email of Dec 19, 2026 (21:20:59 CST) asked for an examination of NGC 2841, the galaxy that failed the SPARC three-galaxy test (item 29's run): its construction and atomic signatures, its distance from other masses, or something the math or observation missed. The document of record is the examination report (`ai/reports/friend-paper-ngc2841-examination/report.md`); the run record beside it lists what ran. Verdicts: distance PARTLY, mass construction / Υ PARTLY, inclination / environment / data selection / g† edge DON'T — the failure is structural (Sanders 1996 high-acceleration case).
+
+| File | What it is | Produced / status |
+|---|---|---|
+| `examine_ngc2841.py` | The examination: fiducial failure anatomy plus one-lever-at-a-time recomputation (distance, inclination, Υ_disk/Υ_bulge) and the published combinations (incl. the Li+2018 rescue point) on the SPARC pass's data | RAR RMS 55.5 fiducial (mean residual −54.6); distance fit wants 20.7–21.0 Mpc (+4.4σ vs Cepheid); best-fit Υ → RMS 7.9 at ≈2× fiducial; Li+2018 point → RAR RMS 9.3 — outputs in `ngc2841_examination.json` + `ngc2841_perpoint.csv` |
+
+## ngc2841-missing-variable/ — inversion, environment, CMB (Dec 19, 2026)
+
+Tim's follow-up (Dec 19, 2026, 21:49:58 CST): assuming the math is correct, locate the missing variable (unobserved mass or a larger void), check the CMB in NGC 2841's area, and run the data on the galaxy's environment. The document of record is the missing-variable report (`ai/reports/friend-paper-ngc2841-missing-variable/report.md`); the run record beside it lists what ran. Verdicts: missing mass PARTLY (right total, wrong shape — NFW c = 37.5 forced vs 9.1 expected); void DOESN'T; CMB DOESN'T.
+
+| File | What it is | Produced / status |
+|---|---|---|
+| `invert_missing.py` | The inversion (RAR held fixed; added-mass and law-consistent readings of the required extra mass, radial profile + NFW concentration fit), plus the environment/CMB budget arithmetic | M_extra(<63.6 kpc) = 4.09×10¹¹ M☉ (A) / 1.98× baryons total source (B); missing acceleration 24–35% of g_obs at every radius — outputs in `missing_variable.json` + `ngc2841_missing_profile.csv` |
+
+## ngc2841-fifth-force-fix/ — candidate fixes vs all three galaxies (Dec 19, 2026)
+
+Tim's terms (Dec 19, 2026, 22:16:53 CST): find the fix in the subatomic / fifth-force / gradient-atmosphere sector, do not break the two galaxies that work, and model the void and the CMB too. Each candidate was fitted on NGC 2841 only and applied unchanged to DDO 154 / NGC 3198. The document of record is the fifth-force fix report (`ai/reports/friend-paper-ngc2841-fifth-force-fix/report.md`); the run record beside it lists what ran. Overlap proof: no g_bar-only law can pass all three; the speed-keyed switch (Muse's diagnostic) is the one construction that fits all three.
+
+| File | What it is | Produced / status |
+|---|---|---|
+| `fifth_force_fix.py` | Candidates A (Yukawa, shell integrator validated), B (high-g activation variants), C (CDT-EFT G_eff form) + diagnostics D1/D2, all on the fiducial SPARC base with the no-retuning protocol | Base RAR RMS reproduces exactly (4.43 / 10.91 / 55.51); A ✗, B1 PARTLY (41.2 / 4.4 / 11.7), C ✗ (~100× too weak); D2 speed-keyed switch 7.5 / 4.4 / 11.1 — outputs in `fifth_force_fix.json` + `ngc2841_perpoint_fix.csv` |
+
+## udo-eft-v243/ — the UDO-EFT v24.3 audit (Dec 20, 2026)
+
+Tim's email "Examine" (Dec 20, 2026, 01:01 CST; QUARANTINE / sender UNVERIFIED — flag on file) carried 'UDO-EFT v24.3 — Full Abstract, Unified Workbook & Validation Roadmap' (17,626 B, byte-exact; truncated at source in Part IV after item 2). The document of record is the audit report (`ai/reports/friend-paper-udo-eft-v243/report.md`); the run record beside it lists what ran. Score line: 30 claims — 14 hold / 6 partly / 6 don't / 4 can't verify.
+
+| File | What it is | Produced / status |
+|---|---|---|
+| `recompute_v243.py` | Every load-bearing workbook number recomputed from the document's own printed constants (Vainshtein factors, fusion ladder, β/g, m_χ, T_crit, wide binaries) | Arithmetic largely exact; the printed 20 kAU wide-binary figure is the ~10 kAU value (his equations give +1.7…+3.6%) — outputs in `recompute_v243.txt` |
+| `run_v243_hiclass.py` | The locked Boltzmann baseline re-run in the project's hi_class v3.4.0.1 under two completions, with spectra comparison | 100θ* = 1.04492/1.04243 vs the claimed lock 1.0412 — doesn't hold; S8 0.819–0.830 vs anchor 0.8035; stability gate passes; r_d inside his posterior — outputs in `run_v243.json` + `spectra_compare.txt` (+ `spectra_v243.npz` in the working folder) |

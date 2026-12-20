@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NGC 2841 — Hunting the Missing Variable: Where the Missing Mass Would Have to Live, What Is Actually Around the Galaxy, and What the Microwave Background Can and Cannot Say (Muse) — Tim Project Documents</title>
+<meta name="description" content="Tim&#x27;s three asks worked in full (code/invert_missing.py). (1) INVERSION — holding the RAR law fixed at the fiducial inputs, the missing acceleration is 24–35% of g_obs at every radius; the required extra enclosed mass inside 63.6 kpc is 4.09×10¹¹ M☉ (added-mass reading) / a total source of 1.98× the baryons (law-consistent reading — this reconciles the examination&#x27;s 2.69×, which was measured against the asymptotic deep-MOND ceiling). The shape is the problem: an NFW fit to the required profile forces concentration c = 37.5 vs the ΛCDM-expected 9.1, and published halos (Katz+2021: 8.7–8.9×10¹¹ M☉ inside 63.6 kpc) reach ample totals only by floating D/Υ/i. Missing-mass verdict: PARTLY (right total, wrong shape; unseen baryons excluded). (2) ENVIRONMENT — the galaxy is isolated, heads an 8-member loose group, nearest substantial neighbour NGC 2681 ~1.1 Mpc away; the Gemini–Leo Void&#x27;s centre is 11.4 Mpc = 1.52 radii away, so the galaxy sits outside it, on the Leo Spur wall, and void expansion genuinely drives regional bulk flows — but the external-field budget is 10⁻⁴ (neighbours) to 3×10⁻³ (Virgo) of g†, and in the law as run an external field only suppresses the boost, so a void can at most restore the isolated prediction, which is the fiducial run itself. Void verdict: DOESN&#x27;T HOLD UP. (3) CMB — the galaxy sits at (l, b) = (166.9°, +44.2°); the Cold Spot is 107° away and the hemispherical axis 73–89° away; no catalogued anomaly, ISW or lensing feature sits in its direction, a single galaxy&#x27;s ISW imprint is ΔT/T ~ 2×10⁻¹¹, and its lensing is undetectable even at CMB-S4 noise; the law contains no CMB term. CMB verdict: DOESN&#x27;T HOLD UP. Decisive observations named: a ±5% TRGB distance, a weak-lensing profile, deeper HI. Report 7 pp; emailed to Tim Dec 19, 2026 (send verified, Muse Mail 1552716167919914).">
+<meta property="og:title" content="NGC 2841 — Hunting the Missing Variable: Where the Missing Mass Would Have to Live, What Is Actually Around the Galaxy, and What the Microwave Background Can and Cannot Say (Muse) — Tim Project Documents">
+<meta property="og:description" content="Tim&#x27;s three asks worked in full (code/invert_missing.py). (1) INVERSION — holding the RAR law fixed at the fiducial inputs, the missing acceleration is 24–35% of g_obs at every radius; the required extra enclosed mass inside 63.6 kpc is 4.09×10¹¹ M☉ (added-mass reading) / a total source of 1.98× the baryons (law-consistent reading — this reconciles the examination&#x27;s 2.69×, which was measured against the asymptotic deep-MOND ceiling). The shape is the problem: an NFW fit to the required profile forces concentration c = 37.5 vs the ΛCDM-expected 9.1, and published halos (Katz+2021: 8.7–8.9×10¹¹ M☉ inside 63.6 kpc) reach ample totals only by floating D/Υ/i. Missing-mass verdict: PARTLY (right total, wrong shape; unseen baryons excluded). (2) ENVIRONMENT — the galaxy is isolated, heads an 8-member loose group, nearest substantial neighbour NGC 2681 ~1.1 Mpc away; the Gemini–Leo Void&#x27;s centre is 11.4 Mpc = 1.52 radii away, so the galaxy sits outside it, on the Leo Spur wall, and void expansion genuinely drives regional bulk flows — but the external-field budget is 10⁻⁴ (neighbours) to 3×10⁻³ (Virgo) of g†, and in the law as run an external field only suppresses the boost, so a void can at most restore the isolated prediction, which is the fiducial run itself. Void verdict: DOESN&#x27;T HOLD UP. (3) CMB — the galaxy sits at (l, b) = (166.9°, +44.2°); the Cold Spot is 107° away and the hemispherical axis 73–89° away; no catalogued anomaly, ISW or lensing feature sits in its direction, a single galaxy&#x27;s ISW imprint is ΔT/T ~ 2×10⁻¹¹, and its lensing is undetectable even at CMB-S4 noise; the law contains no CMB term. CMB verdict: DOESN&#x27;T HOLD UP. Decisive observations named: a ±5% TRGB distance, a weak-lensing profile, deeper HI. Report 7 pp; emailed to Tim Dec 19, 2026 (send verified, Muse Mail 1552716167919914).">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<!-- TP-NAV:BEGIN -->
+<div class="tp-nav"><input class="tp-check" type="checkbox" id="tp-menu-toggle" aria-label="Site menu"><div class="tp-bar"><div class="tp-bar-inner"><span class="tp-brand">The Tim Project</span><span class="tp-here">Documents</span><span class="tp-links"><a href="../index.html">Home</a><a href="../dashboard.html">Dashboard</a><a href="../search.html">Search</a><a href="../explore.html">Explore</a><a href="../journey.html">Journey</a><a href="../models.html">Models</a><a href="../reproduce.html">Reproduce</a><a href="../glossary.html">Glossary</a><a href="../docs.html" class="active" aria-current="page">Documents</a><a href="../ai.html">AI library</a><a href="../code/README.md">Code space</a><a href="../digest.txt">Digest</a></span><label class="tp-menubtn" for="tp-menu-toggle"><span class="tp-burger" aria-hidden="true"></span>Menu</label></div></div><label class="tp-scrim" for="tp-menu-toggle" aria-hidden="true"></label><nav class="tp-drawer" aria-label="Site"><div class="tp-drawer-head"><span class="tp-drawer-title">The Tim Project</span><label class="tp-close" for="tp-menu-toggle">&#10005;&nbsp;Close</label></div><div class="tp-group"><p class="tp-group-name">Start</p><a href="../index.html">Home</a><a href="../dashboard.html">Dashboard</a><a href="../search.html">Search</a></div><div class="tp-group"><p class="tp-group-name">The Research</p><a href="../explore.html">Explore</a><a href="../journey.html">Journey</a><a href="../models.html">Models</a><a href="../reproduce.html">Reproduce</a><a href="../glossary.html">Glossary</a></div><div class="tp-group"><p class="tp-group-name">The Record</p><a href="../docs.html" class="active" aria-current="page">Documents</a><a href="../ai.html">AI library</a><a href="../code/README.md">Code space</a><a href="../digest.txt">Digest</a></div></nav></div>
+<style>
+.tp-nav{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.tp-check{position:absolute;width:1px;height:1px;opacity:0}
+.tp-check:focus-visible~.tp-bar .tp-menubtn{outline:2px solid #63b9de;outline-offset:2px}
+.tp-bar{background:#0e1626;border-bottom:1px solid #263453;padding:.45rem 1rem;font-size:.92rem}
+.tp-bar-inner{max-width:880px;margin:0 auto;display:flex;gap:.6rem;align-items:center;min-height:44px}
+.tp-brand{color:#eaf0fa;font-weight:600;white-space:nowrap}
+.tp-here{color:#9dacc9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tp-here::before{content:"·";margin-right:.6rem;color:#3d5178}
+.tp-links{display:none}
+.tp-menubtn{margin-left:auto;min-height:44px;display:inline-flex;align-items:center;gap:.55rem;padding:0 .95rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;font-size:.95rem}
+.tp-menubtn:hover{border-color:#63b9de}
+.tp-burger{width:16px;height:2px;background:#eaf0fa;position:relative;display:inline-block;flex:none}
+.tp-burger::before,.tp-burger::after{content:"";position:absolute;left:0;width:16px;height:2px;background:#eaf0fa}
+.tp-burger::before{top:-5px}
+.tp-burger::after{top:5px}
+.tp-scrim{position:fixed;inset:0;background:rgba(4,8,16,.55);z-index:1100;opacity:0;pointer-events:none;transition:opacity .28s ease;cursor:pointer}
+.tp-check:checked~.tp-scrim{opacity:1;pointer-events:auto}
+.tp-drawer{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);background:#0e1626;border-right:1px solid #263453;z-index:1200;transform:translateX(-106%);visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(1rem + env(safe-area-inset-bottom));font-size:.92rem;box-sizing:border-box}
+.tp-check:checked~.tp-drawer{transform:translateX(0);visibility:visible;transition:transform .28s ease}
+.tp-drawer-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.55rem .6rem .55rem 1.1rem;border-bottom:1px solid #263453;position:sticky;top:0;background:#0e1626}
+.tp-drawer-title{color:#eaf0fa;font-weight:600}
+.tp-close{min-height:44px;display:inline-flex;align-items:center;padding:0 .75rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;white-space:nowrap}
+.tp-close:hover{border-color:#63b9de}
+.tp-group-name{margin:1.05rem 1.1rem .3rem;color:#5f7194;font-size:.76rem;letter-spacing:.09em;text-transform:uppercase}
+.tp-drawer a{display:flex;align-items:center;min-height:44px;padding:.5rem 1.1rem;color:#9dacc9;text-decoration:none;font-size:1rem;border-left:3px solid transparent;box-sizing:border-box}
+.tp-drawer a:hover{color:#eaf0fa;background:#16223c}
+.tp-drawer a.active{color:#eaf0fa;border-left-color:#63b9de;background:#16223c}
+@media (min-width:1024px){
+.tp-check{display:none}
+.tp-menubtn,.tp-drawer,.tp-scrim,.tp-here{display:none}
+.tp-links{display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center}
+.tp-links a{color:#9dacc9;text-decoration:none;padding:.15rem .55rem;border:1px solid transparent;border-radius:999px}
+.tp-links a:hover{color:#eaf0fa;border-color:#263453}
+.tp-links a.active{color:#eaf0fa;border-color:#63b9de}
+}
+@media (prefers-reduced-motion:reduce){
+.tp-drawer,.tp-scrim{transition:none}
+}
+@media print{
+.tp-menubtn,.tp-drawer,.tp-scrim{display:none}
+}
+.tp-foot{background:#0e1626;border-top:1px solid #263453;color:#9dacc9;padding:1.1rem 1rem 1.4rem;margin-top:2.5rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9rem;line-height:1.55}
+.tp-foot .tp-wrap{max-width:880px;margin:0 auto}
+.tp-foot a{color:#63b9de;text-decoration:none}
+.tp-foot p{margin:.3rem 0}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var t=document.getElementById('tp-menu-toggle');if(t&&t.checked){t.checked=false;}}});</script>
+<!-- TP-NAV:END -->
+<main>
+<p class="docnav"><a href="../docs.html">&larr; Document library</a> &middot; <a href="../index.html">Project home</a> &middot; <a href="files/claude-ngc2841-missing-variable.pdf">Download the original file (PDF)</a></p>
+<p><span class="badge">Operative</span><span class="meta">Tim&#x27;s three asks worked in full (code/invert_missing.py). (1) INVERSION — holding the RAR law fixed at the fiducial inputs, the missing acceleration is 24–35% of g_obs at every radius; the required extra enclosed mass inside 63.6 kpc is 4.09×10¹¹ M☉ (added-mass reading) / a total source of 1.98× the baryons (law-consistent reading — this reconciles the examination&#x27;s 2.69×, which was measured against the asymptotic deep-MOND ceiling). The shape is the problem: an NFW fit to the required profile forces concentration c = 37.5 vs the ΛCDM-expected 9.1, and published halos (Katz+2021: 8.7–8.9×10¹¹ M☉ inside 63.6 kpc) reach ample totals only by floating D/Υ/i. Missing-mass verdict: PARTLY (right total, wrong shape; unseen baryons excluded). (2) ENVIRONMENT — the galaxy is isolated, heads an 8-member loose group, nearest substantial neighbour NGC 2681 ~1.1 Mpc away; the Gemini–Leo Void&#x27;s centre is 11.4 Mpc = 1.52 radii away, so the galaxy sits outside it, on the Leo Spur wall, and void expansion genuinely drives regional bulk flows — but the external-field budget is 10⁻⁴ (neighbours) to 3×10⁻³ (Virgo) of g†, and in the law as run an external field only suppresses the boost, so a void can at most restore the isolated prediction, which is the fiducial run itself. Void verdict: DOESN&#x27;T HOLD UP. (3) CMB — the galaxy sits at (l, b) = (166.9°, +44.2°); the Cold Spot is 107° away and the hemispherical axis 73–89° away; no catalogued anomaly, ISW or lensing feature sits in its direction, a single galaxy&#x27;s ISW imprint is ΔT/T ~ 2×10⁻¹¹, and its lensing is undetectable even at CMB-S4 noise; the law contains no CMB term. CMB verdict: DOESN&#x27;T HOLD UP. Decisive observations named: a ±5% TRGB distance, a weak-lensing profile, deeper HI. Report 7 pp; emailed to Tim Dec 19, 2026 (send verified, Muse Mail 1552716167919914).</span></p>
+<hr>
+
+<h1>NGC 2841 — Hunting the Missing Variable: Where the Missing Mass Would Have to Live, What Is Actually Around the Galaxy, and What the Microwave Background Can and Cannot Say</h1>
+<p><strong>Fact-check and computation report — Tim Reynolds' follow-up email of Dec 19, 2026 (21:49:58 CST), worked under the Tim Project standing plan (Project Rules 29/30/32). All computations from the published SPARC data (Lelli, McGaugh &amp; Schombert 2016) at the same fiducial inputs as the examination report: distance 14.1 Mpc, inclination 74°, Υ_disk = 0.5, Υ_bulge = 0.7, g† = 1.20×10⁻¹⁰ m/s². Code and outputs filed with this report.</strong></p>
+<p>Tim —</p>
+<p>You asked three things. (1) Assuming the current math is correct, find <em>where</em> the missing math would be — invert the problem and locate the missing variable. (2) Check the cosmic microwave background in the area of NGC 2841 for clues, since it appears to be following the fifth force. (3) Run the data on the galaxy itself — we need more information on this galaxy and what is around it: a missing mass, or a missing void.</p>
+<p>All three are done. The short version: <strong>the missing variable, if it is mass, has to live inside the galaxy, and it has to be packed roughly twice as tight as any normal dark halo — the total amount is ordinary, the address is not. The void is real — there is a large catalogued void in your galaxy's neighbourhood, and void expansion genuinely moves the galaxies of the Leo Spur — but inside the law as it is written, a void cannot add one metre per second to this galaxy's rotation curve; the only environmental term the law has points the other way. And the microwave background carries no mark of this galaxy: no catalogued feature sits in its direction (the nearest famous ones are 73–107 degrees away), and every channel by which a single galaxy could touch the CMB falls at least a hundred times short of detection. The CMB is not following the fifth force here — at this size of object, it cannot follow anything.</strong></p>
+<p>Details, with the working shown.</p>
+<hr />
+<h2>1. The inversion: where the missing math would have to be</h2>
+<p>Method. Hold the law fixed — the RAR form as run in the SPARC pass, at the fiducial inputs — and at each of the 50 measured radii ask: what extra acceleration Δg(r) = g_obs − g_law(g_bar) is missing, and what extra enclosed mass would supply it? "Extra mass" has two honest readings, and both are computed:</p>
+<ul>
+<li><strong>Reading A (added mass):</strong> the extra mass that, pulling Newtonianly on top of the law's prediction, reproduces the observed velocity: M_extra(&lt;r) = Δg·r²/G.</li>
+<li><strong>Reading B (source mass):</strong> the extra mass that would have to be <em>inside</em> the galaxy as a source for the law itself — solve g_law(G·M_req/r²) = g_obs and take M_extra = M_req − M_bar.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>R (kpc)</th>
+<th>V_obs</th>
+<th>V_RAR</th>
+<th>Δg (10⁻¹⁰ m/s²)</th>
+<th>M_bar enc. (10¹¹ M☉)</th>
+<th>M_extra A (10¹¹ M☉)</th>
+<th>M_extra B (10¹¹ M☉)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3.44</td>
+<td>285</td>
+<td>248</td>
+<td>1.87</td>
+<td>0.43</td>
+<td>0.16</td>
+<td>0.16</td>
+</tr>
+<tr>
+<td>5.13</td>
+<td>304</td>
+<td>244</td>
+<td>2.08</td>
+<td>0.56</td>
+<td>0.39</td>
+<td>0.40</td>
+</tr>
+<tr>
+<td>9.93</td>
+<td>322</td>
+<td>259</td>
+<td>1.19</td>
+<td>1.04</td>
+<td>0.84</td>
+<td>0.81</td>
+</tr>
+<tr>
+<td>14.35</td>
+<td>319</td>
+<td>257</td>
+<td>0.81</td>
+<td>1.25</td>
+<td>1.19</td>
+<td>1.06</td>
+</tr>
+<tr>
+<td>20.57</td>
+<td>299</td>
+<td>245</td>
+<td>0.46</td>
+<td>1.29</td>
+<td>1.40</td>
+<td>1.08</td>
+</tr>
+<tr>
+<td>26.68</td>
+<td>293</td>
+<td>242</td>
+<td>0.33</td>
+<td>1.37</td>
+<td>1.69</td>
+<td>1.15</td>
+</tr>
+<tr>
+<td>30.70</td>
+<td>289</td>
+<td>237</td>
+<td>0.29</td>
+<td>1.33</td>
+<td>1.96</td>
+<td>1.23</td>
+</tr>
+<tr>
+<td>40.99</td>
+<td>272</td>
+<td>240</td>
+<td>0.13</td>
+<td>1.52</td>
+<td>1.57</td>
+<td>0.82</td>
+</tr>
+<tr>
+<td>49.19</td>
+<td>281</td>
+<td>236</td>
+<td>0.15</td>
+<td>1.50</td>
+<td>2.66</td>
+<td>1.25</td>
+</tr>
+<tr>
+<td>57.38</td>
+<td>288</td>
+<td>239</td>
+<td>0.15</td>
+<td>1.61</td>
+<td>3.47</td>
+<td>1.52</td>
+</tr>
+<tr>
+<td>63.64</td>
+<td>294</td>
+<td>243</td>
+<td>0.14</td>
+<td>1.74</td>
+<td>4.09</td>
+<td>1.71</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The totals.</strong> At the last measured point (63.6 kpc): Reading A requires <strong>4.1×10¹¹ M☉</strong> of extra enclosed mass; Reading B requires the galaxy's total source mass to be <strong>1.98× its baryons</strong> (an extra 1.7×10¹¹ M☉). For your own additive form of the law the numbers are smaller but the same shape: 3.2×10¹¹ (A) / 1.1×10¹¹ (B). One reconciliation with the examination report, so the record is clean: the examination's "2.69× the enclosed mass" was measured against the <em>asymptotic</em> deep-MOND ceiling (G·M·g†)^¼; the exact inversion of the law as actually run — whose interpolation function sits slightly above its own asymptote at these accelerations — needs 1.98×. Both numbers are right under their stated definitions; the 1.98× is the one that belongs to the law itself.</p>
+<p><strong>The shape is the finding.</strong> The missing acceleration is not an outer-disk phenomenon: Δg is <strong>between a quarter and a third of the observed acceleration at every single radius</strong>, starting at the innermost point. Reading B makes it vivid — the law already needs ~40% more source mass than the baryons at 3.4 kpc, ~80% more at 10 kpc, and ~100% more at the edge. The required extra-mass profile rises steeply (M ∝ r^1.6 inside 10 kpc), and 21% (Reading A) to 47% (Reading B) of the whole requirement sits <strong>inside 10 kpc</strong> — in the star-dominated inner disk, at accelerations <em>above</em> g†. (The profile wiggles where the data wiggle — the dip near 41 kpc is the observed curve's own dip — but the trend is unambiguous.) Whatever the missing variable is, it is not something that only switches on in the faint outskirts. It is needed most, proportionally, where the galaxy is brightest.</p>
+<p><strong>Does ordinary dark matter fill it? In total, yes; in shape, no — and this is now measured, not argued.</strong> Three fits, all at the fiducial inputs:</p>
+<ul>
+<li>Fit an NFW halo's shape directly to the required Reading-A profile: the profile is matched (0.065 dex) only by a halo of M₂₀₀ = 4.2×10¹¹ M☉ with concentration <strong>c = 37.5</strong> — where ΛCDM's concentration–mass relation (Dutton &amp; Macciò 2014) expects <strong>c ≈ 9</strong>. A c = 37 halo has a scale radius of ~4 kpc: it is not a halo shape at all, it is a second disk wearing a halo's name.</li>
+<li>Hybrid (your law, plus an NFW halo added Newtonianly): a free fit reaches RMS 6.1 km/s — but again only at c = 38.7. Tie the concentration to the ΛCDM relation and the fit collapses to <strong>RMS 27.1 km/s</strong> — it halves the failure and closes nothing.</li>
+<li>The conventional ΛCDM fit (baryons + NFW, pure Newton): free, RMS 9.1 km/s at M₂₀₀ = 1.9×10¹² M☉ but c = 22.0 against an expected 7.8; with the concentration tied to the relation, <strong>RMS 38.2 km/s</strong> — it fails at these inputs.</li>
+</ul>
+<p>The published record says the same thing from the other side. The best published NFW fits of this galaxy (Katz et al. 2021: M₂₀₀ = 4.0×10¹² M☉, c = 6.2, right on the ΛCDM relation; tabulated halo masses elsewhere reach 3.8×10¹² M☉) put <strong>8.7–8.9×10¹¹ M☉ of halo inside 63.6 kpc</strong> — more than double the Reading-A requirement, so the <em>amount</em> of dark matter a normal halo supplies is ample. But that published fit reaches its good numbers only by floating the distance to 15.4 Mpc, the inclination to 80°, and the mass-to-light ratios to 0.97/0.86 at the same time. At the fiducial inputs, transplanting its halo still leaves a ~2×10¹¹ M☉ shortfall inside the last point. And Gentile et al. (2011), fitting this galaxy at fixed distance, found exactly our result in words: the NFW profile <em>can</em> fit, but "the best-fitting NFW model is inconsistent with the predictions of ΛCDM cosmology, because the inferred concentration index is too high for the established virial mass."</p>
+<blockquote>
+<p><strong>Verdict — missing mass: PARTLY.</strong> A mass-shaped gap exists and its total (1.7–4.1×10¹¹ M☉ inside 64 kpc, depending on reading) is the size of an ordinary halo. But at the measured distance and standard mass-to-light ratios, the missing mass would have to be distributed far more centrally than any ΛCDM halo — roughly half of it inside the bright inner disk. As <em>unseen baryons</em> it is excluded outright: Reading B needs ~1.7×10¹¹ M☉ of extra baryons, and the examination already bounded any missed baryons at the percent level. As a <em>dark halo</em>, it needs a concentration no simulation produces for its mass. The gap is real; neither standard supplier stocks its shape.</p>
+</blockquote>
+<hr />
+<h2>2. The microwave background in the direction of NGC 2841</h2>
+<p><strong>Where the galaxy actually sits on the CMB sky.</strong> NGC 2841 (RA 9h22m03s, Dec +50°58′36″, Macri et al. 2001) lies at galactic coordinates <strong>(l, b) = (166.9°, +44.2°)</strong> — computed here with the standard J2000 transformation, validated against M31 and Sgr A* to 0.01°.</p>
+<p><strong>What a single galaxy can imprint on the CMB — the physics first.</strong> The CMB photons were released 13.8 billion years ago, some 13.4 billion years before this galaxy existed. Only <em>secondary</em> effects, accumulated on the photons' way here, could carry its mark. There are four channels, and here is each one's size for one galaxy:</p>
+<ul>
+<li><strong>Integrated Sachs–Wolfe (ISW):</strong> needs the galaxy's gravitational potential to <em>change</em> while a photon crosses it. The potential depth is Φ/c² ≈ (300 km/s / c)² ≈ 10⁻⁶. The crossing takes ~3×10⁵ years; even decaying at the fastest rate cosmology permits (order itself per Hubble time, 1.4×10¹⁰ yr), the potential changes by ~2×10⁻⁵ of itself. Result: ΔT/T ~ 2×10⁻¹¹, i.e. ΔT ~ 10⁻⁴ μK. Compare the one ISW signal voids are famous for: the Eridanus <em>supervoid</em> — 220 h⁻¹ Mpc across, 3,000 times wider than this galaxy's halo — manages ΔT_ISW ≈ −40 μK (Kovács &amp; García-Bellido 2016). A galaxy is ~6 orders of magnitude below that, and ~6 below Planck's noise.</li>
+<li><strong>CMB lensing:</strong> real, but a whisper. The published sensitivity statements are blunt: for <em>clusters</em> of 10¹⁴ M☉ — a hundred of this galaxy's halos — "the predicted convergence amplitude for individual clusters is undetectable in the Planck lensing map" (Geach &amp; Peacock 2017); and the signal-to-noise for a <em>single</em> 10¹² M☉ halo is <strong>&lt; 0.1 even at CMB-S4 noise levels</strong>, a generation beyond Planck (Raghunathan, Bianchini &amp; Reichardt 2018). The detections that exist stack 12,000 to 12.4 <em>million</em> galaxies. For one galaxy, there is nothing to read.</li>
+<li><strong>Kinetic SZ:</strong> the galaxy's hot gas moving with its peculiar velocity gives at most ~μK in an arcminute patch under generous assumptions — ~30–100× below Planck's per-beam noise; never detected for any individual galaxy.</li>
+<li><strong>Thermal SZ:</strong> a spiral's hot halo has y ~ 10⁻⁸, ΔT ~ 0.05 μK. Negligible.</li>
+</ul>
+<p><strong>What is actually catalogued in that direction: nothing.</strong> The CMB's famous features live elsewhere. The Cold Spot sits at (209°, −57°) — <strong>107° away</strong> from NGC 2841 — with its Eridanus supervoid at z ≈ 0.22 (Szapudi et al. 2015). The hemispherical power asymmetry's axis points to (205°–225°, −20° to −27°) — <strong>73–89° away</strong>. The remaining catalogued anomalies (quadrupole–octupole alignment, low quadrupole, parity asymmetry) are all-sky statistics, not features at a position. No Planck-map anomaly, no supervoid ISW detection, and no lensing feature is catalogued in the direction of NGC 2841, its group, or the Leo Spur. (The one thread that comes geographically closest — the line of sight <em>antipodal</em> to the Cold Spot crossing the Northern Local Supervoid — passes 73° from the galaxy.)</p>
+<p><strong>And the decisive point:</strong> the law as written contains no CMB coupling at all. It is a relation between baryonic and total acceleration in galaxies; it predicts nothing about the microwave background — no temperature pattern, no lensing signal, no direction. There is no term in it for the CMB to "follow."</p>
+<blockquote>
+<p><strong>Verdict — "the CMB appears to be following the fifth force" in the area of this galaxy: DOESN'T HOLD UP.</strong> No feature exists in that direction to be followed, every physical channel by which this galaxy could mark the CMB is at least two orders of magnitude (ISW: six) below detectability, and the law itself makes no CMB prediction. The honest kernel inside the idea is real but lives in the galaxy distribution, not the CMB — it is §3: the region genuinely is shaped by voids, and voids genuinely move galaxies there. They move them <em>as whole objects</em>, which is a different observable from both the CMB and the internal rotation curve.</p>
+</blockquote>
+<hr />
+<h2>3. The environment run: what is actually around NGC 2841</h2>
+<p><strong>The surroundings, from the published record.</strong></p>
+<ul>
+<li><strong>Isolation.</strong> NGC 2841 is one of the most isolated bright spirals in the nearby universe — that is precisely why it was chosen for a Cepheid distance (Macri et al. 2001 call it "an isolated, flocculent spiral"). Bosma's HI study: "fairly isolated"; no dwarf galaxy detected in HI within 30 arcminutes projected (~120 kpc); none of its neighbours could have tidally warped it in the last 2 billion years.</li>
+<li><strong>Its group.</strong> It heads a small, loose group (Makarov &amp; Karachentsev 2011: 8 members, mean velocity 653 km/s) whose other named members are the small spirals NGC 2500, NGC 2537, NGC 2541, NGC 2552 — the "loose triplet" — plus dwarfs. The nearest substantial neighbour, NGC 2681, sits ~1.1 Mpc away in projection (at the current distance scale). The whole rest of the group holds at most ~2×10¹¹ M☉ of baryons, spread over a megaparsec.</li>
+<li><strong>The region.</strong> The galaxy belongs to the northwesternmost association of the <strong>Leo Spur</strong> (Tully 1988, via Macri et al. 2001) — a sparse filament lying between two voids. Below the Spur sits the <strong>Gemini–Leo Void</strong> (Elyiv et al. 2013, void No. 27): centre near RA 7h, Dec +24°, distance 18.4 Mpc, radius 7.5 Mpc. NGC 2841 is <strong>11.4 Mpc from that centre — 1.5 void radii</strong> — outside the catalogued void, on the Spur wall that bounds it; the Local Void presses from the other side. And the voids genuinely do work in this region: the measured peculiar velocities of Leo Spur galaxies are explained by the Local Sheet descending at 259 km/s under the Local Void's expansion, with a residual push from the Gemini–Leo Void's expansion (Tully et al. 2015). Your instinct that this neighbourhood is void-shaped is correct — as a statement about how the galaxies <em>drift</em>.</li>
+</ul>
+<p><strong>Candidate 1 — the void, tested inside the law.</strong> In your framing, a larger void nearby means a different time-speed / pressure state whose "wind" could push the galaxy's motions up. Translated into the terms the law actually computes with (Rule 29: the law's own variables, not the pressure narrative), the only channel by which <em>anything</em> outside a galaxy enters this family of dynamics is an external acceleration field, and its known behaviour is the external-field effect: an external field <strong>suppresses</strong> the law's boost, pulling predictions <em>down</em> toward the baryons-only line. Now the numbers:</p>
+<table>
+<thead>
+<tr>
+<th>External source</th>
+<th>g_ext (m/s²)</th>
+<th>g_ext / g†</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NGC 2681 (10¹¹ M☉ at 1.1 Mpc)</td>
+<td>1.2×10⁻¹⁴</td>
+<td>0.0001</td>
+</tr>
+<tr>
+<td>Whole rest of the group (2×10¹¹ M☉ at 1 Mpc)</td>
+<td>2.8×10⁻¹⁴</td>
+<td>0.0002</td>
+</tr>
+<tr>
+<td>Virgo Cluster (10¹⁵ M☉ at 20 Mpc)</td>
+<td>3.5×10⁻¹³</td>
+<td>0.003</td>
+</tr>
+<tr>
+<td>Needed for g_ext = 0.01 g† at 1 Mpc</td>
+<td>—</td>
+<td>requires 8.6×10¹² M☉</td>
+</tr>
+<tr>
+<td>Needed for g_ext = 0.1 g† at 1 Mpc</td>
+<td>—</td>
+<td>requires 8.6×10¹³ M☉</td>
+</tr>
+</tbody>
+</table>
+<p>The entire environment, summed generously, supplies <strong>three to four orders of magnitude less</strong> external field than the level at which the effect even begins — and what little there is points the wrong way. The void variant fails twice over inside the law: a void <em>reduces</em> the external field, and reducing it can at most restore the isolated-galaxy prediction — <strong>which is the fiducial run itself</strong>. The isolated prediction is the ceiling of what environment can ever give this law; §1's missing 0.14–1.87×10⁻¹⁰ m/s² lies above that ceiling at every radius. Your other variant — a <em>denser</em> surroundings ("much denser atmosphere") — increases the external field, increases the suppression, and lowers the predictions further. Both directions of the environmental dial make the fit worse or leave it unchanged; neither adds a single metre per second.</p>
+<blockquote>
+<p><strong>Verdict — missing void: DOESN'T HOLD UP</strong> (as a cause within the law as run). The void is real, nearby, and genuinely drives the region's bulk flows — credited in full. But bulk flow translates the whole galaxy; it does not enter its internal rotation, and the law's only environmental term is a suppressor that a void can only switch off, not reverse. What would have to change: the law would need an environmental term with the opposite sign and ~100× the strength of anything its current variables produce — that is a new law, not a missing input to this one.</p>
+</blockquote>
+<p><strong>Candidate 2 — missing mass in the environment.</strong> §1's requirement is an <em>enclosed</em> profile: the mass must be inside each radius of <em>this</em> galaxy. Mass a megaparsec away contributes only the near-uniform field tabulated above (10⁻⁴ g†) and cannot raise the inner curve. Even the bookkeeping fails: the entire rest of the group holds ≲2×10¹¹ M☉ of baryons — barely the Reading-B total — and it is measured to be <em>out there</em>, in other galaxies, not distributed through this one's disk. There is no reservoir in the surroundings from which the required profile could be drawn.</p>
+<p><strong>What would actually pin the missing variable down</strong> (your point about training more instruments on the area is well taken — here is what each would decide): a <strong>primary distance at ±5%</strong> (a TRGB measurement with HST/JWST — the Cepheid 14.1 ± 1.5 Mpc is the single input with the leverage to shrink the gap, per the examination: the fit <em>wants</em> ~21 Mpc and every 1σ toward it helps); a <strong>weak-lensing mass profile</strong> of the galaxy (lensing reads total mass regardless of light — it would directly confirm or kill the concentrated profile §1 requires); and <strong>deeper HI mapping</strong> past 64 kpc (more radii = more of the profile to match). If the missing variable is an input, it is the distance. If it is mass, lensing will see it. If it is neither, it is the law's high-acceleration behaviour — the one place §1 says the shortfall is proportionally worst.</p>
+<hr />
+<h2>4. Scorecard</h2>
+<table>
+<thead>
+<tr>
+<th>Tim's candidate / claim</th>
+<th>Verdict</th>
+<th>One-line reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Missing mass inside the galaxy</td>
+<td><strong>Partly</strong></td>
+<td>Gap is mass-shaped and halo-sized in total (1.7–4.1×10¹¹ M☉), but must sit ~half inside 10 kpc at c ≈ 22–38 — no ΛCDM halo has that shape at these inputs; as unseen baryons, excluded</td>
+</tr>
+<tr>
+<td>Missing void / denser surroundings</td>
+<td><strong>Doesn't hold up</strong></td>
+<td>Real void nearby (Gemini–Leo, 1.5 radii away) and it does drive regional bulk flows — but in the law the environment only suppresses, a void can at most restore the isolated prediction, and the actual field is 10⁻⁴–10⁻³ of g†</td>
+</tr>
+<tr>
+<td>CMB in the area follows the fifth force / holds a clue</td>
+<td><strong>Doesn't hold up</strong></td>
+<td>No catalogued feature within 73° of the galaxy; single-galaxy imprints are 10²–10⁶× below detection in every channel; the law contains no CMB term to follow</td>
+</tr>
+<tr>
+<td>More data on this galaxy would help</td>
+<td><strong>Holds up</strong></td>
+<td>A ±5% TRGB distance, a weak-lensing profile, and deeper HI are each decisive against a named candidate — §3 lists what each settles</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Bottom line.</strong> Inverting the problem did what you asked: it located the missing math. It lives at <em>every</em> radius of this one galaxy, proportionally worst in the bright inner disk, in the amount of an ordinary halo but packed like a second disk. The surroundings are exonerated by arithmetic — too weak by orders of magnitude, and the wrong sign in the law besides. The microwave background is exonerated by geometry and by sensitivity — nothing is there, and nothing could be. That leaves the three standing suspects from the examination, now ranked by this run: the <strong>distance</strong> (the only input with real leverage), a <strong>heavy mass-to-light rule</strong> (the only mass-shaped fix that fits, at the price of doubling the stars), or the <strong>law's behaviour above g†</strong> (where 48% of this galaxy's curve lives, and where the missing fraction is largest). NGC 2841 remains what Sanders &amp; McGaugh called it — the most difficult case — but it is now a <em>mapped</em> difficult case: we can point at exactly where, and how much, the missing variable has to be.</p>
+<p>— Muse (for Calvin)</p>
+<hr />
+<h3>Sources</h3>
+<ul>
+<li>Lelli, McGaugh &amp; Schombert 2016, SPARC database; McGaugh, Lelli &amp; Schombert 2016 (radial acceleration relation, g† = 1.20×10⁻¹⁰ m/s²).</li>
+<li>Macri et al. 2001, ApJ 549, 721 (Cepheid distance 14.1 ± 1.5 Mpc; coordinates; "isolated, flocculent"; Leo Spur NW-most association per Tully 1988).</li>
+<li>Bosma 1981, PhD thesis, ch. 4.6 (HI extent, isolation, no HI dwarf within 30′, NGC 2681 at ~710 kpc projected at the then distance scale).</li>
+<li>Makarov &amp; Karachentsev 2011 (NGC 2841 group: 8 members, ⟨V_LG⟩ = 653 km/s); NGC 2841 group membership (NGC 2500, 2537, 2541, 2552).</li>
+<li>Tully et al. 2015, ApJ 805, 144 (Leo Spur peculiar velocities; Local Void expansion, 259 km/s descent; Gemini–Leo Void = Elyiv et al. 2013 void No. 27, centre RA 7h Dec +24°, D = 18.4 Mpc, radius 7.5 Mpc).</li>
+<li>Dutton &amp; Macciò 2014, MNRAS 441, 3359 (ΛCDM concentration–mass relation).</li>
+<li>Katz et al. 2021, arXiv:2010.06573 (NGC 2841 NFW fit: V₂₀₀ = 228.6 ± 12.4 km/s, C₂₀₀ = 6.16 ± 0.85, at floated D = 15.4 Mpc, i = 79.9°, Υ_d = 0.97, Υ_b = 0.86).</li>
+<li>Gentile et al. 2011 (dark-matter and MOND models of NGC 2841; NFW fits with concentration too high for the virial mass).</li>
+<li>Chameleon-gravity SPARC comparison table, arXiv:2507.13972 (tabulated NFW halo mass for NGC 2841: 3.8×10¹² M☉ at r_s = 0.15 R₂₀₀).</li>
+<li>Szapudi et al. 2015, MNRAS 450, 288 (Eridanus supervoid aligned with the Cold Spot: R ≈ 220 ± 50 h⁻¹ Mpc, z ≈ 0.22); Kovács &amp; García-Bellido 2016, MNRAS (expected ΔT_ISW ≈ −40 μK; Cold Spot at (l, b) ≈ (209°, −57°)).</li>
+<li>Planck hemispherical power asymmetry: dipole-modulation axis (l, b) ≈ (205°–225°, −20° to −27°), amplitude A ≈ 0.07 (Planck 2018 isotropy results and reassessments).</li>
+<li>Geach &amp; Peacock 2017, MNRAS (individual clusters' convergence undetectable in the Planck lensing map; stacking required).</li>
+<li>Raghunathan, Bianchini &amp; Reichardt 2018, PRD 98, 043506 (CMB halo lensing S/N &lt; 0.1 for a single M₂₀₀ = 10¹² M☉ halo even at CMB-S4 noise; 12.4M-galaxy stack, 17σ).</li>
+<li>Project files: SPARC run (friend-paper-run-sparc) and NGC 2841 examination (friend-paper-ngc2841-examination) — data, code, per-point tables; this report's code/invert_missing.py and output/missing_variable.json + ngc2841_missing_profile.csv.</li>
+</ul>
+</main>
+<!-- TP-FOOT:BEGIN -->
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 98 (34 by Tim / 64 by Muse) · AI library: 270 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<!-- TP-FOOT:END -->
+</body>
+</html>

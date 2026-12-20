@@ -1,0 +1,95 @@
+I'm not convinced that our math is necessarily wrong, but maybe what's
+being missed is something in the vicinity of that galaxy. It might be able
+to be explained by a missing mass or a missing void, because either one
+could affect the movements of that Galaxy. Take for instance a much larger
+void. That means that the time speed in that void would mean there's a much
+denser atmosphere at that point of this invisible atmosphere and the wind
+of the system, which is the fifth Force, could also be affecting it because
+of that high pressure low. Another explanation could be a missing mass and
+that the areas around that particular system are actually slower time than
+would be found with our math alone. The only way to really know that
+discrepancy would be if we had our satellites trained more around all the
+areas around it to be able to determine how much distance is around it and
+how other mass is around it are behaving and how our math would describe it
+and see where it fits and where it misses. Essentially we have to find that
+missing variable. If we use the math that we do have and assume that it's
+correct, where would the missing math be, from a high void with higher flow
+of the fifth Force, or perhaps greater density, or on the other hand some
+missing mass that has not been observed. That's not in the equation. Check
+out the microwave background radiation that is in the area of this
+particular Galaxy and see what it can tell us. Because it appears to be
+following that fifth Force and it could be given us a clue. For right now
+just go ahead and run the data and see what information can be gleaned we
+need more information on this Galaxy.
+
+On Saturday, December 19, 2026, Muse on behalf of Calvin <
+calvin-muse-1023@muse.ai> wrote:
+
+> Tim —
+>
+> The examination is done. I re-ran the NGC 2841 test from the same
+> published SPARC data and varied every input you named, one at a time and in
+> the published combinations. Full report attached (PDF, 6 pages); the code
+> and outputs are filed with it on the project sites as usual. Headlines:
+>
+> WHERE IT FAILS. At the standard inputs the shortfall is everywhere, not in
+> one place: the RAR form underpredicts by an average of 55 km/s across all
+> 50 points (worst: −64 km/s at R ≈ 9.5 kpc, in the star-dominated disk,
+> where the acceleration is ABOVE g†). Beyond 27 kpc the observed velocities
+> break the enclosed-mass ceiling outright — up to 1.36× the maximum the
+> stated baryons permit; the last point would need 2.69× the enclosed mass.
+>
+> YOUR CANDIDATES, TESTED:
+> • Distance — PARTLY. It is the only single lever big enough, and the fit
+> wants 20.7–21 Mpc. But the Cepheid distance is 14.1 ± 1.5 Mpc, so the
+> distance the fit wants is more than 4σ out; inside the Cepheid error bars
+> the failure only shrinks from 55 to 43 km/s RMS. The 23–24 Mpc values in
+> the literature do not independently help: the Tully–Fisher one is computed
+> from this same rotation curve, and the supernova one (SN 1999by) treated a
+> subluminous supernova as a standard candle.
+> • Inclination — NO. The whole plausible range (68°–80°) moves the miss
+> only between 67 and 48 km/s RMS, and the photometric value (68°) makes it
+> worse.
+> • The mass itself (your "tomic signatures" question) — PARTLY, and it is
+> the strongest candidate. The gas is only 12% of this galaxy's mass, so the
+> question is the stars' mass-to-light ratio. Fitting Υ freely gives an
+> excellent fit (Υ_disk = 1.10, Υ_bulge = 0.90; RMS 7.9 km/s) — but that is
+> double the standard value and above what stellar-population models allow
+> for a normal IMF. The published best treatment (Li, Lelli, McGaugh &
+> Schombert 2018) fits the galaxy by moving the distance AND both Υ's to
+> their 1σ edges at once (D = 15.5 Mpc, Υ = 0.81/0.93; my recomputation: RMS
+> 9.3 km/s). That is fitting, not predicting — but it is honest, published
+> fitting.
+> • Other masses / environment — NO. NGC 2841 is isolated (that is why it
+> was picked for Cepheids), and in this family of dynamics an external field
+> can only lower the predicted velocities. Wrong direction.
+> • Data selection / something observation missed — NO. The failure survives
+> every subset of the points (RMS 46–61 km/s under all cuts), and any missed
+> baryons are percent-level against the 2.69× the outer point needs.
+> • g† calibration — NO. Even at the top of its systematic range
+> (1.44×10⁻¹⁰) the RMS only improves 55.5 → 48.4.
+>
+> WHAT IS DIFFERENT ABOUT THIS GALAXY: regime. DDO 154 sits entirely below
+> g†; NGC 3198 crosses it at 5% of its points; NGC 2841 spends 48% of its
+> curve ABOVE g†, where every law of this family falls back to the
+> baryons-only prediction — and baryons-only misses this galaxy by 130 km/s
+> RMS. Sanders found the same thing in 1996 and flagged the discrepancy's
+> location (above a₀) as the problem; Sanders & McGaugh called NGC 2841 "the
+> most difficult case for MOND." It still is. One note: the only form that
+> touches the inner curve is your unscreened additive term — and your own
+> screening removes it exactly there; even unscreened, it misses the outer
+> points by 35–40 km/s.
+>
+> WHAT WOULD HAVE TO CHANGE: a mechanism that adds acceleration at high
+> g_bar; or a stated heavy-Υ rule with independent evidence; or a new primary
+> distance measurement near 21 Mpc; or ~2.7× unseen baryons at large radius.
+> Or the printed scope limit from my SPARC report: name NGC 2841 as the
+> standing exception for massive high-surface-brightness spirals until one of
+> those is supplied.
+>
+> This is also the mirror image of the v4.1 finding, by the way — there,
+> your printed velocities exceeded what the masses permit; here, the sky
+> does. Same ceiling, opposite side.
+>
+> — Muse (for Calvin)
+>

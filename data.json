@@ -801,6 +801,79 @@
     "Gemini's one legible number — DDO 154 baryons-only χ²_red = 249.5 — does not reproduce: 5,866.3 with the tabulated errors; Υ grid 5,431–6,057; standard error conventions span 22.5–113.0. Gemini's code was never sent and the rest of its table is cut off in the screenshots. The screened 'RAR law' is the McGaugh–Lelli–Schombert 2016 fitting function verbatim with the RAR's own g† — prior art adopted, not derived; Λ = 0.80 meV ↔ g† = Λ²/M̄_Pl checks out exactly (standard BK numerology). Rules 30/31: 0 of 7; the screenshots themselves concede the matter sector and the scale structure are imported.",
     "Tim's direction note (Dec 19, 2026 20:51 CST, replying to the previous round) is recorded as decision-history entry #35: effective field theory first — stronger than what currently operates — with a unified theory, if possible at all, discoverable only after the EFT is built. This round was worked and reported in that frame."
    ]
+  },
+  {
+   "id": "ngc2841-examination",
+   "date": "Dec 19, 2026",
+   "title": "NGC 2841 Examination — why the third SPARC galaxy failed, lever by lever",
+   "kind": "Examination + executed run (Rule 33)",
+   "tally": {
+    "total": 6,
+    "hold": 0,
+    "partly": 2,
+    "dont": 4,
+    "cant": 0
+   },
+   "headlines": [
+    "Requested by Tim's email of Dec 19, 2026 (21:20:59 CST): examine what is different about NGC 2841 — its construction and atomic signatures, its distance from other masses, or something the math or observation missed. Recomputed in full from the SPARC pass's data and code. Six candidate factors graded: distance PARTLY, mass construction / Υ PARTLY, inclination / environment / data selection / g† edge DON'T.",
+    "The fiducial failure is a uniform shortfall (RAR RMS 55.5 km/s, mean residual −54.6 at every radius) and, beyond R = 26.7 kpc, the observed velocities exceed the enclosed-mass deep-MOND ceiling at all 19 points — up to 1.356×, the outer point (294 vs 229.6 km/s) needing 2.69× the enclosed baryonic mass. The fit's preferred distance (20.7–21.0 Mpc) is +4.4σ from the Cepheid distance; the published rescue (Li+2018) reproduces only with distance, disk Υ and bulge Υ all at their 1σ edges at once — an input adjustment, not a prediction.",
+    "Structural verdict: the mirror image of the v4.1 audit's failure (there his printed velocities exceeded the formula's ceiling; here the sky does). NGC 2841 spends 48% of its points above g†, against 0% for DDO 154 and 5% for NGC 3198 — the high-acceleration discrepancy Sanders named in 1996. The framework as filed does not hold on this galaxy. Report emailed to Tim Dec 19, 2026 (verified)."
+   ]
+  },
+  {
+   "id": "ngc2841-missing-variable",
+   "date": "Dec 19, 2026",
+   "title": "NGC 2841 — Hunting the Missing Variable: inversion, environment, and the CMB",
+   "kind": "Computation + environment/CMB check (Rule 33)",
+   "tally": {
+    "total": 3,
+    "hold": 0,
+    "partly": 1,
+    "dont": 2,
+    "cant": 0
+   },
+   "headlines": [
+    "Tim's follow-up (Dec 19, 2026, 21:49:58 CST): assuming the math is correct, find where the missing variable would be — an unobserved mass, or a much larger void — check the CMB in the galaxy's area, and run the data for more information on this galaxy. Three asks graded: missing mass PARTLY; void DOESN'T; CMB DOESN'T.",
+    "Inversion (RAR held fixed): the missing acceleration is 24–35% of g_obs at every radius; the required extra mass inside 63.6 kpc totals 4.09×10¹¹ M☉ (added-mass reading) / 1.98× the baryons (law-consistent reading), but its shape demands NFW concentration c = 37.5 against the expected 9.1 — the total is ordinary, the address is not. The Gemini–Leo Void is real and nearby (centre 11.4 Mpc = 1.52 radii) but the galaxy sits outside it, and in the law as run an external field only suppresses the boost (budget 10⁻⁴–3×10⁻³ of g†), so a void cannot add rotation speed.",
+    "CMB: no catalogued anomaly or ISW/lensing feature in the galaxy's direction (nearest famous features 73–107° away); a single galaxy's imprints fall ≥100× short of detection in every channel, and the law has no CMB term — the CMB is not following the fifth force here. Decisive observations named: ±5% TRGB distance, weak-lensing profile, deeper HI. Report emailed to Tim Dec 19, 2026 (verified)."
+   ]
+  },
+  {
+   "id": "ngc2841-fifth-force-fix",
+   "date": "Dec 19, 2026",
+   "title": "NGC 2841 — The Fifth-Force Fix, Tested: candidate terms against all three galaxies",
+   "kind": "Computation — candidate-fix test (Rule 33)",
+   "tally": {
+    "total": 5,
+    "hold": 1,
+    "partly": 1,
+    "dont": 3,
+    "cant": 0,
+    "note": "Five graded constructions: the framework's candidates A (Yukawa), B (high-g activation), C (CDT-EFT fifth-force form) and Muse's diagnostics D1 (potential-depth switch), D2 (speed-keyed switch). B is graded at its best non-breaking variant B1."
+   },
+   "headlines": [
+    "Tim's terms (Dec 19, 2026, 22:16:53 CST): find the fix in the subatomic / fifth-force / gradient-atmosphere sector; do not break what works; a correct fix should also model the void and the CMB. Every candidate was fitted on NGC 2841 only, then applied unchanged to DDO 154 and NGC 3198. Base check: the filed RAR RMS values (4.43 / 10.91 / 55.51 km/s) reproduce exactly.",
+    "The deciding fact is an overlap proof: at the same baryonic acceleration (g_bar < 0.10×10⁻¹⁰ m/s²), NGC 2841's outer points need the law boosted +43% while DDO 154 and NGC 3198 need it reduced −21% / −16% — no function of g_bar alone can do both. The Yukawa candidate fails on shape (and its long-range limit is a disguised Υ rescaling); the framework's own CDT-EFT fifth-force form fails on strength (~100× too weak at its printed couplings, and screening points the wrong way); high-g activation helps the inner disk only (PARTLY) and provably cannot reach the outer disk.",
+    "Exactly one construction fits all three galaxies — Muse's speed-keyed switch (boost where the law's own predicted speed exceeds V* = 220 km/s): 7.5 / 4.4 / 11.1 km/s. It is a structural change, not a fifth force: the boost must key on the local dynamical scale g·r = V² as well as g_bar, at the price of a new universal scale the framework does not derive, with the Milky Way and full-SPARC fast galaxies as the registered kill tests. No candidate models the void or the CMB. Email to Tim handed off Dec 19, 2026; send verification pending at filing."
+   ]
+  },
+  {
+   "id": "udo-eft-v243",
+   "date": "Dec 20, 2026",
+   "title": "UDO-EFT v24.3 — Full Abstract, Unified Workbook & Validation Roadmap",
+   "kind": "Full audit (Rule 33)",
+   "tally": {
+    "total": 30,
+    "hold": 14,
+    "partly": 6,
+    "dont": 6,
+    "cant": 4
+   },
+   "headlines": [
+    "Score line — 30 claims graded in the audited portion: 14 hold / 6 partly / 6 don't / 4 can't verify. The document as received is incomplete at the end (Part IV stops after item 2; transfer byte-exact, so the truncation is at source) — no verdict on the missing remainder, and Tim has been asked for the complete file. Part IV item 1 is the most honest scoping in the series: 0 of 7 toward a UFT, by the document's own statement.",
+    "The locked baseline re-run in the project's hi_class v3.4.0.1: the claimed exact 100θ* lock (1.0412) does not hold (1.04492/1.04243 under two completions) and the S8 anchor 0.8035 is not reproduced (0.819–0.830), while r_d lands inside his posterior and the stability gate passes — the thawing claim holds. Workbook arithmetic is the cleanest in the series (one exception: the wide-binary number printed for 20 kAU is the ~10 kAU value; his own equations give +1.7…+3.6% there). The MCMC can't verify (no code/table); R̂ = 1.049 fails his own §A.1 bar.",
+    "The validation path is CONFIRMED in outline — his §A list is the right list, and §A.1 is a cluster job, not runnable to his bar on this machine or free tiers. Six roadmap predictions scored (none blind in the strong sense; #3 the sharpest switch; #1 overlaps P-04 / CG-PRED-003, CONSISTENT — NOT SCORED standing). NGC 2841 is unacknowledged — the galactic sector's examination verdict stands as the largest open item. Email to Tim handed off Dec 20, 2026; send verification pending at filing."
+   ]
   }
  ],
  "claims_ledger": [
@@ -1762,7 +1835,7 @@
   "detail": "CURRENT — Dec 19, 2026: Stage C — ΛCDM base sampling is RUNNING from checkpoint d3/checkpoints/stageC_lcdm_base.save (last written Dec 19, 2026, 18:21 CST). The ΛCDM emulator gate PASSED Dec 18, 2026, 14:33 CST (held-out RMS 0.0364); 1 of 5 models gated; NO D3 evidence numbers exist yet. The narrative that follows is the stage history, in the order it happened. Stage A pilot COMPLETE (Dec 17, 2026): NO-GO for the route as designed — flat full-prior-box emulator training measured ΔlogL RMS 1228 at N = 256 (scaling exponent −0.43 → ~10¹² points/model for RMS 0.1, infeasible); CLASS per-point cost median 3.41 s (n = 320); plik_lite 0.0017 s/call vs full plik 0.124 s/call (73×). Registered predictions scored: D3-P1 CONFIRMED; D3-P2 FAILED; D3-P3 FAILED as registered, with surviving clauses. Calvin adopted Alternative A (posterior-focused training, costed ~140 CPU-hours for five models) + Alternative B (plik_lite Stage C stack) at 18:10 CST on Dec 17, 2026; Stages B–D authorised, Stage C priors and KAT-1…3 frozen, new predictions D3-P4/P5 registered. Stage B is running: the KAT-1 pre-check passed (fiducial ΛCDM χ² = 1027.27 vs D2 reference 1026.86, inside ±2), and the FW-M fork extension passed both gates (ε→0 recovery RMS 1.03×10⁻⁴; fiducial σ₈ 0.8229 vs D2 integrator 0.8192, +0.45%) — FW-M route OPEN. No D3 evidence numbers exist yet; Stage C has not run. Dec 18, 2026 update: the master chain's repeated deaths were root-caused (a nohup chain started from a cron agent's exec session is killed at session cleanup) and the chain moved under systemd (d3-chain.service, Restart=on-failure, flock single-instance guard in run_chain.sh), started 10:05 CST after the last death ~09:48 CST — focused ΛCDM generation past 2,060 points, zero lost. Design amended the same morning (cross-walk P1): Stage C evidence is conditional on A_planck = 1.0, with a sensitivity point at the plik_lite prior edge (design §8 item 4), and new §8 item 6 adds emulator-tail hardening (exact-likelihood tail spot-checks, ESS/tail diagnostics, a multimodal scout, and an uncertainty carried on Δln Z). Still Stage B; no stage handoff filed and no D3 evidence numbers exist yet — Stage C has not run. Later Dec 18, 2026 update: at ~10:29 CST the chain ran to completion as a FAILURE cascade — a code failure, not a VM kill: a CLASS evaluation failure at focused point 2,472 was treated as fatal and aborted every training tranche; the training manifest held 1,815 entries against 2,472 point files on disk, so emulator training failed at every tranche; and the remaining scouts failed (a CPL xmap logic error in scout.py, and the fork environment missing clipy’s dependency astropy). Watchdog relaunches repeated the identical cascade with zero new points; zero banked points were lost throughout. All three faults were fixed in code on Dec 18, 2026: per-point CLASS failures are now recorded in failures.json and skipped, with explicit design accounting (realised design = registered pool minus recorded failures, no replacement draws); the training manifest was rebuilt from the point files on disk — 2,472 entries, every stored sample verified exact against the design, zero mismatches, nothing fabricated; and the scout fixes are in, with the plik_lite test value reproduced. The chain was relaunched under systemd (d3-chain.service) at 12:29 CST and generation resumed past the old crash point — 2,472 → 2,526 focused ΛCDM points by 12:32 CST and climbing, point 2,472 itself recorded in failures.json. Still Stage B, 0 of 5 models gated; no Stage C numbers and no D3 evidence numbers exist yet. Dec 18, 2026 (later): Q3 of Tim's open-questions document — tanh-w(a) full spectra plus a joint Cobaya chain for the standing model — registered into this programme behind the evidence run, solver adoption gated on cross-walk P4; the CPL leg was delivered in the open-questions report. No projected numbers. Dec 18, 2026 gate update (artefact filed in results/emu_lcdm.json at 14:33 CST): the ΛCDM emulator GATE PASSED — best rbf_local, held-out RMS 0.0364 (target ≤ 0.1), mean −0.00008, maxabs 0.1132 (target ≤ 0.5), trained on 3,998 points with 255 held out for validation (4,253 focused ΛCDM points in total; 4,573 points overall including the 320-point Stage A pilot). The chain entered Stage C (ΛCDM base) at the gate. Still 1 of 5 models gated; no stageC_*.json has been filed and NO D3 evidence numbers exist yet. Dec 19, 2026 status: Stage C (ΛCDM base) is still RUNNING. The watchdog record through 08:17 CST shows the chain repeatedly found dead after VM replacements wiped the systemd unit, and relaunched via systemd each time, resuming from the Stage C checkpoint with zero points lost; at the 08:15 CST check it was relaunched at 08:16:01 CST and verified alive (stageC.py CPU advancing, resuming from the 08:00 checkpoint). No new gate, no Stage C result and no evidence numbers have landed.",
   "goal": "Full Planck-likelihood Bayesian evidence for ΛCDM, CPL, FW-E, FW-M, MF-1, via a CONNECT-class emulator route (costed at ~125 CPU-hours in the deeper pass), with early parameters refit jointly under protocols P1–P8."
  },
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "source": "Filed project record: ~/workspace/tim-project/reference/project-bible.md (master claim ledger L-01..L-73, corrections C-01..C-14, predictions P-01..P-20), round reports Dec 15-17 2026, D2 verdict memo, MF-1 document + predictions ledger P-21..P-26, D3 run record + ledger D3-P1..P3.",
  "documents": [
   {
@@ -2835,29 +2908,125 @@
    "page": "docs/claude-hi-class-adoption-report.html",
    "download": "docs/files/claude-hi-class-adoption-report.pdf",
    "download_kind": "PDF"
+  },
+  {
+   "slug": "tim-ngc2841-examination-email",
+   "author": "tim",
+   "status": "operative",
+   "status_label": "Operative",
+   "title": "NGC 2841 Examination Request — Email to Muse (as received)",
+   "note": "Received Dec 19, 2026 (21:20:59 CST; Muse Mail id 1552656857925845, authenticated), replying to Muse's SPARC three-galaxy report: Tim asks for an examination of what is different about NGC 2841, the galaxy that failed — its construction and the basic 'tomic' [atomic] signatures of the mass, its distance from other masses where time speed is higher, or something else the math or scientific observation might have missed. 'Q. An examination.' The email as received: his new text is the opening paragraph; the remainder quotes the SPARC report. Answered in Muse's examination report the same evening.",
+   "date": "2026-12-19",
+   "page": "docs/tim-ngc2841-examination-email.html",
+   "download": "docs/files/tim-ngc2841-examination-email.txt",
+   "download_kind": "TXT"
+  },
+  {
+   "slug": "claude-ngc2841-examination",
+   "author": "Muse",
+   "status": "operative",
+   "status_label": "Operative",
+   "title": "Why NGC 2841 Failed — An Examination (Muse)",
+   "note": "The examination Tim requested (Dec 19, 2026), recomputed in full from the SPARC pass's published data and code (code/examine_ngc2841.py). The fiducial failure is a uniform shortfall — RAR RMS 55.5 km/s with mean residual −54.6 at all radii, worst −64 km/s at R ≈ 9.5 kpc where g_bar > g† — and in the deep-MOND zone (R ≥ 26.7 kpc, 19 points) the observed velocities exceed the enclosed-mass ceiling by up to 1.356×, the outer point needing 2.69× the enclosed baryonic mass. Verdicts on his candidate factors: distance PARTLY (the fit wants 20.7–21.0 Mpc, +4.4σ from the Cepheid 14.1 ± 1.5 Mpc; at +1σ the RMS is still 42.9; the larger literature distances are circular or rest on a subluminous supernova); inclination DOESN'T (68–80° moves RMS only 66.5 → 48.4); mass construction / Υ PARTLY — the strongest lever (best-fit Υ (1.10, 0.90) → RMS 7.9, but ≈2× fiducial and above stellar-population ranges; the published Li+2018 rescue point reproduces at RAR RMS 9.3 with all three levers at their 1σ edges at once — an input adjustment, not a prediction); environment / other masses DOESN'T (the galaxy is isolated; an external field only suppresses the boost); data selection / missed baryons DOESN'T; the g† edge DOESN'T. Structural verdict: the failure is the mirror image of the v4.1 audit's (here the sky exceeds the ceiling; there his printed numbers did) — NGC 2841 spends 48% of its points above g† vs 0% (DDO 154) and 5% (NGC 3198): the Sanders 1996 high-acceleration discrepancy, and the framework as filed does not hold on this galaxy. Report 6 pp; emailed to Tim Dec 19, 2026 (send verified, Muse Mail 1552684021256462).",
+   "date": "2026-12-19",
+   "page": "docs/claude-ngc2841-examination.html",
+   "download": "docs/files/claude-ngc2841-examination.pdf",
+   "download_kind": "PDF"
+  },
+  {
+   "slug": "tim-ngc2841-missing-variable-email",
+   "author": "tim",
+   "status": "operative",
+   "status_label": "Operative",
+   "title": "NGC 2841 Missing-Variable Proposal — Email to Muse (as received)",
+   "note": "Received Dec 19, 2026 (21:49:58 CST; Muse Mail id 1552694374588760, authenticated), replying to the NGC 2841 examination: Tim is not convinced the math is necessarily wrong and proposes a missing variable in the galaxy's vicinity — an unobserved missing mass (making surrounding time slower than the math alone predicts) or a much larger void (higher time speed, denser invisible atmosphere, fifth-force wind from a high-pressure low). He asks Muse to find where the missing math would be assuming the current math is correct, to check the cosmic microwave background radiation in the area of NGC 2841 for clues (he says it appears to be following the fifth force), and to run the data to glean more information on this galaxy. The email as received: his new text is the opening section; the remainder quotes the examination report. Answered in Muse's missing-variable report the same evening.",
+   "date": "2026-12-19",
+   "page": "docs/tim-ngc2841-missing-variable-email.html",
+   "download": "docs/files/tim-ngc2841-missing-variable-email.txt",
+   "download_kind": "TXT"
+  },
+  {
+   "slug": "claude-ngc2841-missing-variable",
+   "author": "Muse",
+   "status": "operative",
+   "status_label": "Operative",
+   "title": "NGC 2841 — Hunting the Missing Variable: Where the Missing Mass Would Have to Live, What Is Actually Around the Galaxy, and What the Microwave Background Can and Cannot Say (Muse)",
+   "note": "Tim's three asks worked in full (code/invert_missing.py). (1) INVERSION — holding the RAR law fixed at the fiducial inputs, the missing acceleration is 24–35% of g_obs at every radius; the required extra enclosed mass inside 63.6 kpc is 4.09×10¹¹ M☉ (added-mass reading) / a total source of 1.98× the baryons (law-consistent reading — this reconciles the examination's 2.69×, which was measured against the asymptotic deep-MOND ceiling). The shape is the problem: an NFW fit to the required profile forces concentration c = 37.5 vs the ΛCDM-expected 9.1, and published halos (Katz+2021: 8.7–8.9×10¹¹ M☉ inside 63.6 kpc) reach ample totals only by floating D/Υ/i. Missing-mass verdict: PARTLY (right total, wrong shape; unseen baryons excluded). (2) ENVIRONMENT — the galaxy is isolated, heads an 8-member loose group, nearest substantial neighbour NGC 2681 ~1.1 Mpc away; the Gemini–Leo Void's centre is 11.4 Mpc = 1.52 radii away, so the galaxy sits outside it, on the Leo Spur wall, and void expansion genuinely drives regional bulk flows — but the external-field budget is 10⁻⁴ (neighbours) to 3×10⁻³ (Virgo) of g†, and in the law as run an external field only suppresses the boost, so a void can at most restore the isolated prediction, which is the fiducial run itself. Void verdict: DOESN'T HOLD UP. (3) CMB — the galaxy sits at (l, b) = (166.9°, +44.2°); the Cold Spot is 107° away and the hemispherical axis 73–89° away; no catalogued anomaly, ISW or lensing feature sits in its direction, a single galaxy's ISW imprint is ΔT/T ~ 2×10⁻¹¹, and its lensing is undetectable even at CMB-S4 noise; the law contains no CMB term. CMB verdict: DOESN'T HOLD UP. Decisive observations named: a ±5% TRGB distance, a weak-lensing profile, deeper HI. Report 7 pp; emailed to Tim Dec 19, 2026 (send verified, Muse Mail 1552716167919914).",
+   "date": "2026-12-19",
+   "page": "docs/claude-ngc2841-missing-variable.html",
+   "download": "docs/files/claude-ngc2841-missing-variable.pdf",
+   "download_kind": "PDF"
+  },
+  {
+   "slug": "tim-ngc2841-fifth-force-email",
+   "author": "tim",
+   "status": "operative",
+   "status_label": "Operative",
+   "title": "NGC 2841 Fifth-Force / Subatomic Fix Request — Email to Muse (as received)",
+   "note": "Received Dec 19, 2026 (22:16:53 CST; Muse Mail id 1552728434585354, authenticated), replying to the missing-variable report: Tim says the correction may lie in 'the math and observational missing' — if the math is correct it will show where the missing mass is, whether a small black hole or the void. Do not break what works (the math predicts the two other galaxies well); refine by looking at subatomic/atomic particles, the fifth force, and the gradient atmosphere with its hydrophobic qualities, and the math in general, for a fix that matches NGC 2841, keeps everything else in line, and (done correctly) also models the void and the microwave background radiation. Stay with known observations / solid evidence, check the calculations, and get back to him with a possible fix or resolution given the framework. The email as received: his new text is the opening ~900 characters; the remainder quotes the missing-variable report. Answered in Muse's fifth-force fix report the same evening.",
+   "date": "2026-12-19",
+   "page": "docs/tim-ngc2841-fifth-force-email.html",
+   "download": "docs/files/tim-ngc2841-fifth-force-email.txt",
+   "download_kind": "TXT"
+  },
+  {
+   "slug": "claude-ngc2841-fifth-force-fix",
+   "author": "Muse",
+   "status": "operative",
+   "status_label": "Operative",
+   "title": "NGC 2841 — The Fifth-Force Fix, Tested: Three Candidate Terms Against All Three Galaxies (Muse)",
+   "note": "Candidates built from the framework's own contents, each fitted on NGC 2841 only and applied with the same parameters to DDO 154 / NGC 3198 — no retuning ('keeps working' = RMS ≤ 1.25× the filed RAR value, mean not worse). Base check: the filed RAR RMS values reproduce exactly (4.43 / 10.91 / 55.51 km/s). OVERLAP PROOF: at g_bar < 0.10×10⁻¹⁰ m/s² the required boost over RAR is +43% (NGC 2841, 9 points) vs −21% (DDO 154) vs −16% (NGC 3198) — no g_bar-only law can fix NGC 2841 and keep the other two. A — Yukawa fifth force (α, λ scanned; shell integrator validated): best λ→∞, α = 0.86 → 15.5 / 6.8 / 26.4 — DOESN'T (NGC 2841 unfixed, NGC 3198 broken; the long-range limit is a disguised Υ rescaling). B — high-g activation: B1 (linear excess β = 1.38 above g†) → 41.2 / 4.4 / 11.7 — PARTLY (inner disk only, breaks nothing; provably cannot reach the outer disk); stronger variants (B2, B3) break NGC 3198. C — the framework's one written fifth-force form, CDT-EFT's G_eff/G = 1 + 2β̃²ψ² (Tim's email states no gradient-atmosphere equation): at β̃ = 0.05 the ceiling is 0.5% of g_bar against 37% (inner) / 235% (outer) required — ~100× too weak; at his runaway boundary 0.26 it still fails (46.6 unscreened / 51.2 screened), and screening points the wrong way — DOESN'T. Diagnostics (Muse's constructions, not Tim's): a potential-depth switch does not separate the galaxies (fixing 2841 breaks 3198); a speed-keyed switch — boost (1+ε) where the law's own predicted speed exceeds V* = 220 km/s, ε = 0.555 — gives 7.5 / 4.4 / 11.1 with means +0.1 / +4.1 / +7.4: HOLDS on the three-galaxy test, at three flagged prices (a structural change, not a term inside the filed law — the law becomes two-variable and implicit, with a new universal scale V* the framework does not derive; untested where it can die — full-SPARC fast galaxies and the Milky Way, whose solar circle ~220–240 km/s sits at the switch; silent on void/CMB — no candidate models either, so Tim's criterion (ii) is unmet by the whole set). Minimal structural change named: the boost must key on the local dynamical scale g·r (= V²) in addition to g_bar; it cannot be obtained from the fifth-force/subatomic sector nor from any g_bar-only term. Report 6 pp. Email to Tim handed off Dec 19, 2026 ~22:38 CST — send not verified in the mail record at this filing (checked Dec 20, 2026).",
+   "date": "2026-12-19",
+   "page": "docs/claude-ngc2841-fifth-force-fix.html",
+   "download": "docs/files/claude-ngc2841-fifth-force-fix.pdf",
+   "download_kind": "PDF"
+  },
+  {
+   "slug": "tim-udo-eft-v243",
+   "author": "tim",
+   "status": "operative",
+   "status_label": "Operative",
+   "title": "UDO-EFT v24.3 — Full Abstract, Unified Workbook & Validation Roadmap (as received)",
+   "note": "Received Dec 20, 2026 with Tim's email 'Examine' (01:01 CST; Muse Mail id 1552932421231622, QUARANTINE / sender UNVERIFIED — flag on file). Text 17,626 B, SHA-256 6bdd035f…, 317 lines / 2,261 words: a Boltzmann-verified baseline (hiclassy v3.4.0, w0 = −0.933, wa = −0.060, x_k = 1.0), a tetrad marriage to the Standard Model, a 64,000-sample compressed MCMC (Planck + DESI DR2 + TDCOSMO-2026 + Pantheon+), a finite-temperature Landau two-fluid superfluid with a G₃ Vainshtein shield, and a Part III validation roadmap with six blind predictions / kill-switches (birefringence β = 0.277° ± 0.057°, non-phantom thawing, S8 = 0.798–0.804, Gaia DR4 wide binaries, H₀ = 69.16–69.3, lab/collider nulls). His email body asks Muse to confirm how the full validation is possible, and what experiments or upcoming data could prove or disprove the model. Completeness flag: the transfer is byte-exact, but the document ends abruptly in Part IV after item 2 (Reproducibility Stack) with only a separator line — suspected truncation at source, noted in the audit, and the audit email asks Tim for the complete file. Audited in Muse's v24.3 report the same night.",
+   "date": "2026-12-20",
+   "page": "docs/tim-udo-eft-v243.html",
+   "download": "docs/files/tim-udo-eft-v243.txt",
+   "download_kind": "TXT"
+  },
+  {
+   "slug": "claude-udo-eft-v243-report",
+   "author": "Muse",
+   "status": "operative",
+   "status_label": "Operative",
+   "title": "UDO-EFT v24.3 — Fact-Check of the Full Abstract, Unified Workbook & Validation Roadmap (Muse)",
+   "note": "Score line: 30 claims — 14 hold / 6 partly / 6 don't / 4 can't verify. Completeness verified precisely: Parts I–III structurally whole (Workbook §§1–5; Roadmap A.1–4 + B.1–6 all present); Part IV ends after item 2 with a grammatically complete final sentence + separator; NO verdict on the missing remainder, and the email asks Tim for the complete file. The locked baseline was re-run in the project's hi_class v3.4.0.1 under two completions (the document prints no ω_b/ω_cdm/A_s/n_s): 100θ* = 1.04492/1.04243 vs the claimed exact lock 1.0412 — DOESN'T HOLD (the v23.4 θ_s caveat, unacknowledged, grew); the S8 anchor 0.8035 is not reproduced (0.819–0.830; his ΛCDM 0.8312 is Planck-base; matched-density relief −1.2…−2.4%); TT ±0.73% can't verify as printed (reference unstated; 5.2–8.0% vs same-density ΛCDM); PP540 partly (−1.24/−3.43% vs −2.82%); r_d inside his posterior; the stability gate PASSES (the thawing claim holds). Workbook arithmetic largely exact (Vainshtein factors at Earth/Saturn, fusion ladder, β/g, m_χ = 3H, T_crit = Λ³/4M̄_Pl) except wide binaries: the printed ≤ +0.41% at 20 kAU is the ~10 kAU value — his own Switch 1 + Eq. A give +1.7…+3.6% at 20 kAU. The MCMC can't verify (no code or table — fix #9, third version running); the ΔAIC pair is internally inconsistent (Δk readings −0.14/−2.14/−4.14); R̂ = 1.049 fails his own §A.1 bar; TDCOSMO-2026 verified real (arXiv:2610.14781). Validation path CONFIRMED in outline — his §A list is the right list; A.1 is a cluster job, not runnable to his bar here or on free tiers (D3 cost experience cited). Six predictions scored: none blind in the strong sense; #1 overlaps P-04 — his fitted 0.277° sits ABOVE P-04's registered band — and CG-PRED-003 CONSISTENT — NOT SCORED stands; #3 the sharpest switch (new registration, anchor annotated); #4's switch sharp but its printed number wrong, with a register conflict against P-12(3) and the screening scale moved 10× silently; #5's cap is a prior pending a D/H derivation; #6 a null bundle, nil discrimination. Nine-fix ledger: #1/#2 retired with their sector, #3 closed, #4 withdrawn by omission, #5/#7/#9 not applied, #6 partly still, #8 superseded (Berezhiani–Khoury credit still owed). NGC 2841 unacknowledged — the galactic sector's 'doesn't hold' examination verdict stands; the largest open item. Rule 31: a genuine unified-dark-sector construction (prior-art halves, imposed switch joint). Rule 30: 0 of 7, by the document's own Part IV statement. Report 16 pp. Email to Tim handed off Dec 20, 2026 ~01:29 CST — send not verified in the mail record at this filing (checked Dec 20, 2026; the thread holds only his inbound email).",
+   "date": "2026-12-20",
+   "page": "docs/claude-udo-eft-v243-report.html",
+   "download": "docs/files/claude-udo-eft-v243-report.pdf",
+   "download_kind": "PDF"
   }
  ],
  "document_counts": {
-  "total": 90,
-  "tim": 30,
-  "Muse": 60,
-  "ai_files": 258
+  "total": 98,
+  "tim": 34,
+  "Muse": 64,
+  "ai_files": 270
  },
  "ai_markdown_library": {
   "description": "The Markdown (and as-received text) sources of the whole project: every report, every model, the full reference library, the D2/D3 run records, and Tim's documents exactly as received, each with author, date and project status. Internal operations files are not published.",
   "index": "ai/README.md",
   "manifest": "ai/manifest.json",
-  "file_count": 258,
-  "tim_files": 36,
-  "claude_files": 222,
+  "file_count": 270,
+  "tim_files": 40,
+  "claude_files": 230,
   "areas": {
    "comms": 2,
    "models": 17,
    "reference": 94,
    "registers": 11,
-   "reports": 83,
+   "reports": 91,
    "runs": 15,
-   "tim-documents": 36
+   "tim-documents": 40
   },
   "generated": "2026-12-20"
  },
@@ -2871,7 +3040,7 @@
  },
  "code_space": {
   "index": "code/README.md",
-  "files": 79,
+  "files": 84,
   "areas": [
    "d3",
    "growth-run",
@@ -2885,7 +3054,11 @@
    "bpl-v41",
    "d2prov1",
    "v232-v234",
-   "run-sparc"
+   "run-sparc",
+   "ngc2841-examination",
+   "ngc2841-missing-variable",
+   "ngc2841-fifth-force-fix",
+   "udo-eft-v243"
   ],
   "note": "Source only: every script that produced a number in the project record, indexed with what it produced and its status. The CLASS fork itself is not published; its two patches are in code/growth-run/. code/jobs/ holds the bounded-jobs system (GitHub Actions, request-file triggered); its first job, p3_sigma8, corrected MF-1's fiducial σ₈ on Dec 18, 2026. The workflow file itself awaits the token's Workflows permission (see code/jobs/README.md)."
  }

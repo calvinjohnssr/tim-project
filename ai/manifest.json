@@ -1,24 +1,24 @@
 {
  "section": "AI Section — Markdown Source Library",
  "description": "The Markdown (and as-received text) sources of the whole Tim Project: every fact-check report, every model, the full reference library, the D2/D3 run records, and Tim's own documents exactly as received. Statuses are part of the record — a file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel-withdrawn must never be quoted as operative.",
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "hosts": [
   "https://tim-project.pages.dev/ai/",
   "https://calvinjohnssr.github.io/tim-project/ai/"
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 258,
-  "tim": 36,
-  "Muse": 222,
+  "total": 270,
+  "tim": 40,
+  "Muse": 230,
   "by_area": {
    "comms": 2,
    "models": 17,
    "reference": 94,
    "registers": 11,
-   "reports": 83,
+   "reports": 91,
    "runs": 15,
-   "tim-documents": 36
+   "tim-documents": 40
   }
  },
  "files": [
@@ -3117,6 +3117,150 @@
    "source": "friend-paper-hi-class/hi-class-adoption-report.md",
    "bytes": 12616,
    "sha256": "5b17ad4194959de65992a9f2ff1051cca019778944f938fe986dec4a9ccf6d6c"
+  },
+  {
+   "path": "reports/friend-paper-ngc2841-examination/report.md",
+   "title": "Why NGC 2841 Failed — An Examination",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "The examination Tim requested of NGC 2841, the galaxy that failed the SPARC three-galaxy test: full recomputation from the SPARC pass's published data and code. Uniform shortfall (RAR RMS 55.5 km/s, mean −54.6 at all radii); the deep-MOND-zone points exceed the enclosed-mass ceiling by up to 1.356× (outer point needs 2.69× the enclosed baryons). Six candidate factors graded: distance PARTLY, mass construction / Υ PARTLY (strongest lever; the published rescue needs all levers at their 1σ edges — input, not prediction), inclination / environment / data selection / g† edge DON'T. Structural verdict: the Sanders 1996 high-acceleration discrepancy (48% of points above g† vs 0% / 5% for the passing galaxies).",
+   "source": "friend-paper-ngc2841-examination/report.md",
+   "bytes": 17059,
+   "sha256": "ef3ff6502ae968e681e6f55732323c860aa76b8e261a1f0929045f9df72cf82f"
+  },
+  {
+   "path": "reports/friend-paper-ngc2841-examination/run-record.md",
+   "title": "NGC 2841 Examination — Run Record",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Run record for the NGC 2841 examination: inputs (Tim's email id 1552656857925845, authenticated; the SPARC pass's data/code as base), method (one lever at a time — distance, inclination, Υ — then the published combinations), outputs (output/ngc2841_examination.json, output/ngc2841_perpoint.csv) and the delivery record (report emailed to Tim Dec 19, 2026; send verified, Muse Mail 1552684021256462).",
+   "source": "friend-paper-ngc2841-examination/run-record.md",
+   "bytes": 3498,
+   "sha256": "ab6b0229c45fcc15cf7cdc1de9a5e4da92d88fb1c45753d7fcd8f92e6af536bd"
+  },
+  {
+   "path": "tim-documents/ngc2841-examination-email-2026-12-19.txt",
+   "title": "NGC 2841 Examination Request — Tim's Email (as received)",
+   "author": "Tim",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Tim's email of Dec 19, 2026 (21:20:59 CST; Muse Mail id 1552656857925845, authenticated), as received: replying to the SPARC three-galaxy report, he asks for an examination of what is different about NGC 2841 — its construction and 'tomic' [atomic] signatures, its distance from other masses where time speed is higher, or something the math or observation missed. His new text is the opening paragraph; the remainder quotes the SPARC report. Examined in reports/friend-paper-ngc2841-examination/report.md.",
+   "source": "friend-paper-ngc2841-examination/message-text.txt",
+   "bytes": 4367,
+   "sha256": "a2eb9b56742ce10516120011f5aa5c938a84fb8f6b2b2437b973a0d92a2e660b"
+  },
+  {
+   "path": "reports/friend-paper-ngc2841-missing-variable/report.md",
+   "title": "NGC 2841 — Hunting the Missing Variable",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Tim's three asks worked in full: (1) inversion — holding the RAR law fixed, the missing acceleration is 24–35% of g_obs at every radius; the required extra mass totals 4.09×10¹¹ M☉ inside 63.6 kpc (added-mass reading) / 1.98× the baryons (law-consistent), but its shape forces NFW c = 37.5 vs the expected 9.1 — PARTLY (right total, wrong shape). (2) Environment — the galaxy is isolated on the Leo Spur wall; the Gemini–Leo Void's centre is 1.52 radii away and an external field only suppresses the boost in the law as run — DOESN'T. (3) CMB — no catalogued feature in the galaxy's direction; single-galaxy imprints ≥100× below detection — DOESN'T.",
+   "source": "friend-paper-ngc2841-missing-variable/report.md",
+   "bytes": 22247,
+   "sha256": "5b2e9f62e50c82348d5baa5088e6de35a7df0c5912b37e2f2570b3d0c563d873"
+  },
+  {
+   "path": "reports/friend-paper-ngc2841-missing-variable/run-record.md",
+   "title": "NGC 2841 Missing-Variable Run — Run Record",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Run record for the missing-variable pass: inputs (Tim's email id 1552694374588760, authenticated; SPARC/examination base data), the inversion method (two readings of the required extra mass), the environment and CMB source checks with citations, outputs (output/missing_variable.json, output/ngc2841_missing_profile.csv) and the delivery record (report emailed to Tim Dec 19, 2026; send verified, Muse Mail 1552716167919914).",
+   "source": "friend-paper-ngc2841-missing-variable/run-record.md",
+   "bytes": 2938,
+   "sha256": "003eb1720954e3bf355ddc47078af32910dcd3b71f261552c89c752a62beb4e1"
+  },
+  {
+   "path": "tim-documents/ngc2841-missing-variable-email-2026-12-19.txt",
+   "title": "NGC 2841 Missing-Variable Proposal — Tim's Email (as received)",
+   "author": "Tim",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Tim's email of Dec 19, 2026 (21:49:58 CST; Muse Mail id 1552694374588760, authenticated), as received: not convinced the math is necessarily wrong, he proposes a missing variable near NGC 2841 — unobserved mass (slower surrounding time) or a much larger void (higher time speed, denser invisible atmosphere, fifth-force wind) — and asks Muse to locate the missing math assuming the current math is correct, check the CMB in the galaxy's area, and run the data for more information on the galaxy. His new text is the opening section; the remainder quotes the examination report. Worked in reports/friend-paper-ngc2841-missing-variable/report.md.",
+   "source": "friend-paper-ngc2841-missing-variable/message-text.txt",
+   "bytes": 5827,
+   "sha256": "5ad6faf7777bb0a177053bad3630aa2ad98a6436beab05c79cbd903521ee5da4"
+  },
+  {
+   "path": "reports/friend-paper-ngc2841-fifth-force-fix/report.md",
+   "title": "NGC 2841 — The Fifth-Force Fix, Tested",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Candidate fixes built from the framework's own contents, fitted on NGC 2841 only and applied unchanged to DDO 154 / NGC 3198. Overlap proof: at the same g_bar the galaxies need opposite corrections (+43% vs −21% / −16%), so no g_bar-only law passes. Yukawa fifth force DOESN'T; high-g activation PARTLY (inner disk only); the CDT-EFT fifth-force form DOESN'T (~100× too weak; screening points the wrong way). Muse's speed-keyed switch diagnostic HOLDS on the three-galaxy test (7.5 / 4.4 / 11.1 km/s) at three flagged prices; no candidate models the void or the CMB. Minimal structural change named: the boost must key on g·r = V² as well as g_bar.",
+   "source": "friend-paper-ngc2841-fifth-force-fix/report.md",
+   "bytes": 18260,
+   "sha256": "59f2a049035c00a89d9a4783acbd4d4faf21c35efcbe10b3f717a900332ea90f"
+  },
+  {
+   "path": "reports/friend-paper-ngc2841-fifth-force-fix/run-record.md",
+   "title": "NGC 2841 Fifth-Force Fix — Run Record",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Run record for the fifth-force fix pass: inputs (Tim's email id 1552728434585354, authenticated; fiducial SPARC base), candidate construction (framework's own forms; shell integrator validated λ→∞ → α·gbar to 3.3%), the no-retuning protocol and 'keeps working' criterion, outputs (output/fifth_force_fix.json, output/ngc2841_perpoint_fix.csv) and the delivery record (email handed off Dec 19, 2026 ~22:38 CST; send not verified in the mail record at filing).",
+   "source": "friend-paper-ngc2841-fifth-force-fix/run-record.md",
+   "bytes": 5161,
+   "sha256": "96e906838adf47c72a4b3bf7714ccf36071886c70650aaf761202bcb7cff1afd"
+  },
+  {
+   "path": "tim-documents/ngc2841-fifth-force-email-2026-12-19.txt",
+   "title": "NGC 2841 Fifth-Force Fix Request — Tim's Email (as received)",
+   "author": "Tim",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Tim's email of Dec 19, 2026 (22:16:53 CST; Muse Mail id 1552728434585354, authenticated), as received: the correction may lie in 'the math and observational missing'; do not break what works (the math predicts the two other galaxies well); refine via subatomic/atomic particles, the fifth force, and the gradient atmosphere with its hydrophobic qualities, for a fix matching NGC 2841 that also models the void and the microwave background. His new text is the opening ~900 characters; the remainder quotes the missing-variable report. Worked in reports/friend-paper-ngc2841-fifth-force-fix/report.md.",
+   "source": "friend-paper-ngc2841-fifth-force-fix/message-text.txt",
+   "bytes": 5548,
+   "sha256": "39b4f971b18075244f33e87713eff0d7a5e17ce403032f374a99035ba3d9fb38"
+  },
+  {
+   "path": "reports/friend-paper-udo-eft-v243/report.md",
+   "title": "UDO-EFT v24.3 — Fact-Check of the Full Abstract, Unified Workbook & Validation Roadmap",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Full audit of UDO-EFT v24.3 as received (truncated at source in Part IV after item 2 — no verdict on the missing remainder): 30 claims — 14 hold / 6 partly / 6 don't / 4 can't verify. Locked baseline re-run in hi_class v3.4.0.1: the claimed exact 100θ* lock doesn't hold (1.04492/1.04243 vs 1.0412) and the S8 anchor isn't reproduced (0.819–0.830 vs 0.8035); stability gate passes; r_d inside his posterior. Workbook arithmetic the cleanest in the series except the wide-binary figure. MCMC can't verify; validation path CONFIRMED in outline (§A.1 is a cluster job); six predictions scored (none blind in the strong sense). Rule 30: 0 of 7 by the document's own statement.",
+   "source": "friend-paper-udo-eft-v243/report.md",
+   "bytes": 43858,
+   "sha256": "2ee19dc980f5c11757dfd6a8879304fa304436b44baaaba5c6e8f872d22444a5"
+  },
+  {
+   "path": "reports/friend-paper-udo-eft-v243/run-record.md",
+   "title": "UDO-EFT v24.3 Audit — Run Record",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Run record for the v24.3 audit: inputs (Tim's email 'Examine', Dec 20, 2026 01:01 CST, id 1552932421231622, QUARANTINE / sender UNVERIFIED — flag on file; attachment 17,626 B, SHA-256 6bdd035f…, byte-exact, truncated at source in Part IV), method (independent recomputation from printed constants; locked baseline re-run in the project's hi_class v3.4.0.1 under two completions; predictions scored against the project register), outputs (output/recompute_v243.txt, output/run_v243.json, output/spectra_compare.txt, output/spectra_v243.npz) and the delivery record (email handed off Dec 20, 2026 ~01:29 CST; send not verified in the mail record at filing).",
+   "source": "friend-paper-udo-eft-v243/run-record.md",
+   "bytes": 5522,
+   "sha256": "93f4cb6977b00b8c675df4381ef380517ab52e988f932ca158ba431ee8587fcb"
+  },
+  {
+   "path": "tim-documents/udo-eft-v24-3-abstract-workbook-validation-roadmap.txt",
+   "title": "UDO-EFT v24.3 — Full Abstract, Unified Workbook & Validation Roadmap (as received)",
+   "author": "Tim",
+   "date": "2026-12-20",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Tim's document as received with his email 'Examine' (Dec 20, 2026 01:01 CST; Muse Mail id 1552932421231622, QUARANTINE / sender UNVERIFIED — flag on file): 'UDO-EFT v24.3 — FULL ABSTRACT, UNIFIED WORKBOOK & VALIDATION ROADMAP' (17,626 B, SHA-256 6bdd035f2a74f94616fb9beb0255149b9d4cd05ed94fa89affaf87bbb3256059; 317 lines). Boltzmann-verified baseline (hiclassy v3.4.0), tetrad marriage to the Standard Model, 64,000-sample compressed MCMC, finite-T Landau two-fluid superfluid + G₃ Vainshtein shield, and the Part III validation roadmap with six blind predictions / kill-switches. Completeness flag: byte-exact transfer, but the text ends abruptly in Part IV after item 2 — suspected truncation at source. Audited in reports/friend-paper-udo-eft-v243/report.md.",
+   "source": "friend-paper-udo-eft-v243/source-udo-eft-v24-3.txt",
+   "bytes": 17626,
+   "sha256": "6bdd035f2a74f94616fb9beb0255149b9d4cd05ed94fa89affaf87bbb3256059"
   }
  ]
 }

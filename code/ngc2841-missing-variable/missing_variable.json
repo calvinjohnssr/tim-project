@@ -1,0 +1,222 @@
+{
+ "n_points": 50,
+ "profile_RAR": {
+  "3.44": {
+   "Vobs": 285.0,
+   "V_RAR": 247.8,
+   "dg_e10": 1.867,
+   "dg_over_gobs": 0.244,
+   "MextraA_RAR_e11": 0.158,
+   "MextraB_RAR_e11": 0.163,
+   "Mbar_e11": 0.428,
+   "Mdyn_e11": 0.65
+  },
+  "5.13": {
+   "Vobs": 304.0,
+   "V_RAR": 244.0,
+   "dg_e10": 2.076,
+   "dg_over_gobs": 0.356,
+   "MextraA_RAR_e11": 0.392,
+   "MextraB_RAR_e11": 0.398,
+   "Mbar_e11": 0.564,
+   "Mdyn_e11": 1.102
+  },
+  "9.93": {
+   "Vobs": 322.0,
+   "V_RAR": 259.4,
+   "dg_e10": 1.189,
+   "dg_over_gobs": 0.351,
+   "MextraA_RAR_e11": 0.841,
+   "MextraB_RAR_e11": 0.807,
+   "Mbar_e11": 1.039,
+   "Mdyn_e11": 2.394
+  },
+  "20.57": {
+   "Vobs": 299.0,
+   "V_RAR": 245.2,
+   "dg_e10": 0.461,
+   "dg_over_gobs": 0.327,
+   "MextraA_RAR_e11": 1.4,
+   "MextraB_RAR_e11": 1.076,
+   "Mbar_e11": 1.29,
+   "Mdyn_e11": 4.276
+  },
+  "30.70": {
+   "Vobs": 289.0,
+   "V_RAR": 236.7,
+   "dg_e10": 0.29,
+   "dg_over_gobs": 0.329,
+   "MextraA_RAR_e11": 1.963,
+   "MextraB_RAR_e11": 1.231,
+   "Mbar_e11": 1.332,
+   "Mdyn_e11": 5.962
+  },
+  "40.99": {
+   "Vobs": 272.0,
+   "V_RAR": 239.8,
+   "dg_e10": 0.13,
+   "dg_over_gobs": 0.223,
+   "MextraA_RAR_e11": 1.572,
+   "MextraB_RAR_e11": 0.817,
+   "Mbar_e11": 1.515,
+   "Mdyn_e11": 7.051
+  },
+  "49.19": {
+   "Vobs": 281.0,
+   "V_RAR": 236.0,
+   "dg_e10": 0.153,
+   "dg_over_gobs": 0.295,
+   "MextraA_RAR_e11": 2.662,
+   "MextraB_RAR_e11": 1.254,
+   "Mbar_e11": 1.498,
+   "Mdyn_e11": 9.031
+  },
+  "63.64": {
+   "Vobs": 294.0,
+   "V_RAR": 242.5,
+   "dg_e10": 0.141,
+   "dg_over_gobs": 0.32,
+   "MextraA_RAR_e11": 4.088,
+   "MextraB_RAR_e11": 1.709,
+   "Mbar_e11": 1.744,
+   "Mdyn_e11": 12.79
+  }
+ },
+ "totals_RAR": {
+  "R_out": 63.64,
+  "MextraA_out_e11": 4.088,
+  "MextraB_out_e11": 1.709,
+  "Mbar_out_e11": 1.744,
+  "Mdyn_out_e11": 12.79,
+  "MextraA_over_Mdyn": 0.32
+ },
+ "totals_add": {
+  "MextraA_out_e11": 3.248,
+  "MextraB_out_e11": 1.096
+ },
+ "logslopes": {
+  "inner_3.4-10": {
+   "slope_MextraA_RAR": 1.57,
+   "slope_MextraB_RAR": 1.51,
+   "slope_Mbar": 0.84
+  },
+  "mid_10-30": {
+   "slope_MextraA_RAR": 0.75,
+   "slope_MextraB_RAR": 0.37,
+   "slope_Mbar": 0.22
+  },
+  "outer_30-64": {
+   "slope_MextraA_RAR": 1.01,
+   "slope_MextraB_RAR": 0.45,
+   "slope_Mbar": 0.37
+  }
+ },
+ "implied_density_gamma": {
+  "inner_3.4-10": 1.43,
+  "mid_10-30": 2.25,
+  "outer_30-64": 1.99
+ },
+ "inner_fraction": {
+  "MextraA_inside_10kpc_frac": 0.206,
+  "MextraB_inside_10kpc_frac": 0.472,
+  "Mbar_inside_10kpc_frac": 0.596
+ },
+ "nfw_hybrid_RAR_plus_halo": {
+  "label": "RAR + NFW (Newtonian addition)",
+  "M200_e12": 0.412,
+  "c": 38.67,
+  "c_lcdm_expected": 9.11,
+  "r200_kpc": 154.0,
+  "vel_rms": 6.06,
+  "Menc_inside_63p6kpc_e11": 2.885
+ },
+ "nfw_conventional_baryons_plus_halo": {
+  "label": "baryons + NFW (standard LCDM fit)",
+  "M200_e12": 1.88,
+  "c": 21.97,
+  "c_lcdm_expected": 7.82,
+  "r200_kpc": 255.0,
+  "vel_rms": 9.11,
+  "Menc_inside_63p6kpc_e11": 8.846
+ },
+ "nfw_hybrid_cM_constrained": {
+  "M200_e12": 1.248,
+  "c": 8.15,
+  "vel_rms": 27.06,
+  "Menc_inside_63p6kpc_e11": 4.757
+ },
+ "nfw_conventional_cM_constrained": {
+  "M200_e12": 6.598,
+  "c": 6.88,
+  "vel_rms": 38.24,
+  "Menc_inside_63p6kpc_e11": 12.524
+ },
+ "published_halos": {
+  "Katz2021": {
+   "V200": 228.6,
+   "c": 6.16,
+   "M200_e12": 3.97,
+   "c_lcdm_expected": 7.25,
+   "Menc_inside_63p6kpc_e11": 8.705,
+   "note": "fit floated D=15.4 Mpc, i=79.9 deg, Ups_d=0.97, Ups_b=0.86"
+  },
+  "chameleon_table": {
+   "M200_e12": 3.8,
+   "c": 6.7,
+   "Menc_inside_63p6kpc_e11": 8.858,
+   "note": "NFW halo mass tabulated with rs = 0.15 R200"
+  }
+ },
+ "nfw_fit_to_required_profile": {
+  "M200_e12": 0.418,
+  "c": 37.52,
+  "c_lcdm_expected": 9.1,
+  "rms_dex": 0.065
+ },
+ "external_field_budget": {
+  "NGC 2681 (1e11 Msun @ 1.1 Mpc)": {
+   "g_ext_e10": 0.000115,
+   "g_over_gdag": 9.6e-05
+  },
+  "whole NGC 2841 group baryons (2e11 @ 1 Mpc)": {
+   "g_ext_e10": 0.000279,
+   "g_over_gdag": 0.000232
+  },
+  "Virgo cluster (1e15 Msun @ 20 Mpc)": {
+   "g_ext_e10": 0.00348,
+   "g_over_gdag": 0.0029
+  },
+  "needed for g_ext = 0.01 gdag @ 1 Mpc (Msun)": {
+   "M_needed_Msun": 8609000000000.0
+  },
+  "needed for g_ext = 0.1 gdag @ 1 Mpc (Msun)": {
+   "M_needed_Msun": 86090000000000.0
+  }
+ },
+ "galactic_coords": {
+  "NGC2841": {
+   "l": 166.9,
+   "b": 44.2
+  },
+  "M31_check": {
+   "l": 121.17,
+   "b": -21.57,
+   "known": "(121.17, -21.57)"
+  },
+  "SgrA_check": {
+   "l": 0.0,
+   "b": 0.0,
+   "known": "(359.94, -0.05)"
+  },
+  "sep_to_ColdSpot_209_m57": 107.0,
+  "sep_to_HPA_axis_205_m20": 73.0,
+  "sep_to_HPA_axis_225_m27": 89.0
+ },
+ "gemini_leo_void": {
+  "centre": "RA 7h, Dec +24 deg, D=18.4 Mpc, radius 7.5 Mpc (Elyiv+2013 No.27)",
+  "angular_sep_deg": 38.4,
+  "void_angular_radius_deg": 24.0,
+  "sep_3d_Mpc": 11.4,
+  "sep_in_void_radii": 1.52
+ }
+}
