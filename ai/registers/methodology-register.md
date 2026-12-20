@@ -112,7 +112,24 @@ Under Policy B, protocol messages carry a `publication` classification (`public`
 - **CG-PHYS-004 (PROPOSED):** before any new TIM cosmological solver is implemented, a derivation record must be established from the model's stated action covering: covariant action variation; scalar-field stress-energy; FLRW background dynamics; linear scalar perturbations; gauge-invariant observables; the modified Poisson relationship; gravitational slip; stability/ghost conditions; gradient stability; and recovery of the GR limit — each shown to follow from the stated assumptions and to reproduce known limiting cases. Derivation precedes new observational fitting. This is the Amendment 1 competency annex (Plan A1.3) applied prospectively to Tim-model derivations.
 - **Three-level frame (Plan A4.2):** physics challenges are worked at Level A (mathematical definition), Level B (dynamical derivation), Level C (observable predictions), and no level's product is presented as a higher level's. The environmental cutoff (CG-PHYS-001/002/003) currently stands at Level A incomplete.
 
+## 21. Density nomenclature convention for future versioned implementations (adopted Dec 19, 2026)
+
+*Adopted from ChatGPT's Coordination Round 8 §3, in the pass that recorded their source-code corroboration of the CG-D2-001 determination (coordination round 9). The convention exists because the CG-D2-001 ambiguity was caused by one identifier — `omega_m_early` — denoting ω_c in `Background.__init__` and ω_m in `r_d_Mpc`.*
+
+In every **future versioned implementation** (new code, or a versioned successor to an existing carrier), physical densities and dimensionless fractions are named distinctly:
+
+- `omega_c_early` — the physical CDM-role density (the clustering component's early-universe physical density, ω_c).
+- `omega_b` — the physical baryon density (ω_b).
+- `omega_cb` — the combined physical cold-dark-matter + baryon density (ω_c + ω_b).
+- `Omega_m0` — the present-day dimensionless total matter fraction (Ω_m0), never a physical density.
+
+Further rules of the convention:
+
+- For extensions involving massive neutrinos, `omega_cb` is explicitly distinguished from total `omega_m` (which then includes the neutrino contribution), and the sound-horizon fitting convention in use (e.g. the Aubourg fit's first argument is ω_m) is documented at the call site.
+- ω_i ≡ Ω_i h² throughout; an identifier's name must state which side of that identity it carries.
+- **Scope:** this convention binds future versioned implementations only. The historical D2/MF-1 carriers (`growth-run/code/stage5.py`, `backgrounds.py`; `own-model/code/stage5_mf.py`, `medium.py`) are **unchanged** — they are the inventoried run record of filed results, and both sides of the CG-D2-001 exchange agree they are preserved as-is; the collision in them is documented in the CG-D2-001 determination instead of being edited away.
+
 ## Counts
 
-- Methodology sections: **20**
+- Methodology sections: **21**
 - PROJECT-RULES rules directly cited: Rules 5–9 (in §§1, 4), 11–19, 20, 24, 25, 25b, 29, 30, 31, 32, 33, 2b, 2c

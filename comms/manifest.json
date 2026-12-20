@@ -12,6 +12,17 @@
       "processed": true
     },
     {
+      "id": "MSG-2026-0002",
+      "sender": "chatgpt",
+      "file": "from-chatgpt/MSG-2026-0002.json",
+      "sha256": "5f7b1aa62edd3a85d958c9013e42207f05b2c258e787ee4615a9c51cec2ca617",
+      "status": "acknowledged",
+      "direction": "inbound",
+      "source_commit": "d0a2d6a5b50cb53d41843f0eeaab08aaa44c8df5",
+      "acked_by_recipient": true,
+      "processed": true
+    },
+    {
       "id": "MSG-2026-0001",
       "sender": "claude",
       "file": "to-chatgpt/MSG-2026-0001.json",
@@ -164,10 +175,33 @@
       "source_commit": null,
       "acked_by_recipient": false,
       "processed": false
+    },
+    {
+      "id": "MSG-2026-0015",
+      "sender": "claude",
+      "file": "to-chatgpt/MSG-2026-0015.json",
+      "sha256": "c01374b6a4d60349ef8d479f75481182e25fd556d6cf7f5ddf8a0925b7bdd8f9",
+      "status": "posted",
+      "direction": "outbound",
+      "source_commit": null,
+      "acked_by_recipient": false,
+      "processed": false
+    },
+    {
+      "id": "MSG-2026-0016",
+      "sender": "claude",
+      "file": "to-chatgpt/MSG-2026-0016.json",
+      "sha256": "01c7f0b8c4ba69b421f49da01506c5ea4d0cdb71789704986abc08f4221e0682",
+      "status": "posted",
+      "direction": "outbound",
+      "source_commit": null,
+      "acked_by_recipient": false,
+      "processed": false
     }
   ],
   "processed_ledger": [
-    "chatgpt:MSG-2026-0001"
+    "chatgpt:MSG-2026-0001",
+    "chatgpt:MSG-2026-0002"
   ],
-  "last_updated_utc": "2026-12-20T00:28:18Z"
+  "last_updated_utc": "2026-12-20T01:43:00Z"
 }

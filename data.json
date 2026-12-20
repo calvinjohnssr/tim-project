@@ -2731,15 +2731,15 @@
   "total": 84,
   "tim": 27,
   "Muse": 57,
-  "ai_files": 233
+  "ai_files": 239
  },
  "ai_markdown_library": {
   "description": "The Markdown (and as-received text) sources of the whole project: every report, every model, the full reference library, the D2/D3 run records, and Tim's documents exactly as received, each with author, date and project status. Internal operations files are not published.",
   "index": "ai/README.md",
   "manifest": "ai/manifest.json",
-  "file_count": 238,
+  "file_count": 239,
   "tim_files": 30,
-  "claude_files": 208,
+  "claude_files": 209,
   "areas": {
    "comms": 2,
    "models": 17,
