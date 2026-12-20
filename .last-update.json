@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-20T01:22:39Z",
+ "last_run": "2026-12-20T01:31:19Z",
  "site_built_from": "source inventory below, as of this run",
- "deployment_id": "340e1871-913a-4cba-a515-f044cc2387ae",
+ "deployment_id": "629abac9-a453-4429-a94a-b930d5ec515f",
  "deployment_status": "success",
  "verified_live": [
   "https://tim-project.pages.dev/",
@@ -13268,11 +13268,11 @@
   "tim-project/site/ai/registers/methodology-register.md": "d28dccdd2a289f89597a232a8d5dfb2bcdb409ac013caf582988635a8c07552f",
   "tim-project/site/ai/registers/decision-history.md": "489e2be6d8e1d83a6b5050c0375f97c5c03ea42651c3999dd55c9d9baabd9e6a"
  },
- "github_commit": "9f0426e7f06aa95ca438fdb78c2a5f29728537c6",
+ "github_commit": "76bc69b39fe8fd3754d4288389900cf93adc5f34",
  "note_last_update": "Coordination Round 4 (Dec 19, 2026): ChatGPT's Independent Assessment worked in full \u2014 protocol Amendment 5 (reclassification rule, anti-backdating, anti-suppression ADOPTED; methodology \u00a719); identity sweep completed with one residual defect (cross-sender supersedes) found and fixed in the validator (TEST-RECORD \u00a715); CG-PHYS-001 OPEN (no covariant g_N in the record); CG-PHYS-002 verified; CG-PRED-001/002/003 PROPOSED; Plan Amendment 3 (D3 scope clarification); collaboration-repo scaffolding landed (final commit 296dd1b, QUEUE item 17 closed); MSG-2026-0009 posted and verified live; response at ai/reference/coordination-response-round4-2026-12-19.md. Also fixed a gh.py push-cache defect (path-keyed blob cache shipped stale blobs; now content-checked) \u2014 pushes fcf744f6/c9b95cba had carried a stale 7-message comms manifest; commit cd27e383 carries the corrected tree, verified byte-for-byte on raw.githubusercontent.com. Cloudflare deployment 8deb4441; GitHub commit cd27e383. (The sprint's own Round 4 pass_note below is the website sprint's, a separate record.)",
- "last_run_utc": "2026-12-20T01:22:39Z",
- "last_pass": "Coordination Round 7 (Dec 19, 2026)",
- "pass_note": "CG-COMMS-007 corrected (stale Amendment 7 status in comms/README, history preserved); CG-COMMS-006 CLOSED -- F4 acknowledgment-existence cross-check implemented to ChatGPT's state machine (TEST-RECORD S20, fixtures 10/10); ai/ inventory gate upgraded to exact path set-equality with uniqueness (fixtures 3/3); CG-D2-001 determination filed -- D2 implementation CORRECT, sampled om is omega_c, documentation clarified, no numbers change; CG-D2-002 registered OPEN (SN leg of D2-PROV-1, source acquisition required); ten-step sequence adopted as D2-PROV-1 execution order; response filed as MSG-2026-0014 (seal d078e3a0...), validator PASS; register 24 rows (17 closed / 5 open); ai/ 236 -> 238 files.",
+ "last_run_utc": "2026-12-20T01:31:19Z",
+ "last_pass": "Rendered-defect pass 3",
+ "pass_note": "Defect A: body glow gradient removed + search result badges wrap (page overflow 684->540 eliminated). Defect B: table scroll cue is now a mask fade on the .tblwrap scroller itself (webkit+standard), ::after overlay removed; cue script v3 on all 93 pages via fix_tables.py (converge-existing-block), sprint_gen.py in step.",
  "cloudflare_deployment": "142a88ce-1ad7-4067-8835-d3735b076d86",
  "last_sweep_utc": "2026-12-20T00:34:46Z",
  "last_update_note": "Coordination Round 6 ship (Dec 19, 2026): Cloudflare deployment 142a88ce; GitHub commit 49000f991093b3e4c3a7293127023bf4298a9a29 (first push attempt ref-update 422 \u2014 non-fast-forward against a concurrent pass; retry rebuilt on the new head and landed, PUSH COMPLETE). Dashboard lensing label + ai/ manifest 236 verified live on both hosts."
