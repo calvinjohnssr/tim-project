@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPARC rotation-curve explorer — The Tim Project</title>
+<meta name="description" content="Interactive reproduction of the filed SPARC three-galaxy analysis (DDO 154, NGC 3198, NGC 2841) under the RAR law: observed velocities with uncertainties, the model curve, residuals, and live RMS within the filed sensitivity ranges only. A reproduction of a filed analysis — not a prediction. NGC 2841's fiducial failure (RMS 55.51 km/s) is shown in full.">
+<link rel="stylesheet" href="theme.css">
+<style>
+table.data{border-collapse:collapse;width:100%;margin:.7rem 0 1.2rem;font-family:var(--sans);font-size:.9rem}
+table.data th,table.data td{border:1px solid var(--line);padding:.42rem .6rem;text-align:left;vertical-align:top}
+table.data th{background:var(--surface-2);color:var(--ink)}
+table.data td.n,table.data th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tblhint{font-family:var(--sans);font-size:.8rem;color:var(--faint);margin:.2rem 0 .4rem}
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;margin:1rem 0}
+.chart h3{margin-top:.1rem}
+.lab{font-family:var(--sans);font-size:.83rem;color:var(--mut);border-left:3px solid var(--acc-deep);padding:.35rem 0 .35rem .9rem;margin:.7rem 0}
+.lab b{color:var(--body)}
+.warnbox{background:rgba(242,125,114,.08);border:1px solid rgba(242,125,114,.5);border-radius:var(--radius);padding:.8rem 1rem;margin:.8rem 0}
+.okbox{background:rgba(82,201,140,.07);border:1px solid rgba(82,201,140,.45);border-radius:var(--radius);padding:.8rem 1rem;margin:.8rem 0}
+.lay{background:rgba(99,185,222,.06);border:1px solid var(--line);border-radius:var(--radius);padding:.8rem 1rem;margin:.8rem 0}
+.eq{font-family:var(--serif);font-style:italic;background:var(--surface-2);border:1px solid var(--line-soft);border-radius:8px;padding:.55rem .9rem;margin:.6rem 0;overflow-x:auto}
+.tag{display:inline-block;font-family:var(--sans);font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:.05rem .55rem;margin-right:.3rem;color:var(--mut);white-space:nowrap}
+.tag.fid{border-color:var(--teal);color:var(--teal)}
+.tag.input{border-color:var(--faint);color:var(--mut)}
+.mono{font-family:var(--mono);font-size:.85rem}
+.galpick{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0}
+.galpick label{font-family:var(--sans);font-size:.95rem;border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;cursor:pointer;color:var(--body);background:var(--surface)}
+.galpick input{position:absolute;width:1px;height:1px;opacity:0}
+.galpick input:checked+span{color:var(--ink);font-weight:700}
+.galpick label:has(input:checked){border-color:var(--acc);background:var(--surface-2)}
+.galpick input:focus-visible+span{outline:2px solid var(--teal);outline-offset:2px}
+.ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:.8rem 1.4rem;margin:.6rem 0}
+.ctl .field{font-family:var(--sans);font-size:.9rem}
+.ctl label{display:block;color:var(--mut);margin-bottom:.25rem}
+.ctl .val{color:var(--ink);font-variant-numeric:tabular-nums}
+.ctl select{width:100%;background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:.45rem .6rem;font-family:var(--sans);font-size:.95rem;min-height:44px}
+input[type=range]{width:100%}
+.ticks{display:flex;justify-content:space-between;font-size:.72rem;color:var(--faint);font-variant-numeric:tabular-nums;margin-top:.1rem}
+.readout{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.7rem;margin:.8rem 0}
+.ro{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:.6rem .8rem}
+.ro .k{font-family:var(--sans);font-size:.76rem;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+.ro .v{font-family:var(--sans);font-size:1.35rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.ro .s{font-family:var(--sans);font-size:.8rem;color:var(--mut)}
+.ro.bad{border-color:rgba(242,125,114,.6)}
+.ro.bad .v{color:var(--fails)}
+button.reset{font-family:var(--sans);font-size:.92rem;background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:.5rem 1.1rem;cursor:pointer;min-height:44px}
+button.reset:hover{border-color:var(--acc)}
+svg text{font-family:var(--sans)}
+.legend{font-family:var(--sans);font-size:.85rem;color:var(--mut);display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin:.4rem 0}
+.legend .sw{display:inline-block;width:1.6rem;height:0;border-top:3px solid var(--acc);vertical-align:middle;margin-right:.35rem}
+.legend .sw.bar{border-top:3px dashed var(--warm)}
+.legend .sw.pts{border-top:none;width:.6rem;height:.6rem;border-radius:50%;background:var(--ink);margin:0 .45rem 0 .55rem}
+.legend .sw.ceil{border-top:none;width:.6rem;height:.6rem;background:var(--teal);transform:rotate(45deg);margin:0 .45rem 0 .55rem}
+</style>
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
+<!-- TP-META:BEGIN -->
+<meta property="og:site_name" content="The Tim Project">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SPARC rotation-curve explorer — The Tim Project">
+<meta property="og:description" content="Interactive reproduction of the filed SPARC three-galaxy analysis (DDO 154, NGC 3198, NGC 2841) under the RAR law: observed velocities with uncertainties, the model curve, residuals, and live RMS within the filed sensitivity ranges only. A reproduction of a filed analysis — not a prediction. NGC 2841's fiducial failure (RMS 55.51 km/s) is shown in full.">
+<meta property="og:url" content="https://tim-project.pages.dev/sparc-explorer.html">
+<meta property="og:image" content="https://tim-project.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Tim Project — Can one framework explain the dark universe?">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SPARC rotation-curve explorer — The Tim Project">
+<meta name="twitter:description" content="Interactive reproduction of the filed SPARC three-galaxy analysis (DDO 154, NGC 3198, NGC 2841) under the RAR law: observed velocities with uncertainties, the model curve, residuals, and live RMS within the filed sensitivity ranges only. A reproduction of a filed analysis — not a prediction. NGC 2841's fiducial failure (RMS 55.51 km/s) is shown in full.">
+<meta name="twitter:image" content="https://tim-project.pages.dev/og-image.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0e1626">
+<!-- TP-META:END -->
+</head>
+<body>
+<!-- TP-NAV:BEGIN -->
+<div class="tp-nav"><input class="tp-check" type="checkbox" id="tp-menu-toggle" aria-label="Site menu"><div class="tp-bar"><div class="tp-bar-inner"><span class="tp-brand">The Tim Project</span><span class="tp-here">SPARC explorer</span><span class="tp-links"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="search.html">Search</a><a href="explore.html">Explore</a><a href="sparc-explorer.html" class="active" aria-current="page">SPARC explorer</a><a href="journey.html">Journey</a><a href="models.html">Models</a><a href="reproduce.html">Reproduce</a><a href="glossary.html">Glossary</a><a href="docs.html">Documents</a><a href="ai.html">AI library</a><a href="code/index.html">Code space</a><a href="digest.txt">Digest</a></span><label class="tp-menubtn" for="tp-menu-toggle"><span class="tp-burger" aria-hidden="true"></span>Menu</label></div></div><label class="tp-scrim" for="tp-menu-toggle" aria-hidden="true"></label><nav class="tp-drawer" aria-label="Site"><div class="tp-drawer-head"><span class="tp-drawer-title">The Tim Project</span><label class="tp-close" for="tp-menu-toggle">&#10005;&nbsp;Close</label></div><div class="tp-group"><p class="tp-group-name">Start</p><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="search.html">Search</a></div><div class="tp-group"><p class="tp-group-name">The Research</p><a href="explore.html">Explore</a><a href="sparc-explorer.html" class="active" aria-current="page">SPARC explorer</a><a href="journey.html">Journey</a><a href="models.html">Models</a><a href="reproduce.html">Reproduce</a><a href="glossary.html">Glossary</a></div><div class="tp-group"><p class="tp-group-name">The Record</p><a href="docs.html">Documents</a><a href="ai.html">AI library</a><a href="code/index.html">Code space</a><a href="digest.txt">Digest</a></div></nav></div>
+<style>
+.tp-nav{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.tp-check{position:absolute;width:1px;height:1px;opacity:0}
+.tp-check:focus-visible~.tp-bar .tp-menubtn{outline:2px solid #63b9de;outline-offset:2px}
+.tp-bar{background:#0e1626;border-bottom:1px solid #263453;padding:.45rem 1rem;font-size:.92rem}
+.tp-bar-inner{max-width:880px;margin:0 auto;display:flex;gap:.6rem;align-items:center;min-height:44px}
+.tp-brand{color:#eaf0fa;font-weight:600;white-space:nowrap}
+.tp-here{color:#9dacc9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tp-here::before{content:"·";margin-right:.6rem;color:#3d5178}
+.tp-links{display:none}
+.tp-menubtn{margin-left:auto;min-height:44px;display:inline-flex;align-items:center;gap:.55rem;padding:0 .95rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;font-size:.95rem}
+.tp-menubtn:hover{border-color:#63b9de}
+.tp-burger{width:16px;height:2px;background:#eaf0fa;position:relative;display:inline-block;flex:none}
+.tp-burger::before,.tp-burger::after{content:"";position:absolute;left:0;width:16px;height:2px;background:#eaf0fa}
+.tp-burger::before{top:-5px}
+.tp-burger::after{top:5px}
+.tp-scrim{position:fixed;inset:0;background:rgba(4,8,16,.55);z-index:1100;opacity:0;pointer-events:none;transition:opacity .28s ease;cursor:pointer}
+.tp-check:checked~.tp-scrim{opacity:1;pointer-events:auto}
+.tp-drawer{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);background:#0e1626;border-right:1px solid #263453;z-index:1200;transform:translateX(-106%);visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(1rem + env(safe-area-inset-bottom));font-size:.92rem;box-sizing:border-box}
+.tp-check:checked~.tp-drawer{transform:translateX(0);visibility:visible;transition:transform .28s ease}
+.tp-drawer-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.55rem .6rem .55rem 1.1rem;border-bottom:1px solid #263453;position:sticky;top:0;background:#0e1626}
+.tp-drawer-title{color:#eaf0fa;font-weight:600}
+.tp-close{min-height:44px;display:inline-flex;align-items:center;padding:0 .75rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;white-space:nowrap}
+.tp-close:hover{border-color:#63b9de}
+.tp-group-name{margin:1.05rem 1.1rem .3rem;color:#5f7194;font-size:.76rem;letter-spacing:.09em;text-transform:uppercase}
+.tp-drawer a{display:flex;align-items:center;min-height:44px;padding:.5rem 1.1rem;color:#9dacc9;text-decoration:none;font-size:1rem;border-left:3px solid transparent;box-sizing:border-box}
+.tp-drawer a:hover{color:#eaf0fa;background:#16223c}
+.tp-drawer a.active{color:#eaf0fa;border-left-color:#63b9de;background:#16223c}
+@media (min-width:1024px){
+.tp-check{display:none}
+.tp-menubtn,.tp-drawer,.tp-scrim,.tp-here{display:none}
+.tp-links{display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center}
+.tp-links a{color:#9dacc9;text-decoration:none;padding:.15rem .55rem;border:1px solid transparent;border-radius:999px}
+.tp-links a:hover{color:#eaf0fa;border-color:#263453}
+.tp-links a.active{color:#eaf0fa;border-color:#63b9de}
+}
+@media (prefers-reduced-motion:reduce){
+.tp-drawer,.tp-scrim{transition:none}
+}
+@media print{
+.tp-menubtn,.tp-drawer,.tp-scrim{display:none}
+}
+.tp-foot{background:#0e1626;border-top:1px solid #263453;color:#9dacc9;padding:1.1rem 1rem 1.4rem;margin-top:2.5rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9rem;line-height:1.55}
+.tp-foot .tp-wrap{max-width:880px;margin:0 auto}
+.tp-foot a{color:#63b9de;text-decoration:none}
+.tp-foot p{margin:.3rem 0}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var t=document.getElementById('tp-menu-toggle');if(t&&t.checked){t.checked=false;}}});</script>
+<!-- TP-NAV:END -->
+<header class="site">
+<h1>SPARC rotation-curve explorer</h1>
+<p>The filed three-galaxy test of the RAR law, rebuilt as an interactive page: observed rotation velocities with their uncertainties, the law's prediction, and the residuals — recomputed live, but only inside the parameter ranges the filed analysis itself used.</p>
+</header>
+<main>
+
+<div class="warnbox" role="note">
+<p style="margin:.2rem 0"><strong>What this page is — and is not.</strong> This page <strong>reproduces a previously filed analysis</strong> (the SPARC three-galaxy run and the NGC 2841 examination, both filed December 19, 2026) from its frozen input package. It does <strong>not</strong> establish predictive validity, confirm any theory, or demonstrate superiority over any other model. Moving the controls is <em>parameter exploration</em> within the filed sensitivity ranges — it is not statistical fitting, and nothing shown here is a fit result or a new prediction. The filed fiducial results, favourable and unfavourable alike, are printed below and stay on the page at all times.</p>
+</div>
+
+<h2>The filed fiducial results</h2>
+<p>RAR law, fiducial inputs as filed (Υ<sub>disk</sub> = 0.5, Υ<sub>bulge</sub> = 0.7 M<sub>☉</sub>/L<sub>☉</sub>, g<sub>†</sub> = 1.20×10<sup>−10</sup> m/s²), RMS = unweighted root-mean-square of the velocity residuals. These are the reproduction targets published with the frozen package (R4-P1); the explorer at its fiducial settings must — and does — reproduce them.</p>
+<div class="tblbox"><div class="tblwrap"><table class="data" id="filed-table">
+<thead><tr><th>Galaxy</th><th class="n">Points</th><th class="n">Filed RMS (km/s)</th><th class="n">Explorer at fiducial (km/s)</th><th>Filed reading</th></tr></thead>
+<tbody>
+<tr><td>DDO 154</td><td class="n">12</td><td class="n">4.43</td><td class="n" data-fid-rms="DDO154">—</td><td>Tracks the law closely.</td></tr>
+<tr><td>NGC 3198</td><td class="n">43</td><td class="n">10.91</td><td class="n" data-fid-rms="NGC3198">—</td><td>Tracks, with larger scatter.</td></tr>
+<tr><td><strong>NGC 2841</strong></td><td class="n">50</td><td class="n"><strong>55.51</strong></td><td class="n" data-fid-rms="NGC2841">—</td><td><strong>The law fails on this galaxy at the fiducial inputs</strong> — a uniform shortfall at every radius, and the observed outer point (294 km/s at 63.6 kpc) exceeds the deep-MOND enclosed-mass ceiling (229.6 km/s) that the same baryons permit. The examination of why is a separate filed report; this page shows the failure itself, in full.</td></tr>
+</tbody>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
+
+<h2>Explore the filed test</h2>
+<p>Pick a galaxy. The chart, the residuals, the readouts and the data table all recompute from the frozen dataset embedded in this page — no numbers are stored as results; every value is calculated in your browser from the same inputs and the same equations as the filed code.</p>
+
+<div class="galpick" role="radiogroup" aria-label="Galaxy">
+<label><input type="radio" name="gal" value="DDO154"><span>DDO 154</span></label>
+<label><input type="radio" name="gal" value="NGC3198"><span>NGC 3198</span></label>
+<label><input type="radio" name="gal" value="NGC2841" checked><span>NGC 2841</span></label>
+</div>
+<p class="small" id="gal-note"></p>
+
+<!-- NGC 2841 controls -->
+<div id="panel-2841" class="chart">
+<h3>NGC 2841 — filed sensitivity levers</h3>
+<p class="small">Every bound below is a range the filed examination itself used. Nothing outside those ranges can be entered; out-of-range input is rejected, never silently extrapolated.</p>
+<div class="ctl">
+<div class="field">
+<label for="ctl-dist">Distance D — <span class="val" id="val-dist"></span> <span class="tag fid">fiducial 14.1 Mpc</span></label>
+<input type="range" id="ctl-dist" min="9.5" max="24" step="0.1" value="14.1" aria-describedby="dist-src">
+<div class="ticks"><span>9.5</span><span>12.6</span><span>14.1</span><span>15.5</span><span>15.6</span><span>19.3</span><span>23.0</span><span>24.0</span></div>
+<p class="small" id="dist-src"></p>
+</div>
+<div class="field">
+<label for="ctl-inc">Inclination i — <span class="val" id="val-inc"></span> <span class="tag fid">adopted 74°</span></label>
+<select id="ctl-inc">
+<option value="68">68° — photometric inclination</option>
+<option value="71">71°</option>
+<option value="74" selected>74° — adopted kinematic value (fiducial)</option>
+<option value="77">77°</option>
+<option value="80">80°</option>
+</select>
+<p class="small">The filed grid is exactly these five values. V<sub>obs</sub> rescales as sin(74°)/sin(i), as in the examination code.</p>
+</div>
+<div class="field">
+<label for="ctl-pair">Mass-to-light pair (Υ<sub>disk</sub>, Υ<sub>bulge</sub>) — filed pairs</label>
+<select id="ctl-pair">
+<option value="0.5,0.7" selected>(0.50, 0.70) — fiducial</option>
+<option value="0.6,0.84">(0.60, 0.84)</option>
+<option value="0.7,0.98">(0.70, 0.98)</option>
+<option value="0.81,0.93">(0.81, 0.93) — Li et al. 2018</option>
+<option value="0.8,1.0">(0.80, 1.00)</option>
+<option value="1.0,1.0">(1.00, 1.00)</option>
+<option value="1.0,1.4">(1.00, 1.40)</option>
+<option value="custom">Custom — within the filed grid (use the sliders)</option>
+</select>
+<p class="small">The filed grid search covered Υ<sub>disk</sub> 0.30–1.60 and Υ<sub>bulge</sub> 0.30–2.00 in 0.05 steps; its best point was (1.10, 0.90) at RMS 7.9 km/s. The sliders below are bounded to exactly that grid.</p>
+</div>
+<div class="field">
+<label for="ctl-upd">Υ<sub>disk</sub> — <span class="val" id="val-upd"></span> M<sub>☉</sub>/L<sub>☉</sub></label>
+<input type="range" id="ctl-upd" min="0.3" max="1.6" step="0.05" value="0.5">
+<label for="ctl-upb" style="margin-top:.5rem">Υ<sub>bulge</sub> — <span class="val" id="val-upb"></span> M<sub>☉</sub>/L<sub>☉</sub></label>
+<input type="range" id="ctl-upb" min="0.3" max="2" step="0.05" value="0.7">
+</div>
+<div class="field">
+<label for="ctl-gdag">Acceleration scale g<sub>†</sub></label>
+<select id="ctl-gdag">
+<option value="1.20e-10" selected>1.20×10⁻¹⁰ m/s² — fiducial (MLS 2016)</option>
+<option value="1.44e-10">1.44×10⁻¹⁰ m/s² — published systematic upper edge (filed edge case)</option>
+</select>
+<p class="small">Filed edge case: at 1.44×10⁻¹⁰ the fiducial RMS moves 55.51 → 48.4 km/s and the outer ceiling 229.6 → 240.3 km/s.</p>
+</div>
+</div>
+<p class="small">Filed reference points from the examination, for orientation: distance D = 21.0 Mpc minimises the whole-curve RAR RMS (8.8 km/s, grid search 8.0–32.0 Mpc); D = 20.7 Mpc matches the outer point; the combined Li et al. 2018 point (D = 15.5 Mpc, Υ = (0.81, 0.93), i = 74°) gives RMS 9.3 km/s — with all three levers at their 1σ edges at once, as an input adjustment, not a prediction.</p>
+<p><button type="button" class="reset" id="reset-2841">Reset NGC 2841 to fiducial</button></p>
+</div>
+
+<!-- DDO 154 controls -->
+<div id="panel-ddo" class="chart" hidden>
+<h3>DDO 154 — the one filed sensitivity</h3>
+<p class="small">The only sensitivity range filed for DDO 154 is Υ<sub>disk</sub> ∈ {0.3, 0.5, 0.7, 1.0} — filed for the baryons-only χ²<sub>red</sub> (6056.7 / 5866.3 / 5685.9 / 5431.1). The same four values are offered here as exploration under the RAR law; that application is this page's exploration, not a filed result. DDO 154 has no bulge component in the table (V<sub>bul</sub> ≡ 0), so Υ<sub>bulge</sub> has no effect. No distance or inclination lever is filed for this galaxy: its distance (4.04 Mpc, the dataset column) is carried but, as in the filed run, is not used in the velocity computation.</p>
+<div class="ctl">
+<div class="field">
+<label for="ctl-upd-ddo">Υ<sub>disk</sub> — filed values <span class="tag fid">fiducial 0.5</span></label>
+<select id="ctl-upd-ddo">
+<option value="0.3">0.3</option>
+<option value="0.5" selected>0.5 — fiducial</option>
+<option value="0.7">0.7</option>
+<option value="1.0">1.0</option>
+</select>
+</div>
+</div>
+<p><button type="button" class="reset" id="reset-ddo">Reset DDO 154 to fiducial</button></p>
+</div>
+
+<!-- NGC 3198 controls -->
+<div id="panel-3198" class="chart" hidden>
+<h3>NGC 3198 — fiducial inputs only</h3>
+<p class="small"><strong>No sensitivity range is filed for NGC 3198 in either source pass, and none is invented here.</strong> Its parameters therefore stay at the fiducial inputs: D = 13.8 Mpc (dataset column, carried but not used in the velocity computation, as filed), Υ<sub>disk</sub> = 0.5, Υ<sub>bulge</sub> = 0.7 M<sub>☉</sub>/L<sub>☉</sub>, g<sub>†</sub> = 1.20×10<sup>−10</sup> m/s². The chart, residuals and table below are the filed fiducial computation itself.</p>
+</div>
+
+<div class="readout" aria-live="polite">
+<div class="ro"><div class="k">RMS — current settings</div><div class="v" id="ro-rms">—</div><div class="s" id="ro-rms-full"></div></div>
+<div class="ro"><div class="k">RMS — fiducial (filed)</div><div class="v" id="ro-rms-fid">—</div><div class="s">the reproduction target</div></div>
+<div class="ro"><div class="k">χ²<sub>red</sub> (= χ²/N)</div><div class="v" id="ro-chi2">—</div><div class="s">uses the tabulated errors</div></div>
+<div class="ro"><div class="k">Max |residual|</div><div class="v" id="ro-maxres">—</div><div class="s" id="ro-maxres-at"></div></div>
+<div class="ro" id="ro-ceil-box"><div class="k">Outer point vs ceiling</div><div class="v" id="ro-ceil">—</div><div class="s" id="ro-ceil-s"></div></div>
+</div>
+
+<div class="chart">
+<h3 id="chart-title">Rotation curve</h3>
+<div class="legend">
+<span><span class="sw pts"></span>Observed V<sub>obs</sub> ± e<sub>V</sub></span>
+<span><span class="sw"></span>RAR law (this page's computation)</span>
+<span><span class="sw bar"></span>Baryons only — Newtonian, no boost</span>
+<span><span class="sw ceil"></span>Deep-MOND enclosed-mass ceiling, outer point</span>
+</div>
+<div id="chart-main"></div>
+<div id="chart-res"></div>
+<p class="small">Axes start at zero and always span every observed point, both curves, the ceiling marker and all error bars — the NGC 2841 shortfall cannot be scaled away. The baryons-only curve carries its own assumption: g = g<sub>bar</sub>, the same baryons with no acceleration boost at all (provenance: the filed run's baryons-only law).</p>
+</div>
+
+<h2>The numbers behind the chart</h2>
+<p class="tblhint">Table scrolls sideways on narrow screens. This table is the numerical equivalent of the chart: every plotted value for the current settings.</p>
+<div class="tblbox"><div class="tblwrap"><table class="data" id="pt-table">
+<thead><tr>
+<th class="n">R (kpc)</th><th class="n">V<sub>obs</sub> (km/s)</th><th class="n">e<sub>V</sub> (km/s)</th>
+<th class="n">V<sub>gas</sub></th><th class="n">V<sub>disk</sub></th><th class="n">V<sub>bul</sub></th>
+<th class="n">V<sub>bar</sub> (km/s)</th><th class="n">V — RAR (km/s)</th><th class="n">V — baryons only (km/s)</th><th class="n">Residual RAR (km/s)</th>
+</tr></thead>
+<tbody></tbody>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
+<p class="small">Component columns are the dataset values as embedded (V<sub>disk</sub>/V<sub>bul</sub> tabulated at Υ = 1); under a distance change for NGC 2841 the radii, components and V<sub>obs</sub> shown are the rescaled values the computation actually used, per the examination's conventions. V<sub>bar</sub> is formed with the current Υ values.</p>
+
+<h2>Method, equations, provenance</h2>
+<p>The baryonic velocity follows the SPARC fiducial convention (Lelli, McGaugh &amp; Schombert 2016):</p>
+<div class="eq">V<sub>bar</sub>² = V<sub>gas</sub>·|V<sub>gas</sub>| + Υ<sub>disk</sub>·V<sub>disk</sub>² + Υ<sub>bulge</sub>·V<sub>bul</sub>², &nbsp; g<sub>bar</sub> = V<sub>bar</sub>² / R</div>
+<p>The RAR law (McGaugh, Lelli &amp; Schombert 2016 fitting function, verbatim as filed):</p>
+<div class="eq">g = g<sub>bar</sub> / ( 1 − exp( −√(g<sub>bar</sub>/g<sub>†</sub>) ) ), &nbsp; V<sub>model</sub> = √( g · R ), &nbsp; g<sub>†</sub> = 1.20×10<sup>−10</sup> m/s²</div>
+<p>The score is the unweighted RMS of the velocity residuals, exactly as the filed code computes it:</p>
+<div class="eq">RMS = √( (1/N) · Σ<sub>i</sub> ( V<sub>model,i</sub> − V<sub>obs,i</sub> )² )</div>
+<p class="lab"><b>Distance and inclination (NGC 2841 only)</b> follow the examination code exactly: with f = D/14.1 Mpc, radii scale as R·f, each velocity component as √(f), V<sub>obs</sub> is held fixed under distance change, and under inclination change V<sub>obs</sub> scales as sin(74°)/sin(i) about the adopted i₀ = 74°. Tabulated errors are carried unchanged, as in the code. For DDO 154 and NGC 3198 the filed run computes velocities from the tabulated components directly; their dataset distance column is carried but unused, and no inclination lever exists in the record for them.</p>
+<p class="lab"><b>Dataset.</b> 105 rows (DDO 154: 12, NGC 3198: 43, NGC 2841: 50) from the SPARC mass-model table of Lelli, McGaugh &amp; Schombert 2016 (AJ 152, 157), embedded verbatim in this page. SHA-256 of the embedded dataset: <span class="mono">e515ba7b6985511dcc32b56007161ae46337366be6534f8da649429b47199b30</span> — the frozen package's recorded hash. <span id="hash-status">Hash check: running in your browser…</span></p>
+<p class="lab"><b>Provenance, stated plainly.</b> The dataset is a <em>transcribed extract</em> of the published table for these three galaxies, taken from the project's fetch of the published file (crawled copy, 2026-12-16) and spot-checked against the printed table structure. The original upstream catalogue file was <em>not</em> retained by the filed passes, and no extraction script exists — the transcription step is not itself reproducible from filed code. A later reacquisition from the official SPARC source was compared against this extract cell by cell (735 cells, zero mismatches) in a separate record; nothing reacquired was substituted into the frozen package. Reproduction from this page therefore establishes reproducibility of the filed analysis from its extracted inputs — not independent end-to-end verification of the upstream catalogue.</p>
+<p class="lab"><b>Sources.</b> Lelli, McGaugh &amp; Schombert 2016, AJ 152, 157 (SPARC mass models); McGaugh, Lelli &amp; Schombert 2016 (RAR fitting function; g<sub>†</sub> = (1.20 ± 0.02 stat ± 0.24 sys)×10<sup>−10</sup> m/s²); Macri et al. 2001 (NGC 2841 Cepheid distance 14.1 ± 1.5 Mpc); Li et al. 2018 (the (0.81, 0.93) mass-to-light point); Sanders 1996; Bottema et al. 2002 (the filed distance values). Filed code: the frozen package's <span class="mono">sparc_run.py</span> (SHA-256 1f38603a…d77d) and <span class="mono">examine_ngc2841.py</span> (SHA-256 c2d6128f…e1d3). The filed reports are in the <a href="docs.html">Documents</a> library; the reproduction method is described on <a href="reproduce.html">Reproduce</a>.</p>
+
+</main>
+<!-- TP-FOOT:BEGIN -->
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 320 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="index.html">Home</a> · <a href="dashboard.html">Dashboard</a> · <a href="search.html">Search</a> · <a href="explore.html">Explore</a> · <a href="sparc-explorer.html">SPARC explorer</a> · <a href="journey.html">Journey</a> · <a href="models.html">Models</a> · <a href="reproduce.html">Reproduce</a> · <a href="glossary.html">Glossary</a> · <a href="docs.html">Documents</a> · <a href="ai.html">AI library</a> · <a href="code/index.html">Code space</a> · <a href="digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<!-- TP-FOOT:END -->
+
+<script type="text/plain" id="sparc-data"># SPARC mass models, Lelli, McGaugh & Schombert 2016 (AJ 152, 157), MassModels_Lelli2016c.mrt
+# Source: astroweb.cwru.edu/SPARC/MassModels_Lelli2016c.mrt (published table; rows transcribed from the project's fetch of the file, crawled 2026-12-16)
+# Columns: ID, D_Mpc, R_kpc, Vobs_kms, eVobs_kms, Vgas_kms, Vdisk_kms (M/L=1), Vbul_kms (M/L=1)
+# Vgas includes the 1.33 helium factor (table note 2). Vdisk/Vbul are for M/L = 1 Msun/Lsun at [3.6] (table note 3).
+DDO154,4.04,0.49,13.80,1.60,3.74,12.31,0.00
+DDO154,4.04,0.99,21.60,0.80,7.46,14.55,0.00
+DDO154,4.04,1.48,28.90,0.70,10.87,12.95,0.00
+DDO154,4.04,1.97,34.30,0.50,13.32,11.54,0.00
+DDO154,4.04,2.47,38.20,0.40,14.77,10.18,0.00
+DDO154,4.04,2.96,42.00,0.20,16.20,9.16,0.00
+DDO154,4.04,3.46,44.60,0.20,17.60,8.37,0.00
+DDO154,4.04,3.95,46.30,0.20,17.91,7.77,0.00
+DDO154,4.04,4.44,47.40,0.30,17.48,7.29,0.00
+DDO154,4.04,4.94,48.20,0.60,16.93,6.89,0.00
+DDO154,4.04,5.43,47.40,0.70,16.28,6.55,0.00
+DDO154,4.04,5.92,45.50,1.30,15.64,6.26,0.00
+NGC2841,14.1,3.44,285.00,14.40,-0.57,163.40,239.50
+NGC2841,14.1,3.77,297.00,13.60,-0.57,171.13,229.25
+NGC2841,14.1,4.13,303.00,8.47,-0.43,180.88,219.24
+NGC2841,14.1,4.47,306.00,5.93,-0.10,188.37,210.91
+NGC2841,14.1,4.80,307.00,5.93,-0.19,194.64,203.54
+NGC2841,14.1,5.13,304.00,8.47,-0.28,200.57,196.88
+NGC2841,14.1,5.48,308.00,8.47,-0.38,206.64,190.44
+NGC2841,14.1,5.83,313.00,12.70,-0.48,211.29,184.57
+NGC2841,14.1,6.16,314.00,9.32,-0.53,215.14,179.57
+NGC2841,14.1,6.51,315.00,6.78,3.83,221.84,174.68
+NGC2841,14.1,6.86,317.00,8.47,8.02,227.72,170.15
+NGC2841,14.1,7.18,320.00,7.63,12.15,231.73,166.32
+NGC2841,14.1,7.51,316.00,20.50,16.24,235.48,162.63
+NGC2841,14.1,7.85,318.00,23.40,20.27,239.96,159.08
+NGC2841,14.1,8.21,321.00,8.48,24.66,243.42,155.54
+NGC2841,14.1,8.57,323.00,8.66,27.10,245.15,152.23
+NGC2841,14.1,8.90,321.00,12.70,29.42,245.80,149.38
+NGC2841,14.1,9.24,323.00,11.00,31.74,245.24,146.61
+NGC2841,14.1,9.60,323.00,10.40,34.31,244.14,143.83
+NGC2841,14.1,9.93,322.00,13.60,36.63,243.64,141.42
+NGC2841,14.1,10.27,321.00,13.60,38.95,243.60,139.06
+NGC2841,14.1,10.60,323.00,9.32,41.02,243.38,136.88
+NGC2841,14.1,10.93,322.00,11.90,43.22,243.08,134.80
+NGC2841,14.1,11.27,321.00,11.00,45.42,242.44,132.75
+NGC2841,14.1,12.31,323.00,4.24,52.25,237.30,127.02
+NGC2841,14.1,14.35,319.00,4.24,56.77,222.06,117.64
+NGC2841,14.1,16.40,308.00,4.24,51.89,207.98,110.04
+NGC2841,14.1,18.48,299.00,5.66,48.35,196.87,103.67
+NGC2841,14.1,20.57,299.00,5.66,54.45,185.72,98.26
+NGC2841,14.1,22.51,298.00,5.66,63.61,176.98,93.93
+NGC2841,14.1,24.59,296.00,5.66,66.17,168.93,89.87
+NGC2841,14.1,26.68,293.00,4.24,61.90,161.21,86.28
+NGC2841,14.1,28.77,289.00,4.24,58.85,153.59,83.08
+NGC2841,14.1,30.70,289.00,4.24,57.01,147.56,80.43
+NGC2841,14.1,32.79,288.00,4.24,57.38,141.95,77.82
+NGC2841,14.1,34.88,285.00,4.24,60.43,136.82,75.46
+NGC2841,14.1,36.96,283.00,2.83,64.09,132.38,73.30
+NGC2841,14.1,38.90,275.00,2.83,66.90,128.66,71.45
+NGC2841,14.1,40.99,272.00,2.83,68.61,124.87,69.61
+NGC2841,14.1,43.08,271.00,2.83,68.98,121.52,67.90
+NGC2841,14.1,45.16,274.00,4.24,67.76,118.47,66.31
+NGC2841,14.1,47.10,277.00,4.24,65.19,115.75,64.93
+NGC2841,14.1,49.19,281.00,4.24,62.26,113.11,63.54
+NGC2841,14.1,51.27,286.00,4.24,60.55,110.59,62.24
+NGC2841,14.1,53.36,282.00,4.24,60.55,108.30,61.01
+NGC2841,14.1,55.30,283.00,4.24,62.39,106.31,59.93
+NGC2841,14.1,57.38,288.00,5.66,64.95,104.23,58.83
+NGC2841,14.1,59.47,287.00,5.66,67.27,102.32,57.79
+NGC2841,14.1,61.56,289.00,7.07,68.49,100.51,56.80
+NGC2841,14.1,63.64,294.00,7.07,68.73,98.76,55.86
+NGC3198,13.8,0.32,24.40,35.90,0.00,63.28,0.00
+NGC3198,13.8,0.64,43.30,16.30,0.00,73.66,0.00
+NGC3198,13.8,0.96,45.50,16.10,0.00,78.98,0.00
+NGC3198,13.8,1.28,58.50,15.40,0.35,82.70,0.00
+NGC3198,13.8,1.61,68.80,7.61,0.15,84.22,0.00
+NGC3198,13.8,1.93,76.90,10.30,-0.05,83.17,0.00
+NGC3198,13.8,2.24,82.00,8.09,-0.47,87.04,0.00
+NGC3198,13.8,2.57,86.90,7.60,-0.95,88.91,0.00
+NGC3198,13.8,2.89,97.60,3.03,-1.43,88.98,0.00
+NGC3198,13.8,3.21,100.00,5.31,-1.14,93.81,0.00
+NGC3198,13.8,3.54,107.00,7.51,-0.39,101.22,0.00
+NGC3198,13.8,3.85,113.00,7.32,0.36,108.53,0.00
+NGC3198,13.8,4.17,117.00,5.21,1.52,115.51,0.00
+NGC3198,13.8,4.50,119.00,5.67,3.07,120.51,0.00
+NGC3198,13.8,4.82,127.00,5.39,4.63,125.42,0.00
+NGC3198,13.8,5.15,132.00,4.34,6.02,129.40,0.00
+NGC3198,13.8,5.46,134.00,2.36,7.16,133.15,0.00
+NGC3198,13.8,5.78,137.00,0.89,8.31,136.45,0.00
+NGC3198,13.8,6.10,140.00,2.84,9.46,139.41,0.00
+NGC3198,13.8,6.43,142.00,0.88,10.61,141.85,0.00
+NGC3198,13.8,6.74,144.00,1.23,11.77,142.32,0.00
+NGC3198,13.8,7.06,146.00,1.57,12.87,140.94,0.00
+NGC3198,13.8,8.04,147.00,3.00,16.39,135.68,0.00
+NGC3198,13.8,9.04,148.00,3.00,20.03,130.79,0.00
+NGC3198,13.8,10.04,152.00,2.00,23.68,128.10,0.00
+NGC3198,13.8,11.04,155.00,2.00,27.08,126.67,0.00
+NGC3198,13.8,12.05,156.00,2.00,30.11,124.98,0.00
+NGC3198,13.8,14.05,157.00,2.00,34.48,118.12,0.00
+NGC3198,13.8,16.07,153.00,2.00,36.43,108.22,0.00
+NGC3198,13.8,18.13,153.00,2.00,37.76,101.10,0.00
+NGC3198,13.8,20.05,154.00,2.00,39.83,96.40,0.00
+NGC3198,13.8,22.12,153.00,2.00,40.92,91.56,0.00
+NGC3198,13.8,24.03,150.00,2.00,41.77,87.03,0.00
+NGC3198,13.8,26.10,149.00,2.00,43.71,82.67,0.00
+NGC3198,13.8,28.16,148.00,2.00,45.41,79.06,0.00
+NGC3198,13.8,30.08,146.00,2.00,45.29,76.07,0.00
+NGC3198,13.8,32.14,147.00,2.00,44.56,73.27,0.00
+NGC3198,13.8,34.06,148.00,2.00,44.81,70.91,0.00
+NGC3198,13.8,36.12,148.00,2.00,45.90,68.62,0.00
+NGC3198,13.8,38.19,149.00,2.00,46.75,66.59,0.00
+NGC3198,13.8,40.10,150.00,2.00,47.48,64.84,0.00
+NGC3198,13.8,42.17,150.00,3.00,48.93,63.10,0.00
+NGC3198,13.8,44.08,149.00,3.00,47.84,61.63,0.00
+</script>
+
+<script id="sparc-core">
+"use strict";
+/* SPARC explorer core — a line-for-line port of the frozen package's filed code
+   (sparc_run.py, SHA-256 1f38603a…d77d; examine_ngc2841.py, SHA-256 c2d6128f…e1d3).
+   No result is hard-coded: TARGETS below are the published reproduction targets,
+   used only by the verification harness and the page's fiducial self-check display —
+   never as computed output. */
+var SPARC_CORE = (function(){
+  var KPC = 3.0856775814913673e19; /* m, as filed */
+  var GDAG_FID = 1.20e-10;
+  var FIDUCIAL = { upd: 0.5, upb: 0.7, gdag: GDAG_FID, D: 14.1, inc: 74 };
+  var TARGETS = { /* published targets, frozen package MANIFEST.md (f) */
+    DDO154: 4.4326817589800145, NGC3198: 10.90540187957308, NGC2841: 55.50775007231856 };
+  var BOUNDS = {
+    dist: { min: 9.5, max: 24.0 },                       /* span of the filed sourced values */
+    distFiled: [9.5, 12.6, 14.1, 15.5, 15.6, 19.3, 23.0, 24.0],
+    incFiled: [68, 71, 74, 77, 80],                      /* the filed grid, exactly */
+    upd: { min: 0.30, max: 1.60, step: 0.05 },           /* filed grid search bounds */
+    upb: { min: 0.30, max: 2.00, step: 0.05 },
+    gdagFiled: [1.20e-10, 1.44e-10],                     /* fiducial + filed systematic upper edge */
+    ddoUpdFiled: [0.3, 0.5, 0.7, 1.0]                   /* the only filed DDO 154 sensitivity */
+  };
+  var DIST_SOURCES = {
+    "9.5": "9.5 Mpc — pre-Cepheid Hubble-law distance (Sanders 1996), as filed.",
+    "12.6": "12.6 Mpc — Cepheid distance, −1σ (Macri et al. 2001), as filed.",
+    "14.1": "14.1 Mpc — Cepheid distance, SPARC adopted value (Macri et al. 2001). Fiducial.",
+    "15.5": "15.5 Mpc — Li et al. 2018 MCMC fit distance, as filed.",
+    "15.6": "15.6 Mpc — Cepheid distance, +1σ (Macri et al. 2001), as filed.",
+    "19.3": "19.3 Mpc — Sanders 1996 MOND-fit distance, as filed.",
+    "23": "23.0 Mpc — Bottema et al. 2002 free-distance MOND fit, as filed.",
+    "24": "24.0 Mpc — I-band Tully–Fisher distance (Bottema et al. 2002), as filed."
+  };
+  function parseData(text){
+    /* Same rules as the filed loader: skip blank lines and '#' comments, split on commas. */
+    var rows = [];
+    var lines = String(text).split(/\r?\n/);
+    for (var i = 0; i < lines.length; i++){
+      var line = lines[i];
+      if (!line.trim() || line.charAt(0) === "#") continue;
+      var p = line.split(",");
+      rows.push({ gal: p[0], D: +p[1], R: +p[2], Vobs: +p[3], eV: +p[4],
+                  Vgas: +p[5], Vdisk: +p[6], Vbul: +p[7] });
+    }
+    return rows;
+  }
+  function vbar2(vgas, vdisk, vbul, upd, upb){
+    return vgas * Math.abs(vgas) + upd * vdisk * vdisk + upb * vbul * vbul;
+  }
+  function gRAR(gbar, gdag){
+    var x = Math.sqrt(gbar / gdag);
+    return gbar / (1.0 - Math.exp(-x));
+  }
+  function validate(gal, o){
+    /* Returns a list of problems; empty list = acceptable. Out-of-range input is
+       rejected here — never clamped silently, never extrapolated. */
+    var errs = [];
+    function num(name, v){ if (typeof v !== "number" || !isFinite(v)) errs.push(name + " is not a finite number"); }
+    num("upd", o.upd); num("upb", o.upb); num("gdag", o.gdag);
+    if (gal === "NGC2841"){
+      num("D", o.D); num("inc", o.inc);
+      if (isFinite(o.D) && (o.D < BOUNDS.dist.min || o.D > BOUNDS.dist.max))
+        errs.push("D outside the filed span 9.5–24.0 Mpc");
+      if (isFinite(o.inc) && BOUNDS.incFiled.indexOf(o.inc) === -1)
+        errs.push("inclination outside the filed grid {68, 71, 74, 77, 80}");
+      if (isFinite(o.upd) && (o.upd < BOUNDS.upd.min || o.upd > BOUNDS.upd.max))
+        errs.push("Υ_disk outside the filed grid 0.30–1.60");
+      if (isFinite(o.upb) && (o.upb < BOUNDS.upb.min || o.upb > BOUNDS.upb.max))
+        errs.push("Υ_bulge outside the filed grid 0.30–2.00");
+      if (isFinite(o.gdag) && BOUNDS.gdagFiled.indexOf(o.gdag) === -1)
+        errs.push("g† is not one of the filed values");
+    }
+    if (gal === "DDO154" && isFinite(o.upd) && BOUNDS.ddoUpdFiled.indexOf(o.upd) === -1)
+      errs.push("Υ_disk is not one of the filed DDO 154 values {0.3, 0.5, 0.7, 1.0}");
+    return errs;
+  }
+  function compute(rows, gal, o){
+    /* rows: parsed dataset rows for one galaxy, in dataset order.
+       o: {upd, upb, gdag, D, inc} — D/inc applied only for NGC2841, exactly as
+       the examination code's prep(): f = D/14.1, components ×√f, R ×f,
+       Vobs × sin(74°)/sin(i), errors carried unchanged. */
+    var rescale = (gal === "NGC2841");
+    var f = rescale ? o.D / 14.1 : 1;
+    var sv = Math.sqrt(f);
+    var sini = rescale ? Math.sin(74 * Math.PI / 180) / Math.sin(o.inc * Math.PI / 180) : 1;
+    var pts = [], chi2 = 0, sumRes2 = 0, maxAbs = 0, maxAt = null;
+    for (var i = 0; i < rows.length; i++){
+      var r = rows[i];
+      var R = r.R * f;
+      var Vobs = r.Vobs * sini;
+      var vg = r.Vgas * sv, vd = r.Vdisk * sv, vb = r.Vbul * sv;
+      var vb2 = vbar2(vg, vd, vb, o.upd, o.upb);
+      var R_m = R * KPC;
+      var gbar = (vb2 * 1e6) / R_m;
+      var Vrar = Math.sqrt(gRAR(gbar, o.gdag) * R_m) / 1e3;
+      var Vbon = Math.sqrt(gbar * R_m) / 1e3;
+      var resid = Vrar - Vobs;
+      chi2 += Math.pow(resid / r.eV, 2);
+      sumRes2 += resid * resid;
+      if (Math.abs(resid) > maxAbs){ maxAbs = Math.abs(resid); maxAt = R; }
+      pts.push({ R: R, Vobs: Vobs, eV: r.eV, Vgas: vg, Vdisk: vd, Vbul: vb,
+                 Vbar: Math.sqrt(Math.max(vb2, 0)), Vrar: Vrar, Vbon: Vbon, resid: resid, vb2: vb2 });
+    }
+    var n = pts.length;
+    var last = pts[n - 1];
+    var Vceil = Math.pow(last.vb2 * 1e6 * (last.R * KPC) * o.gdag, 0.25) / 1e3;
+    return { points: pts, n: n,
+             rms: Math.sqrt(sumRes2 / n), chi2red: chi2 / n,
+             maxAbs: maxAbs, maxAt: maxAt,
+             outer: { R: last.R, Vobs: last.Vobs, Vceil: Vceil, breach: last.Vobs > Vceil } };
+  }
+  return { KPC: KPC, FIDUCIAL: FIDUCIAL, TARGETS: TARGETS, BOUNDS: BOUNDS,
+           DIST_SOURCES: DIST_SOURCES, parseData: parseData, vbar2: vbar2,
+           gRAR: gRAR, validate: validate, compute: compute };
+})();
+if (typeof module !== "undefined" && module.exports){ module.exports = SPARC_CORE; }
+</script>
+
+<script>
+"use strict";
+(function(){
+  var C = SPARC_CORE;
+  var dataText = document.getElementById("sparc-data").textContent;
+  var rows = C.parseData(dataText);
+  var byGal = {};
+  rows.forEach(function(r){ (byGal[r.gal] = byGal[r.gal] || []).push(r); });
+  var NAMES = { DDO154: "DDO 154", NGC3198: "NGC 3198", NGC2841: "NGC 2841" };
+  var NOTES = {
+    DDO154: "DDO 154 — 12 points. Filed fiducial RMS 4.43 km/s. One filed sensitivity only (Υ_disk, below).",
+    NGC3198: "NGC 3198 — 43 points. Filed fiducial RMS 10.91 km/s. No sensitivity ranges filed — fiducial inputs only.",
+    NGC2841: "NGC 2841 — 50 points. Filed fiducial RMS 55.51 km/s: the law fails on this galaxy at the fiducial inputs, and the failure is shown in full below."
+  };
+  var F = C.FIDUCIAL;
+  var state = {
+    gal: "NGC2841",
+    DDO154: { upd: F.upd, upb: F.upb, gdag: F.gdag, D: null, inc: null },
+    NGC3198: { upd: F.upd, upb: F.upb, gdag: F.gdag, D: null, inc: null },
+    NGC2841: { upd: F.upd, upb: F.upb, gdag: F.gdag, D: F.D, inc: F.inc }
+  };
+  function $(id){ return document.getElementById(id); }
+  function fmt(v, d){ return (typeof v === "number" && isFinite(v)) ? v.toFixed(d) : "—"; }
+
+  /* fiducial self-check cells in the filed-results table */
+  Object.keys(NAMES).forEach(function(g){
+    var res = C.compute(byGal[g], g, { upd: F.upd, upb: F.upb, gdag: F.gdag, D: F.D, inc: F.inc });
+    document.querySelectorAll("[data-fid-rms='" + g + "']").forEach(function(td){
+      td.textContent = fmt(res.rms, 2);
+      td.title = "computed in this page: " + res.rms;
+    });
+  });
+
+  /* dataset hash check (acceptance fixture: mismatched source hashes surface, never pass silently) */
+  var EXPECTED_SHA = "e515ba7b6985511dcc32b56007161ae46337366be6534f8da649429b47199b30";
+  var hs = $("hash-status");
+  if (window.crypto && crypto.subtle && window.TextEncoder){
+    crypto.subtle.digest("SHA-256", new TextEncoder().encode(dataText)).then(function(buf){
+      var hex = Array.prototype.map.call(new Uint8Array(buf), function(b){
+        return ("0" + b.toString(16)).slice(-2); }).join("");
+      if (hex === EXPECTED_SHA){
+        hs.textContent = "Hash check: the dataset embedded in this page hashes to exactly that value in your browser — the frozen inputs are intact. Parsed rows: " + rows.length + " of 105.";
+      } else {
+        hs.textContent = "HASH MISMATCH: this page's embedded dataset hashes to " + hex + " — do not rely on its numbers; the frozen package's recorded hash is printed above.";
+        hs.style.color = "var(--fails)";
+      }
+    }).catch(function(){ hs.textContent = "Hash check could not run in this browser; the recorded hash is printed above."; });
+  } else {
+    hs.textContent = "Hash check unavailable in this browser context (needs a secure context); the recorded hash is printed above. Parsed rows: " + rows.length + " of 105.";
+  }
+
+  /* ---- chart rendering (inline SVG, no dependencies) ---- */
+  function niceCeil(v){
+    if (!(v > 0)) return 1;
+    var p = Math.pow(10, Math.floor(Math.log10(v)));
+    var m = v / p;
+    var s = (m <= 1) ? 1 : (m <= 2) ? 2 : (m <= 2.5) ? 2.5 : (m <= 5) ? 5 : 10;
+    return s * p;
+  }
+  function ticks(max, count){
+    var step = niceCeil(max / count), out = [];
+    for (var v = 0; v <= max + 1e-9; v += step) out.push(+v.toFixed(6));
+    return { step: step, vals: out };
+  }
+  function esc(s){ return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
+  function render(){
+    var gal = state.gal, o = state[gal];
+    var errs = C.validate(gal, o);
+    var res = C.compute(byGal[gal], gal, o);
+    var fid = C.compute(byGal[gal], gal, { upd: F.upd, upb: F.upb, gdag: F.gdag, D: F.D, inc: F.inc });
+    $("gal-note").textContent = NOTES[gal] + (errs.length ? " Input rejected: " + errs.join("; ") + "." : "");
+    $("ro-rms").textContent = fmt(res.rms, 2) + " km/s";
+    $("ro-rms-full").textContent = "full precision: " + res.rms;
+    $("ro-rms-fid").textContent = fmt(fid.rms, 2) + " km/s";
+    $("ro-chi2").textContent = fmt(res.chi2red, 2);
+    $("ro-maxres").textContent = fmt(res.maxAbs, 1) + " km/s";
+    $("ro-maxres-at").textContent = "at R = " + fmt(res.maxAt, 2) + " kpc";
+    $("ro-ceil").textContent = fmt(res.outer.Vobs, 1) + " vs " + fmt(res.outer.Vceil, 1) + " km/s";
+    $("ro-ceil-s").textContent = res.outer.breach
+      ? "Observed exceeds the enclosed-mass ceiling by " + fmt(res.outer.Vobs - res.outer.Vceil, 1) + " km/s at R = " + fmt(res.outer.R, 1) + " kpc — the filed failure, visible here."
+      : "Observed outer point is below the ceiling at R = " + fmt(res.outer.R, 1) + " kpc.";
+    $("ro-ceil-box").className = "ro" + (res.outer.breach ? " bad" : "");
+    $("chart-title").textContent = NAMES[gal] + " — rotation curve and residuals";
+    drawMain(res, gal);
+    drawRes(res);
+    fillTable(res);
+  }
+  function drawMain(res, gal){
+    var W = 720, H = 340, L = 58, Rr = 16, T = 14, B = 44;
+    var iw = W - L - Rr, ih = H - T - B;
+    var xMax = 0, yMax = 0;
+    res.points.forEach(function(p){
+      xMax = Math.max(xMax, p.R);
+      yMax = Math.max(yMax, p.Vobs + p.eV, p.Vrar, p.Vbon);
+    });
+    yMax = Math.max(yMax, res.outer.Vceil);
+    xMax = niceCeil(xMax * 1.04); yMax = niceCeil(yMax * 1.10);
+    var X = function(v){ return L + iw * v / xMax; };
+    var Y = function(v){ return T + ih * (1 - v / yMax); };
+    var s = "";
+    s += "<svg viewBox=\"0 0 " + W + " " + H + "\" style=\"width:100%;height:auto;display:block\" role=\"img\" aria-label=\"Rotation curve for " + esc(NAMES[gal]) + ": observed velocities with error bars, the RAR law curve, the baryons-only curve, and the outer-point ceiling. Current RMS " + fmt(res.rms, 2) + " kilometres per second.\">";
+    var xt = ticks(xMax, 7), yt = ticks(yMax, 6), i, v;
+    for (i = 0; i < yt.vals.length; i++){ v = yt.vals[i];
+      s += "<line x1=\"" + L + "\" y1=\"" + Y(v) + "\" x2=\"" + (W - Rr) + "\" y2=\"" + Y(v) + "\" stroke=\"#1b2745\" stroke-width=\"1\"/>";
+      s += "<text x=\"" + (L - 7) + "\" y=\"" + (Y(v) + 4) + "\" text-anchor=\"end\" font-size=\"11\" fill=\"#9dacc9\">" + v + "</text>"; }
+    for (i = 0; i < xt.vals.length; i++){ v = xt.vals[i];
+      s += "<text x=\"" + X(v) + "\" y=\"" + (T + ih + 18) + "\" text-anchor=\"middle\" font-size=\"11\" fill=\"#9dacc9\">" + v + "</text>"; }
+    s += "<line x1=\"" + L + "\" y1=\"" + T + "\" x2=\"" + L + "\" y2=\"" + (T + ih) + "\" stroke=\"#263453\"/>";
+    s += "<line x1=\"" + L + "\" y1=\"" + (T + ih) + "\" x2=\"" + (W - Rr) + "\" y2=\"" + (T + ih) + "\" stroke=\"#263453\"/>";
+    s += "<text x=\"14\" y=\"" + (T + ih / 2) + "\" font-size=\"11.5\" fill=\"#9dacc9\" text-anchor=\"middle\" transform=\"rotate(-90 14 " + (T + ih / 2) + ")\">V (km/s)</text>";
+    s += "<text x=\"" + (L + iw / 2) + "\" y=\"" + (H - 4) + "\" font-size=\"11.5\" fill=\"#9dacc9\" text-anchor=\"middle\">R (kpc)</text>";
+    function path(key, color, dash){
+      var d = "";
+      res.points.forEach(function(p, j){ d += (j ? "L" : "M") + X(p.R).toFixed(1) + " " + Y(p[key]).toFixed(1) + " "; });
+      return "<path d=\"" + d + "\" fill=\"none\" stroke=\"" + color + "\" stroke-width=\"2.4\"" + (dash ? " stroke-dasharray=\"6 4\"" : "") + "/>";
+    }
+    s += path("Vbon", "#ecb95a", true);
+    s += path("Vrar", "#63b9de", false);
+    res.points.forEach(function(p){
+      s += "<line x1=\"" + X(p.R) + "\" y1=\"" + Y(p.Vobs - p.eV) + "\" x2=\"" + X(p.R) + "\" y2=\"" + Y(p.Vobs + p.eV) + "\" stroke=\"#71809f\" stroke-width=\"1.2\"/>";
+      s += "<line x1=\"" + (X(p.R) - 3.5) + "\" y1=\"" + Y(p.Vobs + p.eV) + "\" x2=\"" + (X(p.R) + 3.5) + "\" y2=\"" + Y(p.Vobs + p.eV) + "\" stroke=\"#71809f\" stroke-width=\"1.2\"/>";
+      s += "<line x1=\"" + (X(p.R) - 3.5) + "\" y1=\"" + Y(p.Vobs - p.eV) + "\" x2=\"" + (X(p.R) + 3.5) + "\" y2=\"" + Y(p.Vobs - p.eV) + "\" stroke=\"#71809f\" stroke-width=\"1.2\"/>";
+      s += "<circle cx=\"" + X(p.R) + "\" cy=\"" + Y(p.Vobs) + "\" r=\"3.4\" fill=\"#eaf0fa\"/>";
+    });
+    var ox = X(res.outer.R), oy = Y(res.outer.Vceil), ooy = Y(res.outer.Vobs);
+    if (res.outer.breach){
+      s += "<line x1=\"" + ox + "\" y1=\"" + oy + "\" x2=\"" + ox + "\" y2=\"" + ooy + "\" stroke=\"#f27d72\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>";
+      s += "<text x=\"" + (ox - 8) + "\" y=\"" + ((oy + ooy) / 2 + 4) + "\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#f27d72\">ceiling breach</text>";
+    }
+    s += "<rect x=\"" + (ox - 5) + "\" y=\"" + (oy - 5) + "\" width=\"10\" height=\"10\" fill=\"#43cdbd\" transform=\"rotate(45 " + ox + " " + oy + ")\"/>";
+    s += "<text x=\"" + (ox - 9) + "\" y=\"" + (oy + 16) + "\" text-anchor=\"end\" font-size=\"11\" fill=\"#43cdbd\">ceiling " + fmt(res.outer.Vceil, 1) + "</text>";
+    s += "</svg>";
+    $("chart-main").innerHTML = s;
+  }
+  function drawRes(res){
+    var W = 720, H = 160, L = 58, Rr = 16, T = 10, B = 36;
+    var iw = W - L - Rr, ih = H - T - B;
+    var xMax = 0, yMax = 0;
+    res.points.forEach(function(p){ xMax = Math.max(xMax, p.R); yMax = Math.max(yMax, Math.abs(p.resid)); });
+    xMax = niceCeil(xMax * 1.04); yMax = niceCeil(yMax * 1.15);
+    var X = function(v){ return L + iw * v / xMax; };
+    var Y = function(v){ return T + ih / 2 - (v / yMax) * (ih / 2); };
+    var s = "<svg viewBox=\"0 0 " + W + " " + H + "\" style=\"width:100%;height:auto;display:block\" role=\"img\" aria-label=\"Residuals of the RAR law, model minus observed, in kilometres per second.\">";
+    var step = niceCeil(yMax / 2), v, i;
+    [-step, 0, step].forEach(function(tv){
+      s += "<line x1=\"" + L + "\" y1=\"" + Y(tv) + "\" x2=\"" + (W - Rr) + "\" y2=\"" + Y(tv) + "\" stroke=\"" + (tv === 0 ? "#3d5178" : "#1b2745") + "\" stroke-width=\"1\"/>";
+      s += "<text x=\"" + (L - 7) + "\" y=\"" + (Y(tv) + 4) + "\" text-anchor=\"end\" font-size=\"11\" fill=\"#9dacc9\">" + (tv > 0 ? "+" + tv : tv) + "</text>";
+    });
+    var xt = ticks(xMax, 7);
+    for (i = 0; i < xt.vals.length; i++){ v = xt.vals[i];
+      s += "<text x=\"" + X(v) + "\" y=\"" + (T + ih + 18) + "\" text-anchor=\"middle\" font-size=\"11\" fill=\"#9dacc9\">" + v + "</text>"; }
+    s += "<text x=\"14\" y=\"" + (T + ih / 2) + "\" font-size=\"11.5\" fill=\"#9dacc9\" text-anchor=\"middle\" transform=\"rotate(-90 14 " + (T + ih / 2) + ")\">V_RAR − V_obs (km/s)</text>";
+    s += "<text x=\"" + (L + iw / 2) + "\" y=\"" + (H - 2) + "\" font-size=\"11.5\" fill=\"#9dacc9\" text-anchor=\"middle\">R (kpc)</text>";
+    res.points.forEach(function(p){
+      s += "<circle cx=\"" + X(p.R) + "\" cy=\"" + Y(p.resid) + "\" r=\"3\" fill=\"#63b9de\"/>";
+    });
+    s += "</svg>";
+    $("chart-res").innerHTML = s;
+  }
+  function fillTable(res){
+    var tb = document.querySelector("#pt-table tbody"), html = "";
+    res.points.forEach(function(p){
+      html += "<tr><td class=\"n\">" + fmt(p.R, 2) + "</td><td class=\"n\">" + fmt(p.Vobs, 2) + "</td><td class=\"n\">" + fmt(p.eV, 2) + "</td>" +
+        "<td class=\"n\">" + fmt(p.Vgas, 2) + "</td><td class=\"n\">" + fmt(p.Vdisk, 2) + "</td><td class=\"n\">" + fmt(p.Vbul, 2) + "</td>" +
+        "<td class=\"n\">" + fmt(p.Vbar, 2) + "</td><td class=\"n\">" + fmt(p.Vrar, 2) + "</td><td class=\"n\">" + fmt(p.Vbon, 2) + "</td>" +
+        "<td class=\"n\">" + fmt(p.resid, 2) + "</td></tr>";
+    });
+    tb.innerHTML = html;
+  }
+
+  /* ---- controls ---- */
+  function distSourceText(v){
+    var key = String(Math.round(v * 10) / 10);
+    if (C.DIST_SOURCES[key]) return C.DIST_SOURCES[key];
+    return "Between the filed values (ticks). The examination's own grid search covered 8.0–32.0 Mpc in 0.25 Mpc steps; this page bounds the lever to the span of the filed sourced values, 9.5–24.0 Mpc.";
+  }
+  function sync2841(){
+    var o = state.NGC2841;
+    $("val-dist").textContent = o.D.toFixed(1) + " Mpc";
+    $("dist-src").textContent = distSourceText(o.D);
+    $("val-inc").textContent = o.inc + "°";
+    $("val-upd").textContent = o.upd.toFixed(2);
+    $("val-upb").textContent = o.upb.toFixed(2);
+  }
+  $("ctl-dist").addEventListener("input", function(e){
+    state.NGC2841.D = parseFloat(e.target.value); sync2841(); render();
+  });
+  $("ctl-inc").addEventListener("change", function(e){
+    state.NGC2841.inc = parseInt(e.target.value, 10); sync2841(); render();
+  });
+  $("ctl-upd").addEventListener("input", function(e){
+    state.NGC2841.upd = parseFloat(e.target.value); $("ctl-pair").value = "custom"; sync2841(); render();
+  });
+  $("ctl-upb").addEventListener("input", function(e){
+    state.NGC2841.upb = parseFloat(e.target.value); $("ctl-pair").value = "custom"; sync2841(); render();
+  });
+  $("ctl-pair").addEventListener("change", function(e){
+    if (e.target.value === "custom") return;
+    var parts = e.target.value.split(",");
+    state.NGC2841.upd = parseFloat(parts[0]); state.NGC2841.upb = parseFloat(parts[1]);
+    $("ctl-upd").value = parts[0]; $("ctl-upb").value = parts[1];
+    sync2841(); render();
+  });
+  $("ctl-gdag").addEventListener("change", function(e){
+    state.NGC2841.gdag = parseFloat(e.target.value); render();
+  });
+  $("reset-2841").addEventListener("click", function(){
+    state.NGC2841 = { upd: F.upd, upb: F.upb, gdag: F.gdag, D: F.D, inc: F.inc };
+    $("ctl-dist").value = F.D; $("ctl-inc").value = String(F.inc);
+    $("ctl-upd").value = F.upd; $("ctl-upb").value = F.upb;
+    $("ctl-pair").value = "0.5,0.7"; $("ctl-gdag").value = "1.20e-10";
+    sync2841(); render();
+  });
+  $("ctl-upd-ddo").addEventListener("change", function(e){
+    state.DDO154.upd = parseFloat(e.target.value); render();
+  });
+  $("reset-ddo").addEventListener("click", function(){
+    state.DDO154.upd = F.upd; $("ctl-upd-ddo").value = "0.5"; render();
+  });
+  document.querySelectorAll("input[name='gal']").forEach(function(r){
+    r.addEventListener("change", function(){
+      state.gal = r.value;
+      $("panel-2841").hidden = state.gal !== "NGC2841";
+      $("panel-ddo").hidden = state.gal !== "DDO154";
+      $("panel-3198").hidden = state.gal !== "NGC3198";
+      render();
+    });
+  });
+  sync2841();
+  render();
+})();
+</script>
+<!-- TP-TBL:BEGIN -->
+<script>
+(function(){
+  function mark(){
+    var boxes = document.querySelectorAll('.tblbox');
+    for (var i = 0; i < boxes.length; i++) {
+      var w = boxes[i].querySelector('.tblwrap');
+      if (!w) continue;
+      boxes[i].setAttribute('data-overflow', w.scrollWidth > w.clientWidth + 1 ? '1' : '0');
+    }
+  }
+  window.addEventListener('load', mark);
+  window.addEventListener('resize', mark);
+  mark();
+})();
+</script>
+<!-- TP-TBL:END -->
+</body>
+</html>
