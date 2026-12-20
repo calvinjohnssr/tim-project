@@ -1171,8 +1171,8 @@
    "status_label": "Operative",
    "description": "The parent browser session's live rendered inspection of the redesigned site at 540 px (Dec 19, 2026): NOT CLEAN at narrow width \u2014 eight defects filed (wide-table containment, chart label clipping/legibility, search filter alignment and header decoration, glossary alignment), the S8 chart data question resolved by source check against the filed record, clean pages listed, wide width untested and unclaimed, and the narrow-width re-inspection named as the closing step.",
    "source": "tim-project/reference/sprint-round6-rendered-inspection-record-2026-12-19.md",
-   "bytes": 37690,
-   "sha256": "1a7976de795ff28fa67b57e1a906472f874d4db192cd343bb520d0fb6d6ae182"
+   "bytes": 39366,
+   "sha256": "a88df2533a54f99a64feb93a072a4bd95ec71dd7a6355e3e3093aba27ed049d7"
   },
   {
    "path": "reference/sweep/deeper-pass-computations-output.txt",
@@ -1435,8 +1435,8 @@
    "status_label": "Operative",
    "description": "The website design register: the site's history as built, the development sprint, numbered design proposals D-T01\u2026D-T17, the CG-DT cross-walks (CG-DT01\u2026CG-DT23), and the execution records for Rounds 1\u20137 including the Visual Story round. Major redesigns require Calvin's approval. Updated Dec 20, 2026 (Round 7).",
    "source": "registers/design-change-register.md",
-   "bytes": 70030,
-   "sha256": "26de13e1467b4bf25ae51abeecdf7240edc361a1437c4734b8b15bd846f73ec2"
+   "bytes": 70627,
+   "sha256": "a395f87db1e65ebd656f313da4b231986bed4579447c294214b9d06f40995f96"
   },
   {
    "path": "registers/methodology-register.md",
