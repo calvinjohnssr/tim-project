@@ -8,15 +8,15 @@
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 257,
+  "total": 258,
   "tim": 36,
-  "Muse": 221,
+  "Muse": 222,
   "by_area": {
    "comms": 2,
    "models": 17,
    "reference": 94,
    "registers": 11,
-   "reports": 82,
+   "reports": 83,
    "runs": 15,
    "tim-documents": 36
   }
@@ -3105,6 +3105,18 @@
    "source": "reference/site-quality-audit-2026-12-19.md",
    "bytes": 17046,
    "sha256": "25c85eba1fb37b2bfa062d18a66d037079302835fe32bbd0b1790aa216ec46cd"
+  },
+  {
+   "path": "reports/hi-class-adoption-report.md",
+   "title": "hi_class, Installed and Run Here — Adoption Report and First Reproduction Tests",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "hi_class v3.4.0.1 (hiclassy, Tim's exact version) installed here and control-verified (σ8 0.823111 vs filed CLASS 0.822944 / CAMB 0.822758); no third party needed. 18 graded items — 7 reproduced / 1 partly / 7 contradicted / 3 can't-reproduce. Thawing branch reproduces (r_s 147.097, S8 0.82722; BAO 22.39 on the registered stack, not 19.22); varying-m_e joint point reproduces (r_s 144.210, S8 0.81184, PP540 −0.65% exact); v4.1 braided branch FAILS hi_class's own stability gate in all three readings (min c_s² = −1.857 at a ≈ 1e-14; gate-off run segfaults) — its ISW/lensing/Σ₀ claims have no spectra; v23.4's x_b = +0.40 numbers contradicted (S8 0.8540, PP540 +3.02%, Σ₀ +0.061). Cross-walk P4 executed early under Calvin's authorization. Report 6 pp.",
+   "source": "friend-paper-hi-class/hi-class-adoption-report.md",
+   "bytes": 12616,
+   "sha256": "5b17ad4194959de65992a9f2ff1051cca019778944f938fe986dec4a9ccf6d6c"
   }
  ]
 }

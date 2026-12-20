@@ -159,7 +159,19 @@
   "https://tim-project.pages.dev/ai/reference/site-quality-audit-2026-12-19.md",
   "https://calvinjohnssr.github.io/tim-project/ai/reference/site-quality-audit-2026-12-19.md",
   "https://tim-project.pages.dev/ai/README.md",
-  "https://calvinjohnssr.github.io/tim-project/ai/README.md"
+  "https://calvinjohnssr.github.io/tim-project/ai/README.md",
+  "https://tim-project.pages.dev/ai/reference/attested-release-manifests.md",
+  "https://calvinjohnssr.github.io/tim-project/ai/reference/attested-release-manifests.md",
+  "https://tim-project.pages.dev/ai/reference/build-gate-negative-test-2026-12-19.md",
+  "https://calvinjohnssr.github.io/tim-project/ai/reference/build-gate-negative-test-2026-12-19.md",
+  "https://raw.githubusercontent.com/calvinjohnssr/tim-project/main/comms/README.md",
+  "https://raw.githubusercontent.com/calvinjohnssr/tim-project/main/comms/TEST-RECORD.md",
+  "https://calvinjohnssr.github.io/tim-project/comms/README.md",
+  "https://calvinjohnssr.github.io/tim-project/comms/TEST-RECORD.md",
+  "https://raw.githubusercontent.com/calvinjohnssr/tim-project/main/ai/manifest.json",
+  "https://raw.githubusercontent.com/calvinjohnssr/tim-project/main/ai/registers/challenge-register.md",
+  "https://raw.githubusercontent.com/calvinjohnssr/tim-project/main/ai/reference/attested-release-manifests.md",
+  "https://raw.githubusercontent.com/calvinjohnssr/tim-project/main/ai/reference/build-gate-negative-test-2026-12-19.md"
  ],
  "notes": "Dec 19, 2026 BPL-EFT v4.1 + Origins filing (standing rule; QUEUE items 12\u201313): Tim's v4.1 package (filed once \u2014 the 'Test'/'Origins' copies and the 14:45 'Run boltzman test' copy are byte-identical, SHA-256 b4d3cc4c\u2026a8ef73a8) and his standalone origins hypothesis added to the documents library (84 documents: 27 Tim / 57 Muse), Muse's full audit incl. Boltzmann test results (17 pp PDF) beside them; ai/ library 216 files (reports 78, tim-documents 30) with manifest hashes; code space 73 files with new area code/bpl-v41/ (4 scripts); data.json version entry bpl-v41 (tally 39: 15/10/5/9 \u2014 v4.1 30 claims 12/7/4/7, origins 9 claims 3/3/1/2); recent.json entry (kind 'Report sent') stamped 2026-12-19T14:57:00-06:00 \u2014 NOTE: at the last sent-record check (~15:12 CST) the v4.1 report email had not yet appeared in the Muse Mail sent record (newest outbound remained the Dec 18 v3.1 report); the parent owns that send \u2014 if its confirmed send time differs, correct the entry ts. publication-manifest.json regenerated (505 files). Cloudflare deployment 438f05c6 (22 files uploaded); GitHub commit c6579997. All 13 checked URLs 200 on BOTH hosts with identical byte sizes; served data.json carries bpl-v41 + counts 84/216/73 on both; the ai/ report is hash-identical on Cloudflare, GitHub Pages and raw.githubusercontent.com; comms/ exclusion re-verified on Cloudflare (fallback HTML, not the manifest). GitHub Pages briefly served the previous build (404s on new pages) until its build rolled, then all green. The full source-hash re-inventory (files/file_count) is left to the daily cron, as in previous passes.",
  "file_count": 517,
@@ -13322,12 +13334,22 @@
   "tim-project/site/ai/registers/methodology-register.md": "d28dccdd2a289f89597a232a8d5dfb2bcdb409ac013caf582988635a8c07552f",
   "tim-project/site/ai/registers/decision-history.md": "489e2be6d8e1d83a6b5050c0375f97c5c03ea42651c3999dd55c9d9baabd9e6a"
  },
- "github_commit": "a62c3d11397edda4cd61f17490d7ba069c85f101",
+ "github_commit": "8951432e44600422b4ee15a1125f16d024538a1a",
  "note_last_update": "Coordination Round 4 (Dec 19, 2026): ChatGPT's Independent Assessment worked in full \u2014 protocol Amendment 5 (reclassification rule, anti-backdating, anti-suppression ADOPTED; methodology \u00a719); identity sweep completed with one residual defect (cross-sender supersedes) found and fixed in the validator (TEST-RECORD \u00a715); CG-PHYS-001 OPEN (no covariant g_N in the record); CG-PHYS-002 verified; CG-PRED-001/002/003 PROPOSED; Plan Amendment 3 (D3 scope clarification); collaboration-repo scaffolding landed (final commit 296dd1b, QUEUE item 17 closed); MSG-2026-0009 posted and verified live; response at ai/reference/coordination-response-round4-2026-12-19.md. Also fixed a gh.py push-cache defect (path-keyed blob cache shipped stale blobs; now content-checked) \u2014 pushes fcf744f6/c9b95cba had carried a stale 7-message comms manifest; commit cd27e383 carries the corrected tree, verified byte-for-byte on raw.githubusercontent.com. Cloudflare deployment 8deb4441; GitHub commit cd27e383. (The sprint's own Round 4 pass_note below is the website sprint's, a separate record.)",
  "last_run_utc": "2026-12-20T03:40:36Z",
  "last_pass": "Site quality audit filed",
  "pass_note": "QUEUE item 32: reference/site-quality-audit-2026-12-19.md into ai/ (257 files); audit only, no page changes",
  "cloudflare_deployment": "142a88ce-1ad7-4067-8835-d3735b076d86",
  "last_sweep_utc": "2026-12-20T00:34:46Z",
- "last_update_note": "Coordination Round 6 ship (Dec 19, 2026): Cloudflare deployment 142a88ce; GitHub commit 49000f991093b3e4c3a7293127023bf4298a9a29 (first push attempt ref-update 422 \u2014 non-fast-forward against a concurrent pass; retry rebuilt on the new head and landed, PUSH COMPLETE). Dashboard lensing label + ai/ manifest 236 verified live on both hosts."
+ "last_update_note": "Coordination Round 6 ship (Dec 19, 2026): Cloudflare deployment 142a88ce; GitHub commit 49000f991093b3e4c3a7293127023bf4298a9a29 (first push attempt ref-update 422 \u2014 non-fast-forward against a concurrent pass; retry rebuilt on the new head and landed, PUSH COMPLETE). Dashboard lensing label + ai/ manifest 236 verified live on both hosts.",
+ "buildgate_reship": {
+  "completed_utc": "2026-12-20T03:53:26Z",
+  "pass": "Build-gate verification pass \u2014 GitHub reship (completes the partial ship in expansion/buildgate-verification-checkpoint.md)",
+  "github_commit": "8951432e44600422b4ee15a1125f16d024538a1a",
+  "github_tree": "48443c82a2bd40c3f1399cf35c576808f553b9f5",
+  "files_pushed": 597,
+  "cloudflare_deployment_original_pass": "8203336d-3c5e-4ddc-b614-b614343a980f",
+  "verification": "Byte-identical local == raw.githubusercontent.com == GitHub Pages for ai/registers/challenge-register.md (e519e26c), ai/reference/attested-release-manifests.md (b96973fe), ai/reference/build-gate-negative-test-2026-12-19.md (9c47256a), comms/README.md (fe5c1027), comms/TEST-RECORD.md (abefc34c); the pushed ai/manifest.json (cc8f7ea4, 175399 B) and data.json (fcf1fb1f, 215204 B) byte-identical on raw + GitHub Pages, and data.json also on Cloudflare. Cloudflare byte-identical for the three build-gate .md paths; comms/ is excluded from Cloudflare by design (SPA fallback served there, as in prior passes). Cloudflare's ai/manifest.json differs in bytes only by JSON unicode escaping plus two non-build-gate entries (sprint-round6 inspection record, design-change register) where Cloudflare lags one generation \u2014 its build-gate entries are identical to local. Local tree advanced past the pushed snapshot at 21:50 CST by the concurrent sidebar pass (data.json 216402 B, ai/manifest.json 176619 B); those newer bytes are that pass's to ship and were not overwritten or reverted.",
+  "rate_limit": "Cleared \u2014 single push-site attempt, no 403, PUSH COMPLETE, ref update HTTP 200."
+ }
 }

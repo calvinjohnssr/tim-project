@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hi_class, Installed and Run Here — Adoption Report and First Reproduction Tests (Muse) — Tim Project Documents</title>
+<meta name="description" content="hi_class v3.4.0.1 (hiclassy, Tim&#x27;s exact version) installed here and control-verified (σ8 0.823111 vs filed CLASS 0.822944 / CAMB 0.822758); no third party needed. 18 graded items — 7 reproduced / 1 partly / 7 contradicted / 3 can&#x27;t-reproduce. Thawing branch reproduces (r_s 147.097, S8 0.82722; BAO 22.39 on the registered stack, not 19.22); varying-m_e joint point reproduces (r_s 144.210, S8 0.81184, PP540 −0.65% exact); v4.1 braided branch FAILS hi_class&#x27;s own stability gate in all three readings (min c_s² = −1.857 at a ≈ 1e-14; gate-off run segfaults) — its ISW/lensing/Σ₀ claims have no spectra; v23.4&#x27;s x_b = +0.40 numbers contradicted (S8 0.8540, PP540 +3.02%, Σ₀ +0.061). Cross-walk P4 executed early under Calvin&#x27;s authorization. Report 6 pp.">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<!-- TP-NAV:BEGIN -->
+<div class="tp-nav"><input class="tp-check" type="checkbox" id="tp-menu-toggle" aria-label="Site menu"><div class="tp-bar"><div class="tp-bar-inner"><span class="tp-brand">The Tim Project</span><span class="tp-here">Documents</span><span class="tp-links"><a href="../index.html">Home</a><a href="../dashboard.html">Dashboard</a><a href="../search.html">Search</a><a href="../explore.html">Explore</a><a href="../journey.html">Journey</a><a href="../models.html">Models</a><a href="../reproduce.html">Reproduce</a><a href="../glossary.html">Glossary</a><a href="../docs.html" class="active" aria-current="page">Documents</a><a href="../ai.html">AI library</a><a href="../code/README.md">Code space</a><a href="../digest.txt">Digest</a></span><label class="tp-menubtn" for="tp-menu-toggle"><span class="tp-burger" aria-hidden="true"></span>Menu</label></div></div><label class="tp-scrim" for="tp-menu-toggle" aria-hidden="true"></label><nav class="tp-drawer" aria-label="Site"><div class="tp-drawer-head"><span class="tp-drawer-title">The Tim Project</span><label class="tp-close" for="tp-menu-toggle">&#10005;&nbsp;Close</label></div><div class="tp-group"><p class="tp-group-name">Start</p><a href="../index.html">Home</a><a href="../dashboard.html">Dashboard</a><a href="../search.html">Search</a></div><div class="tp-group"><p class="tp-group-name">The Research</p><a href="../explore.html">Explore</a><a href="../journey.html">Journey</a><a href="../models.html">Models</a><a href="../reproduce.html">Reproduce</a><a href="../glossary.html">Glossary</a></div><div class="tp-group"><p class="tp-group-name">The Record</p><a href="../docs.html" class="active" aria-current="page">Documents</a><a href="../ai.html">AI library</a><a href="../code/README.md">Code space</a><a href="../digest.txt">Digest</a></div></nav></div>
+<style>
+.tp-nav{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.tp-check{position:absolute;width:1px;height:1px;opacity:0}
+.tp-check:focus-visible~.tp-bar .tp-menubtn{outline:2px solid #63b9de;outline-offset:2px}
+.tp-bar{background:#0e1626;border-bottom:1px solid #263453;padding:.45rem 1rem;font-size:.92rem}
+.tp-bar-inner{max-width:880px;margin:0 auto;display:flex;gap:.6rem;align-items:center;min-height:44px}
+.tp-brand{color:#eaf0fa;font-weight:600;white-space:nowrap}
+.tp-here{color:#9dacc9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tp-here::before{content:"·";margin-right:.6rem;color:#3d5178}
+.tp-links{display:none}
+.tp-menubtn{margin-left:auto;min-height:44px;display:inline-flex;align-items:center;gap:.55rem;padding:0 .95rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;font-size:.95rem}
+.tp-menubtn:hover{border-color:#63b9de}
+.tp-burger{width:16px;height:2px;background:#eaf0fa;position:relative;display:inline-block;flex:none}
+.tp-burger::before,.tp-burger::after{content:"";position:absolute;left:0;width:16px;height:2px;background:#eaf0fa}
+.tp-burger::before{top:-5px}
+.tp-burger::after{top:5px}
+.tp-scrim{position:fixed;inset:0;background:rgba(4,8,16,.55);z-index:1100;opacity:0;pointer-events:none;transition:opacity .28s ease;cursor:pointer}
+.tp-check:checked~.tp-scrim{opacity:1;pointer-events:auto}
+.tp-drawer{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);background:#0e1626;border-right:1px solid #263453;z-index:1200;transform:translateX(-106%);visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(1rem + env(safe-area-inset-bottom));font-size:.92rem;box-sizing:border-box}
+.tp-check:checked~.tp-drawer{transform:translateX(0);visibility:visible;transition:transform .28s ease}
+.tp-drawer-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.55rem .6rem .55rem 1.1rem;border-bottom:1px solid #263453;position:sticky;top:0;background:#0e1626}
+.tp-drawer-title{color:#eaf0fa;font-weight:600}
+.tp-close{min-height:44px;display:inline-flex;align-items:center;padding:0 .75rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;white-space:nowrap}
+.tp-close:hover{border-color:#63b9de}
+.tp-group-name{margin:1.05rem 1.1rem .3rem;color:#5f7194;font-size:.76rem;letter-spacing:.09em;text-transform:uppercase}
+.tp-drawer a{display:flex;align-items:center;min-height:44px;padding:.5rem 1.1rem;color:#9dacc9;text-decoration:none;font-size:1rem;border-left:3px solid transparent;box-sizing:border-box}
+.tp-drawer a:hover{color:#eaf0fa;background:#16223c}
+.tp-drawer a.active{color:#eaf0fa;border-left-color:#63b9de;background:#16223c}
+@media (min-width:1024px){
+.tp-check{display:none}
+.tp-menubtn,.tp-drawer,.tp-scrim,.tp-here{display:none}
+.tp-links{display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center}
+.tp-links a{color:#9dacc9;text-decoration:none;padding:.15rem .55rem;border:1px solid transparent;border-radius:999px}
+.tp-links a:hover{color:#eaf0fa;border-color:#263453}
+.tp-links a.active{color:#eaf0fa;border-color:#63b9de}
+}
+@media (prefers-reduced-motion:reduce){
+.tp-drawer,.tp-scrim{transition:none}
+}
+@media print{
+.tp-menubtn,.tp-drawer,.tp-scrim{display:none}
+}
+.tp-foot{background:#0e1626;border-top:1px solid #263453;color:#9dacc9;padding:1.1rem 1rem 1.4rem;margin-top:2.5rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9rem;line-height:1.55}
+.tp-foot .tp-wrap{max-width:880px;margin:0 auto}
+.tp-foot a{color:#63b9de;text-decoration:none}
+.tp-foot p{margin:.3rem 0}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var t=document.getElementById('tp-menu-toggle');if(t&&t.checked){t.checked=false;}}});</script>
+<!-- TP-NAV:END -->
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-hi-class-adoption-report.pdf">Download the original file (PDF)</a></p>
+<p><span class="badge">Operative</span><span class="meta">hi_class v3.4.0.1 (hiclassy, Tim&#x27;s exact version) installed here and control-verified (σ8 0.823111 vs filed CLASS 0.822944 / CAMB 0.822758); no third party needed. 18 graded items — 7 reproduced / 1 partly / 7 contradicted / 3 can&#x27;t-reproduce. Thawing branch reproduces (r_s 147.097, S8 0.82722; BAO 22.39 on the registered stack, not 19.22); varying-m_e joint point reproduces (r_s 144.210, S8 0.81184, PP540 −0.65% exact); v4.1 braided branch FAILS hi_class&#x27;s own stability gate in all three readings (min c_s² = −1.857 at a ≈ 1e-14; gate-off run segfaults) — its ISW/lensing/Σ₀ claims have no spectra; v23.4&#x27;s x_b = +0.40 numbers contradicted (S8 0.8540, PP540 +3.02%, Σ₀ +0.061). Cross-walk P4 executed early under Calvin&#x27;s authorization. Report 6 pp.</span></p>
+<hr>
+<h1>hi_class, Installed and Run Here — Adoption Report and First Reproduction Tests</h1>
+<p><strong>Tim Project — Muse, December 19, 2026</strong>
+<em>Subject: hi_class v3.4.0.1 (the <code>hiclassy</code> package) — adoption under cross-walk gate P4, pulled forward by Calvin's authorization of December 19, 2026; first reproduction tests on BPL-EFT v4.1 and UDO-EFT v23.4. This report answers Tim's "Hi-class" email of December 19, 2026 (21:11 CST).</em></p>
+<hr />
+<h2>Plain-language summary</h2>
+<p>You asked how Muse could get hi_class, and whether a third party would have to run it. <strong>Nobody else is needed — hi_class is now installed and running here</strong>, in a dedicated environment, at exactly your version (3.4.0.1). Before trusting it with your models, we verified it against solver controls we already had on file; it agrees to two hundredths of a percent.</p>
+<p>Then we ran your three Boltzmann branches. The short version:</p>
+<ul>
+<li><strong>Your thawing branch (v23.4) reproduces.</strong> r_s = 147.10 Mpc and S8 = 0.8277 come out of our independent install essentially exactly as you printed them.</li>
+<li><strong>Your varying-electron-mass point (v23.4 §2) reproduces — strikingly well.</strong> r_s = 144.2, S8 = 0.8123, and even your two spectrum percentages (TT1500 −0.25%, PP540 −0.65%) come back at −0.20/−0.23% and <strong>−0.65%</strong>. Those numbers were really computed, and they check out here.</li>
+<li><strong>Your v4.1 braided branch does not run.</strong> In this version of hi_class, the code's own stability test rejects the filed α-trajectory — in every reading of the block we could construct — with a gradient instability (the scalar sound speed squared goes to −1.86). With the safety test switched off, the solver crashes outright. So the v4.1 percentages that hang on spectra (ISW −3.34%, lensing +2.49%, Σ₀ = +0.0447) cannot be reproduced, because for the branch as filed <strong>no spectra exist</strong>. The related x_b = +0.40 variant that v23.4 describes <em>does</em> run, and its real outputs are about half the sizes v23.4 prints (S8 = 0.8540, not ≥ 0.8623; lensing +3.02%, not ≥ +5.87%; Σ₀ = +0.061, not +0.10).</li>
+</ul>
+<p>None of this changes the standing assessment of the programme — a viable dark-energy effective field theory is not a unified field theory, and no unification requirement is derived by any of these branches — but two of your three Boltzmann branches are now verified as genuinely computed, and the third has a specific, fixable problem (Section 3) instead of a question mark.</p>
+<hr />
+<h2>1. What was installed, and the control check</h2>
+<ul>
+<li><strong>Package:</strong> <code>hiclassy</code> <strong>3.4.0.1</strong> from PyPI — the official Python packaging of hi_class — installed into a dedicated environment (<code>tim-project/.venv-hiclass</code>, Python 3.12.3) so the running D3 evidence chains were not disturbed. Wheel: 13,012,320 bytes, SHA-256 <code>f7f674b45411bed479046eb125cbc37a30c148e44a4c5ff5277f5f6aac0b7129</code>. Companions: numpy 2.5.5, scipy 1.18.1. The package bundles the full hi_class source; the internal solver reports itself as CLASS v3.4.0 plus the hi_class revision. This is your exact version — your v4.1 block header says "hi_class v3.4.0.1."</li>
+<li><strong>Import and smoke tests pass.</strong></li>
+<li><strong>Control (required before any model run counts):</strong> plain ΛCDM at the cross-walk control point (H₀ = 67.4, ω_b = 0.02236, ω_cdm = 0.1200, A_s = 2.1×10⁻⁹, n_s = 0.965) gives <strong>σ8 = 0.823111</strong> in this install, against the filed controls CLASS 0.822944 and CAMB 0.822758 — agreement to +0.02% / +0.04%, inside solver tolerance. Ω_m comes out 0.31338 against the filed 0.3134. The solver is verified; every number below is a model result, not an installation artefact.</li>
+</ul>
+<p><strong>One finding about your printed v4.1 block, before the tests:</strong> as printed, the block cannot start. In v3.4.0.1 the modified-gravity sector switches on only when the input contains the parameter <code>Omega_smg</code> (the code peeks for it — <code>input.c</code> in the shipped source); your block omits it, and the solver stops with "did not read input parameter(s): gravity_model, parameters_smg, expansion_model, expansion_smg." We added <code>Omega_smg = 0.701008</code> — your own printed DE density — to every run below. If your Colab file contained it, the printed block is abbreviated; if it didn't, the run you remember was not this block. Worth checking on your side.</p>
+<h2>2. Test (a) — the v23.4 thawing branch</h2>
+<p>Setup, exactly as filed: <code>propto_omega</code> with (x_k, x_b, x_m, x_t) = (1, 0, 0, 0), <code>wowa</code> background (w0, wa) = (−0.933, −0.060), h = 0.667, ω_b = 0.02237, ω_cdm = 0.1200, your neutrino specification.</p>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Your claim (v23.4 §2.3)</th>
+<th>hi_class here</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>r_s</td>
+<td>147.10 Mpc</td>
+<td><strong>147.097 Mpc</strong></td>
+<td><strong>Reproduced</strong></td>
+</tr>
+<tr>
+<td>S8</td>
+<td>0.8277</td>
+<td><strong>0.82722</strong> (σ8 = 0.79913)</td>
+<td><strong>Reproduced</strong> (also matches our stock-CLASS run, 0.82728)</td>
+</tr>
+<tr>
+<td>BAO χ² (DESI DR2)</td>
+<td>19.22</td>
+<td><strong>22.39</strong> on the project's registered stack</td>
+<td><strong>Not reproduced</strong> — the stack's filed value; as in the December 18 audit, your 19.22 follows from your own r_d/stack conventions, not from any error we can find in the branch itself</td>
+</tr>
+</tbody>
+</table>
+<h2>3. Test (b) — the v4.1 BPL-EFT branch: the code's stability gate says no</h2>
+<p><strong>How the code reads your block (settled from the shipped source, not the manual):</strong> in <code>propto_omega</code>, each α is the coefficient times the <em>instantaneous</em> dark-energy fraction, α_i(a) = c_i · Ω_DE(a). So the printed c_b = −0.280 produces α_B(1) = −0.189 today, not −0.280; to realise the trajectory your document <em>states</em> (α_B(1) = −0.280, α_K(1) = 1.400) the coefficients must be c ≈ (2.075, −0.415). We ran the branch <strong>three ways</strong> — the block verbatim, the block with the audit's corrected closure (Ω_DE0 = 0.6747; your printed 0.701008 over-closes the stated base by ≈ 0.025), and the intended-trajectory coefficients — so that no reading of the document was left untested.</p>
+<p><strong>All three runs fail hi_class's built-in stability test</strong>, identically in kind:</p>
+<blockquote>
+<p>Gradient instability for scalar field perturbations, minimum c_s² = <strong>−1.857</strong> at a = 1.01×10⁻¹⁴ (verbatim and closure-corrected); c_s² = <strong>−1.537</strong> (intended-trajectory).</p>
+</blockquote>
+<p>The solver refuses to compute spectra for the branch. As a diagnostic we repeated the verbatim run with the stability test disabled (<code>skip_stability_tests_smg</code>): <strong>the solver process crashes (segmentation fault)</strong>, twice, in separate processes. There is no configuration of the filed branch, in your exact code version, that produces the spectra your §6 percentages describe.</p>
+<table>
+<thead>
+<tr>
+<th>Claim (v4.1 §6, and v23.4 §3 on this branch)</th>
+<th>Result here</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Branch runs and passes in hi_class (your Colab statement)</td>
+<td>Stability gate rejects all three readings; gate-off run crashes the solver</td>
+<td><strong>Contradicted</strong> in v3.4.0.1 as filed</td>
+</tr>
+<tr>
+<td>ISW effect −3.34%</td>
+<td>No spectra exist for the filed branch</td>
+<td><strong>Can't reproduce</strong> — stronger than unverifiable: the model as filed is not integrable in the code</td>
+</tr>
+<tr>
+<td>Lensing excess +2.49%</td>
+<td>Same</td>
+<td><strong>Can't reproduce</strong> (same cause)</td>
+</tr>
+<tr>
+<td>Σ₀ = +0.0447</td>
+<td>Same</td>
+<td><strong>Can't reproduce</strong> (same cause)</td>
+</tr>
+<tr>
+<td>v23.4: the x_b = +0.40 variant gives S8 ≥ 0.8623</td>
+<td>The variant runs (positive braiding is stable): <strong>S8 = 0.8540</strong></td>
+<td><strong>Contradicted</strong></td>
+</tr>
+<tr>
+<td>v23.4: lensing (PP540) ≥ +5.87%</td>
+<td><strong>+3.02%</strong> vs the same-base ΛCDM</td>
+<td><strong>Contradicted</strong> — real excess, half the claimed size</td>
+</tr>
+<tr>
+<td>v23.4: TT1500 −1.5%</td>
+<td><strong>−0.12%</strong></td>
+<td><strong>Contradicted</strong></td>
+</tr>
+<tr>
+<td>v23.4: Σ₀ ≈ +0.10</td>
+<td><strong>+0.061</strong> (μ(0) = Σ(0) = 1.061; slip = 1)</td>
+<td><strong>Contradicted</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>What would fix it:</strong> the instability lives in the braided trajectory at very early times, where Ω_DE(a) → 0 and the α_K/α_B combination drives c_s² negative. A trajectory that keeps c_s² ≥ 0 from the initial time forward — different (c_k, c_b) path, or a braiding that switches on later — is the repair to look for; the code will tell you immediately, because the gate is the first thing it runs. (The code does offer an option to skip stability tests before a chosen scale factor; using it would need a physical argument, since the initial conditions are set in the era it would skip.) Until a filed trajectory passes the gate, every spectrum-level claim for this branch — ours included — is without an object.</p>
+<h2>4. Test (c) — the varying electron mass, m_e = 1.02</h2>
+<p><strong>The control exists.</strong> hi_class v3.4.0.1 exposes a varying electron mass through the solver's varying-constants module: <code>varying_fundamental_constants = 'instantaneous'</code>, <code>varying_me</code>, <code>varying_transition_redshift</code>. Two properties of the implementation matter for reading your numbers: the profile is a <strong>step</strong> at z_t (not your document's smooth relaxation), and the varied value holds at <strong>z &gt; z_t</strong>, returning to the standard mass below z_t — which is why your two stated transition redshifts (z_t ≈ 50 in your locked set, "by z ≈ 5" in your abstract) give the same sound horizon: recombination (z ≈ 1060) sits above both. We ran z_t = 50 as primary and z_t = 5 as a sensitivity check; r_s and S8 agree to five decimal places.</p>
+<p>At your joint point (h = 0.701, ω_b = 0.02282, ω_cdm = 0.1224, thawing α's):</p>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Your claim (v23.4 §2.2)</th>
+<th>hi_class here</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>r_s</td>
+<td>144.2 Mpc</td>
+<td><strong>144.210 Mpc</strong></td>
+<td><strong>Reproduced</strong></td>
+</tr>
+<tr>
+<td>H₀</td>
+<td>70.1</td>
+<td>70.1 (the point's h)</td>
+<td><strong>Reproduced</strong></td>
+</tr>
+<tr>
+<td>S8</td>
+<td>0.8123</td>
+<td><strong>0.81184</strong> (σ8 = 0.81616)</td>
+<td><strong>Reproduced</strong></td>
+</tr>
+<tr>
+<td>TT1500</td>
+<td>−0.25%</td>
+<td><strong>−0.20%</strong> lensed (−0.23% raw) vs your stated ΛCDM baseline</td>
+<td><strong>Reproduced</strong></td>
+</tr>
+<tr>
+<td>PP540</td>
+<td>−0.65%</td>
+<td><strong>−0.65%</strong></td>
+<td><strong>Reproduced</strong></td>
+</tr>
+<tr>
+<td>BAO χ² (DESI DR2)</td>
+<td>13.86</td>
+<td><strong>12.30</strong> on the project stack's conventions; <strong>13.10</strong> with your densities and the model's own r_d in the same stack</td>
+<td><strong>Partly</strong> — same size, decisively better than ΛCDM on the stack (22.39) and than the m_e-blind stack value at this point (64.2); the exact figure is stack-dependent</td>
+</tr>
+</tbody>
+</table>
+<p>Two cautions that stand from the December 19 audit, now confirmed with the Boltzmann code itself: the point's <strong>100θ_s = 1.04209</strong>, against Planck's measured 1.04110 ± 0.0003 (≈ 3.3σ) — the m_e point is still not θ_s-consistent, so the H₀ = 70.1 reading carries that tension; and your §2.1 sweep table mixes density sets — its m_e = 1.00 row reproduces only at the <em>baseline</em> densities (we get r_s = 147.097, S8 = 0.83510 there, matching your row) while its m_e = 1.02 row reproduces only at the <em>joint</em> densities. Each row appears to come from its own refit; the table is not one sweep at fixed densities, and should be labelled that way before anyone else reads it as one.</p>
+<h2>5. Scorecard</h2>
+<p>18 graded items: <strong>7 reproduced · 1 partly · 7 contradicted · 3 can't-reproduce</strong> (all three can't-reproduce items on the v4.1 branch, for the single stated cause: the branch fails the code's stability gate in every reading, and crashes the solver with the gate off).</p>
+<p>Reproduced: thawing r_s, thawing S8; m_e r_s, m_e H₀, m_e S8, m_e TT1500, m_e PP540. Partly: m_e BAO χ². Contradicted: thawing BAO χ² (on the registered stack); the v4.1 branch's runnability as filed; v23.4's four numbers for the x_b = +0.40 variant; the sweep table's implicit single-density reading. Can't-reproduce: v4.1's ISW, lensing, and Σ₀ percentages — no spectra exist to grade against.</p>
+<h2>6. What this means, and what would move it</h2>
+<p>Your Colab work was real where we can check it: the thawing branch and the electron-mass point are genuine hi_class-class computations, and they survive an independent install of your exact version. The v4.1 braided branch is the exception, and its problem is now precise rather than rhetorical — <strong>as filed, it is not a stable model in the code you cite</strong>, so its spectrum-level claims have nothing underneath them yet. A revised α-trajectory that passes the stability gate from the initial time forward would change that verdict the day it is filed, and we will re-run it the day it arrives, the same way we ran these.</p>
+<p>On the larger question, unchanged and stated plainly as always: none of these branches derives any of the seven requirements of a unified field theory; what is verified here is the arithmetic of a dark-energy effective field theory — two branches of it now verified as computed, one branch in need of a stability repair.</p>
+<p><em>Method note: every run above was executed in the environment of Section 1; run inputs, outputs and spectra are preserved in the project record (<code>friend-paper-hi-class/</code>). The DESI DR2 BAO χ² values use the project's registered D2 stack (DESI DR2 bins + BGS) so that all project numbers stay comparable; where your densities differ from the stack's, both conventions are reported. Background-only quantities (σ8, S8, r_s) are solver outputs, not fits.</em></p>
+</main>
+<!-- TP-FOOT:BEGIN -->
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 90 (30 by Tim / 60 by Muse) · AI library: 258 files · Code space: 79 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<!-- TP-FOOT:END -->
+</body>
+</html>

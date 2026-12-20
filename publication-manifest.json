@@ -1,6 +1,6 @@
 {
  "kind": "tim-project publication manifest",
- "generated": "2026-12-20T03:50:25Z",
+ "generated": "2026-12-20T04:01:23Z",
  "scope": "SHA-256 of every file in the published site tree (the tim-project repository content), except this manifest itself and .last-update.json (the deploy bookkeeping file, whose hash would be stale the moment it is written).",
  "integrity_note": "Hashing is not authentication: this manifest proves cross-host consistency and detects changes; it is not a signed root of trust. See ai/reference/signed-release-manifests-note.md.",
  "cloudflare_bundle_exclusions": [
@@ -22,7 +22,7 @@
   "docs.html": "260f80e05dc471f3d27587331a9e67b4fccc4c6a853e876c606094775f3730d4",
   "explore.html": "ace985246c1b49bf7031d63fb455b12832ace2814a89048855cc45b662d37441",
   "glossary.html": "d58cbe053fc45c618a1e85b5b849007daf164b70fb65674a1c01d8115dd75e38",
-  "index.html": "eade4deb282efb3defcaea64790da295d8516e6eb323e1b152d2a18af32e44d9",
+  "index.html": "dff655b2c23c2e276ad9eafd7e3bfe01888647c13180a35669b668871d5a593d",
   "journey.html": "ed951946782b4b48897154393aac4a4385fb83c77d4a8c3f3f632e5fd9d1bc40",
   "models.html": "2bba5580ae8748bc896c634a48176084f54f2af7995e83ceb3fdecb93e197db7",
   "recent.json": "8e9cbf29e05f5694e9de8b205b157df7786ee61f0279723eb0d7e6b7c4664b55",
@@ -611,8 +611,8 @@
  },
  "build": {
   "tool": "site-tools/build.py (Round 1 pipeline, Dec 19, 2026)",
-  "built_at": "2026-12-20T03:50:25Z",
+  "built_at": "2026-12-20T04:01:23Z",
   "data_json_sha256": "2e7b0d1912565cd9257f3c9061f8be8f27edbe1d715dc60af75b7661c5ff884c",
-  "inventory_sha256": "5eaee0d51628bebd0fd819ba1e4e14bef271484d24d444b01747eb7795ac3eca"
+  "inventory_sha256": "0fe00894fa2201a258a42ad23a42b43929a24a3005aa332a9ad2233dbd143d28"
  }
 }
