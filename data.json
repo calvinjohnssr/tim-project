@@ -781,6 +781,26 @@
     "Every hi_class-only output can't verify, with cause: hi_class is absent from the environment, its adoption is gated (cross-walk P4), and no run records were supplied. His BAO χ² column (25.11/19.28/19.22/19.28) reproduces at none of the four points on the project stack, and two entries are duplicated. The +2% m_e mechanism is Hart & Chluba 2020 prior art, uncited in his document.",
     "Rules 30/31: 0 of 7 unified-field-theory requirements in both documents (both concede it themselves). v23.4's fitted cosmology is particle CDM (ω_cdm = 0.1224 input) + a thawing scalar + an m_e profile — not a unified dark sector in its own equations."
    ]
+  },
+  {
+   "id": "run-sparc",
+   "date": "Dec 19, 2026",
+   "title": "SPARC Stress Test (screenshots) — the three-galaxy test, run on the published data",
+   "kind": "Full audit + executed run (Rule 33)",
+   "tally": {
+    "total": 10,
+    "hold": 3,
+    "partly": 2,
+    "dont": 1,
+    "cant": 4
+   },
+   "headlines": [
+    "Score line — screenshot claims: 10 claims: 3 hold / 2 partly / 1 doesn't / 4 can't verify. Tim's instruction ('Run sparc. Evaluate screenshots. Follow the logic.') executed in full: the screenshots evaluated claim by claim, and the SPARC test they describe actually run on the published mass models. The email's fifth attachment was a byte-identical duplicate of the v23.4 summary (audited in the previous round; not re-audited). Muse Mail flagged the message QUARANTINE / sender UNVERIFIED (forwarding-artefact pattern); the flag is on file in the run record.",
+    "The run: SPARC mass models (Lelli, McGaugh & Schombert 2016) for Gemini's three benchmark galaxies — DDO 154 (12 pts), NGC 3198 (43), NGC 2841 (50); Υ_disk 0.5, Υ_bulge 0.7; g† = 1.20×10⁻¹⁰ m/s²; zero fitted parameters; four laws (baryons only; the screenshots' additive law; the screened RAR law; Tim's v4.1 BK form). RAR/BK track DDO 154 at 4.4 km/s RMS and NGC 3198 at 10.9 km/s; pooled RAR-plane scatter 0.150 (additive) / 0.160 (RAR) / 0.157 (BK) dex vs the published full-SPARC observed 0.13 dex.",
+    "NGC 2841 fails under every law — and structurally: at its outermost point V_obs = 294 km/s exceeds the deep-MOND ceiling from its enclosed baryonic mass (229.6 km/s at the fiducial Υ; 253.9 at Υ = 1). 'Clean pass' is two galaxies of three; the third is unreachable by any interpolation with this g† and these baryons. By the tabulated SPARC errors no law is a χ² pass anywhere (best χ²_red 13.4).",
+    "Gemini's one legible number — DDO 154 baryons-only χ²_red = 249.5 — does not reproduce: 5,866.3 with the tabulated errors; Υ grid 5,431–6,057; standard error conventions span 22.5–113.0. Gemini's code was never sent and the rest of its table is cut off in the screenshots. The screened 'RAR law' is the McGaugh–Lelli–Schombert 2016 fitting function verbatim with the RAR's own g† — prior art adopted, not derived; Λ = 0.80 meV ↔ g† = Λ²/M̄_Pl checks out exactly (standard BK numerology). Rules 30/31: 0 of 7; the screenshots themselves concede the matter sector and the scale structure are imported.",
+    "Tim's direction note (Dec 19, 2026 20:51 CST, replying to the previous round) is recorded as decision-history entry #35: effective field theory first — stronger than what currently operates — with a unified theory, if possible at all, discoverable only after the EFT is built. This round was worked and reported in that frame."
+   ]
   }
  ],
  "claims_ledger": [
@@ -2779,29 +2799,53 @@
    "date": "2026-12-19",
    "page": "docs/claude-v232-v234-report.html",
    "download": "docs/files/claude-v232-v234-report.pdf"
+  },
+  {
+   "slug": "tim-run-sparc-screenshots",
+   "author": "tim",
+   "status": "operative",
+   "status_label": "Operative",
+   "title": "SPARC Stress-Test Screenshots — Gemini Conversation (as received)",
+   "note": "Received Dec 19, 2026 with Tim's email 'Run Sparc first' (20:50 CST): four phone screenshots (1080×2340 PNG) of a Gemini ('Neon') conversation proposing and beginning a SPARC rotation-curve stress test of the Λ = 0.80 meV superfluid phonon law on DDO 154, NGC 3198 and NGC 2841. The results table is cut off at the phone screen's edge — only one number is legible (DDO 154 baryons-only χ²_red = 249.5, not reproducible: 5,866 on the published table) — and Gemini's code was never opened. The email's fifth attachment was a byte-identical duplicate of the v23.4 summary audited in the previous round. Audited in Muse's SPARC report, which ran the specified test on the published SPARC mass models.",
+   "date": "2026-12-19",
+   "page": "docs/tim-run-sparc-screenshots.html",
+   "download": "docs/files/tim-run-sparc-screenshot-1.png",
+   "download_kind": "PNG"
+  },
+  {
+   "slug": "claude-run-sparc-report",
+   "author": "Muse",
+   "status": "operative",
+   "status_label": "Operative",
+   "title": "SPARC, Run For Real: the Three-Galaxy Stress Test Behind the Screenshots — Fact-Check (Muse)",
+   "note": "Screenshot claims: 10 — 3 hold / 2 partly / 1 don't / 4 can't verify. The specified test was run here on the published SPARC mass models (Lelli, McGaugh & Schombert 2016): 105 points, Υ_disk 0.5 / Υ_bulge 0.7, g† = 1.20×10⁻¹⁰ m/s², zero fitted parameters, four laws. The screened RAR law (= the McGaugh–Lelli–Schombert 2016 relation verbatim) and Tim's v4.1 BK form track DDO 154 (RMS 4.4 km/s) and NGC 3198 (10.9 km/s); pooled RAR-plane scatter 0.15–0.16 dex vs the published full-SPARC 0.13 dex. NGC 2841 fails under every law (best RMS 29.9 km/s) and structurally — outer point V_obs 294 km/s vs enclosed-mass deep-MOND ceiling 229.6 km/s. Gemini's one legible number (DDO 154 baryons-only χ²_red = 249.5) does not reproduce under any standard error convention (5,866 tabulated; tested range 22.5–6,057). Λ = 0.80 meV ↔ g† pairing exact (Λ²/M̄_Pl, standard BK numerology). Rules 30/31: the galactic leg is the published RAR/BK construction — prior art; 0 of 7. Report 6 pp.",
+   "date": "2026-12-19",
+   "page": "docs/claude-run-sparc-report.html",
+   "download": "docs/files/claude-run-sparc-report.pdf",
+   "download_kind": "PDF"
   }
  ],
  "document_counts": {
-  "total": 87,
-  "tim": 29,
-  "Muse": 58,
-  "ai_files": 242
+  "total": 89,
+  "tim": 30,
+  "Muse": 59,
+  "ai_files": 248
  },
  "ai_markdown_library": {
   "description": "The Markdown (and as-received text) sources of the whole project: every report, every model, the full reference library, the D2/D3 run records, and Tim's documents exactly as received, each with author, date and project status. Internal operations files are not published.",
   "index": "ai/README.md",
   "manifest": "ai/manifest.json",
-  "file_count": 250,
-  "tim_files": 32,
-  "claude_files": 218,
+  "file_count": 256,
+  "tim_files": 36,
+  "claude_files": 220,
   "areas": {
    "comms": 2,
    "models": 17,
    "reference": 93,
    "registers": 11,
-   "reports": 80,
+   "reports": 82,
    "runs": 15,
-   "tim-documents": 32
+   "tim-documents": 36
   },
   "generated": "2026-12-20"
  },
@@ -2815,7 +2859,7 @@
  },
  "code_space": {
   "index": "code/README.md",
-  "files": 78,
+  "files": 79,
   "areas": [
    "d3",
    "growth-run",
@@ -2828,7 +2872,8 @@
    "bpl-v31",
    "bpl-v41",
    "d2prov1",
-   "v232-v234"
+   "v232-v234",
+   "run-sparc"
   ],
   "note": "Source only: every script that produced a number in the project record, indexed with what it produced and its status. The CLASS fork itself is not published; its two patches are in code/growth-run/. code/jobs/ holds the bounded-jobs system (GitHub Actions, request-file triggered); its first job, p3_sigma8, corrected MF-1's fiducial σ₈ on Dec 18, 2026. The workflow file itself awaits the token's Workflows permission (see code/jobs/README.md)."
  }
