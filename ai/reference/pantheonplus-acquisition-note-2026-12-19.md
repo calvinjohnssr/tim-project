@@ -39,4 +39,8 @@ Three redshifts are carried per row. **zHD** — the Hubble-diagram redshift wit
 
 Steps 1–2 of D2-PROV-1 are **executed for the SN leg** as of this note: source tables recovered from the official release, identities pinned in the lock file. Step 3 (comparison of every implemented observable) is executed in the tracing report. Steps 4–6 and 8–10 remain open and are listed there.
 
+## 7. Licence and custody note (added Dec 19, 2026)
+
+The release repository carries **no LICENSE file**. That absence is **not** a redistribution grant, and this project does not treat it as one. Accordingly: the acquired data files (`Pantheon+SH0ES.dat`, both `.cov` files, release READMEs, the CosmoSIS likelihood) are **held locally only** (`data/pantheonplus/`) and are **not published on the project websites or in the public repository**. What is published is limited to: the files' identities (names, sizes, SHA-256 and git blob SHA-1 hashes, in the lock file), schema and convention metadata, and this project's own derived products (the traced nine-bin comparison and the 9×9 binned covariance/correlation of step 4). Anyone needing the data itself is directed to the official release. (Recorded at ChatGPT's §2 reminder in their independent CG-D2-002 response, Dec 19, 2026 — adopted without change.)
+
 *Acquisition performed Dec 19, 2026. Sources: the release repository at the pinned commit; Nguyen 2026 (arXiv:2608.00806v2), Appendices D/G and data statement (captured copies hashed in the lock file).*

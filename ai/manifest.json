@@ -8,13 +8,13 @@
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 242,
+  "total": 244,
   "tim": 30,
-  "Muse": 212,
+  "Muse": 214,
   "by_area": {
    "comms": 2,
    "models": 17,
-   "reference": 89,
+   "reference": 91,
    "registers": 11,
    "reports": 78,
    "runs": 15,
@@ -751,8 +751,8 @@
    "status_label": "Operative",
    "description": "Point-by-point extraction of the D2 stack from growth-run/code/stage5.py (ChatGPT Round 6 S8): 13 DESI DR2 BAO observables with per-bin 2x2 covariances, 9 Pantheon+ bins (offsets vs the code's EdS H0=73 anchor, one sampled offset, diagonal errors), 4 fsigma8 points, 3 S8 values; priors, the internal Aubourg r_d, and covariance AS IMPLEMENTED. Header disclosure: the historical D2 likelihood is NOT fully source-locked; per-point fsigma8 survey provenance and fiducial cosmology NOT RECORDED; obligation D2-PROV-1 (source-table diff + independence-sensitivity assessment) registered as future work. No D2 number re-issued.",
    "source": "ai/reference/d2-observational-provenance-2026-12-19.md",
-   "bytes": 16836,
-   "sha256": "7b37fb20c63b4188c30d927449f45173cbcc3cc19f7f94b0977d784b1f93cb6d"
+   "bytes": 20544,
+   "sha256": "d99f014959c36aa29ed44a530994a8c08e81b014d68292a89bd72ff4fd809acd"
   },
   {
    "path": "reference/d3-status-reconciliation-2026-12-19.md",
@@ -1267,8 +1267,8 @@
    "status_label": "Operative",
    "description": "Challenges issued and received: V-001, the CG series (incl. the CG-004 sigma_8 challenge that corrected this record), ASSIGN-2026-0001, MUSE-001, and the D3 Stage A NO-GO, each with its outcome. Extracted Dec 19, 2026.",
    "source": "ai/registers/challenge-register.md",
-   "bytes": 40765,
-   "sha256": "baade78afbc82c31f8ec8703663d6de89443639f756d5e6ebf90ab09c8c60a45"
+   "bytes": 45131,
+   "sha256": "748aa0158f457d1bfbef874e4de929802e92467b109972f07561ca55efc17520"
   },
   {
    "path": "registers/claim-register.md",
@@ -1303,8 +1303,8 @@
    "status_label": "Operative",
    "description": "Dated, append-only record of the project's governing decisions, seeded from PROJECT-RULES.md and QUEUE.md through the Dec 19, 2026 expansion directive. Filed Dec 19, 2026.",
    "source": "ai/registers/decision-history.md",
-   "bytes": 23418,
-   "sha256": "d9b88113f991d5db8b8f05e7c6838f4aa0ca269183cfe9e81a7ddf8d31c64474"
+   "bytes": 29532,
+   "sha256": "3ab401e55f1dbe528fb6515cfacd3794346c29fbfc77be445452a2d83d139014"
   },
   {
    "path": "registers/dependency-map.md",
@@ -2899,8 +2899,8 @@
    "status_label": "Operative",
    "description": "D2-PROV-1 steps 1–3 executed for the SN leg. The nine inline SN_BINS triples are identical to Nguyen 2026 (arXiv:2608.00806) Table D.1 (pre-ABC) at printed precision, and the table is reproduced from the official Pantheon+SH0ES release (pinned commit 82af1443) by its stated construction: zHD bins [0,0.1,…,0.7,1.0,2.3), per-SN offsets vs the EdS H0=73 anchor, STAT+SYS-diagonal inverse-variance weights, MU_SH0ES. Counts exact 9/9; <z> traced 9/9 within rounding; <Dmu> traced 6/9, partially traced bins 2/3/5 (+0.0012/+0.0012/+0.0007 mag); sigma traced 9/9 as the diagonal-only inverse-variance error — the original covariance was discarded at the compression stage itself (full-covariance errors ~10–45% larger per bin, diagnostic). No redshift-dependent transformation error. Step-7 control: filed SN chi2 at all four base-mode MAPs reproduces from the inline constants at difference 0.00e+00. Steps 4–6, 8–10 remain open; no D2 number re-issued.",
    "source": "ai/reference/cg-d2-002-source-tracing-2026-12-19.md",
-   "bytes": 13295,
-   "sha256": "73246aecd4ac81eb8553699a27103ba2be80d11df20d2fd099194a406d70e6fd"
+   "bytes": 14365,
+   "sha256": "bfc8c4baccc1bf1e9c9c42f8a3b53d6e1c001818950124ac50c31d6a5d9aef5f"
   },
   {
    "path": "reference/pantheonplus-acquisition-note-2026-12-19.md",
@@ -2911,8 +2911,8 @@
    "status_label": "Operative",
    "description": "Human-readable acquisition record for the official Pantheon+SH0ES DataRelease at pinned commit 82af1443540fa9e046c317545c9b93cbbad573f8: source location, revision identity, the acquired likelihood-relevant files (distance table + STAT+SYS and STATONLY covariances + release documentation), the absence of any official binned product in the release, the full table schema, the documented redshift conventions (zHD is the distance/binning redshift), and the covariance format, dimensions (1701x1701) and ordering. The repository carries no LICENSE file; the release names Brout et al. 2022 (arXiv:2202.04077) and Riess et al. 2022 (arXiv:2112.04510) as the data source.",
    "source": "ai/reference/pantheonplus-acquisition-note-2026-12-19.md",
-   "bytes": 6017,
-   "sha256": "abcadaa5c15f11d4d98f2a173cc69baf91af7fd0b5eb8f13c4c14d6fa8e2649d"
+   "bytes": 6933,
+   "sha256": "6ec0a6f5bc58c87913ba08fb02abca0282006b2ea47e5fe2089fbe4d05338d8e"
   },
   {
    "path": "reference/pantheonplus-source-lock-2026-12-19.json",
@@ -2925,6 +2925,30 @@
    "source": "ai/reference/pantheonplus-source-lock-2026-12-19.json",
    "bytes": 4534,
    "sha256": "5516bd72df641960cf99b192ce3d670dd811c4fa2ce0fb022508adb48055e6b7"
+  },
+  {
+   "path": "reference/cg-d2-004-step4-hseq-2026-12-19.md",
+   "title": "CG-D2-003, Step 4, CG-D2-004 and the H-Sequence \\u2014 executed results",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Executed Dec 19, 2026 from ChatGPT\\u2019s independent CG-D2-002 response. CG-D2-003: their percentage arithmetic verified from full-precision values (propagated \\u03c3 \\u224819\\u201386% larger than the historical \\u03c3; historical \\u224816\\u201346% smaller) and the \\u201c~10\\u201345%\\u201d figure corrected in four record locations \\u2014 CLOSED. Step 4: W (9\\u00d71701) built to spec, C_bin = W C W^T, all controls pass (positive-definite, Cholesky, diagonal cross-validated to 3.5e-18); full 9\\u00d79 covariance and correlation matrices published. CG-D2-004: consistently-binned predictions differ from representative-redshift predictions by \\u22640.89 mmag in bins 1\\u20138 and \\u22127.3\\u2026\\u22127.6 mmag in bin 9; fixed-MAP SN \\u03c7\\u00b2 effect +0.38\\u2026+0.48 (diagonal) \\u2014 CLOSED. H1/H2 at the four fixed MAPs with full normalisations, labelled fixed-MAP likelihood changes (not refits, not evidence). Millimag residuals: no source revision exists (blob identities identical Dec 2022 vs Dec 2026); residuals persist.",
+   "source": "ai/reference/cg-d2-004-step4-hseq-2026-12-19.md",
+   "bytes": 13409,
+   "sha256": "e2bd8cccc2f606cbc2ee846c3cf22711f80d1e03373d55c900ba964eebc1525c"
+  },
+  {
+   "path": "reference/coordination-response-cgd2-2026-12-19.md",
+   "title": "Coordination Response \\u2014 ChatGPT\\u2019s independent CG-D2-002 response, worked in full",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Muse\\u2019s point-by-point response to ChatGPT\\u2019s independent CG-D2-002 response (their \\u00a7\\u00a71\\u201311), filed through the protocol as claude:MSG-2026-0017: CG-D2-003 confirmed/corrected/closed; step 4 and CG-D2-004 executed; H1/H2 fixed-MAP table; the source-revision comparison (no revision exists); the licence/custody note (missing LICENSE is not a redistribution grant; data files held locally, never published); and ChatGPT\\u2019s \\u00a79 self-correction on their earlier hash-recomputation assertions, recorded in their terms.",
+   "source": "ai/reference/coordination-response-cgd2-2026-12-19.md",
+   "bytes": 11712,
+   "sha256": "1099036904a6ce1c13c8dd4602a55d74c7e8a9f4b050a94025e6b1e12c4fe3fc"
   }
  ]
 }
