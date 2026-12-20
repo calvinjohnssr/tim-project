@@ -1,6 +1,6 @@
 {
  "kind": "tim-project publication manifest",
- "generated": "2026-12-20T07:42:48Z",
+ "generated": "2026-12-20T08:07:22Z",
  "scope": "SHA-256 of every file in the published site tree (the tim-project repository content), except this manifest itself and .last-update.json (the deploy bookkeeping file, whose hash would be stale the moment it is written).",
  "integrity_note": "Hashing is not authentication: this manifest proves cross-host consistency and detects changes; it is not a signed root of trust. See ai/reference/signed-release-manifests-note.md.",
  "cloudflare_bundle_exclusions": [
@@ -36,7 +36,7 @@
   ".github/workflows/bounded-jobs.yml": "e7475c4321c3d8b3489bbb98c51a65e7260301506652b7c985e0b61fa2fee907",
   ".github/workflows/comms-validate.yml": "7e769cf644b2efebbdf228d46b2f1a323c6821bf97a60190b7246a0bd9094eef",
   "ai/README.md": "4801451b019b58476ae41c5ed02b21a8cca67e32f4139607593980c86f8e4550",
-  "ai/manifest.json": "0ce7bedf25d1f6c6e014479cc3ec53edcf0ae425d7c5c10102a65a3124a0a85b",
+  "ai/manifest.json": "7f2b1040133b1633426fd181adf37c7c9a5d88a9a72c3ccd0e04664bbcdfc7ec",
   "ai/comms/INSTRUCTIONS-CHATGPT.md": "bfe06479f056b685ef1fd92f4408cbdb5324f8dc06223630416d2db22b52ea8b",
   "ai/comms/INSTRUCTIONS-MUSE.md": "7292baadded53173788a7d1e55cf34bda6f22e833cf5d9db0dc5c0df7e52c608",
   "ai/models/correction-mf1-p25.md": "1e05fb1820bdc93851a8a28470f1909085fd6ea8104c85ccbaced85b2b6e8daf",
@@ -204,7 +204,7 @@
   "ai/reports/friend-paper-ngc2841-fifth-force-fix/report.md": "59f2a049035c00a89d9a4783acbd4d4faf21c35efcbe10b3f717a900332ea90f",
   "ai/reports/friend-paper-ngc2841-fifth-force-fix/run-record.md": "96e906838adf47c72a4b3bf7714ccf36071886c70650aaf761202bcb7cff1afd",
   "ai/reports/friend-paper-ngc2841-missing-variable/report.md": "5b2e9f62e50c82348d5baa5088e6de35a7df0c5912b37e2f2570b3d0c563d873",
-  "ai/reports/friend-paper-ngc2841-missing-variable/run-record.md": "003eb1720954e3bf355ddc47078af32910dcd3b71f261552c89c752a62beb4e1",
+  "ai/reports/friend-paper-ngc2841-missing-variable/run-record.md": "414be7218dcce3e0bb728e9a3400f2ddc38709de31a12b556f48f55009dc0323",
   "ai/reports/friend-paper-open-questions/report.md": "2d5eb875d950900bc4a91abed66111915980ef6fc15a6dc911a536bfd128b7a6",
   "ai/reports/friend-paper-open-questions/run-record.md": "fe5f67d0775a223b2c5b60e6ce2706fd736ccf7f5e5e54d0600fd424b5c10eec",
   "ai/reports/friend-paper-revised-spec/recompute-output.txt": "0f1dfbd1e6c461dae630caf0e3dd9c5706be7a9fe19781315d82ea4d30f18b50",
@@ -653,8 +653,8 @@
  },
  "build": {
   "tool": "site-tools/build.py (Round 1 pipeline, Dec 19, 2026)",
-  "built_at": "2026-12-20T07:42:48Z",
+  "built_at": "2026-12-20T08:07:22Z",
   "data_json_sha256": "faf6bf36570c0781249f17ab8f777eabd3f6753eb41cae4f8070caced05b074e",
-  "inventory_sha256": "6d541a4f91c97846ac74fb32e0b02543a78cdf15cbe4c0b1f9e2fc83b6593679"
+  "inventory_sha256": "a6d22a5a7c3c2cbc3564e0f1f501ad853e4d93fbe7fb3f66eecccebde5602af9"
  }
 }

@@ -3175,8 +3175,8 @@
    "status_label": "Operative",
    "description": "Run record for the missing-variable pass: inputs (Tim's email id 1552694374588760, authenticated; SPARC/examination base data), the inversion method (two readings of the required extra mass), the environment and CMB source checks with citations, outputs (output/missing_variable.json, output/ngc2841_missing_profile.csv) and the delivery record (report emailed to Tim Dec 19, 2026; send verified, Muse Mail 1552716167919914).",
    "source": "friend-paper-ngc2841-missing-variable/run-record.md",
-   "bytes": 2938,
-   "sha256": "003eb1720954e3bf355ddc47078af32910dcd3b71f261552c89c752a62beb4e1"
+   "bytes": 3511,
+   "sha256": "414be7218dcce3e0bb728e9a3400f2ddc38709de31a12b556f48f55009dc0323"
   },
   {
    "path": "tim-documents/ngc2841-missing-variable-email-2026-12-19.txt",

@@ -11,5 +11,5 @@
   - CMB: NGC 2841 at (l, b) = (166.9°, +44.2°) (transform validated on M31/Sgr A*). Cold Spot 107° away; HPA axis 73–89° away; no catalogued feature in the direction. Single-galaxy imprints: ISW ΔT/T ~ 2×10⁻¹¹; lensing S/N < 0.1 even at CMB-S4 (Raghunathan+2018); individual 10¹⁴ M☉ clusters undetectable in Planck lensing (Geach & Peacock 2017). **CMB claim verdict: doesn't hold up.**
   - Missing-mass verdict: **partly** (right total, wrong shape for any standard supplier; unseen baryons excluded).
 - **Deliverables:** report.md (22,247 B), report.pdf (7 pp, 59,977 B, A4), report.html, build_pdf.py, code/, output/, checkpoints/.
-- **Email:** (filled in after send + verification)
-- **Sites:** (filled in after ship-state check)
+- **Email:** sent from Claude's mailbox to nerpnerrp@gmail.com as a reply in Tim's thread 1552684014589796, report.pdf attached; handed off Dec 19, 2026 ~22:05 CST (conversation ffda9ac7-775c-527d-9aed-06aed1074bad, handoff chat-bb71df1e-7f51-5b4b-8cd2-d3237af874b3). **SEND VERIFIED** (consolidation filing pass, Dec 20, 2026, from a direct check of the Muse Mail record): OUTBOUND id 1552716167919914, Dec 19, 2026 22:07:23 CST. One copy only.
+- **Sites:** FILED by the consolidation filing pass, Dec 20, 2026 — see QUEUE item 33 for the ship record (Cloudflare deployment bad7faf5-eda5-440c-bbe9-5971b19d8cfd, GitHub commit bd848418db437cfde74ffe23dcd671253a3fde91).
