@@ -9,7 +9,7 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**326 files** — 42 by Tim, 284 by Muse.
+**337 files** — 42 by Tim, 295 by Muse.
 
 ## Fact-Check Reports & Analyses (Muse) (95)
 
@@ -134,7 +134,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [predictions-ledger.md](predictions-ledger.md) | MF-1 Predictions Ledger (P-21…P-26) | Muse | 2026-12-17 | Operative | MF-1's registered predictions, frozen before scoring; P-25 confirmed on both clauses on the corrected re-run (Dec 18, 2026); P-24 consistent on the corrected code. |
 | [roadmap-utilization.md](roadmap-utilization.md) | Roadmap Utilization — MF-1 Working Note | Muse | 2026-12-17 | Operative | How Tim's Dec 17 roadmap was assessed and used in the project's own-model work. |
 
-## Reference Library (Muse) (144)
+## Reference Library (Muse) (155)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -283,6 +283,17 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [design-ship-census-before-2026-12-20.csv](design-ship-census-before-2026-12-20.csv) | Design-ship census — before (Dec 20, 2026) | Muse | 2026-12-20 | Reference | Per-page structure census of the pre-ship tree: 115 pages, D1-fail 64, A/C/E failures on the homepage. Baseline for the known-defect register. |
 | [design-ship-census-after-2026-12-20.csv](design-ship-census-after-2026-12-20.csv) | Design-ship census — after (Dec 20, 2026) | Muse | 2026-12-20 | Reference | Per-page structure census after the design ship: 115 pages, zero failing checks, exactly one h1 per page. |
 | [known-defect-register-2026-12-20.md](known-defect-register-2026-12-20.md) | Known-defect register (Dec 20, 2026) | Muse | 2026-12-20 | Reference | The published known-defect register under the adopted transition policy: before 74 gate errors, after 0 — the register opens empty; it may only shrink. |
+| [c3c4-hardening-2026-12-20/REPAIR-SPEC-2026-12-20.md](c3c4-hardening-2026-12-20/REPAIR-SPEC-2026-12-20.md) | C3/C4 Hardening — Repair Specification (S-4/S-5/S-6) | Muse | 2026-12-20 | Reference | The adopted governing repair specification: strict JSON-boolean gate status, typed per-model artefact validation and isolation with fail-closed publication, one canonical D3 status reduction, the seven-state evidence table, checkpoint/gate separation, regression families and the acceptance-record requirements. |
+| [c3c4-hardening-2026-12-20/acceptance-record.md](c3c4-hardening-2026-12-20/acceptance-record.md) | C3/C4 Hardening — Acceptance Record | Muse | 2026-12-20 | Reference | The acceptance record for the Dec 20, 2026 hardening ship: original and repaired source hashes, harness and artefact identities, expected versus historical versus repaired behaviour, the 48-run regression result, isolation and cross-representation evidence, intentional output changes, and register references S-4/S-5/S-6 and CG-DESIGN-NEW-01/02. |
+| [c3c4-hardening-2026-12-20/derivation.py](c3c4-hardening-2026-12-20/derivation.py) | C3/C4 Behavioural Suite — Original Derivation Extract | Muse | 2026-12-20 | Reference | Mechanical extract of the production D3 derivation as originally tested (sprint_gen.py lines 485-538 with the five documented substitutions). Preserved unchanged as the historical harness. |
+| [c3c4-hardening-2026-12-20/extract_derivation.py](c3c4-hardening-2026-12-20/extract_derivation.py) | C3/C4 Behavioural Suite — Derivation Extractor | Muse | 2026-12-20 | Reference | The extractor that produced derivation.py mechanically from production sprint_gen.py, documenting exactly the five substitution lines. Preserved unchanged. |
+| [c3c4-hardening-2026-12-20/run_tests.py](c3c4-hardening-2026-12-20/run_tests.py) | C3/C4 Behavioural Suite — Original 18 Scenarios | Muse | 2026-12-20 | Reference | The original behavioural harness: 18 scenario runs against the unrepaired derivation, recording 11 PASS and 7 DEVIATION (findings F-1/F-2/F-3, repaired as S-4/S-5/S-6). Preserved unchanged for historical comparison. |
+| [c3c4-hardening-2026-12-20/results.json](c3c4-hardening-2026-12-20/results.json) | C3/C4 Behavioural Suite — Original Results (JSON) | Muse | 2026-12-20 | Reference | Machine-readable original-suite results: 18 runs, 11 PASS, 7 DEVIATION, 0 FAIL, including the historical defective S4d count of 2 and the exception traces for S4a/S4c/S4e/S4f/S4g. |
+| [c3c4-hardening-2026-12-20/results.md](c3c4-hardening-2026-12-20/results.md) | C3/C4 Behavioural Suite — Original Results | Muse | 2026-12-20 | Reference | Human-readable original-suite results and the three findings: no artefact validation or isolation, the truthy gate-pass test, and the narrative-copied headline. |
+| [c3c4-hardening-2026-12-20/derivation_v2.py](c3c4-hardening-2026-12-20/derivation_v2.py) | C3/C4 Behavioural Suite v2 — Repaired Derivation Adapter | Muse | 2026-12-20 | Reference | The v2 harness adapter: imports the production canonical module site-tools/d3_status.py directly (never copies it) and exposes the derived record, labels, headline, evidence cells, blockers, violations and diagnostics to the scenarios. |
+| [c3c4-hardening-2026-12-20/run_tests_v2.py](c3c4-hardening-2026-12-20/run_tests_v2.py) | C3/C4 Behavioural Suite v2 — Repaired Regression Harness | Muse | 2026-12-20 | Reference | The repaired regression harness: the original 18 scenarios under repaired expectations, the 12-row S-5 boolean contract, artefact-schema, state-consistency, aggregation and publication-behaviour families, and cross-representation consistency checks. |
+| [c3c4-hardening-2026-12-20/results_v2.json](c3c4-hardening-2026-12-20/results_v2.json) | C3/C4 Behavioural Suite v2 — Results (JSON) | Muse | 2026-12-20 | Reference | Machine-readable repaired-suite results: 48 runs, 48 PASS, 0 FAIL, including expected, historical-observed and repaired-observed behaviour for every scenario. |
+| [c3c4-hardening-2026-12-20/results_v2.md](c3c4-hardening-2026-12-20/results_v2.md) | C3/C4 Behavioural Suite v2 — Results | Muse | 2026-12-20 | Reference | Human-readable repaired-suite results: the original 18 scenarios, the 12-row strict-boolean contract and the expanded families, all passing under the production canonical reduction. |
 ## Registers (Muse) (11)
 
 | File | Title | Author | Date | Status | Description |

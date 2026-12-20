@@ -48,11 +48,43 @@ E-fail 0 · F-fail 0. Every page carries exactly one h1. Filed census:
 
 ## Register state: EMPTY — 0 open defects
 
-Before: 74 gate errors across 66 pages. After: 0. The register opens empty
-by construction of this ship; from here it may only be added to by a future
-census that finds a defect a ship does not clear, and entries leave only by
-being fixed and re-censused. The build gate (`build.py` Gate 3) is
+Before: 74 gate errors across 65 pages. After: 0. The register opens empty by
+construction of this ship. The known-defect register is empty and the
+structural publication gate is now absolute. Any newly detected structural
+violation blocks certification of a new publication until corrected. A new
+transition policy would require explicit authorization, documented scope and
+a defined removal condition. The former register cannot automatically expand
+to exempt newly introduced defects. The build gate (`build.py` Gate 3) is
 fail-closed with no baseline exemptions.
+
+## Correction note (Dec 20, 2026 — C3/C4 hardening ship; CG-DESIGN-NEW-01 + census count)
+
+Two statements in this section as originally filed are corrected here, with
+the originals preserved verbatim below.
+
+1. **Policy wording (CG-DESIGN-NEW-01).** The original final paragraph read:
+   "Before: 74 gate errors across 66 pages. After: 0. The register opens empty
+   by construction of this ship; from here it may only be added to by a future
+   census that finds a defect a ship does not clear, and entries leave only by
+   being fixed and re-censused. The build gate (`build.py` Gate 3) is
+   fail-closed with no baseline exemptions." The sentence "from here it may
+   only be added to by a future census that finds a defect a ship does not
+   clear" contradicted the absolute-gate policy stated in this register's own
+   governing-policy section and in the design ship record: it implied the
+   register could grow to exempt defects a ship failed to clear. It is
+   replaced by the absolute-gate wording now in the section above. (The
+   validator itself never permitted such exemptions; the defect was in this
+   document's wording, not in gate behaviour.)
+2. **Page count.** "66 pages" was wrong. Derivation from the filed
+   before-census (`design-ship-census-before-2026-12-20.csv`, 115 pages,
+   `checks_failed` column): 64 pages fail check D1; index.html fails A and E
+   and is not among the D1 pages; the remaining failing checks (A, C, E)
+   concern index.html only. Distinct affected pages = 64 + 1 = **65**. The
+   error total is unaffected: 74 diagnostic instances = 64 D1 + 3 A + 4 C +
+   3 E. The five quantities are kept distinct from here: total diagnostic
+   instances 74; total check failures 74; failing page-check combinations 66
+   (64 D1 pages + index.html under A + index.html under E); distinct affected
+   pages 65; pages examined 115.
 
 ## Carried observation (not a gate defect)
 

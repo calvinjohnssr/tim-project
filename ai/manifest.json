@@ -8,13 +8,13 @@
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 326,
+  "total": 337,
   "tim": 42,
-  "Muse": 284,
+  "Muse": 295,
   "by_area": {
    "comms": 2,
    "models": 17,
-   "reference": 144,
+   "reference": 155,
    "registers": 11,
    "reports": 95,
    "runs": 15,
@@ -1397,10 +1397,10 @@
    "date": "2026-12-19",
    "status": "operative",
    "status_label": "Operative",
-   "description": "The consolidated corrections record: Muse's C-01…C-14 and O-1…O-9, Tim's nine v19.5 fixes and H-1…H-17, cross-walk C1/C2/C3, the P3 sigma_8 correction, the medium.py / P-25 correction, the two formal Rule 20 correction packages delivered to Tim, and §G site-record corrections (S-1, the dashboard tally keys, Dec 20, 2026). Extracted Dec 19, 2026; mirror synced Dec 20, 2026.",
+   "description": "The consolidated corrections record: Muse's C-01…C-14 and O-1…O-9, Tim's nine v19.5 fixes and H-1…H-17, cross-walk C1/C2/C3, the P3 sigma_8 correction, the medium.py / P-25 correction, the two formal Rule 20 correction packages delivered to Tim, and §G site-record corrections S-1…S-6 (tally keys, substring classification, B11 rounding, artefact validation/isolation, strict gate boolean, canonical headline — Dec 20, 2026). Extracted Dec 19, 2026; mirror synced Dec 20, 2026.",
    "source": "registers/corrections-register.md",
-   "bytes": 20655,
-   "sha256": "9141c446cc3af7290ea0f0b627b58569867a6de323b148d129b5201e5b05cf32"
+   "bytes": 27955,
+   "sha256": "fbb15718bc5c96a33a20fb4ad2917b84566e6c84dce0363c4f6f86ef200c1bfc"
   },
   {
    "path": "registers/decision-history.md",
@@ -3929,10 +3929,142 @@
    "date": "2026-12-20",
    "status": "reference",
    "status_label": "Reference",
-   "description": "The published known-defect register under the adopted transition policy: before 74 gate errors, after 0 — the register opens empty; it may only shrink.",
-   "source": "tim-project/expansion/design-ship/known-defect-register-2026-12-20.md",
-   "bytes": 3939,
-   "sha256": "9bf8c22b38af844fb5a3cbcc246b390ae00f5d5a1b158ad2c8c32ca5c286c1a4"
+   "description": "The published known-defect register: before 74 gate errors across 65 distinct affected pages, after 0 — the register is empty and the structural publication gate is absolute. Includes the Dec 20, 2026 correction note (CG-DESIGN-NEW-01) preserving the original transition wording and deriving the corrected 65-page count from the filed census.",
+   "source": "tim-project/site/ai/reference/known-defect-register-2026-12-20.md",
+   "bytes": 6038,
+   "sha256": "0cc0a5e89665340d45dd24b240d9f7f77e63506add569eca6066b1a0ac2e6d64"
+  },
+  {
+   "path": "reference/c3c4-hardening-2026-12-20/REPAIR-SPEC-2026-12-20.md",
+   "title": "C3/C4 Hardening — Repair Specification (S-4/S-5/S-6)",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "The adopted governing repair specification: strict JSON-boolean gate status, typed per-model artefact validation and isolation with fail-closed publication, one canonical D3 status reduction, the seven-state evidence table, checkpoint/gate separation, regression families and the acceptance-record requirements.",
+   "source": "tim-project/site-staging/c3c4-tests/REPAIR-SPEC-2026-12-20.md",
+   "bytes": 3787,
+   "sha256": "5b4e91f81012296b70c3e182e44c6cd7735b52da0b80240534898139e16589c7"
+  },
+  {
+   "path": "reference/c3c4-hardening-2026-12-20/acceptance-record.md",
+   "title": "C3/C4 Hardening — Acceptance Record",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "The acceptance record for the Dec 20, 2026 hardening ship: original and repaired source hashes, harness and artefact identities, expected versus historical versus repaired behaviour, the 48-run regression result, isolation and cross-representation evidence, intentional output changes, and register references S-4/S-5/S-6 and CG-DESIGN-NEW-01/02.",
+   "source": "tim-project/site-staging/c3c4-tests/acceptance-record.md",
+   "bytes": 8260,
+   "sha256": "55affdd2493357c17beff33736519a31bb6f9bc185d3a0959530efc9a464432d"
+  },
+  {
+   "path": "reference/c3c4-hardening-2026-12-20/derivation.py",
+   "title": "C3/C4 Behavioural Suite — Original Derivation Extract",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "Mechanical extract of the production D3 derivation as originally tested (sprint_gen.py lines 485-538 with the five documented substitutions). Preserved unchanged as the historical harness.",
+   "source": "tim-project/site-staging/c3c4-tests/derivation.py",
+   "bytes": 3804,
+   "sha256": "f4a424348ae51d89905acb612617b1060af59bce24fc7957dbc07cff2cc1f068"
+  },
+  {
+   "path": "reference/c3c4-hardening-2026-12-20/extract_derivation.py",
+   "title": "C3/C4 Behavioural Suite — Derivation Extractor",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "The extractor that produced derivation.py mechanically from production sprint_gen.py, documenting exactly the five substitution lines. Preserved unchanged.",
+   "source": "tim-project/site-staging/c3c4-tests/extract_derivation.py",
+   "bytes": 3601,
+   "sha256": "67a6a499e51fd77cb83aea983a82dba9e2b6983d61ad111b78e70d60d51d2246"
+  },
+  {
+   "path": "reference/c3c4-hardening-2026-12-20/run_tests.py",
+   "title": "C3/C4 Behavioural Suite — Original 18 Scenarios",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "The original behavioural harness: 18 scenario runs against the unrepaired derivation, recording 11 PASS and 7 DEVIATION (findings F-1/F-2/F-3, repaired as S-4/S-5/S-6). Preserved unchanged for historical comparison.",
+   "source": "tim-project/site-staging/c3c4-tests/run_tests.py",
+   "bytes": 16886,
+   "sha256": "566873fc2ddb061fffa78436df93615cc7d5b44abba7a3fae2d8ea9e511164a3"
+  },
+  {
+   "path": "reference/c3c4-hardening-2026-12-20/results.json",
+   "title": "C3/C4 Behavioural Suite — Original Results (JSON)",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "Machine-readable original-suite results: 18 runs, 11 PASS, 7 DEVIATION, 0 FAIL, including the historical defective S4d count of 2 and the exception traces for S4a/S4c/S4e/S4f/S4g.",
+   "source": "tim-project/site-staging/c3c4-tests/results.json",
+   "bytes": 7770,
+   "sha256": "7ccb2ce71a2272e2ff34ff84926a91997ecf1c362fe81a252ba0d365ca64dd04"
+  },
+  {
+   "path": "reference/c3c4-hardening-2026-12-20/results.md",
+   "title": "C3/C4 Behavioural Suite — Original Results",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "Human-readable original-suite results and the three findings: no artefact validation or isolation, the truthy gate-pass test, and the narrative-copied headline.",
+   "source": "tim-project/site-staging/c3c4-tests/results.md",
+   "bytes": 8900,
+   "sha256": "30fc0b4f2cfba5349a6ab1190dd1904c45f43bd9f02cad18ee2e04adcacb0df3"
+  },
+  {
+   "path": "reference/c3c4-hardening-2026-12-20/derivation_v2.py",
+   "title": "C3/C4 Behavioural Suite v2 — Repaired Derivation Adapter",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "The v2 harness adapter: imports the production canonical module site-tools/d3_status.py directly (never copies it) and exposes the derived record, labels, headline, evidence cells, blockers, violations and diagnostics to the scenarios.",
+   "source": "tim-project/site-staging/c3c4-tests/derivation_v2.py",
+   "bytes": 2282,
+   "sha256": "a08ff91a99751976971e096a5921dd8ba7f310a204188fd4f599b94c604eeaed"
+  },
+  {
+   "path": "reference/c3c4-hardening-2026-12-20/run_tests_v2.py",
+   "title": "C3/C4 Behavioural Suite v2 — Repaired Regression Harness",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "The repaired regression harness: the original 18 scenarios under repaired expectations, the 12-row S-5 boolean contract, artefact-schema, state-consistency, aggregation and publication-behaviour families, and cross-representation consistency checks.",
+   "source": "tim-project/site-staging/c3c4-tests/run_tests_v2.py",
+   "bytes": 29829,
+   "sha256": "e5bbe2b1a384a6e36496b65fc365b17bccf062bd146fd23234e5243a494b6a21"
+  },
+  {
+   "path": "reference/c3c4-hardening-2026-12-20/results_v2.json",
+   "title": "C3/C4 Behavioural Suite v2 — Results (JSON)",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "Machine-readable repaired-suite results: 48 runs, 48 PASS, 0 FAIL, including expected, historical-observed and repaired-observed behaviour for every scenario.",
+   "source": "tim-project/site-staging/c3c4-tests/results_v2.json",
+   "bytes": 16905,
+   "sha256": "9746c01adea0e3a5973fbf1e11b23d7919589ecafeaffcf25a1cabce742abe42"
+  },
+  {
+   "path": "reference/c3c4-hardening-2026-12-20/results_v2.md",
+   "title": "C3/C4 Behavioural Suite v2 — Results",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "Human-readable repaired-suite results: the original 18 scenarios, the 12-row strict-boolean contract and the expanded families, all passing under the production canonical reduction.",
+   "source": "tim-project/site-staging/c3c4-tests/results_v2.md",
+   "bytes": 11276,
+   "sha256": "0e89cfa5eb5b0db639b6fc014f8e438db30e9315954a9ac646e94c16979395ea"
   }
  ]
 }

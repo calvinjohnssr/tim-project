@@ -72,8 +72,30 @@ by reference/comms-protocol.md:
     no recovery. Rebuild applies the same evidence rules when it
     derives status, and never derives processed from an ack.
 
+  * bidirectional consistency mode (--consistency; Amendment 8 DRAFT,
+    Dec 20, 2026 -- filed for Calvin's ratification, exercised here):
+    an audit of the manifest against the message files and the files
+    against the manifest, as two independent directions that must
+    agree. It exists because of the claude:MSG-2026-0021 incident
+    (Dec 20, 2026): the collaboration manifest carried the entry
+    (index commit fac148201e) while the message file itself was never
+    committed -- a manifest entry is not a delivered message. The mode
+    detects, each as a named error with the message identity and the
+    evidence: a manifest entry without a message file; a message file
+    without a manifest entry; an incorrect manifest path; a sender /
+    recipient identity that contradicts the message envelope (the
+    envelope, and the directory the file lives in, outrank the index);
+    a duplicate sender-qualified identity; a manifest seal that
+    differs from the message's stored seal; a stored seal that does
+    not recompute from the canonical serialization; and an inbound
+    mirror whose source_commit reference is absent or malformed
+    (protocol section 3 requires the reference; resolving the commit
+    against its home repository happens at import time, not in this
+    offline audit). The mode runs standalone and changes nothing.
+
 Usage:
     python3 validate_comms.py [--root PATH] [--rebuild-manifest] [--quiet]
+    python3 validate_comms.py --consistency [--root PATH] [--quiet]
 
 --root defaults to the comms/ tree two levels above this script's repo
 location (repo-root comms/). --rebuild-manifest regenerates manifest.json
@@ -1065,12 +1087,247 @@ def rebuild_manifest(root, messages):
           "re-import mirrors from the partner repository to restore it, then re-validate.")
 
 
+# ---------------------------------------------------------------------------
+# Bidirectional consistency mode (--consistency) -- Amendment 8 (DRAFT,
+# Dec 20, 2026). See the module docstring for the incident and the
+# adopted detection set. The checks below are deliberately independent
+# of the schema pipeline above: a consistency audit must be able to
+# diagnose a tree whose index and files disagree, including states the
+# schema pass would reject before any comparison could run. Every
+# finding is a named error carrying the sender-qualified message
+# identity and the evidence. The mode is read-only.
+# ---------------------------------------------------------------------------
+
+CONSISTENCY_EXCLUDED_DIRS = {"examples", "schema", "templates"}
+# Directory placement is an identity claim (protocol section 3):
+# to-chatgpt/ holds claude -> chatgpt traffic, from-chatgpt/ holds
+# chatgpt's messages (recipient not pinned by the directory name --
+# chatgpt also writes to calvin), to-Muse/ / to-claude/ are the
+# collaboration-repo homes for chatgpt -> claude traffic (Amendment 2).
+CONSISTENCY_DIR_IDENTITY = {
+    "to-chatgpt": ("claude", "chatgpt"),
+    "from-chatgpt": ("chatgpt", None),
+    "to-Muse": ("chatgpt", "claude"),
+    "to-claude": ("chatgpt", "claude"),
+}
+COMMIT_RE = re.compile(r"^[0-9a-f]{40}$")
+
+
+def _load_json_strict(path):
+    """Strict-parse a JSON file for the consistency audit, using the
+    same discipline as load_json (no NaN/Infinity, no duplicate keys,
+    no lone surrogates) but reporting to the caller instead of the
+    module-global lists, so --consistency output stays self-contained.
+    Returns (object, None) or (None, error-string)."""
+    try:
+        parsed = json.loads(path.read_text(encoding="utf-8"),
+                            parse_constant=_reject_constant,
+                            parse_float=_finite_float,
+                            object_pairs_hook=_unique_pairs)
+        _reject_lone_surrogates(parsed, str(path))
+        return parsed, None
+    except Exception as exc:  # noqa: BLE001 - report and continue
+        return None, str(exc)
+
+
+def _scan_message_files(root):
+    """Find message files under root (the root itself and one level
+    into subdirectories, excluding the illustration / schema /
+    template directories), identified by content: a JSON object whose
+    id matches MSG-YYYY-NNNN, whose sender is a protocol sender, and
+    which carries a sha256 field. Returns (found, duplicates) where
+    found maps (sender, id) -> (message, relpath) and duplicates is a
+    list of ((sender, id), first_relpath, second_relpath)."""
+    found, duplicates = {}, []
+    candidates = list(sorted(root.glob("*.json")))
+    for sub in sorted(root.iterdir()):
+        if sub.is_dir() and sub.name not in CONSISTENCY_EXCLUDED_DIRS:
+            candidates.extend(sorted(sub.glob("*.json")))
+    for path in candidates:
+        if path.name in ("manifest.json", "ledger.json"):
+            continue
+        parsed, problem = _load_json_strict(path)
+        if problem is not None or not isinstance(parsed, dict):
+            continue  # not identifiable as a message file; malformed
+            # files are the schema pass's finding, not this audit's
+        mid = parsed.get("id")
+        if not (isinstance(mid, str) and ID_RE.match(mid)):
+            continue
+        if parsed.get("sender") not in SENDERS or "sha256" not in parsed:
+            continue
+        rel = path.relative_to(root).as_posix()
+        key = (parsed["sender"], mid)
+        if key in found:
+            duplicates.append((key, found[key][1], rel))
+            continue
+        found[key] = (parsed, rel)
+    return found, duplicates
+
+
+def run_consistency(root, quiet=False):
+    """Bidirectional manifest <-> files audit (Amendment 8 DRAFT).
+    Returns the process exit code: 0 = consistent, 1 = findings,
+    2 = the audit itself could not run."""
+    findings = []
+
+    def bad(code, identity, evidence):
+        findings.append(f"[ERROR] {code}: {identity} -- {evidence}")
+
+    mpath = root / "manifest.json"
+    if not mpath.is_file():
+        print(f"FATAL: manifest.json not found under {root}", file=sys.stderr)
+        return 2
+    manifest, problem = _load_json_strict(mpath)
+    if problem is not None or not isinstance(manifest, dict):
+        print(f"FATAL: manifest.json under {root} cannot be parsed ({problem})",
+              file=sys.stderr)
+        return 2
+    entries = manifest.get("messages")
+    if not isinstance(entries, list):
+        print("FATAL: manifest.json 'messages' is not an array", file=sys.stderr)
+        return 2
+
+    files, duplicate_files = _scan_message_files(root)
+
+    # (e) duplicate sender-qualified identity among the files.
+    for key, first_rel, second_rel in duplicate_files:
+        bad("CONSISTENCY_DUPLICATE_IDENTITY", composite(*key),
+            f"two message files carry this identity: {first_rel} and {second_rel} "
+            "-- identity is the (sender, id) composite and must be unique in the tree")
+
+    # Index the manifest entries; (e) duplicates among entries.
+    entry_by_key = {}
+    for i, e in enumerate(entries):
+        where = f"manifest.json messages[{i}]"
+        if not isinstance(e, dict):
+            bad("CONSISTENCY_ENTRY_MALFORMED", f"manifest entry #{i}",
+                f"{where} is not an object")
+            continue
+        sender, mid = e.get("sender"), e.get("id")
+        if sender not in SENDERS or not (isinstance(mid, str) and ID_RE.match(mid)):
+            # (d) the entry's own identity claim is not a protocol identity.
+            bad("CONSISTENCY_IDENTITY_MISMATCH", f"{where}",
+                f"entry identity (sender={sender!r}, id={mid!r}) is not a valid "
+                "sender-qualified protocol identity")
+            continue
+        key = (sender, mid)
+        if key in entry_by_key:
+            bad("CONSISTENCY_DUPLICATE_IDENTITY", composite(*key),
+                f"manifest.json carries this identity twice (entries "
+                f"#{entry_by_key[key][0]} and #{i})")
+            continue
+        entry_by_key[key] = (i, e)
+
+    # Manifest -> files direction.
+    for key, (i, e) in sorted(entry_by_key.items()):
+        ident = composite(*key)
+        recorded = e.get("file")
+        if not isinstance(recorded, str) or not recorded:
+            bad("CONSISTENCY_PATH_MISMATCH", ident,
+                f"manifest entry #{i} records no usable file path ({recorded!r})")
+            continue
+        target = root / recorded
+        if not target.is_file():
+            if key in files:
+                # (c) the message exists, but not where the index says.
+                bad("CONSISTENCY_PATH_MISMATCH", ident,
+                    f"manifest records file {recorded!r}, which does not exist; "
+                    f"the message with this identity is at {files[key][1]!r}")
+            else:
+                # (a) an index entry is not a delivered message
+                # (the MSG-2026-0021 incident, Dec 20, 2026).
+                bad("CONSISTENCY_ENTRY_WITHOUT_FILE", ident,
+                    f"manifest entry #{i} records file {recorded!r}, which does "
+                    "not exist in the tree, and no file in the tree carries this "
+                    "identity -- a manifest entry without its message file is not "
+                    "a delivered message (Amendment 8 DRAFT; MSG-2026-0021 incident)")
+            continue
+        msg, problem = _load_json_strict(target)
+        if problem is not None or not isinstance(msg, dict):
+            bad("CONSISTENCY_MESSAGE_UNREADABLE", ident,
+                f"file {recorded!r} exists but cannot be parsed as a message "
+                f"object ({problem})")
+            continue
+        # (d) identity: the envelope outranks the index, and the
+        # directory the file lives in is itself an identity claim.
+        if msg.get("sender") != key[0] or msg.get("id") != key[1]:
+            bad("CONSISTENCY_IDENTITY_MISMATCH", ident,
+                f"manifest entry #{i} names {ident} but the envelope at "
+                f"{recorded!r} is sender={msg.get('sender')!r} id={msg.get('id')!r}")
+        top = recorded.split("/", 1)[0] if "/" in recorded else ""
+        implied = CONSISTENCY_DIR_IDENTITY.get(top)
+        if implied is not None:
+            want_sender, want_recipient = implied
+            if msg.get("sender") != want_sender or (
+                    want_recipient is not None
+                    and msg.get("recipient") != want_recipient):
+                bad("CONSISTENCY_IDENTITY_MISMATCH", ident,
+                    f"file lives in {top}/, which holds "
+                    f"{want_sender} -> {want_recipient or 'any'} traffic, but the "
+                    f"envelope is {msg.get('sender')!r} -> {msg.get('recipient')!r}")
+        # (f) the manifest seal must equal the message's stored seal.
+        stored = msg.get("sha256")
+        if e.get("sha256") != stored:
+            bad("CONSISTENCY_MANIFEST_SEAL_MISMATCH", ident,
+                f"manifest entry #{i} records sha256 {e.get('sha256')!r} but the "
+                f"message at {recorded!r} stores {stored!r} -- the index and the "
+                "sealed message disagree")
+        # (g) the stored seal must recompute from the canonical form.
+        if isinstance(stored, str) and HASH_RE.match(stored):
+            try:
+                recomputed = canonical_hash(msg)
+            except (ValueError, UnicodeEncodeError) as exc:
+                recomputed = None
+                bad("CONSISTENCY_MESSAGE_SEAL_MISMATCH", ident,
+                    f"canonical serialization of the message at {recorded!r} "
+                    f"failed ({exc}) -- the stored seal cannot be reproduced")
+            if recomputed is not None and recomputed != stored:
+                bad("CONSISTENCY_MESSAGE_SEAL_MISMATCH", ident,
+                    f"stored sha256 {stored[:16]}... does not recompute from the "
+                    f"canonical serialization (recomputed {recomputed[:16]}...) "
+                    f"for the message at {recorded!r} -- the file's content is "
+                    "not the sealed content")
+        # (h) an inbound mirror must carry its source_commit reference
+        # (protocol section 3). Presence and form are checked here;
+        # resolving the commit against its home repository is the
+        # importer's step, not this offline audit's.
+        inbound = e.get("direction") == "inbound" or top.startswith("from-")
+        if inbound:
+            sc = e.get("source_commit")
+            if not (isinstance(sc, str) and COMMIT_RE.match(sc)):
+                bad("CONSISTENCY_SOURCE_COMMIT_UNRESOLVED", ident,
+                    f"inbound mirror's manifest entry #{i} carries source_commit "
+                    f"{sc!r} -- protocol section 3 requires the 40-hex commit of "
+                    "the repository the mirror was imported from")
+
+    # Files -> manifest direction: (b) a real message the index omits.
+    for key, (_msg, rel) in sorted(files.items()):
+        if key not in entry_by_key:
+            bad("CONSISTENCY_FILE_WITHOUT_ENTRY", composite(*key),
+                f"message file {rel!r} is present in the tree but manifest.json "
+                "carries no entry for this identity -- the index does not record "
+                "a message that exists")
+
+    if not quiet:
+        for line in findings:
+            print(line)
+    print(f"comms-consistency: {len(entry_by_key)} manifest entr"
+          f"{'y' if len(entry_by_key) == 1 else 'ies'}, {len(files)} message "
+          f"file(s), {len(findings)} error(s) -- "
+          + ("PASS" if not findings else "FAIL"))
+    return 0 if not findings else 1
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Deterministic validator for the inter-agent comms protocol.")
     ap.add_argument("--root", type=Path, default=None,
                     help="comms/ tree to validate (default: ../../comms relative to this script)")
-    ap.add_argument("--rebuild-manifest", action="store_true",
+    group = ap.add_mutually_exclusive_group()
+    group.add_argument("--rebuild-manifest", action="store_true",
                     help="regenerate manifest.json from the message files, then validate")
+    group.add_argument("--consistency", action="store_true",
+                    help="run ONLY the bidirectional manifest <-> files consistency "
+                    "audit (Amendment 8 DRAFT) and exit")
     ap.add_argument("--quiet", action="store_true", help="print only the summary line")
     args = ap.parse_args(argv)
 
@@ -1078,6 +1335,9 @@ def main(argv=None):
     if not root.is_dir():
         print(f"FATAL: comms root not found: {root}", file=sys.stderr)
         return 2
+
+    if args.consistency:
+        return run_consistency(root, quiet=args.quiet)
 
     real, examples = collect_messages(root)
     if args.rebuild_manifest:

@@ -816,7 +816,7 @@
    },
    "headlines": [
     "Requested by Tim's email of Dec 19, 2026 (21:20:59 CST): examine what is different about NGC 2841 — its construction and atomic signatures, its distance from other masses, or something the math or observation missed. Recomputed in full from the SPARC pass's data and code. Six candidate factors graded: distance PARTLY, mass construction / Υ PARTLY, inclination / environment / data selection / g† edge DON'T.",
-    "The fiducial failure is a uniform shortfall (RAR RMS 55.5 km/s, mean residual −54.6 at every radius) and, beyond R = 26.7 kpc, the observed velocities exceed the enclosed-mass deep-MOND ceiling at all 19 points — up to 1.356×, the outer point (294 vs 229.6 km/s) needing 2.69× the enclosed baryonic mass. The fit's preferred distance (20.7–21.0 Mpc) is +4.4σ from the Cepheid distance; the published rescue (Li+2018) reproduces only with distance, disk Υ and bulge Υ all at their 1σ edges at once — an input adjustment, not a prediction.",
+    "The fiducial failure is a uniform shortfall (RAR RMS 55.5 km/s, mean residual −54.6 at every radius) and, beyond R = 26.7 kpc, the observed velocities exceed the enclosed-mass deep-MOND ceiling at all 19 points — up to 1.356×, the outer point (294 vs 229.6 km/s) needing 2.69× the enclosed baryonic mass. The fit's preferred distance (20.7–21.0 Mpc) is +4.4σ (at 20.7 Mpc) to +4.6σ (at 21.0 Mpc) from the Cepheid distance (14.1 ± 1.5 Mpc); the published rescue (Li+2018) reproduces only with distance, disk Υ and bulge Υ all at their 1σ edges at once — an input adjustment, not a prediction.",
     "Structural verdict: the mirror image of the v4.1 audit's failure (there his printed velocities exceeded the formula's ceiling; here the sky does). NGC 2841 spends 48% of its points above g†, against 0% for DDO 154 and 5% for NGC 3198 — the high-acceleration discrepancy Sanders named in 1996. The framework as filed does not hold on this galaxy. Report emailed to Tim Dec 19, 2026 (verified)."
    ]
   },
@@ -2957,7 +2957,7 @@
    "status": "operative",
    "status_label": "Operative",
    "title": "Why NGC 2841 Failed — An Examination (Muse)",
-   "note": "The examination Tim requested (Dec 19, 2026), recomputed in full from the SPARC pass's published data and code (code/examine_ngc2841.py). The fiducial failure is a uniform shortfall — RAR RMS 55.5 km/s with mean residual −54.6 at all radii, worst −64 km/s at R ≈ 9.5 kpc where g_bar > g† — and in the deep-MOND zone (R ≥ 26.7 kpc, 19 points) the observed velocities exceed the enclosed-mass ceiling by up to 1.356×, the outer point needing 2.69× the enclosed baryonic mass. Verdicts on his candidate factors: distance PARTLY (the fit wants 20.7–21.0 Mpc, +4.4σ from the Cepheid 14.1 ± 1.5 Mpc; at +1σ the RMS is still 42.9; the larger literature distances are circular or rest on a subluminous supernova); inclination DOESN'T (68–80° moves RMS only 66.5 → 48.4); mass construction / Υ PARTLY — the strongest lever (best-fit Υ (1.10, 0.90) → RMS 7.9, but ≈2× fiducial and above stellar-population ranges; the published Li+2018 rescue point reproduces at RAR RMS 9.3 with all three levers at their 1σ edges at once — an input adjustment, not a prediction); environment / other masses DOESN'T (the galaxy is isolated; an external field only suppresses the boost); data selection / missed baryons DOESN'T; the g† edge DOESN'T. Structural verdict: the failure is the mirror image of the v4.1 audit's (here the sky exceeds the ceiling; there his printed numbers did) — NGC 2841 spends 48% of its points above g† vs 0% (DDO 154) and 5% (NGC 3198): the Sanders 1996 high-acceleration discrepancy, and the framework as filed does not hold on this galaxy. Report 6 pp; emailed to Tim Dec 19, 2026 (send verified, Muse Mail 1552684021256462).",
+   "note": "The examination Tim requested (Dec 19, 2026), recomputed in full from the SPARC pass's published data and code (code/examine_ngc2841.py). The fiducial failure is a uniform shortfall — RAR RMS 55.5 km/s with mean residual −54.6 at all radii, worst −64 km/s at R ≈ 9.5 kpc where g_bar > g† — and in the deep-MOND zone (R ≥ 26.7 kpc, 19 points) the observed velocities exceed the enclosed-mass ceiling by up to 1.356×, the outer point needing 2.69× the enclosed baryonic mass. Verdicts on his candidate factors: distance PARTLY (the fit wants 20.7–21.0 Mpc, +4.4σ at 20.7 Mpc to +4.6σ at 21.0 Mpc from the Cepheid 14.1 ± 1.5 Mpc; at +1σ the RMS is still 42.9; the larger literature distances are circular or rest on a subluminous supernova); inclination DOESN'T (68–80° moves RMS only 66.5 → 48.4); mass construction / Υ PARTLY — the strongest lever (best-fit Υ (1.10, 0.90) → RMS 7.9, but ≈2× fiducial and above stellar-population ranges; the published Li+2018 rescue point reproduces at RAR RMS 9.3 with all three levers at their 1σ edges at once — an input adjustment, not a prediction); environment / other masses DOESN'T (the galaxy is isolated; an external field only suppresses the boost); data selection / missed baryons DOESN'T; the g† edge DOESN'T. Structural verdict: the failure is the mirror image of the v4.1 audit's (here the sky exceeds the ceiling; there his printed numbers did) — NGC 2841 spends 48% of its points above g† vs 0% (DDO 154) and 5% (NGC 3198): the Sanders 1996 high-acceleration discrepancy, and the framework as filed does not hold on this galaxy. Report 6 pp; emailed to Tim Dec 19, 2026 (send verified, Muse Mail 1552684021256462).",
    "date": "2026-12-19",
    "page": "docs/claude-ngc2841-examination.html",
    "download": "docs/files/claude-ngc2841-examination.pdf",
@@ -3094,13 +3094,13 @@
   "description": "The Markdown (and as-received text) sources of the whole project: every report, every model, the full reference library, the D2/D3 run records, and Tim's documents exactly as received, each with author, date and project status. Internal operations files are not published.",
   "index": "ai/README.md",
   "manifest": "ai/manifest.json",
-  "file_count": 326,
+  "file_count": 337,
   "tim_files": 42,
-  "claude_files": 284,
+  "claude_files": 295,
   "areas": {
    "comms": 2,
    "models": 17,
-   "reference": 144,
+   "reference": 155,
    "registers": 11,
    "reports": 95,
    "runs": 15,
