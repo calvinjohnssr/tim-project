@@ -9,6 +9,7 @@
 <meta property="og:description" content="Stage-by-stage record of the D2 run: gates, per-model cards summary, Planck-leg evaluations.">
 <meta property="og:type" content="article">
 <link rel="stylesheet" href="../theme.css">
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <!-- TP-NAV:BEGIN -->
@@ -166,7 +167,7 @@ stack can honestly carry (below), with the full-Planck leg reduced to a
 <h2>Fiducial growth results (identical primordial ICs at a = 0.01; σ₈ anchored</h2>
 <p>to CLASS ΛCDM σ₈(0) = 0.8233 at A_s = 2.1×10⁻⁹, ω_c = 0.1200, h = 0.674 —
 growth-only integrator; fork values where noted)</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>model</th>
@@ -234,7 +235,8 @@ growth-only integrator; fork values where noted)</p>
 <td>≈0.509</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>RSD data (Algorithm v2 set): fσ₈ = 0.497 ± 0.045 (z = 0.38), 0.458 ± 0.038
 (0.51), 0.436 ± 0.034 (0.61), 0.473 ± 0.041 (0.70).
 S₈ data (academy-02 filed values): DES Y6 3×2pt 0.789 ± 0.012;
@@ -257,7 +259,7 @@ dynesty (nlive = 600, dlogz = 0.05) as primary + Laplace at the MAP
 24 ms/call (fast RK4 growth validated against the DOP853 integrator to
 0.011–0.022% on fσ₈).</p>
 <h3>Base-mode results (dynesty primary; Laplace cross-check)</h3>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>model</th>
@@ -307,7 +309,8 @@ dynesty (nlive = 600, dlogz = 0.05) as primary + Laplace at the MAP
 <td>83,669</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>MAP (w₀, wₐ): CPL (−0.803, −0.559); FW-E (−0.782, −0.475);
 FW-M (−0.781, −0.475) — the sampler moves ψ's trajectory off the registered
 fiducial (−0.850, −0.198); the framework as sampled is a family around the
@@ -322,7 +325,7 @@ primary estimator throughout; the gate below is applied to dynesty, and the
 Laplace ordering (FW-E &gt; FW-M &gt; CPL ≫ ΛCDM) agrees with it.</p>
 <h3>The registered Δln Z gate — verdict</h3>
 <p>Δln Z (dynesty, base priors, carried dataset):</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>comparison</th>
@@ -351,7 +354,8 @@ Laplace ordering (FW-E &gt; FW-M &gt; CPL ≫ ΛCDM) agrees with it.</p>
 <td>0.01</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p><strong>The registered kill condition — Δln Z &lt; 0 against the framework — did
 NOT occur.</strong> On the dataset this run could honestly carry (DESI DR2 BAO +
 Pantheon+ compressed + RSD fσ₈ + the three S₈ Gaussians), the framework's
@@ -371,7 +375,7 @@ the registered fiducial point, so the evidence quoted is for the framework
 family around that point, with the exchange law itself priced separately
 by the freeex mode below.</p>
 <h3>Prior scan (narrow mode) — dynesty lnZ</h3>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>model</th>
@@ -400,7 +404,8 @@ by the freeex mode below.</p>
 <td>matches volume prediction</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>The spreads are the expected Occam prior-volume effect (the posterior is
 well inside both boxes; MAPs and χ² are unchanged), and the model
 ordering is unchanged: at narrow priors FW-E − CPL = +0.08, FW-M − CPL =
@@ -453,7 +458,7 @@ longer; the 10-minute standard applies to all future project jobs
 (checklist computation, own-model samplers) — the implementation here
 uses 60 s, which satisfies it.</p>
 <h3>freeex results — LANDED Dec 17, 2026 ~21:00 UTC (both JSONs on disk)</h3>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>completion</th>
@@ -482,7 +487,8 @@ uses 60 s, which satisfies it.</p>
 <td>396,204</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>Floating the exchange law's two parameters (ε_ex ∈ (0, 0.30),
 a_c ∈ (0.30, 1.0)) costs the framework between −0.39 and +0.06 lnZ
 units depending on completion — i.e. <strong>no significant Occam price, and
@@ -511,7 +517,7 @@ evidence (a dynesty run over plik at ~2–4 s/eval is not feasible locally;
 the full-Planck evidence remains the named batch-compute remainder).
 Only Δχ² against the ΛCDM reference is meaningful (lowl.EE carries a ~396
 constant offset common to all models).</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>model</th>
@@ -556,7 +562,8 @@ constant offset common to all models).</p>
 <td>no separate number (see below)</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>Pipeline control: the same fluid machinery at w₀ = −1, wₐ = 0 recovers the
 ΛCDM reference to Δχ² = +1.24, so the large CPL/FW-E offsets are properties
 of the fiducial points, not setup artefacts. Reading: at their fiducial
@@ -574,5 +581,21 @@ horizon-scale matter-perturbation drag (ISW/low-ℓ), bounded and stated.</p>
 <!-- TP-FOOT:BEGIN -->
 <footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 233 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
+<!-- TP-TBL:BEGIN -->
+<script>
+(function(){
+  function mark(){
+    var boxes = document.querySelectorAll('.tblbox');
+    for (var i = 0; i < boxes.length; i++) {
+      var w = boxes[i].querySelector('.tblwrap');
+      if (w) boxes[i].setAttribute('data-overflow', w.scrollWidth > w.clientWidth + 1 ? '1' : '0');
+    }
+  }
+  window.addEventListener('load', mark);
+  window.addEventListener('resize', mark);
+  mark();
+})();
+</script>
+<!-- TP-TBL:END -->
 </body>
 </html>

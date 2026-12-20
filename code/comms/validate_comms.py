@@ -38,7 +38,25 @@ by reference/comms-protocol.md:
     when the referrer may have intended its own twin -- the mechanical
     decision paths (completion credit, manifest-rebuild attribution)
     refuse to guess (conflict error / unattributed + reported), and
-    every ambiguous bare reference is surfaced as a warning.
+    every ambiguous bare reference is surfaced as a warning;
+  * sender-qualified references (protocol Amendment 7, RATIFIED by
+    Calvin Dec 19, 2026): in every message posted after the enumerated
+    pre-ratification set (claude MSG-2026-0001..0011 and chatgpt
+    MSG-2026-0001 -- a set, not a timestamp), references of kind
+    "message", depends_on entries, and supersedes values must be
+    sender-qualified composites ("sender:MSG-YYYY-NNNN") and
+    assignment_id must be qualified by its assigning agent
+    ("assigner:ASSIGN-YYYY-NNNN"); a bare form in a new message is a
+    validation ERROR (fail-closed). Qualified references resolve
+    exactly, with no inference. Pre-ratification messages keep their
+    filed form and treatment (ambiguity warnings where applicable);
+  * reference targets: a qualified reference to a message not present
+    in the tree is reported as dangling (no status or credit is ever
+    derived from it); a PUBLIC message that references a PRIVATE
+    message present in the tree is an error -- the reference itself
+    would disclose the private message's existence and identity on a
+    public surface (Amendment 3 / Policy B interplay); depends_on
+    cycles are errors (a cyclic dependency can never be acted on).
 
 Usage:
     python3 validate_comms.py [--root PATH] [--rebuild-manifest] [--quiet]
@@ -94,10 +112,47 @@ GRANDFATHERED_PUBLIC = {
     ("claude", f"MSG-2026-{n:04d}") for n in range(1, 8)
 }
 COMPOSITE_RE = re.compile(r"^(claude|chatgpt):MSG-\d{4}-\d{4}$")
+QUALIFIED_ASSIGN_RE = re.compile(r"^(claude|chatgpt):ASSIGN-\d{4}-\d{4}$")
+# Amendment 7 ratification boundary (Dec 19, 2026): the enumerated set of
+# messages sealed BEFORE ratification. Membership is by (sender, id)
+# identity, never by a message's self-reported timestamp (Amendment 5's
+# anti-backdating discipline). Every message NOT in this set is a new
+# message under the ratified rule and must use sender-qualified
+# references; messages in the set keep their filed form and treatment.
+PRE_RATIFICATION_MESSAGES = {
+    ("claude", f"MSG-2026-{n:04d}") for n in range(1, 12)
+} | {("chatgpt", "MSG-2026-0001")}
 
 
 def composite(sender, mid):
     return f"{sender}:{mid}"
+
+
+def parse_message_reference(value):
+    """Parse a message reference value. Returns (sender, id) for a
+    sender-qualified composite, (None, id) for a bare ID, or None if the
+    value is neither (malformed / unknown sender qualifier)."""
+    if isinstance(value, str) and COMPOSITE_RE.match(value):
+        sender, mid = value.split(":", 1)
+        return (sender, mid)
+    if isinstance(value, str) and ID_RE.match(value):
+        return (None, value)
+    return None
+
+
+def parse_assignment_reference(value):
+    """Parse an assignment_id value. Returns (assigner, ASSIGN-id) for
+    a qualified form, (None, ASSIGN-id) for a bare form, or None."""
+    if isinstance(value, str) and QUALIFIED_ASSIGN_RE.match(value):
+        assigner, aid = value.split(":", 1)
+        return (assigner, aid)
+    if isinstance(value, str) and ASSIGN_RE.match(value):
+        return (None, value)
+    return None
+
+
+def is_pre_ratification(msg):
+    return (msg.get("sender"), msg.get("id")) in PRE_RATIFICATION_MESSAGES
 ID_RE = re.compile(r"^MSG-\d{4}-\d{4}$")
 ASSIGN_RE = re.compile(r"^ASSIGN-\d{4}-\d{4}$")
 HASH_RE = re.compile(r"^[0-9a-f]{64}$")
@@ -179,14 +234,43 @@ def check_message(msg, where):
                 err(f"{where}: references[{i}].kind {ref['kind']!r} not in {sorted(REF_KINDS)}")
             elif not isinstance(ref["value"], str) or not ref["value"]:
                 err(f"{where}: references[{i}].value must be a non-empty string")
+            elif ref["kind"] == "message":
+                parsed = parse_message_reference(ref["value"])
+                if parsed is None:
+                    err(f"{where}: references[{i}] is a message reference but its value "
+                        f"{ref['value']!r} is neither a bare MSG-YYYY-NNNN nor a sender-qualified "
+                        "'sender:MSG-YYYY-NNNN' with sender in {sorted(SENDERS)} "
+                        "(unknown or malformed sender qualifier)")
+                elif parsed[0] is None and not is_pre_ratification(msg):
+                    err(f"{where}: references[{i}] uses the BARE message ID {ref['value']!r} in a "
+                        "message posted after Amendment 7's ratification -- new messages must use "
+                        "sender-qualified references ('sender:MSG-YYYY-NNNN'); bare references are "
+                        "valid only in the enumerated pre-ratification messages")
     deps = msg.get("depends_on")
-    if not isinstance(deps, list) or any(not ID_RE.match(str(d)) for d in deps or []):
-        err(f"{where}: depends_on must be an array of message IDs")
+    if not isinstance(deps, list) or any(parse_message_reference(d) is None for d in deps or []):
+        err(f"{where}: depends_on must be an array of message IDs (bare MSG-YYYY-NNNN, or "
+            "sender-qualified 'sender:MSG-YYYY-NNNN' in post-Amendment-7 messages)")
     elif len(set(deps)) != len(deps):
         err(f"{where}: depends_on contains duplicates")
+    elif not is_pre_ratification(msg):
+        for d in deps:
+            if parse_message_reference(d)[0] is None:
+                err(f"{where}: depends_on entry {d!r} is a BARE message ID in a message posted "
+                    "after Amendment 7's ratification -- sender-qualified form required")
     aid = msg.get("assignment_id")
-    if aid is not None and not (isinstance(aid, str) and ASSIGN_RE.match(aid)):
-        err(f"{where}: assignment_id {aid!r} does not match ASSIGN-YYYY-NNNN")
+    if aid is not None and parse_assignment_reference(aid) is None:
+        err(f"{where}: assignment_id {aid!r} does not match ASSIGN-YYYY-NNNN or the "
+            "assigner-qualified 'assigner:ASSIGN-YYYY-NNNN'")
+    if aid is not None and parse_assignment_reference(aid) is not None:
+        assigner, _bare_aid = parse_assignment_reference(aid)
+        if assigner is None and not is_pre_ratification(msg):
+            err(f"{where}: assignment_id {aid!r} is BARE in a message posted after Amendment 7's "
+                "ratification -- it must be qualified by its assigning agent "
+                "('assigner:ASSIGN-YYYY-NNNN')")
+        if assigner is not None and msg.get("type") == "assignment" and assigner != msg.get("sender"):
+            err(f"{where}: assignment_id {aid!r} is qualified by {assigner!r} but the assigning "
+                f"message's sender is {msg.get('sender')!r} -- an assignment is qualified by its "
+                "own assigning agent")
     if msg.get("type") == "assignment" and not aid:
         err(f"{where}: an assignment message must carry an assignment_id")
     if msg.get("status") not in STATUSES:
@@ -205,8 +289,12 @@ def check_message(msg, where):
             "(public) tree -- Amendment 3 mirroring rule: private messages live only in the "
             "collaboration repository and are never copied here")
     sup = msg.get("supersedes")
-    if sup is not None and not (isinstance(sup, str) and ID_RE.match(sup)):
-        err(f"{where}: supersedes {sup!r} is neither null nor a message ID")
+    if sup is not None and parse_message_reference(sup) is None:
+        err(f"{where}: supersedes {sup!r} is neither null nor a message ID (bare or sender-qualified)")
+    elif sup is not None and parse_message_reference(sup)[0] is None and not is_pre_ratification(msg):
+        err(f"{where}: supersedes {sup!r} is a BARE message ID in a message posted after "
+            "Amendment 7's ratification -- the sender-qualified composite of the referrer's "
+            "own earlier message is required")
     h = msg.get("sha256")
     if not isinstance(h, str) or not HASH_RE.match(h or ""):
         err(f"{where}: sha256 {h!r} is not a 64-char lowercase hex digest")
@@ -318,24 +406,35 @@ def collect_messages(root):
     return real, examples
 
 
-def resolve_reference(messages, referrer, target_id):
-    """Resolve a bare message ID referenced by `referrer` to a composite
-    key. A reference normally points at the counterparty's message (an
-    ack, completion, or response answers the other sender), so prefer
-    the message whose sender differs from the referrer's; fall back to
-    the referrer's own message with that ID (depends_on chains). This
-    is what keeps an ack of chatgpt:MSG-2026-0001 from also marking
-    claude:MSG-2026-0001 acknowledged (CG-COMMS-001 fixture, step 4).
+def resolve_reference(messages, referrer, raw):
+    """Resolve a message reference value (bare or sender-qualified) to
+    a composite key. A sender-qualified reference (Amendment 7) resolves
+    EXACTLY: the named (sender, id), or None if it is not in this tree
+    -- no inference, ever. A bare ID (pre-ratification messages only)
+    normally points at the counterparty's message (an ack, completion,
+    or response answers the other sender), so prefer the message whose
+    sender differs from the referrer's; fall back to the referrer's own
+    message with that ID (depends_on chains). This is what keeps an ack
+    of chatgpt:MSG-2026-0001 from also marking claude:MSG-2026-0001
+    acknowledged (CG-COMMS-001 fixture, step 4).
 
-    CG-COMMS-005 (Dec 19, 2026): when BOTH senders hold the target ID
+    CG-COMMS-005 (Dec 19, 2026): when BOTH senders hold a bare target ID
     the counterparty-first rule can pick the wrong twin for a reference
     the referrer intended at its OWN message (an own-sender depends_on
     chain) -- reproduced in TEST-RECORD section 16 (rebuild marked the
     counterparty twin completed; the completion-vs-hash-failed check
     was silently bypassed). Callers that make a mechanical decision
-    from a resolution must use resolve_reference_checked and treat an
-    ambiguous target as an error, never a guess. The long-term fix is
-    sender-qualified references (protocol Amendment 7, proposed)."""
+    from a bare resolution must use resolve_reference_checked and treat
+    an ambiguous target as an error, never a guess. Amendment 7
+    (ratified Dec 19, 2026) removes the ambiguity for new messages by
+    requiring the qualified form."""
+    parsed = parse_message_reference(raw)
+    if parsed is None:
+        return None
+    sender, target_id = parsed
+    if sender is not None:
+        key = (sender, target_id)
+        return key if key in messages else None
     candidates = [k for k in messages if k[1] == target_id]
     if not candidates:
         return None
@@ -345,29 +444,38 @@ def resolve_reference(messages, referrer, target_id):
     return candidates[0]
 
 
-def is_ambiguous_reference(messages, target_id):
-    """True when a bare target ID is held by BOTH senders in this tree,
-    so a bare reference to it has two candidate targets (CG-COMMS-005)."""
-    return len({s for (s, i) in messages if i == target_id}) > 1
+def is_ambiguous_reference(messages, raw):
+    """True when a BARE target ID is held by BOTH senders in this tree,
+    so a bare reference to it has two candidate targets (CG-COMMS-005).
+    A sender-qualified reference is never ambiguous."""
+    parsed = parse_message_reference(raw)
+    if parsed is None or parsed[0] is not None:
+        return False
+    return len({s for (s, i) in messages if i == parsed[1]}) > 1
 
 
-def resolve_reference_checked(messages, referrer, target_id):
+def resolve_reference_checked(messages, referrer, raw):
     """resolve_reference plus ambiguity detection: returns
     (key, ambiguous). When ambiguous is True the returned key is the
     counterparty-first guess and MUST NOT drive a mechanical decision;
     the caller reports the ambiguity instead (CG-COMMS-005)."""
-    return (resolve_reference(messages, referrer, target_id),
-            is_ambiguous_reference(messages, target_id))
+    return (resolve_reference(messages, referrer, raw),
+            is_ambiguous_reference(messages, raw))
 
 
 def check_reference_ambiguity(messages):
     """Visibility for CG-COMMS-005: warn on every bare reference
-    (depends_on entry or message-kind reference) whose target ID is
-    held by both senders. Historical sealed messages cannot be edited,
-    so this is a warning, not an error -- the ambiguity is real in the
-    merged tree and is documented, while the mechanical-decision paths
-    (completion credit, rebuild attribution) refuse to guess."""
+    (depends_on entry or message-kind reference) in a PRE-RATIFICATION
+    message whose target ID is held by both senders. Historical sealed
+    messages cannot be edited, so this is a warning, not an error --
+    the ambiguity is real in the merged tree and is documented, while
+    the mechanical-decision paths (completion credit, rebuild
+    attribution) refuse to guess. Post-ratification messages may not
+    carry bare references at all (check_message errors on them), and
+    qualified references are never ambiguous."""
     for (sender, mid), (msg, rel) in sorted(messages.items()):
+        if not is_pre_ratification(msg):
+            continue
         targets = set(msg.get("depends_on") or [])
         targets |= {r["value"] for r in msg.get("references", [])
                     if r.get("kind") == "message"}
@@ -376,7 +484,80 @@ def check_reference_ambiguity(messages):
                 warn(f"{rel}: bare reference to {t} is ambiguous in the merged tree "
                      f"(both senders hold {t}); counterparty-first resolution may not "
                      "match the referrer's intent (CG-COMMS-005; sender-qualified "
-                     "references proposed in protocol Amendment 7)")
+                     "references are required in new messages by protocol Amendment 7, "
+                     "ratified Dec 19, 2026)")
+
+
+def check_reference_targets(messages):
+    """Reference-target checks (Amendment 7 acceptance suite, Dec 19,
+    2026): (a) a reference whose target is not present in this tree is
+    DANGLING -- reported as a warning; no status, credit, or
+    attribution is ever derived from it. (b) Classification interplay:
+    a PUBLIC message that references a PRIVATE message present in the
+    tree is an ERROR -- publishing the public message would disclose
+    the private message's existence and identity through reference
+    metadata (Amendment 3 / Policy B). A validator running over a tree
+    that legitimately holds private messages (the collaboration repo)
+    applies the same rule; in the operative tree the private target
+    additionally trips the Amendment 3 placement error."""
+    for (sender, mid), (msg, rel) in sorted(messages.items()):
+        targets = set(msg.get("depends_on") or [])
+        targets |= {r["value"] for r in msg.get("references", [])
+                    if r.get("kind") == "message"}
+        for t in sorted(targets):
+            parsed = parse_message_reference(t)
+            if parsed is None:
+                continue  # malformed -- already an error in check_message
+            resolved = resolve_reference(messages, msg, t)
+            if resolved is None:
+                warn(f"{rel}: reference {t} does not resolve to any message in this "
+                     "tree (dangling reference; no status or credit is derived from it)")
+                continue
+            target_msg = messages[resolved][0]
+            if (msg.get("publication") == "public"
+                    and target_msg.get("publication") == "private"):
+                err(f"{rel}: PUBLIC message {composite(sender, mid)} references PRIVATE "
+                    f"message {composite(*resolved)} -- publishing it would disclose the "
+                    "private message's existence and identity through reference metadata "
+                    "(Amendment 3 / Policy B: private correspondence is never exposed on a "
+                    "public surface, including by reference)")
+
+
+def check_dependency_cycles(messages):
+    """depends_on cycles are errors: a message in a dependency cycle
+    can never become actionable, and a cycle among qualified references
+    is exactly determinable (Amendment 7 acceptance case 11). Bare
+    references contribute an edge only when they resolve unambiguously;
+    ambiguous bare references are already reported and never guessed."""
+    graph = {}
+    for key, (msg, _rel) in messages.items():
+        edges = set()
+        for raw in msg.get("depends_on") or []:
+            resolved, ambiguous = resolve_reference_checked(messages, msg, raw)
+            if resolved is not None and not ambiguous:
+                edges.add(resolved)
+        graph[key] = edges
+    WHITE, GREY, BLACK = 0, 1, 2
+    colour = {k: WHITE for k in graph}
+    stack = []
+
+    def visit(node):
+        colour[node] = GREY
+        stack.append(node)
+        for nxt in sorted(graph.get(node, ())):
+            if colour.get(nxt, BLACK) == GREY:
+                cycle = stack[stack.index(nxt):] + [nxt]
+                err("dependency cycle detected: "
+                    + " -> ".join(composite(*k) for k in cycle)
+                    + " -- a cyclic depends_on chain can never be acted on")
+            elif colour.get(nxt, BLACK) == WHITE:
+                visit(nxt)
+        stack.pop()
+        colour[node] = BLACK
+
+    for node in sorted(graph):
+        if colour[node] == WHITE:
+            visit(node)
 
 
 def check_sequence(messages):
@@ -417,18 +598,31 @@ def check_conflicts(messages):
         if aid and msg["type"] == "assignment":
             # Assignment identity is (assigner, assignment_id): each
             # sender allocates its own ASSIGN sequence (CG-COMMS-001).
-            assign_claims.setdefault((msg["sender"], aid), []).append((msg["id"], rel))
+            # Post-Amendment-7 the assignment_id itself carries the
+            # assigner qualifier; normalize to the bare ASSIGN id so
+            # bare (historical) and qualified claims key identically.
+            parsed_aid = parse_assignment_reference(aid)
+            bare_aid = parsed_aid[1] if parsed_aid else aid
+            assign_claims.setdefault((msg["sender"], bare_aid), []).append((msg["id"], rel))
     # Pass 2: completion claims, attributed to the assignment's owner.
     for key, (msg, rel) in messages.items():
         aid = msg.get("assignment_id")
         if not aid or msg["type"] != "completion":
             continue
-        # The owner is the sender (other than the completer) who issued
-        # an assignment message with this ID. Fall back to the
-        # completer's own scope when no such assignment is in this tree.
-        owners = {s for (s, a) in assign_claims if a == aid and s != msg["sender"]}
-        owner = owners.pop() if len(owners) == 1 else msg["sender"]
-        completion_claims.setdefault((owner, aid), []).append((msg["id"], rel))
+        parsed_aid = parse_assignment_reference(aid)
+        if parsed_aid is not None and parsed_aid[0] is not None:
+            # Qualified by the assigning agent (Amendment 7): the owner
+            # is named in the reference itself -- no inference.
+            owner, bare_aid = parsed_aid
+        else:
+            bare_aid = parsed_aid[1] if parsed_aid else aid
+            # The owner is the sender (other than the completer) who
+            # issued an assignment message with this ID. Fall back to
+            # the completer's own scope when no such assignment is in
+            # this tree.
+            owners = {s for (s, a) in assign_claims if a == bare_aid and s != msg["sender"]}
+            owner = owners.pop() if len(owners) == 1 else msg["sender"]
+        completion_claims.setdefault((owner, bare_aid), []).append((msg["id"], rel))
     for (sender, aid), claims in sorted(assign_claims.items()):
         if len(claims) > 1:
             err(f"CONFLICT: assignment {aid} claimed by {len(claims)} assignment messages from {sender}: "
@@ -475,6 +669,22 @@ def check_supersedes(messages):
     for (sender, mid), (msg, rel) in sorted(messages.items()):
         sup = msg.get("supersedes")
         if not sup:
+            continue
+        parsed = parse_message_reference(sup)
+        if parsed is not None and parsed[0] is not None:
+            # Sender-qualified supersedes (Amendment 7): the target's
+            # owner is named explicitly. A qualified target owned by
+            # the counterparty is an UNAUTHORIZED supersession --
+            # rejected outright, never resolved by inference
+            # (acceptance case 12).
+            tsender, tid = parsed
+            if tsender != sender:
+                err(f"{rel}: supersedes {sup} targets {tsender}'s message -- a supersedes "
+                    "can only target the referrer's OWN sequence; an explicit supersession "
+                    "of a counterparty-owned message is unauthorized (Amendment 7)")
+            elif (sender, tid) not in messages:
+                warn(f"{rel}: supersedes {sup} does not resolve to any message in this tree "
+                     "(dangling reference; the referrer's own message may not be mirrored here yet)")
             continue
         if (sender, sup) in messages:
             continue
@@ -608,9 +818,19 @@ def rebuild_manifest(root, messages):
                 referenced_by.setdefault(resolved, []).append(msg)
         # A supersedes target is attributed own-only (check_supersedes
         # enforces the same rule as an error): never to the counterparty.
+        # Qualified form (Amendment 7): the named owner must be the
+        # referrer itself for the attribution to apply.
         sup = msg.get("supersedes")
-        if sup and (msg["sender"], sup) in messages:
-            referenced_by.setdefault((msg["sender"], sup), []).append(msg)
+        sup_key = None
+        if sup:
+            parsed_sup = parse_message_reference(sup)
+            if parsed_sup is not None and parsed_sup[0] is not None:
+                if parsed_sup[0] == msg["sender"]:
+                    sup_key = parsed_sup
+            elif parsed_sup is not None:
+                sup_key = (msg["sender"], parsed_sup[1])
+        if sup_key and sup_key in messages:
+            referenced_by.setdefault(sup_key, []).append(msg)
     # Prior processed state, as composite identities. Sources: the old
     # manifest's processed flags, its processed_ledger, and ledger.json.
     # Pre-CG-COMMS-001 records may hold BARE IDs in the ledgers; resolve
@@ -730,6 +950,8 @@ def main(argv=None):
     check_conflicts(real)
     check_supersedes(real)
     check_reference_ambiguity(real)
+    check_reference_targets(real)
+    check_dependency_cycles(real)
     check_manifest(root, real)
 
     if not args.quiet:

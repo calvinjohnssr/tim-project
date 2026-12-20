@@ -9,6 +9,7 @@
 <meta property="og:description" content="16 claims: 7 hold, 4 partly, 3 don&#x27;t, 1 not run, 1 split. DESI-like CPL ties ΛCDM (ΔAIC +0.50, S₈ = 0.790); the Lapse-Tangent set fails at its own point (Δχ² = +47.61); the tanh primary is not excluded and not preferred (ΔAIC +7.70). Report emailed to Tim Dec 18, 2026.">
 <meta property="og:type" content="article">
 <link rel="stylesheet" href="../theme.css">
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <!-- TP-NAV:BEGIN -->
@@ -44,7 +45,7 @@
 <p><strong>Does it solve anything toward a unified field theory? No.</strong> With the drag retired and μ₀ = Σ₀ = 0, and with no field equation for the lapse/pressure field printed anywhere in the package, what remains is — exactly, equation for equation — general relativity plus a smooth dark-energy fluid with a chosen w(a): the CPL family, or a three-parameter tanh curve in the same family. Cold dark matter is a separate, standard component; nothing couples the "field" to anything; no gauge sector, no generations, no dark-matter identity is addressed. That is not a criticism of the package's honesty — v2.0 is the cleanest, most falsifiable document Tim has sent, and its hygiene (retiring falsified branches with the failure numbers attached) is exactly right. But the surviving empirical question is the ordinary DESI question — <em>is w(a) ≠ −1?</em> — not a unification question.</p>
 <hr />
 <h2>1. Claims table</h2>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>#</th>
@@ -134,7 +135,8 @@
 <td>❌ Doesn't hold up (it is w(a)CDM — §6.4)</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <hr />
 <h2>2. Pre-flight (his checklist, executed)</h2>
 <ul>
@@ -147,7 +149,7 @@
 <hr />
 <h2>3. The runs</h2>
 <p>Base parameters (his .ini, all runs): h = 0.6777, ω_b = 0.02229, ω_cdm = 0.11435, one 0.06 eV neutrino, A_s = 2.10×10⁻⁹, n_s = 0.9649, τ_reio = 0.0544, Ω_fld = 0.7025, c_s² = 1, PPF on, lensing on, ℓ_max = 2500.</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Quantity (CLASS)</th>
@@ -194,10 +196,11 @@
 <td>0.374</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>r_d cross-checks: CLASS background integral of c_s/H to the drag epoch (z_d ≈ 1059) gives 148.73 Mpc; the project's Aubourg+2015 fit (the D2 convention) gives 148.67 Mpc — 0.04% agreement. r_d is identical across models to five significant figures, as it must be: all four share the same early universe and the dark-energy density is negligible at the drag epoch in each.</p>
 <p><strong>Option 2 implementation.</strong> X(a) was integrated numerically from dlnX/dlna = −3(1 + w_lapse(a)) with w_lapse(a) = −1 + 0.242·tanh((a − 0.728)/0.250), on the same base budget (including the same −0.00149 residue CLASS used, so all four models share one budget). Internal consistency of the package's numbers: w_lapse(1) = −0.8073 (printed tangent w₀: −0.807 ✓); dw/da at a = 1 is 0.3544 (printed tangent wₐ: −0.354 ✓); w_lapse → −1.241 in the far past; the crossing sits at a_c = 0.728, z_c = 0.374 ✓. But the tangent is a tangent <em>in w at a = 1 only</em>. As density histories the two part company:</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>a</th>
@@ -244,13 +247,14 @@
 <td>1.000</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>The DESI CPL set tracks the primary model's X(a) within ~3% everywhere; the "Lapse Tangent" overshoots it by up to <strong>+23%</strong> at a ≈ 0.5. Nearly everything the tangent set fails below traces back to this table.</p>
 <hr />
 <h2>4. The gates, one by one</h2>
 <h3>4.1 Acoustic scale (100θ_s, r_d)</h3>
 <p>Planck's acoustic scale is 100θ* = 1.0411 ± 0.0003 (project benchmark, Planck; PR4 is the same number). At the supplied base:</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Model</th>
@@ -279,11 +283,12 @@
 <td>+0.00941 (+0.91%)</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>Read honestly, this gate has two different answers. <strong>Absolutely</strong>, it fails for everything at this base — including ΛCDM — because ω_cdm = 0.11435 with h = 0.6777 is a DESI-flavoured base, not a Planck best-fit base; no dark-energy choice at fixed base can repair a 13σ offset that the reference itself carries. <strong>Relatively</strong> — which is the question the gate is really asking ("no premature shift in the early universe" from <em>his sector</em>) — the DESI-like set passes cleanly (it moves θ_s by less than 0.01% against the reference) and the tangent set fails (a +0.91% shift, thirty times Planck's error bar). r_d tells the same base-parameter story: 148.7 Mpc at this base against Planck's 147.09 ± 0.26 Mpc <em>at Planck's parameters</em> — a base offset, identical in all four models, not a dark-energy effect.</p>
 <h3>4.2 Low-ℓ ISW and lensing vs the identical ΛCDM reference</h3>
 <p>CLASS lensed spectra, fractional differences against the reference run (same base, w = −1):</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Band</th>
@@ -323,12 +328,13 @@
 <td>−2.65%</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>The DESI-like set is a small perturbation of ΛCDM in the CMB: sub-2% everywhere at low ℓ (well inside cosmic variance there) and ~1% more lensing power. The tangent set shows the expected ISW enhancement at the lowest multipoles (+3.6% mean at ℓ = 2–10) and ~2.5% <em>less</em> lensing, tracking its lower σ₈.</p>
 <p><strong>Option 2 spectra were not run, and we say so plainly:</strong> stock CLASS has no input slot for an arbitrary w(a) table of the tanh form, so no C_ℓ exists for the primary model from this run. Its ISW <em>source</em> check (next section) and all background/growth gates were run exactly. A tanh spectra run needs a solver patch (hi_class/EFTCAMB-style, or a w(a)-table CLASS build) and is scoped with the remaining gate in §5.</p>
 <h3>4.3 The ISW source check: dg/dln a</h3>
 <p>From his growth equation (D′′ + [2 + H′/H]D′ − (3/2)Ω_m(a)D = 0, no drag term), integrated for each model; the integrator's D-ratios reproduce CLASS's σ₈ ratios to 0.07–0.13% (validation in <code>run-record.md</code>). g(a) = D(a)/a, so dg/dlna = g·(f − 1):</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Model</th>
@@ -375,11 +381,12 @@
 <td><strong>−0.0147</strong></td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>The claimed <em>pattern</em> — dg/dlna less negative than ΛCDM at z = 1.5 (potentials decaying more slowly, even growing relative to the reference), more negative at z = 0.30 — <strong>reproduces in both the DESI CPL run and the tanh primary model</strong>, with magnitudes 25–35% below the printed values at z = 1.5 and within 15% at z = 0.30. The exact printed numbers match no run of ours, and for the tangent set the z = 1.5 sign is opposite to the claim. Note also what the claim's wording hides: in <em>every</em> model here, including Tim's, dg/dlna itself is negative at both redshifts — the gravitational potentials decay throughout; the "flip" exists only in the difference against ΛCDM. Verdict: partly — a real signature, correctly signed for the primary model, overstated in precision, and misattributed if read as the tangent set's behaviour.</p>
 <h3>4.4 Growth and RSD: fσ₈</h3>
 <p>fσ₈ from CLASS σ₈(z) with growth rates from his equation D (tanh: σ₈ by the early-normalisation transfer, justified in <code>run-record.md</code>):</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>z</th>
@@ -440,12 +447,13 @@
 <td>— (not held)</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>χ² against the four held points: ΛCDM 1.48, DESI 1.61, tangent 3.93, tanh 1.86 — <strong>all four models pass the growth gate on the data we hold</strong> (the z = 1.00 and 1.48 values are reported as predictions; the project's local stack holds no likelihood there, and we do not grade against data we do not hold). The package's framing — fσ₈ "stays consistent" once the drag is off — is borne out: nothing here over-damps, because there is no drag left to over-damp with.</p>
 <p>S₈ block (DES Y6 0.789 ± 0.012; KiDS-Legacy 0.815 ± 0.019; HSC Y3 0.805 ± 0.018): χ² = 3.40 (ΛCDM), <strong>2.39 (DESI — best; S₈ = 0.790 sits on DES Y6's central value)</strong>, 12.93 (tangent — the outlier, pulled by KiDS/HSC), 2.93 (tanh).</p>
 <h3>4.5 Scoreboard on the held stack (point evaluations)</h3>
 <p>Δχ² and ΔAIC against the identical ΛCDM reference, at his supplied values. <strong>These are point evaluations, not posteriors</strong> — the parameters were not refitted, so a model whose values came from a joint fit elsewhere (the DESI set) is being graded at a base it was not fitted at. Δk = 2 (CPL sets), 3 (tanh).</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Block</th>
@@ -492,7 +500,8 @@
 <td><strong>+7.70</strong></td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>(BAO per-bin D_M/r_d and D_H/r_d for all four models are tabulated in <code>output/integrator_results.json</code>.) The DESI-like set is the only one that improves the fit at all, and even it does not beat ΛCDM once its two parameters are charged: ΔAIC = +0.5 — a statistical tie, the same verdict the project's D2 evidence run reached for CPL by the full Bayesian route (Δln Z = +0.22, a tie). The tanh primary is mildly worse than ΛCDM at its own best-fit point on this stack (+1.7 in χ², +7.7 in AIC) — not excluded, not preferred. The tangent set is excluded by this stack at its supplied point, decisively.</p>
 <hr />
 <h2>5. The gate that remains</h2>
@@ -526,5 +535,21 @@
 <!-- TP-FOOT:BEGIN -->
 <footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 233 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
+<!-- TP-TBL:BEGIN -->
+<script>
+(function(){
+  function mark(){
+    var boxes = document.querySelectorAll('.tblbox');
+    for (var i = 0; i < boxes.length; i++) {
+      var w = boxes[i].querySelector('.tblwrap');
+      if (w) boxes[i].setAttribute('data-overflow', w.scrollWidth > w.clientWidth + 1 ? '1' : '0');
+    }
+  }
+  window.addEventListener('load', mark);
+  window.addEventListener('resize', mark);
+  mark();
+})();
+</script>
+<!-- TP-TBL:END -->
 </body>
 </html>

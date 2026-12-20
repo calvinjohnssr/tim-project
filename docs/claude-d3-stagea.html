@@ -9,6 +9,7 @@
 <meta property="og:description" content="NO-GO for the route as designed: emulator ΔlogL RMS 1228 at N = 256, ~10¹² points/model extrapolated for full-box RMS 0.1; CLASS median 3.41 s/point (n = 320); plik_lite 0.0017 s/call vs full plik 0.124 s/call. D3-P1 CONFIRMED, D3-P2 FAILED, D3-P3 FAILED as registered with surviving clauses. Alt A + B were adopted after this report (see D3 status).">
 <meta property="og:type" content="article">
 <link rel="stylesheet" href="../theme.css">
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <!-- TP-NAV:BEGIN -->
@@ -39,35 +40,39 @@
 <p>The deeper pass&#x27;s ~125 CPU-hour estimate is not thereby &quot;wrong&quot; — §5 shows it corresponds to a <em>different training design</em> (posterior-focused, the actual CONNECT/CosmoPower practice) than the flat-box design D3 froze. Closing that gap is a design change, and design changes are the parent&#x27;s call, not the pilot&#x27;s.</p>
 <h2>1. CLASS per-point cost (measured)</h2>
 <p>320/320 pilot points computed (256 train + 64 test, LHS, seed 20261217; <code>training/pilot_lcdm/</code>, per-point wall times in <code>manifest.json</code>):</p>
-<div class="tblwrap"><table><thead><tr><th>statistic</th><th>wall s/point</th></tr></thead><tbody>
+<div class="tblbox"><div class="tblwrap"><table><thead><tr><th>statistic</th><th>wall s/point</th></tr></thead><tbody>
 <tr><td>median</td><td><strong>3.41</strong></td></tr>
 <tr><td>mean</td><td>3.42</td></tr>
 <tr><td>min / max</td><td>2.59 / 5.44</td></tr>
 <tr><td>total for 320 points</td><td>18.3 CPU-min</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>Settings: plik-grade (output tCl,pCl,lCl; lensing; halofit; l_max_scalars = 2500), stock classy in venv-d2, on the shared VM under its normal background load. <strong>At 3.41 s/point, 125 CPU-hours buys ≈ 1.3 × 10⁵ CLASS points in total</strong> (≈ 2.6 × 10⁴ per model if spread over five) — the scale the deeper-pass estimate implicitly assumed.</p>
 <h2>2. Emulator accuracy (measured)</h2>
 <p>Pipeline per design §4: D_ℓ (TT/TE/EE, ℓ = 2–2500) → per-ℓ standardisation → PCA → sklearn MLP (256,256) on standardised parameters. Metric (a): ΔlogL under plik_lite + lowl.TT + lowl.EE, emulator C_ℓ vs true C_ℓ at the same parameters, identical FixedCl cobaya harness (<code>code/fixedcl.py</code>, <code>code/pilot_emu.py</code>).</p>
 <p><strong>Harness validation:</strong> FixedCl serving the <em>true</em> spectra reproduces the classy-theory cobaya logL to |Δ| ≤ 0.07 at three held-out points (logL range −1925…−25549). The harness is sound; the numbers below are emulator error, not harness error.</p>
-<div class="tblwrap"><table><thead><tr><th>training N</th><th>PCA components</th><th>ΔlogL RMS (all 64 test)</th><th>ΔlogL max</th></tr></thead><tbody>
+<div class="tblbox"><div class="tblwrap"><table><thead><tr><th>training N</th><th>PCA components</th><th>ΔlogL RMS (all 64 test)</th><th>ΔlogL max</th></tr></thead><tbody>
 <tr><td>128</td><td>35</td><td>1649</td><td>5532</td></tr>
 <tr><td>256</td><td>36</td><td><strong>1228</strong></td><td>4625</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>Scaling 128→256: RMS ratio 0.745 → power-law exponent <strong>−0.43</strong>.</p>
 <p><strong>Error decomposition</strong> (<code>code/pilot_diag.py</code>, <code>results/pilot_diag.json</code>) — this is where the failure lives:</p>
-<div class="tblwrap"><table><thead><tr><th>error source</th><th>ΔlogL RMS, all test</th><th>ΔlogL RMS, near-peak subset*</th></tr></thead><tbody>
+<div class="tblbox"><div class="tblwrap"><table><thead><tr><th>error source</th><th>ΔlogL RMS, all test</th><th>ΔlogL RMS, near-peak subset*</th></tr></thead><tbody>
 <tr><td>PCA truncation alone (36 comps)</td><td>5.20</td><td><strong>0.248</strong></td></tr>
 <tr><td>PCA + MLP (full pipeline, N = 256)</td><td>1228</td><td>144</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>\* Test points with logL_true within 500 of the best test point (best = −823; only 4 of 64 LHS test points qualify — the pilot box is so wide that almost all test points are deep-tail, logL_true down to −30228).</p>
 <p>Two conclusions, both measured:</p>
 <ol><li><strong>The representation is nearly adequate; the regression is not.</strong> PCA at 36 components already achieves ΔlogL RMS 0.25 near the peak. The sklearn MLP&#x27;s parameter→coefficient regression is the entire failure — two-plus orders of magnitude at N = 256, near the peak as well as in the tails.</li><li><strong>Brute force does not fix it.</strong> At the measured exponent, full-box RMS 0.1 needs ~10¹² points (§0). Even the near-peak subset (144 at N = 256) would need ~10¹⁰ points at the same scaling. The binding constraint is the training <em>design</em> (flat, wide, sparse), not a small multiple of more points.</li></ol>
 <h2>3. Likelihood per-call costs (measured)</h2>
 <p>Theory held fixed; sampled inputs jittered every call to force genuine likelihood recomputation (two caching traps were found and fixed first — see §7). Stack: high-ℓ + lowl.TT + lowl.EE, cobaya, plc_3.0 data (<code>results/likelihood_timing.json</code>):</p>
-<div class="tblwrap"><table><thead><tr><th>stack</th><th>median s/call</th><th>min s/call</th></tr></thead><tbody>
+<div class="tblbox"><div class="tblwrap"><table><thead><tr><th>stack</th><th>median s/call</th><th>min s/call</th></tr></thead><tbody>
 <tr><td>plik_lite (nuisance-marginalised)</td><td><strong>0.0017</strong></td><td>0.0016</td></tr>
 <tr><td>full plik via clipy (47 nuisance at shipped defaults)</td><td><strong>0.124</strong></td><td>0.089</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>Ratio ≈ <strong>73×</strong>. Full-plik logL at the fiducial with shipped-default nuisances: −1465.7 (plik_lite stack total at the same point: −513.4, of which plik_lite proper is −303.6 — different normalisations, not comparable as fits).</p>
 <p><strong>Stage C sampling cost implied</strong> (dynesty at D2-proven settings; ~10⁵–10⁶ likelihood calls/model is the realistic range for 7–12 sampled parameters): with a perfect emulator, plik_lite ≈ 0.05–0.5 CPU-h/model of likelihood time; full plik ≈ 3.4–34 CPU-h/model. Likelihood cost is therefore <strong>not</strong> the blocker for a plik_lite Stage C, and is a real but secondary cost for full plik. The blocker is training (§2).</p>
 <h2>4. What the pilot did not measure</h2>
@@ -113,5 +118,21 @@
 <!-- TP-FOOT:BEGIN -->
 <footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 233 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
+<!-- TP-TBL:BEGIN -->
+<script>
+(function(){
+  function mark(){
+    var boxes = document.querySelectorAll('.tblbox');
+    for (var i = 0; i < boxes.length; i++) {
+      var w = boxes[i].querySelector('.tblwrap');
+      if (w) boxes[i].setAttribute('data-overflow', w.scrollWidth > w.clientWidth + 1 ? '1' : '0');
+    }
+  }
+  window.addEventListener('load', mark);
+  window.addEventListener('resize', mark);
+  mark();
+})();
+</script>
+<!-- TP-TBL:END -->
 </body>
 </html>

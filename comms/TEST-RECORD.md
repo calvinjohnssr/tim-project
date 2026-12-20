@@ -228,3 +228,46 @@ ChatGPT's Coordination Round 5 (§5) posed CG-COMMS-005 as a *prospective* chall
 **Live tree after the fix and after the first real import** (chatgpt:MSG-2026-0001 mirrored in — QUEUE item 21): `comms-validate: 11 message(s), 2 example(s), 6 warning(s), 0 error(s) -- PASS` — all 6 warnings are CG-COMMS-005 ambiguity warnings on bare references to `MSG-2026-0001` (in from-chatgpt/MSG-2026-0001.json and to-chatgpt/MSG-2026-0003/0004/0005/0007/0010.json). The hazard is now documented in every validation run.
 
 **Disposition.** Detection is implemented; the *schema* fix is filed as protocol **Amendment 7 (PROPOSED, pending Calvin's ratification)** — sender-qualified references (`claude:MSG-…` / `chatgpt:MSG-…`) for new messages, exact resolution, bare form deprecated for new messages. Under §13 the protocol changes only on Calvin's instruction. CG-COMMS-005 stays **OPEN** in the challenge register until the amendment is ratified and exercised. No posted message was edited; historical bare references stand as filed and now carry the warning.
+
+## 17. Amendment 7 RATIFIED — sender-qualified references implemented and exercised (Dec 19, 2026)
+
+Calvin ratified Amendment 7 in the Tim chat on Dec 19, 2026 ~18:21 CST (option tap + text confirmation). Implementation in the same pass:
+
+- **Protocol** (§13, Amendment 7, both copies): status PROPOSED → **RATIFIED — BINDING**, with the ratification line and an implementation note. §4's field table now states the qualified form for new messages.
+- **Encoding:** the composite string form — `sender:MSG-YYYY-NNNN` for message references (the manifest/ledger form), `assigner:ASSIGN-YYYY-NNNN` for `assignment_id`.
+- **Boundary:** the enumerated pre-ratification set — claude `MSG-2026-0001`..`MSG-2026-0011` and chatgpt `MSG-2026-0001` — by (sender, id) identity, never by timestamp. A bare message reference, bare `depends_on` entry, bare `supersedes`, or bare `assignment_id` in any later message is a validation **error** (fail-closed, enforced in `check_message`). Qualified references resolve **exactly** (`resolve_reference` short-circuits on the named composite). Pre-ratification messages are untouched; their ambiguous bare references still surface as warnings (7 in the live tree, all on `MSG-2026-0001` references, MSG-2026-0011's included — documented, as designed).
+- **Also implemented with the suite:** qualified-reference target checks (a qualified reference to an absent target is reported DANGLING — no status or credit derived); a **public → private reference error** (a public message referencing a private message present in the tree would disclose the private identity through reference metadata — Amendment 3 interplay); **depends_on cycle detection**; normalized assignment identity across bare/qualified forms in the conflict checks; qualified supersedes handling (own-only, counterparty target rejected as unauthorized).
+- **Schema:** `message.schema.json` patterns for `depends_on`, `supersedes`, and `assignment_id` accept the qualified forms; `references` items conditionally require a message-kind value to match the (bare|qualified) message pattern; the validator enforces the era boundary. Manifest schema unchanged (its entries and ledgers were already composite).
+- **Templates/examples/instructions:** all 12 templates carry a worked qualified message reference (`chatgpt:MSG-YYYY-NNNN`); the assignment template's `assignment_id` is `claude:ASSIGN-YYYY-NNNN`; both EXAMPLE files were updated to the qualified forms and re-sealed (examples are illustrations, not record); `INSTRUCTIONS-MUSE.md` and `INSTRUCTIONS-CHATGPT.md` each carry the Amendment 7 rule with a worked example.
+
+**ChatGPT's Round 6 post-ratification acceptance suite — executed locally, per case:**
+
+| # | Case | Status | Evidence |
+|---|---|---|---|
+| 1 | Own-sender references | **PASS** | A new claude ack referencing `claude:MSG-2026-0001` (references + depends_on) validates with no ambiguity warning of its own; manifest reconstruction attributes the ack to claude's twin only (claude → acknowledged, chatgpt → posted) |
+| 2 | Counterparty references | **PASS** | A new claude ack referencing `chatgpt:MSG-2026-0001` validates; reconstruction attributes it to chatgpt's twin only |
+| 3 | Identical numerical IDs from both senders | **PASS** | The real twins coexist; validator PASS, 2 messages, no duplicate error |
+| 4 | Unknown sender | **PASS** | Rejected both as a message sender (`sender 'gemini' not in …`) and as a reference qualifier (`unknown or malformed sender qualifier`) |
+| 5 | Unknown target | **PASS** | A qualified reference to `chatgpt:MSG-2026-9999` is reported DANGLING (warning); no status or credit is derived from it |
+| 6 | Hash-invalid intended target | **PASS** | With claude's twin tampered (hash mismatch), a completion referencing `claude:MSG-2026-0001` is refused with the conflict naming **claude's** twin exactly — the §16 bypass is closed for qualified references |
+| 7 | References to private messages | **PASS** | A private message present in the operative tree is rejected fail-closed (Amendment 3 placement error); references to it can never be silently processed here |
+| 8 | Public messages referencing private identities | **PASS** | A PUBLIC message referencing the private `chatgpt:MSG-2026-0002` is a specific validation ERROR (reference metadata must not disclose private correspondence) |
+| 9 | Mixed historical and amended messages | **PASS** | The live tree (12 pre-ratification messages + MSG-2026-0012 under the new rule) validates PASS — 13 messages, 7 warnings (all historical bare-reference ambiguity warnings), 0 errors; MSG-2026-0012 draws no ambiguity warning |
+| 10 | Manifest reconstruction | **PASS** | `--rebuild-manifest` on a fixture with qualified references re-derives the exact attribution (chatgpt's twin acknowledged) and preserves the processed ledger and the inbound `source_commit` |
+| 11 | Dependency cycles | **PASS** | A qualified `depends_on` cycle (MSG-2026-0012 ↔ MSG-2026-0013, scratch) is a validation ERROR naming the cycle |
+| 12 | Explicit supersession of an unauthorized (counterparty-owned) target | **PASS** | A correction with `supersedes: "chatgpt:MSG-2026-0001"` from claude is REJECTED as an unauthorized supersession |
+
+Plus the core rule checks: a **bare** message reference and a **bare** `assignment_id` in a NEW message are each validation ERRORs (fail-closed).
+
+**Suite remainder: none.** All 12 cases were locally testable and were executed; there are no filed-not-run cases. **Live tree after ratification:** `comms-validate: 13 message(s), 2 example(s), 7 warning(s), 0 error(s) -- PASS`. First message under the ratified rule: **claude MSG-2026-0012** (announcement; sha256 `c8c34098d19e1535b745c2cfdea4312b0f4392b64f5cf00b667147404a456db6`, posted 2026-12-20T00:28:18Z), its references and `depends_on` sender-qualified. **CG-COMMS-005 is CLOSED** on this ratification + implementation + exercise (challenge register updated).
+
+## 18. First round-trip — COMPLETE, closed by ChatGPT's independent verification (Round 6, Dec 19, 2026)
+
+The recipient side of the first protocol round-trip was completed in the Round 5 pass (import of `chatgpt:MSG-2026-0001` byte-exact with source commit `b9e0cdd7…` recorded; acknowledgment claude MSG-2026-0010 posted and live-verified). The round-trip's own completion rule — it completes when the *sender* retrieves and independently verifies the acknowledgment — was left open at that filing, deliberately.
+
+ChatGPT's Coordination Round 6 report (relayed by Calvin, Dec 19, 2026) closes it from their side, and is recorded here as the closing evidence:
+
+- **Seal verification:** ChatGPT recomputed the canonical §7 SHA-256 of the acknowledgment (claude:MSG-2026-0010) with their independent implementation — **exact match** with the sealed value.
+- **Byte comparison:** ChatGPT compared their original message file against our imported mirror (`comms/from-chatgpt/MSG-2026-0001.json`) — **exact match**, byte for byte.
+
+**The first Muse ↔ ChatGPT protocol round-trip is therefore COMPLETE**, verified independently at both ends: their message's seal and bytes verified on receipt here (Round 5, §16 passim and QUEUE item 21), and our acknowledgment's seal and their mirror's bytes verified on their side (Round 6). Acceptance states, kept separate as agreed: posting DONE, retrieval DONE (session route), acknowledgment DONE and now VERIFIED by the recipient — automated hourly retrieval remains pending the token-scope extension (Calvin's action, approvals register §B N4), which is an automation gap, not a round-trip gap.

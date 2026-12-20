@@ -26,10 +26,11 @@ pre{font-family:ui-monospace,Menlo,Consolas,monospace;background:#05070f;border:
 blockquote{border-left:3px solid #2f7fb3;margin:1rem 0;padding:.2rem 0 .2rem 1.1rem;color:var(--mut)}
 hr{border:none;border-top:1px solid var(--line-soft);margin:1.6rem 0}
 img,svg{max-width:100%;height:auto}
-@media (max-width:640px){body{padding:1.3rem .95rem 2.6rem}h1{font-size:1.35rem}h2{font-size:1.16rem}table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}}
-@media print{body{background:#fff;color:#111;max-width:none}h1,h2,h3,h4,strong,b{color:#111}table{background:#fff}th{background:#f2f2f2;color:#111}th,td{border-color:#ccc}a{color:#20509e}}
-.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:.7rem 0 1.2rem;border:1px solid var(--line);border-radius:8px;background:var(--surface);background-image:linear-gradient(90deg, var(--surface) 25%, rgba(14,22,38,0)),linear-gradient(-90deg, var(--surface) 25%, rgba(14,22,38,0)),radial-gradient(farthest-side at 0 50%, rgba(0,0,0,.5), rgba(0,0,0,0)),radial-gradient(farthest-side at 100% 50%, rgba(0,0,0,.5), rgba(0,0,0,0));background-repeat:no-repeat;background-size:44px 100%,44px 100%,16px 100%,16px 100%;background-position:0 0,100% 0,0 0,100% 0;background-attachment:local,local,scroll,scroll;scrollbar-width:thin;scrollbar-color:#2f7fb3 #13203a}.tblwrap::-webkit-scrollbar{height:10px}.tblwrap::-webkit-scrollbar-track{background:#13203a}.tblwrap::-webkit-scrollbar-thumb{background:#2f7fb3;border-radius:5px}.tblwrap>table{margin:0;border:0;border-radius:0}
+@media (max-width:640px){body{padding:1.3rem .95rem 2.6rem}h1{font-size:1.35rem}h2{font-size:1.16rem}table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}.tblwrap>table{display:table;overflow-x:visible;max-width:none}html:not(.js) .tblbox::after{opacity:1}html:not(.js) .tblhint{display:block}.tblbox[data-overflow="1"] + .tblhint{display:block}}
+@media print{body{background:#fff;color:#111;max-width:none}h1,h2,h3,h4,strong,b{color:#111}table{background:#fff}th{background:#f2f2f2;color:#111}th,td{border-color:#ccc}a{color:#20509e}.tblbox::after{display:none}}
+.tblcap{font-family:var(--sans);font-size:.88rem;color:var(--mut);text-align:left;margin:.7rem 0 .3rem;line-height:1.45}.tblcap + .tblbox{margin-top:0}.tblbox{position:relative;margin:.7rem 0 1.2rem}.tblbox::after{content:"";position:absolute;top:0;right:0;bottom:0;width:46px;pointer-events:none;border-radius:0 8px 8px 0;background:linear-gradient(90deg, rgba(14,22,38,0), rgba(14,22,38,.94) 80%);opacity:0;transition:opacity .15s ease}.tblbox[data-overflow="1"]::after{opacity:1}.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:0;border:1px solid var(--line);border-radius:8px;background:var(--surface);scrollbar-width:auto;scrollbar-color:#63b9de #13203a}.tblwrap::-webkit-scrollbar{height:12px}.tblwrap::-webkit-scrollbar-track{background:#13203a;border-radius:0 0 8px 8px}.tblwrap::-webkit-scrollbar-thumb{background:#63b9de;border-radius:6px;border:2px solid #13203a}.tblwrap>table{margin:0;border:0;border-radius:0}.tblhint{display:none;font-family:var(--sans);font-size:.8rem;color:var(--faint);margin:.3rem 0 .9rem}
 </style>
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <!-- TP-NAV:BEGIN -->
@@ -111,12 +112,13 @@ img,svg{max-width:100%;height:auto}
 </ul>
 
 <h2>4. Headline numbers</h2>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead><tr><th>Number</th><th>Meaning</th></tr></thead>
 <tbody>
 <tr><td>+6.33 / +6.31</td><td>D2 evidence gate: FW-E / FW-M Δln Z vs ΛCDM (compressed dataset) — the registered kill condition (Δln Z &lt; 0) did NOT occur</td></tr><tr><td>+0.22 / +0.21</td><td>FW-E / FW-M Δln Z vs CPL — a statistical tie with a plain CPL dark-energy fluid</td></tr><tr><td>−1.53 ± 0.21</td><td>MF-1 (the project&#x27;s own model) Δln Z vs ΛCDM — CORRECTED Dec 18, 2026 (Rule 20): the filed −1.70 was computed with r_d inflated ≈5.2% at the MAP by a baryon-density defect in MF-1&#x27;s own code (medium.py&#x27;s omega_m_early_eff; found by ChatGPT&#x27;s V-001 audit); the corrected Stage-5 re-run gives lnZ = −39.873 ± 0.151, ΔlnZ = −1.53 ± 0.21 — the defect was on net slightly hurting MF-1; P-25 CONFIRMED again</td></tr><tr><td>+61.9</td><td>FW-E Planck penalty at its fiducial point (Δχ², point evaluation) — the full-Planck evidence is still outstanding</td></tr><tr><td>D3 RUNNING</td><td>Full-Planck evidence for ΛCDM, CPL, FW-E, FW-M, MF-1 — the named remainder, now in progress (Stage B — Alt A+B)</td></tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 
 <h2>5. D3 status (in progress — Stage A results filed, no evidence numbers yet)</h2>
 <p><b>State:</b> RUNNING — Stage B — scout / posterior-focused training (Alt A + B adopted Dec 17, 2026, 18:10 CST)</p>
@@ -387,7 +389,7 @@ img,svg{max-width:100%;height:auto}
 
 
 <h2>7. Master claim ledger (73 claims)</h2>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead><tr><th>#</th><th>Sector</th><th>Claim</th><th>Status</th><th>Proof / location</th></tr></thead>
 <tbody>
 <tr data-status="holds"><td>L-01</td><td>Gravity sector — structure and stability</td><td>The action is Horndeski with 2 tensor + 1 scalar DOF, no Ostrogradsky ghost</td><td class="st-holds">HOLDS (structure)</td><td>Model v1 §2.1; Model v2 §2.1</td></tr>
@@ -464,10 +466,11 @@ img,svg{max-width:100%;height:auto}
 <tr data-status="closed"><td>L-72</td><td>Philosophy claims (Rule 32 mapping — phd2-11, deeper-pass §8)</td><td>The CMB is produced in place (forming/decaying where pressure is highest), not a cooling leftover</td><td class="st-closed">CLOSED — FALSIFIED as stated: FIRAS blackbody to ~50 ppm (T = 2.72548 ± 0.00057 K), distortion bounds |μ| ≲ 9×10⁻⁵, |y| ≲ 1.5×10⁻⁵, T(z) = T₀(1+z) confirmed, light elements, acoustic peaks; the steady-state and quasi-steady-state fates are documented. Residue: creation-pressure formalism usable only as bounded late-time phenomenology</td><td>phd2-11; deeper-pass §8</td></tr>
 <tr data-status="closed"><td>L-73</td><td>Philosophy claims (Rule 32 mapping — phd2-11, deeper-pass §8)</td><td>The Big Bang was two extremely large black holes passing mass; our universe is one spot along the stream</td><td class="st-closed">CLOSED — no literature, no mechanism, isotropy-fatal (10⁻⁵). Nearest relative (one-hole black-hole cosmology: Pathria 1972 → Popławski torsion bounce → Gaztañaga et al. PRD 2025) is itself unevidenced, and its distinguishing small-positive-curvature prediction is not favored by current data. SMBH binaries are real (2023 PTA nanohertz background) but are accretion astrophysics, not cosmology</td><td>phd2-11; deeper-pass §8</td></tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 
 <h2>8. Registered predictions ledger</h2>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead><tr><th>ID</th><th>Prediction</th><th>Registered content</th><th>Status / score</th></tr></thead>
 <tbody>
 <tr><td>P-01</td><td>Expansion ledger, Algorithm v1 vintage</td><td>D_C(z=5)/(c/H₀): ΛCDM 1.786, CPL 1.795, Tim v11.4 1.801; ages 13.79/13.80/13.86 Gyr; H(5)/H₀ 8.29/8.20/8.10. Plus: w(z) never crosses −1 (Tim/project class) vs CPL crossing at z ≈ 0.4.</td><td>UNSCORED — no z = 5 distance measurement exists yet (Euclid/DESI-full era)</td></tr>
@@ -500,11 +503,12 @@ img,svg{max-width:100%;height:auto}
 <tr><td>D3-P2</td><td>D3: pilot emulator accuracy scaling</td><td>A PCA+MLP emulator trained on 256 ΛCDM points reaches held-out |ΔlogL| RMS in 1–10 (not yet evidence-grade); evidence-grade training size lands in 10⁴–10⁵ points per model.</td><td>FAILED (scored Dec 17, 2026) — measured ΔlogL RMS 1228 at N = 256, two orders above the 1–10 band; the exponent clause survives (−0.43) and extrapolates to ~10¹² points/model for full-box RMS 0.1, not 10⁴–10⁵</td></tr>
 <tr><td>D3-P3</td><td>D3: full-plik per-call cost</td><td>Full plik via the installed clipy costs ≥ 0.5 s per call, making sampled-nuisance full plik the dominant Stage C cost: ≥ 15 CPU-hours/model of pure likelihood time even with a perfect emulator.</td><td>FAILED as registered, with surviving clauses (scored Dec 17, 2026) — measured full plik 0.124 s/call, ~4× below the ≥ 0.5 s headline; ratio clause survives (73× ≥ 30×; plik_lite 0.0017 s/call); the ≥ 15 CPU-h/model clause survives only at 10⁶ calls (~34 CPU-h)</td></tr><tr><td>D3-P4</td><td>D3: focused-design gate (Alt A)</td><td>For ΛCDM, an emulator trained on N ≤ 30,000 posterior-focused points (5σ ellipsoid) passes the gate: held-out focused ΔlogL RMS ≤ 0.1.</td><td>UNSCORED (registered Dec 17, 2026, ~18:12 CST, frozen under P8 after the Alt A adoption) — scored when the ΛCDM Stage B validation result is filed</td></tr><tr><td>D3-P5</td><td>D3: containment (Alt A)</td><td>For every model that receives an evidence number, ≥ 99% of its dynesty posterior mass lies inside its validated ellipsoid.</td><td>UNSCORED (registered Dec 17, 2026, ~18:12 CST) — scored when the Stage C per-model cards are filed</td></tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 
 <h2>9. Model comparison</h2>
 <p>Growth numbers at the D2 fiducial point (h = 0.674, ω_b = 0.02236, ω_A,CMB = 0.11944). Evidences are Bayesian ln Z on the compressed dataset (DESI DR2 BAO + Pantheon+ compressed + RSD fσ₈ + S₈ Gaussians), dynesty primary. Planck column is a point evaluation at fiducial parameters, NOT an evidence — the full-Planck evidence is D3, running now.</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead><tr><th>Model</th><th>σ₈</th><th>S₈</th><th>fσ₈ (z = 0.38/0.51/0.61/0.70)</th><th>ln Z</th><th>Δln Z vs ΛCDM</th><th>Δln Z vs CPL</th><th>Planck status</th></tr></thead>
 <tbody>
 <tr><td><b>ΛCDM</b><br><span class="small">The standard model of cosmology — the baseline everything is scored against.</span></td>
@@ -523,7 +527,8 @@ img,svg{max-width:100%;height:auto}
 <td>0.722 (window-integrated; P3 correction Dec 18, 2026 — filed proxy was 0.789)</td><td>0.740 (P3-corrected fiducial); 0.800 (stack fit)</td><td>0.416 / 0.416 / 0.412 / 0.407 (P3-corrected)</td>
 <td>−39.873 ± 0.151 — CORRECTED Dec 18, 2026 (the filed −40.042 ± 0.152 was computed with an r_d defect in MF-1&#x27;s own code, found by ChatGPT&#x27;s V-001 audit; Rule 20 correction: own-model/correction-mf1-p25.md)</td><td>−1.53 ± 0.21 (corrected)</td><td>−7.64 ± 0.22 (corrected)</td><td>χ² = 1006.52 vs ΛCDM reference 1026.86 (Δχ² ≈ −20) at log₁₀n = 6 — no Planck penalty on the point evaluation; full-Planck evidence outstanding (D3)</td></tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>For reference, the data these are scored against: S₈ = 0.789 ± 0.012 (DES Y6), 0.815 ± 0.019 (KiDS-Legacy), 0.805 ± 0.018 (HSC Y3), 0.832 ± 0.013 (Planck); RSD fσ₈ = 0.497 ± 0.045, 0.458 ± 0.038, 0.436 ± 0.034, 0.473 ± 0.041 at z = 0.38/0.51/0.61/0.70.</p>
 
 <h2>10. Corrections ledgers</h2>
@@ -543,7 +548,7 @@ img,svg{max-width:100%;height:auto}
 <article class="corr"><h4>C-13 — The corrections V4 carries (Dec 16, 2026)</h4><p>(a) The repair&#x27;s &#x27;Cassini-safe by ~8×&#x27; framing is WITHDRAWN (it applied the wrong geometry&#x27;s value). (b) The repair&#x27;s proton-lifetime floor τ_p ≳ 10⁵⁰ yr is superseded by the Planck-suppressed dim-6 floor ~1.9×10⁴⁵ yr. (c) The spectral-selection route, carried as open in Model v2 and the repair, is PROVED impossible as a spectral principle (claim L-40) and printed as closed in V4. (d) The birefringence band&#x27;s excursion-convention inconsistency is disclosed in V4 §2.6.</p></article>
 <article class="corr"><h4>C-14 — SMBH drag phrasing (logged in the bible consolidation)</h4><p>A parallel report attributed a &#x27;rounding slip&#x27; to Tim over the 0.01 pc drag factor; the verified chain value 4.013×10⁻⁶ rounds to 4.01, so the handbook&#x27;s 4.02 is itself the rounded-up figure and our phrasing misattributes the slip. Impact: none. Status: logged; no send owed.</p></article>
 <h3>10.2 Fixes demanded of Tim's v19.5, status in v21.3 (1 applied, 2 partly, rest not applied; fix 3 withdrawn by us)</h3>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead><tr><th>#</th><th>Fix demanded</th><th>Status</th></tr></thead>
 <tbody>
 <tr><td>1</td><td>Correct b₃^eff to −7.994 (and b₁^eff to 3.5595), or publish the threshold corrections bridging 7.94 → 8.47</td><td>APPLIED — by the second route in v21.3: two-stage RGE with stated threshold corrections reproduces (59.008, 29.571, 8.467)</td></tr>
@@ -556,9 +561,10 @@ img,svg{max-width:100%;height:auto}
 <tr><td>8</td><td>Relabel ω_A,stiff honestly as a CDM-equivalent component, or show one differing observable and register it</td><td>NOT APPLIED — the stiff component still occupies the CDM slot in code</td></tr>
 <tr><td>9</td><td>Show the DESI per-bin χ² table for the handbook&#x27;s actual H(z)</td><td>NOT APPLIED — χ² = 11.76 still printed with no per-bin table; the handbook contradicts itself on 7 bins vs 13 observables</td></tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <h3>10.3 The v3 H-ledger: Tim's errors in the v21.9 abstract, each with its exact fix</h3>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead><tr><th>ID</th><th>Error</th></tr></thead>
 <tbody>
 <tr><td>H-1</td><td>ε_CP^max mislabeled by exactly 1,000× (printed 3.88×10⁻⁶; true max 3.878×10⁻³).</td></tr>
@@ -579,7 +585,8 @@ img,svg{max-width:100%;height:auto}
 <tr><td>H-16</td><td>SPARC PASS with no fit.</td></tr>
 <tr><td>H-17</td><td>m_H adopted, not computed (the citation itself is fine — see O-1).</td></tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 
 <h2>11. Accuracy notes for anyone quoting this record</h2>
 <ul>
@@ -594,7 +601,7 @@ img,svg{max-width:100%;height:auto}
 <h2>Markdown source library — the ai/ folder</h2>
 <p>The Markdown sources of the whole project live in the <a href="ai/README.md">ai/</a> folder: <span data-stat="ai_files">233</span> files — every fact-check report, every model (including MF-1), the full reference library, the D2 and D3 run records, and Tim&#x27;s own documents exactly as received (.txt / .md / .tex), each indexed with its author, date and project status. Start at <a href="ai/README.md">ai/README.md</a>; the same index as structured data, with SHA-256 hashes, is <a href="ai/manifest.json">ai/manifest.json</a>. Internal operations files (project rules, queue, run logs, email drafts) are not published there.</p>
 <p>The project&#x27;s own code — the D3 chain, the D2 growth run, MF-1&#x27;s machinery, Algorithm v2 and every audit recomputation script — lives in the <a href="code/README.md">code/</a> section, indexed the same way: what each file is, what it produced, and its status. A Codespaces devcontainer sits at the repository root, mirroring the layout of the independent ChatGPT research repo, whose grading against this record is filed as the <a href="ai/reference/chatgpt-research-crosswalk.md">cross-walk</a>.</p>
-<div class="tblwrap"><table><tr><th>Date</th><th>Document</th><th>Author</th><th>Status</th><th>Full text</th><th>Original file</th></tr>
+<div class="tblbox"><div class="tblwrap"><table><tr><th>Date</th><th>Document</th><th>Author</th><th>Status</th><th>Full text</th><th>Original file</th></tr>
 <tr><td>2026-12-11</td><td>Fact-Check: Version 7.5 — full report (Muse)</td><td>Muse</td><td>Operative</td><td><a href="docs/claude-v75-report.html">docs/claude-v75-report.html</a></td><td><a href="docs/files/claude-v75-report.pdf">download (PDF)</a></td></tr>
 <tr><td>2026-12-11</td><td>Version 7.6 — the repaired model (Muse)</td><td>Muse</td><td>Operative</td><td><a href="docs/claude-v76-repair.html">docs/claude-v76-repair.html</a></td><td><a href="docs/files/claude-v76-repair.pdf">download (PDF)</a></td></tr>
 <tr><td>2026-12-11</td><td>Superfluid Knot Model — Version 7.5 (Tim&#x27;s paper, as received)</td><td>Tim</td><td>Superseded</td><td><a href="docs/tim-v75-paper.html">docs/tim-v75-paper.html</a></td><td><a href="docs/files/tim-v75-paper.txt">download (TXT)</a></td></tr>
@@ -669,9 +676,26 @@ img,svg{max-width:100%;height:auto}
 <tr><td>2026-12-18</td><td>Boltzmann Test Run — the UDO-EFT v2.0 Package, Executed (Muse)</td><td>Muse</td><td>Operative</td><td><a href="docs/claude-boltzmann-report.html">docs/claude-boltzmann-report.html</a></td><td><a href="docs/files/claude-boltzmann-report.pdf">download (PDF)</a></td></tr>
 <tr><td>2026-12-18</td><td>Audit Reply — Tim&#x27;s Five Items Answered in Full (Muse)</td><td>Muse</td><td>Operative</td><td><a href="docs/claude-audit-reply.html">docs/claude-audit-reply.html</a></td><td><a href="docs/files/claude-audit-reply.pdf">download (PDF)</a></td></tr>
 <tr><td>2026-12-18</td><td>Combined Audit — Our Record vs the ChatGPT Research Record (Muse)</td><td>Muse</td><td>Operative</td><td><a href="docs/claude-audit-combined.html">docs/claude-audit-combined.html</a></td><td><a href="docs/files/claude-audit-combined.pdf">download (PDF)</a></td></tr>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <!-- TP-FOOT:BEGIN -->
 <footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 233 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="index.html">Home</a> · <a href="dashboard.html">Dashboard</a> · <a href="search.html">Search</a> · <a href="explore.html">Explore</a> · <a href="models.html">Models</a> · <a href="reproduce.html">Reproduce</a> · <a href="glossary.html">Glossary</a> · <a href="docs.html">Documents</a> · <a href="ai.html">AI library</a> · <a href="code/README.md">Code space</a> · <a href="digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
+<!-- TP-TBL:BEGIN -->
+<script>
+(function(){
+  function mark(){
+    var boxes = document.querySelectorAll('.tblbox');
+    for (var i = 0; i < boxes.length; i++) {
+      var w = boxes[i].querySelector('.tblwrap');
+      if (w) boxes[i].setAttribute('data-overflow', w.scrollWidth > w.clientWidth + 1 ? '1' : '0');
+    }
+  }
+  window.addEventListener('load', mark);
+  window.addEventListener('resize', mark);
+  mark();
+})();
+</script>
+<!-- TP-TBL:END -->
 </body>
 </html>

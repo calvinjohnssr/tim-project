@@ -63,3 +63,37 @@ The visual pass could not reach the ai.html §§7–9 tables (claims, prediction
 A **narrow-width re-inspection by the parent browser session** remains the closing step for every fix above: the fixes are verified in code and by content checks on both hosts after shipping, but per CG-DT10 the redesign is **not** called fully verified until the rendered re-inspection passes. Wide-width rendering remains uninspected and unclaimed.
 
 *Filed Dec 19, 2026. Fixes shipped through the Round 1 build pipeline the same day; ship identifiers in the design-change register's execution record and QUEUE item 20.*
+
+---
+
+## Re-inspection — Dec 19, 2026, 18:02–18:06 CST (parent browser session, narrow 540 px)
+
+The parent session re-inspected the shipped fixes at 540 px. **Confirmed fixed, do not touch:** the Δln Z chart labels; the S₈ chart and table (values verified exact against the record: 0.789 / 0.815 / 0.805 / 0.832, MF-1 0.800 stack fit / 0.740 fiducial); the search filter grid (D-6); the glossary alignment (D-7); Home and Models clean. **Two items still defective**, carried into a second fix pass as F-1 and F-2:
+
+### F-1 (was D-5) — the search page's blue block survived
+
+A solid bright-blue block still occupied the top-right corner of the Search page only (not Home, Dashboard, Glossary, or Models): roughly x = 360–540 of 540, from the top down to ~140 px, overlapping the nav bar's right end and extending below it, curved bottom edge. The first pass's removal of the `header.site` ring layer at ≤ 640 px was therefore not the element that renders, or not the only one.
+
+**Second-pass diagnosis (from the source, exhaustively).** `search.html` contains **no page-specific decorative element at all**: no inline SVG, no positioned element, no inline header or body background; its head and header markup are byte-identical to the clean `dashboard.html` apart from the title/description, the active nav marker, and the D-6 filter CSS. The **only** decorative shape anchored at the top-right anywhere in the design system is the `header.site` background's SVG ring layer in `theme.css` — the element the first pass removed only inside the ≤ 640 px media query. The shipped tree renders Search clean at 540 px in two local engines available to the fix pass (WeasyPrint 70 and Chromium 161 headless, JavaScript on and off), so the block the re-inspection saw is that same ring layer reaching the device browser by a path the media-query removal did not cover. The consistent explanation is a pre-fix cached rendering of the Search page in the inspecting browser — Search was the page inspected first in round 1, before the fix shipped, and every page re-inspected fresh in round 2 rendered clean under the same served stylesheet (a cached copy of the page's HTML alone cannot produce the block, because the ring lives in the shared `theme.css`, not in the page). This mechanism is recorded as the consistent explanation, not as a directly observed fact: the fix pass cannot inspect the device browser's cache.
+
+**Fix.** The ring layer is removed from the `header.site` background **at all widths** (base rule in `theme.css`), and the now-redundant ≤ 640 px background override is deleted. No combination of cached page + fresh stylesheet can paint it, and nothing decorative sits over the header corner at any width; the star field and gradient remain. Verified by grep: `theme.css` no longer contains the ring SVG data-URI anywhere, and no other page ever carried the layer (it was a single shared rule). `ai.html` does not use `header.site` and is unaffected.
+
+### F-2 (was D-1/D-2) — table scroll cue insufficient; captions trapped
+
+The `.tblwrap` tables did scroll and a thin dark scrollbar strip existed at each container's bottom, but at first view there was **no obvious cue** — the background-attachment scroll-shadow did not visibly render, and the scrollbar thumb was tiny and dark-on-dark at the bottom of tall tables. And the core miss: the table **captions were inside the scrolling container**, so the captions themselves rendered cut mid-word ("generated from d3/run-reco…", "read from the filed result files at").
+
+**Fixes (site-wide, all 93 HTML pages — root pages, docs/ viewers, and ai.html's inline styles):**
+
+- **(a) Captions out.** Every `<caption>` inside a wrapped table (11 in the tree: Dashboard 3, Explore 4, Glossary 4) is moved out of the table and re-emitted as a `<p class="tblcap">` block directly above the wrapper — a normal wrapping block of text. Verified in code: zero captions remain inside any table; in a local Chromium render at 540 px each caption's scroll width equals its rendered width (wraps, never cut).
+- **(b) A cue that renders.** The background-attachment scroll-shadow layers are **removed**. Each `.tblwrap` is now enclosed in a `.tblbox` (`position:relative`; the scroller itself cannot hold a positioned overlay — it would scroll away), and `.tblbox::after` is a positioned right-edge gradient overlay with `pointer-events:none`. It shows **only when the table actually overflows**: a small per-page script sets `data-overflow="1"` on overflowing boxes at load and on resize. With JavaScript off at ≤ 640 px, the cue shows unconditionally as the fallback. In the local Chromium render at 540 px, all three Dashboard boxes measured `data-overflow="1"` with the cue at full opacity.
+- **(c) Explicit hint.** A `<p class="tblhint">` — "Table scrolls sideways →", muted small text — follows every box; at ≤ 640 px it displays under tables that overflow (or under all wrapped tables with JS off, the fallback).
+- **(d) Visible scrollbar.** WebKit scrollbar height 10 px → 12 px, thumb `--acc-deep` → the brighter `--acc` with a surface-coloured border; Firefox `scrollbar-width:thin` → `auto` with the brighter thumb colour.
+- **Counts, verified in code after the sweep:** every page has table count = `.tblwrap` count = `.tblbox` count (197 of each, tree-wide); the sweep is `site-tools/fix_tables.py`, idempotent (a second run changes zero files).
+
+**Durability.** `sprint_gen.py` now emits the F-2 pattern natively (`data_table()` produces tblcap + tblbox + hint; `page()` carries both cue scripts), so regenerated sprint pages keep it; non-generated pages (docs/ viewers, ai.html, index, docs) keep it via `fix_tables.py`, which must be re-run after any regeneration of those pages — the same discipline as the first pass's D-8 sweep. **Pre-existing generator divergences NOT closed by this pass** (recorded in the first pass and still true): `sprint_gen.py` retains the pre-fix chart geometry (D-3), the pre-grid search filter markup (D-6), and the pre-fix glossary cell classes (D-7) — a regeneration from it would still drop those three tree-side fixes.
+
+## Closing step — still open (updated)
+
+The parent session's **second narrow-width re-inspection** is the closing step for F-1 and F-2. This pass verified its fixes in code (grep + structural counts) and in local-engine renders (WeasyPrint 70; Chromium 161 headless at 540 px, including computed-style checks of the cue, the hints, and caption widths) — that is **not** the device-browser rendered verification CG-DT10 requires, and the redesign is **not fully verified** until the parent's re-inspection passes. **Wide width remains uninspected and unclaimed.**
+
+*Second fix pass filed Dec 19, 2026. Ship identifiers in the design-change register's execution record and QUEUE item 22.*

@@ -11,6 +11,10 @@
     {
       "kind": "file",
       "value": "<repo-relative path, commit hash, URL, or message ID>"
+    },
+    {
+      "kind": "message",
+      "value": "chatgpt:MSG-YYYY-NNNN"
     }
   ],
   "depends_on": [],

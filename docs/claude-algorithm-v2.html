@@ -9,6 +9,7 @@
 <meta property="og:description" content="The joint 28-point scoring instrument used by Model v2 and the head-to-head.">
 <meta property="og:type" content="article">
 <link rel="stylesheet" href="../theme.css">
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <!-- TP-NAV:BEGIN -->
@@ -51,7 +52,7 @@
 </ul>
 <p>The two routes agree to <strong>≤ 0.297%</strong> across Ω_m ∈ [0.22, 0.40] (full table in the run output), i.e. an l_A machinery systematic of <strong>~0.9 units</strong>. Two consequences, stated plainly: (i) the shift parameter R — which needs only the model's own D_C(z*) and z*, no κ — is machinery-clean and is the CMB block's sharp edge; (ii) χ²_CMB <em>differences</em> between models at similar Ω_m are far better than 0.9 l_A units (the κ error is a smooth, mostly common-mode function of Ω_m), but absolute χ²_CMB values carry that floor. <strong>Process note, per project rules:</strong> the first v2 run was destroyed by a sign error in this machinery (the EH98 baryon factor coded as ω_b^(−b₂) instead of ω_b^(+b₂), putting z_drag at ~1735 and every joint χ² in the thousands). It was caught by the calibration anchors — ΛCDM at Planck parameters must reproduce R = 1.7502, l_A = 301.471, and it did not — fixed, and the fixed machinery reproduces both priors at the Planck point (R = 1.7497 in pre-flight; the scored ΛCDM best fit lands at R = 1.7440, l_A = 301.40, χ²_CMB = 1.87). The broken run's output was discarded whole; nothing in this document uses it.</p>
 <h2>3. Models scored</h2>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Model</th>
@@ -86,7 +87,8 @@
 <td>A_s, α, s, Δ → <strong>k = 4</strong>, N = 24 (no growth)</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>AIC = χ² + 2k; BIC = χ² + k ln N. The k = 3 headline count treats every model identically — one expansion parameter (Ω_m), one scale (s), one SN offset (Δ) — which is the fair comparison for <em>these</em> fits; it does not credit CPL for having two more dark-energy parameters fixed from outside, nor charge the scalar models for their action-level inputs (α₂, α₃, λ_V, M_gal), which are fixed, not fitted to this data. Both directions of that simplification are stated so the AIC/BIC gaps are read at the right strength: they rank <em>these parametrizations on this data</em>, nothing more.</p>
 <h2>4. Verification — the PhD standard, applied</h2>
 <p>Per the project's solver-verification standard (convergence, cross-code agreement, limiting cases), every E(z) entering the score was computed two independent ways — ODE-solver output vs. direct quadrature of the model's w(z) — on z ∈ [0.25, 3]:</p>
@@ -98,7 +100,7 @@
 <p><strong>v1 continuity (limiting case):</strong> BAO-only, fitted s, published fixed Ω_m — ΛCDM (0.315): χ² = 14.7 (v1: 14.6); CPL (0.310): 9.8 (v1: 9.9); Tim v11.6 trajectory (0.30): 9.3 (v1's Tim v11.4: 9.3). The v2 instrument contains v1 as a special case and reproduces it.</p>
 <h2>5. Results — the headline scores</h2>
 <p>Best-fit Ω_m per model (grids: step 0.005 for ΛCDM/CPL/v11.6; step 0.01 with full re-solve for the project model), s fitted jointly to BAO+CMB, Δ profiled:</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Model</th>
@@ -173,7 +175,8 @@
 <td>0.812</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>(Standard-physics r_d at the scalar models' Ω_m = 0.320 is 146.3 Mpc; Planck: 147.09 ± 0.26.)</p>
 <p><strong>Reading the table, dataset by dataset:</strong></p>
 <ul>
@@ -189,7 +192,7 @@
 <h2>7. Prediction ledger — registered, carried, sharpened</h2>
 <p><strong>V1 rows, carried verbatim</strong> (registered Dec 15, 2026; BAO-only fits at published Ω_m): ΛCDM — D_C(5)/(c/H₀) = 1.786, age = 13.79 Gyr, H(5)/H₀ = 8.29. CPL — 1.795, 13.80, 8.20. Tim v11.4 — 1.801, 13.86, 8.10.</p>
 <p><strong>V2 rows</strong> (at each model's v2 best-fit Ω_m, H₀ = 67.4):</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Model</th>
@@ -254,7 +257,8 @@
 <td>147.8</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p><strong>Sharpened discriminators the combined data now supports</strong> (registered for scoring against future data):</p>
 <ol>
 <li><strong>D_C(z = 5) and H(z = 5) now separate the scalar pair from ΛCDM/CPL by ~3% and ~2.4% respectively</strong> (1.750–1.751 and 8.37, vs. 1.795–1.805 and 8.17–8.21) — a consequence of the scalars' floating-Ω_m landing at 0.320. High-z expansion measurements (DESI full-survey Lyα, Euclid, future high-z BAO/standard candles) at the ~1% level at z ~ 2–5 discriminate directly. In v1 (fixed Ω_m) this spread was ≤ 0.8%; floating Ω_m is what sharpened it, and the ledger records both vintages so the change of method can't be mistaken for a change of prediction.</li>
@@ -278,5 +282,21 @@
 <!-- TP-FOOT:BEGIN -->
 <footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 233 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
+<!-- TP-TBL:BEGIN -->
+<script>
+(function(){
+  function mark(){
+    var boxes = document.querySelectorAll('.tblbox');
+    for (var i = 0; i < boxes.length; i++) {
+      var w = boxes[i].querySelector('.tblwrap');
+      if (w) boxes[i].setAttribute('data-overflow', w.scrollWidth > w.clientWidth + 1 ? '1' : '0');
+    }
+  }
+  window.addEventListener('load', mark);
+  window.addEventListener('resize', mark);
+  mark();
+})();
+</script>
+<!-- TP-TBL:END -->
 </body>
 </html>

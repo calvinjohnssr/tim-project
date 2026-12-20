@@ -61,6 +61,14 @@ body{
 :focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:4px}
 
 /* ---------- header ---------- */
+/* The decorative SVG ring layer formerly anchored off-canvas at the
+   header's top-right (right -140px / top -180px) was removed at ALL
+   widths on Dec 19, 2026 (rendered-inspection fix F-1): the first fix
+   pass removed it only at <=640px, yet the narrow-width re-inspection
+   still found a blue block over the search page's header corner. The
+   ring was the only top-right-anchored decoration in the system, so
+   it is gone entirely — no decorative layer sits over the header
+   corner at any width. Stars + gradient remain. */
 header.site{
   position:relative;
   overflow:hidden;
@@ -73,7 +81,6 @@ header.site{
     radial-gradient(1.5px 1.5px at 68% 26%, rgba(255,255,255,.65) 50%, transparent 52%),
     radial-gradient(1px 1px at 83% 62%, rgba(255,255,255,.5) 50%, transparent 52%),
     radial-gradient(1.5px 1.5px at 94% 20%, rgba(255,255,255,.7) 50%, transparent 52%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='560' viewBox='0 0 560 560'%3E%3Cg fill='none' stroke='%2343cdbd' stroke-opacity='0.13'%3E%3Ccircle cx='470' cy='40' r='70'/%3E%3Ccircle cx='470' cy='40' r='120'/%3E%3Ccircle cx='470' cy='40' r='170'/%3E%3Ccircle cx='470' cy='40' r='220'/%3E%3Ccircle cx='470' cy='40' r='270'/%3E%3C/g%3E%3Cg fill='none' stroke='%2363b9de' stroke-opacity='0.10'%3E%3Ccircle cx='470' cy='40' r='95'/%3E%3Ccircle cx='470' cy='40' r='145'/%3E%3Ccircle cx='470' cy='40' r='195'/%3E%3Ccircle cx='470' cy='40' r='245'/%3E%3C/g%3E%3C/svg%3E") right -140px top -180px / 560px 560px no-repeat,
     linear-gradient(158deg,#0c1730 0%,#081020 55%,#05070f 100%);
   padding:2.4rem 1.25rem 1.7rem;
 }
@@ -213,28 +220,46 @@ th{
 tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
 
 
-/* ---------- wide-table containment (Round 6 rendered-inspection fix, Dec 19, 2026) ----------
-   Every table sits in a .tblwrap: it scrolls inside its own box, with
-   scroll-shadow edge gradients and a styled, visible scrollbar, so the
-   containment is obvious instead of looking merely cut off. */
+/* ---------- wide-table containment (Round 6 rendered-inspection fixes, Dec 19, 2026) ----------
+   Pattern (fix F-2, second pass): an optional <p class="tblcap">
+   caption block sits ABOVE the wrapper as normal wrapping text (a
+   <caption> inside the scroller scrolled sideways with the table and
+   rendered cut mid-word). The table sits in .tblwrap (the scroller),
+   which sits in .tblbox (position:relative, does not scroll) so the
+   right-edge gradient cue can be a positioned ::after overlay on the
+   box — an overlay inside the scroller would scroll away with the
+   content. The cue shows only when the table actually overflows: a
+   small per-page script (site-tools/fix_tables.py) sets
+   data-overflow="1" on overflowing boxes; with JS off at <=640px the
+   cue and the "Table scrolls sideways" hint show unconditionally
+   (see the phone media query). The first pass's background-attachment
+   scroll-shadow layers did not visibly render and are removed. */
+.tblcap{
+  font-family:var(--sans);font-size:.88rem;color:var(--mut);text-align:left;
+  margin:.7rem 0 .3rem;line-height:1.45;
+}
+.tblcap + .tblbox{margin-top:0}
+.tblbox{position:relative;margin:.7rem 0 1.2rem}
+.tblbox::after{
+  content:"";position:absolute;top:0;right:0;bottom:0;width:46px;
+  pointer-events:none;border-radius:0 8px 8px 0;
+  background:linear-gradient(90deg, rgba(14,22,38,0), rgba(14,22,38,.94) 80%);
+  opacity:0;transition:opacity .15s ease;
+}
+.tblbox[data-overflow="1"]::after{opacity:1}
 .tblwrap{
   overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;
-  margin:.7rem 0 1.2rem;border:1px solid var(--line);border-radius:8px;background:var(--surface);
-  background-image:
-    linear-gradient(90deg, var(--surface) 25%, rgba(14,22,38,0)),
-    linear-gradient(-90deg, var(--surface) 25%, rgba(14,22,38,0)),
-    radial-gradient(farthest-side at 0 50%, rgba(0,0,0,.5), rgba(0,0,0,0)),
-    radial-gradient(farthest-side at 100% 50%, rgba(0,0,0,.5), rgba(0,0,0,0));
-  background-repeat:no-repeat;
-  background-size:44px 100%,44px 100%,16px 100%,16px 100%;
-  background-position:0 0,100% 0,0 0,100% 0;
-  background-attachment:local,local,scroll,scroll;
-  scrollbar-width:thin;scrollbar-color:var(--acc-deep) var(--surface-2);
+  margin:0;border:1px solid var(--line);border-radius:8px;background:var(--surface);
+  scrollbar-width:auto;scrollbar-color:var(--acc) var(--surface-2);
 }
-.tblwrap::-webkit-scrollbar{height:10px}
+.tblwrap::-webkit-scrollbar{height:12px}
 .tblwrap::-webkit-scrollbar-track{background:var(--surface-2);border-radius:0 0 8px 8px}
-.tblwrap::-webkit-scrollbar-thumb{background:var(--acc-deep);border-radius:5px}
+.tblwrap::-webkit-scrollbar-thumb{background:var(--acc);border-radius:6px;border:2px solid var(--surface-2)}
 .tblwrap>table{margin:0;border:0;border-radius:0;width:100%}
+.tblhint{
+  display:none;font-family:var(--sans);font-size:.8rem;color:var(--faint);
+  margin:.3rem 0 .9rem;
+}
 td.n{white-space:nowrap}
 
 /* ---------- controls (search / filters) ---------- */
@@ -287,17 +312,9 @@ footer a{color:var(--acc)}
   nav.main .wrap{gap:.35rem}
   nav.main button,nav.main a{font-size:.86rem;padding:.34rem .68rem}
   main{padding:1.15rem .95rem 2.8rem}
-  header.site{
-    background:
-      radial-gradient(1.5px 1.5px at 8% 32%, rgba(255,255,255,.75) 50%, transparent 52%),
-      radial-gradient(1px 1px at 22% 68%, rgba(255,255,255,.5) 50%, transparent 52%),
-      radial-gradient(1.5px 1.5px at 37% 18%, rgba(255,255,255,.6) 50%, transparent 52%),
-      radial-gradient(1px 1px at 55% 55%, rgba(255,255,255,.45) 50%, transparent 52%),
-      radial-gradient(1.5px 1.5px at 68% 26%, rgba(255,255,255,.65) 50%, transparent 52%),
-      radial-gradient(1px 1px at 83% 62%, rgba(255,255,255,.5) 50%, transparent 52%),
-      radial-gradient(1.5px 1.5px at 94% 20%, rgba(255,255,255,.7) 50%, transparent 52%),
-      linear-gradient(158deg,#0c1730 0%,#081020 55%,#05070f 100%);
-  }
+  /* no header.site background override here any more: the <=640px
+     override existed only to drop the ring layer, and the ring is
+     now removed from the base rule at all widths (fix F-1) */
   h2{font-size:1.2rem}
   h3{font-size:1.03rem}
   .stats{grid-template-columns:repeat(2,1fr);gap:.6rem}
@@ -307,6 +324,13 @@ footer a{color:var(--acc)}
   /* wide tables scroll inside their own box — page never scrolls sideways */
   table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
   .tblwrap>table{display:table;overflow-x:visible;max-width:none}
+  /* table scroll cue at phone width (fix F-2): with JS, the gradient
+     and the hint show only on boxes whose table actually overflows
+     (data-overflow set by the per-page script); without JS both show
+     unconditionally as the fallback */
+  html:not(.js) .tblbox::after{opacity:1}
+  html:not(.js) .tblhint{display:block}
+  .tblbox[data-overflow="1"] + .tblhint{display:block}
   th,td{padding:.4rem .5rem}
   .controls input[type=search]{flex:1 1 100%}
   pre{font-size:.8rem;padding:.8rem}
@@ -337,6 +361,7 @@ footer a{color:var(--acc)}
   nav.main{display:none}
   header.site{background:#fff;color:#111;padding:0 0 .6rem;overflow:visible}
   header.site::after{display:none}
+  .tblbox::after{display:none}
   header.site h1{color:#111}
   header.site p{color:#444}
   header.site a{color:#20509e}

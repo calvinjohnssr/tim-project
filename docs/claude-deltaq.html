@@ -9,6 +9,7 @@
 <meta property="og:description" content="Proof that the stated UDO-EFT action contains no term generating Q; the forced closure and the two completions.">
 <meta property="og:type" content="article">
 <link rel="stylesheet" href="../theme.css">
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <!-- TP-NAV:BEGIN -->
@@ -101,7 +102,7 @@ $$</p>
 <p>Completion C (§3) shares M's drag structure in the δψ → 0 limit and adds δQ sources ∝ δψ, δψ̇. For a canonical ψ, δψ on sub-horizon scales is suppressed by (ℋ/k)² relative to the matter perturbations; at the scored scales (fσ₈ at k_eff ~ 0.05–0.2 h Mpc⁻¹, z ≤ 2.33; σ₈'s window peaking at k ~ 0.1–0.3 h Mpc⁻¹) the correction to δ_A's growth is ≲ (ℋ/k)²·|q| ≲ 10⁻³ of the E–M split. Its unsuppressed arena is horizon-scale ISW, which the scored dataset does not isolate (the Planck leg of Stage 5 is evaluated for Completion E, whose large-scale behaviour C approaches only through the ψ-sector terms the fork's fld treatment already approximates). C is therefore reported as bounded by the E–M bracket on all scored observables, and unscored. If a future version of the framework prints the generating term of §3, C becomes <em>the</em> completion and E/M retire — the derivation above is the template it would be checked against.</p>
 <h2>7. Stability: the doom factor, read in the right representation</h2>
 <p>The fluid-representation doom factor for the ψ sector, d ≡ Q/(3ℋρ_ψ(1+w_ψ^int)), evaluated on the fiducial trajectory (script: <code>fiducial_growth.py</code>):</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>a</th>
@@ -126,7 +127,8 @@ $$</p>
 <td>−0.02</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>The large early values are the known fluid-variable artifact: d's denominator vanishes where ψ's <em>intrinsic</em> CPL trajectory crosses w = −1 (a ≈ 0.242), and fluid perturbation variables (δ_ψ, θ_ψ ∝ (1+w_ψ)⁻¹ structures) are singular there — while the canonical field's own perturbation equation (in δψ) is regular across the crossing. At every epoch where the transfer is appreciable in absolute terms (a ≥ 0.5, |Q|/(3ℋ) ≥ 0.02), |d| ≤ 1.1 and falling. Consequences, stated as implementation law for this project: (i) the scored system treats ψ as a smooth field-represented component — no doom channel exists in it; (ii) any future implementation that represents ψ as a <em>fluid</em> in a Boltzmann code will hit the a ≈ 0.24 pole and must use field variables or a PPF-style regularisation there; (iii) the A subsystem itself is marginally hyperbolic throughout (c_{s,A}² = 0: gravitational growth, no gradient instability, no acoustic blow-up), and the pre-integration checker for the fork verifies c_{s,A}² ≥ 0 over the sampled volume (it is identically 0 at R6).</p>
 <p>A second fiducial-point pathology belongs in this section: with w₀ + wₐ = −1.048 &lt; −1, the sourced ψ continuity equation integrated backward drives ρ_ψ negative below a ≈ 0.0104 (forward-shooting integration agrees: ρ_ψ(10⁻³) = −0.41 in Ω units). The printed exchange law and the v11.6 CPL ψ trajectory are therefore <em>mutually inconsistent as a global background</em>: ψ's extrapolated past density is too small to have supplied the energy A later loses to it. The dynamical impact is nil (ψ's fraction where negative is ≲10⁻⁶ of ρ_tot; H(a) is affected at &lt;10⁻⁵), and Stage 5's sampler treats the region transparently (the background solver carries the signed density; the CLASS table is cut at a = 0.03 where ρ_ψ &gt; 0). But as a statement about the framework it is a genuine finding: global consistency of the printed system requires w₀ + wₐ ≥ −1 or an exchange law that switches off earlier than u ∝ a³. It is recorded in the verdict memo as an owed repair on the framework's side, not a numerical inconvenience on ours.</p>
 <h2>8. The scored systems (as implemented)</h2>
@@ -147,5 +149,21 @@ $$</p>
 <!-- TP-FOOT:BEGIN -->
 <footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 233 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
+<!-- TP-TBL:BEGIN -->
+<script>
+(function(){
+  function mark(){
+    var boxes = document.querySelectorAll('.tblbox');
+    for (var i = 0; i < boxes.length; i++) {
+      var w = boxes[i].querySelector('.tblwrap');
+      if (w) boxes[i].setAttribute('data-overflow', w.scrollWidth > w.clientWidth + 1 ? '1' : '0');
+    }
+  }
+  window.addEventListener('load', mark);
+  window.addEventListener('resize', mark);
+  mark();
+})();
+</script>
+<!-- TP-TBL:END -->
 </body>
 </html>

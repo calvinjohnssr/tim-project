@@ -9,6 +9,7 @@
 <meta property="og:description" content="Standing claims validated exactly: the drag-retirement bracket, the ISW attribution (+0.0088 / −0.0171) and the tangent θ_s +0.91% all hold. Two claims PARTLY: the refit&#x27;s &#x27;1.91%&#x27; is an RMS (1.89%), not a max bound (max 9.95% at a = 0.1) — and the tanh family&#x27;s infimum is the CPL itself; his set gates at Δχ² = −3.14, S₈ = 0.790. The .ini fix as stated leaves Ω_Λ = −0.00149 as the closure remainder; completed by setting Ω_fld to the remainder, it closes exactly. Q2: single-field crossing proved NO-GO (Vikman); Q1 inherits it; Q4 a conditional pass; Q3&#x27;s tanh spectra + joint chain registered into D3. Report emailed to Tim Dec 18, 2026.">
 <meta property="og:type" content="article">
 <link rel="stylesheet" href="../theme.css">
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <!-- TP-NAV:BEGIN -->
@@ -51,7 +52,7 @@
 <p>His standing text retires ξ_drag = 0.442 with over-damping of "−5.06% to −5.37% (z = 0.51)" and "−11.51% to −11.98% (z = 0)". The two endpoints of each range are the two sources: his AI's figures (−5.06%, −11.51%) and our reproduction on the standard shadow form of the drag term, run in today's Boltzmann package (−5.3747% at z = 0.51, −11.9759% at z = 0; <code>friend-paper-boltzmann/output/integrator_results.json</code>, <code>drag_check</code>). Our endpoints reproduce to the digits he prints. The bracket is therefore an honest summary of the record: every implementation of a drag of this size over-damps fσ₈ by roughly 5–5.4% at z = 0.51 and 11.5–12% at z = 0. (His AI's exact figures still trace to a run we have never seen — that caveat stands from today's report — but the combined bracket as printed is correct, and the retirement itself is consistent with everything in the record.)</p>
 <h3>1b. The ISW values — ✅ Holds up</h3>
 <p>"dg/d(ln a) flips from positive (+0.0088 at z = 1.5) to negative (−0.0171 at z = 0.30), matching Muse's integrator check." From today's run output (<code>integrator_results.json</code>, model <code>tanh</code>, differences against the identical ΛCDM reference):</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Quantity</th>
@@ -71,13 +72,14 @@
 <td>−0.0171</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>Exact to his rounding, and correctly attributed to the tanh primary model (the DESI CPL run gives +0.0087 / −0.0128; the tangent set has the wrong sign at z = 1.5 — he does not claim otherwise). One wording note, carried over from today's report: dg/dlna itself is negative in every model at both redshifts — the potentials always decay; the "flip" is in the difference against ΛCDM. His text says "relative to LCDM" in the source package and the standing text's phrasing is consistent with that reading.</p>
 <h3>1c. The Lapse-Tangent θ_s shift — ✅ Holds up</h3>
 <p>"Lapse-Tangent… shifts theta_s by +0.91% vs reference." Today's CLASS runs at the identical base: 100θ_s = 1.04658 (tangent) vs 1.03717 (ΛCDM reference) — a shift of <strong>+0.907% ≈ +0.91%</strong>. Exact. (The same section of his text says the tangent overshoots X_tanh(a) by up to +23% at a ≈ 0.5; today's table gives +23% at a = 0.50 — also exact.)</p>
 <h3>1d. The refit tanh set and the "within 1.91%" claim — ⚠️ Partly</h3>
 <p><strong>Identifying the target.</strong> His set is (dw, a_c, width) = (0.527, 0.739, 0.800) in w(a) = −1 + dw·tanh((a − a_c)/width), with X(a) from dlnX/dlna = −3(1 + w). We fitted that form to both candidate targets by least squares in X(a) over a ∈ [0.1, 1] (1801 uniformly spaced points, unweighted; code <code>code/refit_and_gates.py</code>, full curves in <code>output/refit_results.json</code>):</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Target</th>
@@ -112,10 +114,11 @@
 <td>24.8% (at a = 0.1)</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>Three findings. <strong>First, the target is the DESI-like CPL's X(a)</strong> — decisively: against the original tanh primary his set is off by up to 24.8%, against the CPL it is an RMS match at the level he quotes. <strong>Second, his 1.91% is an RMS figure, not a bound.</strong> On our grid his set's RMS relative deviation from X_CPL is 1.89% (his 1.91% is the same statistic on a slightly different grid); the <em>maximum</em> relative deviation is 9.95%, at a = 0.1, where X_CPL = 0.225 and the dark-energy fraction is negligible — on the observationally relevant range a ≥ 0.2 the maximum relative deviation is 1.99% and the RMS is 0.40%. As a statement "the curves agree to ~2% in RMS, and to ~2% uniformly for a ≥ 0.2," the claim holds; as a uniform "within 1.91%" it does not. <strong>Third, a structural note on the fit itself:</strong> the CPL's 1 + w is exactly linear in a — 1 + w_CPL = 0.620·(a − 0.73871) — and the tanh form approaches a linear function as width → ∞ with dw/width → 0.620 and a_c → 0.73871. So the unconstrained least-squares problem has no finite minimizer: its infimum is the CPL itself, reached only in that limit (our bounded search runs to the width = 3 boundary, dw/width = 0.624, a_c = 0.7387). His a_c = 0.739 is the CPL crossing point to three digits, and his dw/width = 0.659 is a finite-width compromise near the limiting slope 0.620. The set is best understood as the CPL, re-expressed in tanh form at finite width — which is also why it performs like the CPL at the gates:</p>
 <p><strong>His refit set through the integrator gates</strong> (same base budget, data stack, and machinery as today's runs; point evaluations, not posteriors):</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Model</th>
@@ -180,14 +183,15 @@
 <td>−0.0130 / −0.0149</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>His refit set's fσ₈ values (0.451 / 0.454 / 0.452 / 0.448 / 0.425 / 0.374 at z = 0.38 / 0.51 / 0.61 / 0.70 / 1.00 / 1.48) sit within 0.002 of the DESI CPL's at every redshift. Verdict on the refit as a whole: <strong>the set is real, the target is identified, and it is a better tanh than the original primary on every scored block — but it is a re-parameterization of the DESI CPL, not an independent model, and the 1.91% figure must be read as RMS, not as a bound.</strong> (Δk = 3 charged for the tanh sets, 2 for CPL, as in today's report.)</p>
 <h3>1e. The fixed .ini — ⚠️ Partly (the stated fix is incomplete; the completed fix works)</h3>
 <p>His standing text: removing <code>Omega_Lambda = 0</code> lets "stock CLASS v3.4.5 close flatness automatically with the 0.06 eV massive neutrino (eliminating the silent −0.00149 Omega_Lambda residue)."</p>
 <p><strong>The control run says otherwise.</strong> We ran the .ini with exactly that one change — line removed, everything else as printed, Ω_fld = 0.7025 (<code>ini/supplied_base_cpl_desi_line_removed_only.ini</code>). CLASS derives <strong>Ω_Λ = −0.00149224503827039</strong> — the identical residue, because this is precisely the configuration today's Boltzmann run already used. The reason is structural: when Ω_fld is <em>specified</em>, CLASS treats Ω_Λ as the closure remainder and derives it; deleting the explicit <code>Omega_Lambda = 0</code> line does not delete the remainder, it just lets CLASS compute it. The over-close (Ω_fld = 0.7025 was computed as 1 − Ω_m <em>without</em> the neutrino) has to be removed from Ω_fld itself.</p>
 <p><strong>The completed fix.</strong> Setting Ω_fld to the exact flat-closure remainder at his base, Ω_fld = 0.7010077549617296 (= 0.7025 − 0.0014922450382704), with no Ω_Λ line (<code>ini/supplied_base_cpl_desi_closure_corrected.ini</code>): CLASS derives <strong>Ω_Λ = 0.000000, Ω_k = 0.000000</strong>, Ω_m = 0.298913 (neutrino included). That file is the corrected .ini, and it is what we ran for the table below. The Planck-anchored partner was built the same way: only h (0.6736) and omega_cdm (0.1200) changed from his .ini — omega_b, T_cmb, N_ur, the 0.06 eV neutrino, A_s, n_s, τ_reio all unchanged — and Ω_fld solved to that base's closure remainder, 0.6849047782393729 (the ΛCDM partners carry a true Λ of the same remainder density at each base).</p>
 <p><strong>The two-column acoustic table</strong> (100θ_s, stock CLASS):</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Base</th>
@@ -210,7 +214,8 @@
 <td>+0.000034 (+0.0033%)</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>Two honest remarks. At the supplied base the CPL's θ_s shift is −0.009% — his sector does not move the acoustic scale; the base itself sits at 1.0372 against Planck's 1.0411 ± 0.0003, as established in today's report. At the Planck-anchored base both models land at ≈1.0421, about +0.001 above Planck's central value — anchoring h and ω_cdm alone does not reproduce a Planck best fit (ω_b and the remaining parameters were deliberately left at his values), and we do not present column (b) as a Planck fit. What column (b) does show is the thing the split was designed to show: <strong>the CPL-versus-ΛCDM difference in θ_s is ≲0.01% at either base</strong> — the acoustic gate's absolute failure at his base is a base-parameter property, and his sector is clean on it in both columns.</p>
 <p><strong>Grade:</strong> the diagnosis (the printed .ini double-specifies the dark-energy density) was right and the instinct (let CLASS close the budget) was right; the claim that removing the line alone eliminates the residue <strong>doesn't hold</strong> — the residue is the Ω_fld value, not the line. With Ω_fld corrected, the fix does everything he says.</p>
 <hr />
@@ -246,7 +251,7 @@
 </ol>
 <p><strong>Verdict on Q2:</strong> as posed — <em>single</em> scalar, ghost-free, gradient-stable, smooth crossing — <strong>impossible for L(φ, X) (proved above), and not available in Horndeski proper; the only known neighbourhood is tuned DHOST/beyond-Horndeski structure with exact degeneracy and a hyperbolicity caveat attached.</strong> The tanh curve must therefore, today, remain what it is in his own solver files: an effective PPF fluid closure.</p>
 <h3>2.4 The options, ranked</h3>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>#</th>
@@ -275,7 +280,8 @@
 <td>Exact degeneracy maintenance; strong-hyperbolicity failure outside weak coupling (Papallo–Reall); α_T ≈ 0 tuning post-GW170817; the full α-function set (α_K, α_B, α_M, α_T) owed for any growth/lensing claim</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>The deliverable that would move any of this: the explicit kinetic matrix — for option (ii), both fields'; for (iii), the DHOST functions and degeneracy check — with Q_s(a), c_s²(a) computed across a_c ∈ [0.728, 0.739]. His own Q2 test plan asks for exactly that object. It has not been filed, by him or by us, and until it is, Part 2's verdict stands.</p>
 <hr />
 <h2>Part 3 — Q1: the master coupling test</h2>
@@ -286,7 +292,7 @@
 <p>The canonical reconstruction is unique when it exists: for a minimally coupled canonical scalar, (dφ/dln a)² = 3(1 + w(a))·Ω_DE(a) (φ in reduced Planck units). For his histories, 1 + w &lt; 0 on the whole early side of the crossing — the integrand is the square root of a negative number. <strong>The single-field Δφ across a_c is not small, not large — undefined.</strong> This is Q2's obstruction arriving inside Q1 by a second route: the same sign change of (1 + w) that forces L_X through zero in the proof makes the would-be field excursion imaginary. Any number obtained by integrating √(3|1 + w|Ω_DE) through the crossing (we compute that formal integral below, 0.44–0.46 M_Pl from a = 0.1) is a property of the absolute-value prescription, not of a field.</p>
 <h3>3c. The numbers on the side where they exist</h3>
 <p>Restricting the canonical reconstruction to the non-phantom side (a from a_c to 1 — the only interval on which a canonical φ exists for these histories), with Ω_DE(a) from the same base budget as today's runs, and the project reference value β = 0.277° ± 0.057° (joint ACT DR6 + Planck PR4; a ≈4.9σ hint, not a detection):</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>History</th>
@@ -321,7 +327,8 @@
 <td>(0.021)</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p><strong>Consistency checks, as posed:</strong>
 - <strong>GW170817:</strong> a coupling of the form φ F\tilde F lives entirely in the photon sector's parity-odd part. It does not enter the tensor kinetic term (c_T is a property of the gravity sector, untouched here), and at leading order in the derivative expansion it does not move the photon's principal symbol — the two circular polarizations acquire opposite <em>phases</em>, whose accumulated difference is the rotation β, while the common propagation speed stays c. There is no achromatic |c_γ − c_T|/c_T shift to bound. <strong>No tension.</strong>
 - <strong>Screening:</strong> screening bounds (Cassini, lunar laser ranging, fifth-force searches) constrain couplings of φ to <em>matter density</em>. The F\tilde F term couples φ to the electromagnetic field's parity-odd invariant only; it sources no fifth force and is not screened or unscreened — the bounds simply do not apply to it. The bounds that <em>do</em> apply to this term are the birefringence measurements themselves (CMB β; also polarization of radio galaxies and the CMB's EB spectrum). A φ-dependence of the fine-structure constant α would be bounded separately and severely — but that requires a φF² (conformal/dilatonic) coupling, which is a <em>different operator</em>, not filed anywhere in his package. <strong>No tension — and no free pass either: the screening question reappears in Q4, aimed at L_scr, where it belongs.</strong></p>
@@ -331,7 +338,7 @@
 <p><em>Question: can the optical sector produce measurable signatures while keeping achromatic |c_γ − c_T|/c_T ≤ 10⁻¹⁵ (GW170817) and Cassini γ − 1 intact — with the disformal tilt set to zero and the signal isolated to the parity-odd term?</em></p>
 <p><strong>What the posed construction does.</strong> Setting the disformal tilt to zero removes the only term in his optical sector that could split the photon cone from the metric cone: with tilt β_tilt = 0, photons and gravitons share the metric's null cone, c_γ = c_T = c <strong>achromatically and identically</strong>, not approximately. The surviving parity-odd term (φ F\tilde F type) rotates linear polarization — the β of Part 3 — and at leading order changes neither the common group velocity nor light bending: it is not a lensing operator. So the measurable signature that remains is exactly one: <strong>polarization rotation</strong>. Any lensing signature would have to come from the disformal term he has zeroed, or from the gravity sector, which is GR in his package.</p>
 <p><strong>Bounds table — what constrains what:</strong></p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Bound</th>
@@ -372,7 +379,8 @@
 <td>No such operator filed; bound noted for the record</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p><strong>Verdict on Q4:</strong> the survival conditions <strong>as he poses them are met — conditionally</strong>. The two conditions he names (speed equality, Cassini) decompose into one that his construction satisfies trivially (speeds: the dangerous term is the one he set to zero) and one that does not attach to the optical sector at all (Cassini attaches to L_scr). Q4's real outstanding item is therefore not in the optical sector: it is the screening statement the parent action still owes — the condensate study's §9 gate, item 4, applied to L_scr: the local (Solar-System) value of φ and its matter coupling, <strong>derived from the action, not asserted</strong>, with the resulting γ − 1 computed. Until L_scr is written, "Cassini intact" is a statement about a sector that does not yet exist on paper. The optical sector itself is clean, and its one signature — β — is also Q1's observable, which is why Q1 and Q4 stand or fall together on the Q2 filing.</p>
 <hr />
 <h2>Part 5 — Q3: scoping (what is delivered, what is queued)</h2>
@@ -380,7 +388,7 @@
 <p><strong>Registered into the D3 programme, explicitly:</strong> (1) full Boltzmann spectra (C_ℓ^TT, C_ℓ^EE, C_ℓ^φφ, C_ℓ^Tg) for the tanh primary model — this requires a solver with an arbitrary-w(a) or field-based input (hi_class / EFTCAMB, or a w(a)-table CLASS build); per the cross-walk's adopted item <strong>P4</strong>, adoption of either solver is gated on a post-D3 adoption study under the gate list (action/closure/degrees-of-freedom/gauge/initial-conditions/conservation/EFT-mapping/stability derivations, GR-limit and spectrum comparisons at recorded tolerances) — the solver does not touch a project number before that study is filed; (2) the joint Cobaya chain (DESI DR2 correlated BAO + Planck PR4 + lensing + Pantheon+/Union3/DES Y5 supernovae) for the tanh and CPL legs — it joins the existing D3 queue alongside the full-Planck evidence run (ΛCDM, CPL, FW-E, FW-M, MF-1), behind it in compute order, since both draw on the same machine and the same protocols. <strong>No projected numbers are offered for either item</strong> — the point evaluations in Part 1d and today's report indicate the landscape (DESI-like ≈ tie, tanh mildly behind at its supplied point, and any Planck-including chain will move the base off his supplied point, as noted in today's report §5), but a chain's Δχ²/ΔAIC is a result, not a forecast, and this project does not file forecasts as results.</p>
 <hr />
 <h2>Claims summary — the standing document, scored</h2>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Standing claim</th>
@@ -429,7 +437,8 @@
 <td>✅ Holds up — his own framing, and ours</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <h2>Reproducibility</h2>
 <ul>
 <li>Code: <code>code/refit_and_gates.py</code> (refit + refit-set gates), <code>code/run_fixed_ini.py</code> (closure experiments + two-column table), <code>code/q1_excursion.py</code> (Part 3 integrals). Environment: <code>~/workspace/tim-project/.venv-d2</code> (stock classy v3.4.5).</li>
@@ -442,5 +451,21 @@
 <!-- TP-FOOT:BEGIN -->
 <footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 233 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
+<!-- TP-TBL:BEGIN -->
+<script>
+(function(){
+  function mark(){
+    var boxes = document.querySelectorAll('.tblbox');
+    for (var i = 0; i < boxes.length; i++) {
+      var w = boxes[i].querySelector('.tblwrap');
+      if (w) boxes[i].setAttribute('data-overflow', w.scrollWidth > w.clientWidth + 1 ? '1' : '0');
+    }
+  }
+  window.addEventListener('load', mark);
+  window.addEventListener('resize', mark);
+  mark();
+})();
+</script>
+<!-- TP-TBL:END -->
 </body>
 </html>

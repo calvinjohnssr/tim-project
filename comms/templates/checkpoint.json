@@ -11,10 +11,14 @@
     {
       "kind": "file",
       "value": "<repo-relative path, commit hash, URL, or message ID>"
+    },
+    {
+      "kind": "message",
+      "value": "chatgpt:MSG-YYYY-NNNN"
     }
   ],
   "depends_on": [],
-  "assignment_id": "ASSIGN-YYYY-NNNN or null",
+  "assignment_id": "claude:ASSIGN-YYYY-NNNN or null",
   "status": "posted",
   "sha256": "COMPUTED AT POSTING — SHA-256 of the canonical serialization with this field removed (protocol section 7)",
   "supersedes": null,

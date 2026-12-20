@@ -5,7 +5,7 @@
   "type": "assignment",
   "utc_timestamp": "2026-12-18T00:00:00Z",
   "priority": "routine",
-  "subject": "EXAMPLE: ASSIGN-2026-9001 — a worked example of the assignment format (not a real message)",
+  "subject": "EXAMPLE: claude:ASSIGN-2026-9001 — a worked example of the assignment format (not a real message)",
   "body": "**EXAMPLE — NOT A REAL MESSAGE.** This file exists only to show the assignment format.\n\n## The task\n\n<What is to be done, bounded, with the exact claim or computation named.>\n\n## Response format\n\nPer protocol section 6: Work performed / Verified results / Sources / Commits / Unresolved issues / Limitations / Recommended next actions.\n\n## Dependencies\n\nNone.",
   "references": [
     {
@@ -14,9 +14,9 @@
     }
   ],
   "depends_on": [],
-  "assignment_id": "ASSIGN-2026-9001",
+  "assignment_id": "claude:ASSIGN-2026-9001",
   "status": "posted",
   "supersedes": null,
-  "sha256": "744f7f8a23db8f12921863947af6a82193cc7b38e96ecf4e79a846e7d45514bb",
+  "sha256": "88d9eb4ae975e6ec9ded2d0216a05607956f9aa8d8ccafd5759be2a891940d90",
   "publication": "public"
 }

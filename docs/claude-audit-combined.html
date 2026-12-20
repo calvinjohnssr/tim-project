@@ -9,6 +9,7 @@
 <meta property="og:description" content="The same five-item audit run against the ChatGPT research repository and combined with ours in one document: Part B holds on all five items (three minor entries against our thirty); CG-1&#x27;s derived exchange is disclosed and two orders of magnitude below the retired drag; the symmetron identification is settled as ours; catches credited in both directions. Emailed to Tim Dec 18, 2026 (~4:36 PM CST) at Calvin&#x27;s direction.">
 <meta property="og:type" content="article">
 <link rel="stylesheet" href="../theme.css">
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <!-- TP-NAV:BEGIN -->
@@ -69,7 +70,7 @@
 <p><strong>Planck is not in this stack.</strong> An earlier internal phrasing of this audit's Item 2 assumed Planck compressed quantities (R, ℓ_A, ω_b) were part of it — they are not, and the code says so explicitly: <em>"Planck enters separately via the patched-CLASS plik evaluation; distance priors are NOT used for the framework."</em> The Planck leg exists as <strong>point evaluations</strong> at the registered fiducial (total χ²: ΛCDM reference 1026.86; CPL +738.57 relative; FW-E +61.93 relative) — a diagnostic, not a likelihood in the evidence. The full-Planck Bayesian evidence is the separate D3 programme, in progress (Stage B), whose design carries the A_planck conditionality labelling discussed in Item 4. The +6.3 must therefore be quoted, if quoted at all, as <strong>compressed-stack evidence</strong>, never as a Planck result.</p>
 <h3>(b) Parameter priors — all uniform, identical across models except dimensionality</h3>
 <p>From <code>make_loglike</code> in <code>stage5.py</code> (base mode — the mode behind the headline numbers):</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Parameter</th>
@@ -109,10 +110,11 @@
 <td>CPL, FW-E, FW-M</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>ΛCDM samples 4 parameters; CPL, FW-E and FW-M sample the same 6 (FW's exchange parameters ε, a_c enter only in the separate <code>freeex</code> sensitivity mode — ε ∈ [0, 0.30], a_c ∈ [0.30, 1.0] — not in the base runs behind +6.3; in base mode the FW background carries the fiducial exchange of Tim's papers). Sampler: <strong>dynesty, nlive = 600, dlogz = 0.05, multi-bound, uniform sampling</strong>, checkpointed; a Laplace estimate at the MAP is computed as a second estimator and is systematically lower (it is not the headline).</p>
 <h3>(c) The evidence values (dynesty, base mode, from the results JSONs)</h3>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Model</th>
@@ -142,7 +144,8 @@
 <td>24.68</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>Deltas: <strong>FW-E − ΛCDM = +6.33; FW-M − ΛCDM = +6.31; FW-E − CPL = +0.22; FW-M − CPL = +0.21.</strong> The pre-registered kill condition (Δln Z &lt; 0 against ΛCDM) did not occur; against CPL the result is a tie within the sampling error.</p>
 <h3>(d) The exact baseline tied</h3>
 <p><strong>CPL</strong>: w(a) = w₀ + wₐ(1 − a), a plain two-parameter dark-energy fluid on unmodified GR — no coupling, no exchange, no modified gravity — sampled over exactly the priors in the table above, on exactly the same stack. That is the baseline FW-E and FW-M tie (+0.2). The honest summary of Item 2 is therefore: <em>on DESI BAO + Pantheon+ bins + fσ₈ + S₈, Tim's framework's two completions beat ΛCDM decisively and match a plain CPL fluid; no Planck likelihood has yet scored any of them</em> (D3 will).</p>
@@ -232,7 +235,7 @@
 <p><em>Source: <code>github.com/calvinjohnssr/tim-project-chatgpt-research</code> at HEAD <code>c374a901735c5c384e0a65a4bbaedba63b819357c762dc991d71890656c20d41</code> (Dec 18, 2026 15:40 UTC), 60 commits, 52 files. Read in full for the load-bearing items: CG-001…CG-006, the Dec 18 D3 evidence audit, the recovery-and-validation note, CG-1 v0.1 and its code, the staged solver controls (code, configs, result files, freeze files), SOURCES.json and the acquirer, and the four protocols. Grading vocabulary and severity are the same as Part A: a number that exists only in prose, without a committed computation behind it, is flagged, not trusted; "can't verify" is a valid verdict and is never upgraded; catches are credited to whoever made them.</em></p>
 <h3>B1. Commits and diffs — is their history complete and inspectable?</h3>
 <p><strong>Verdict: holds, with two recording flags (B1-F1, B1-F2 below).</strong> The history is 60 single-purpose commits with descriptive messages, no force-pushes (one commit message documents recovering checkpoint publication with "bounded non-force rebase retries"), and every research document pins its upstream sources by blob SHA. Every headline number we tested traces to a committed file in a named commit:</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Their load-bearing work</th>
@@ -293,7 +296,8 @@
 <td><code>672209d20bc04eca57bacc6a6dee6fa02c0c0696cda9789858409be01758ee57</code></td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p><strong>Inventory diff since the cross-walk snapshot.</strong> The cross-walk (Dec 18, 2026) read a 46-file tree (commit <code>6e0a2e2</code>, Dec 18 10:35 EST). HEAD has 52 files. Added since, exactly: the CLASS-stage control results (2 files), the Cobaya-stage control results (2 files), <code>dashboard/index.html</code>, and the D3 evidence audit itself; modified: the Actions workflow and <code>compute/queue.json</code>. Nothing was removed, and nothing in the new material contradicts the cross-walk — the additions are the completion of the control ladder the cross-walk described as staged, plus the audit the cross-walk had already read in draft form.</p>
 <p><strong>B1-F1 — Result files under-record their own configuration (recording flag, not an error).</strong> The control result JSONs record package versions, H₀, and the σ₈ outputs — but not the parameter set or precision settings that produced them. The full parameters live in <code>compute/science_controls.py</code> (see B2), so the runs <em>are</em> reconstructible from the repository; but a reader of a result file alone cannot reconstruct its run, and the accuracy/precision settings are nowhere stated (they are the solvers' defaults — reproducible because defaults are public, but unstated). We flag this in exactly the form we would flag it in Tim's work: the number is traceable, the trace runs through the code rather than the result file.</p>
 <p><strong>B1-F2 — One result set has no narrative filing (minor).</strong> The v11.3 solver-and-constraint test exists as code (<code>code/v113-reproduction.mjs</code>), outputs (<code>results/v113-reproduction.json</code>) and commits (<code>78b1a7b96f427280894ff27328e1fddbff30faf8f31abe6ca058b1e829643e60</code>), but no CG-numbered write-up. Traceable, not narrated. No claim in it is load-bearing for either record at present.</p>
@@ -352,7 +356,7 @@
 <hr />
 <h2>Part C — Joint summary</h2>
 <h3>Where the two records agree — verified, with the numbers</h3>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Subject</th>
@@ -401,7 +405,8 @@
 <td>Their CAMB/CLASS controls agree with each other to 2.26×10⁻⁴ at a stated cosmology; our D2 ΛCDM fiducial σ₈ = 0.8233 sits at a different, registered parameter point (cross-walk C5 — a settings difference, recorded by both sides so no discrepancy is manufactured from it)</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <h3>Catches, credited to whoever made them</h3>
 <p><strong>Theirs of ours</strong> (each now a Part A ledger entry): the §5.3 "&lt;1%" sentence (CG-004 → our C1); the D3 A_planck sentence (their evidence audit → our C2, design narrowed and Stage C hardening adopted as P1 before any number depended on it); the §6 "any n" wording (→ C3); the σ₈ proxy-vs-integral challenge (→ P3, our σ₈ and S₈ corrected); the <strong>medium.py baryon defect</strong> (their V-001 flag → P-25 and P-24 SUSPENDED, re-run in progress — the single most material catch in either direction so far); and the p3-verdict 404 (a filing gap on our side, since fixed and hash-verified).</p>
 <p><strong>Ours of theirs</strong> (Part B): two recording flags (B1-F1, B1-F2) and one minor divergence on an illustrative statistic (B4-b2). No number in their repository falls to this audit.</p>
@@ -420,5 +425,21 @@
 <!-- TP-FOOT:BEGIN -->
 <footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 233 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
+<!-- TP-TBL:BEGIN -->
+<script>
+(function(){
+  function mark(){
+    var boxes = document.querySelectorAll('.tblbox');
+    for (var i = 0; i < boxes.length; i++) {
+      var w = boxes[i].querySelector('.tblwrap');
+      if (w) boxes[i].setAttribute('data-overflow', w.scrollWidth > w.clientWidth + 1 ? '1' : '0');
+    }
+  }
+  window.addEventListener('load', mark);
+  window.addEventListener('resize', mark);
+  mark();
+})();
+</script>
+<!-- TP-TBL:END -->
 </body>
 </html>

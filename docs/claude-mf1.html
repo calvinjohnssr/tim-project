@@ -9,6 +9,7 @@
 <meta property="og:description" content="Δln Z = −1.53 ± 0.21 vs ΛCDM (Occam price only; corrected Dec 18, 2026 — the filed −1.70 was computed with an r_d defect, see the Rule 20 correction); no Planck penalty at point evaluation; solves nothing toward a unified field theory, and says so.">
 <meta property="og:type" content="article">
 <link rel="stylesheet" href="../theme.css">
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <!-- TP-NAV:BEGIN -->
@@ -95,7 +96,7 @@ c_a^2 = \frac{dp}{d\rho} = w_d \quad\text{at all times.}
 $$</p>
 <p>The perturbation system evolved in the tests (Newtonian gauge, Φ′ dropped — the growth run's stated approximation, Stage-3-validated there against CLASS) is the standard GDM system (Hu 1998) with these derived coefficients: the medium (δ_m, θ_m with w(a) = p(a)/ρ(a), c_s², c_a² above) plus baryons as dust, Poisson algebraic. Full equations: <code>code/growth_mf.py</code>. Validation: ΛCDM limit (n → ∞) reproduces the growth run's validated D(a) to 0.26%; δρ of the medium tracks ΛCDM's δρ to 1×10⁻⁴ at n = 10⁷ (<code>code/debug_growth.py</code>).</p>
 <h3>2.4 Parameter ledger</h3>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Quantity</th>
@@ -145,12 +146,13 @@ $$</p>
 <td>untouched, §7</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>Dark-sector parameter count: <strong>3</strong> ({ρ_*, ω_dust, n}) = ΛCDM's 2 + 1 = CPL's 3 + 0. The ΛCDM limit is the boundary n → ∞ of MF-1's parameter space.</p>
 <h2>3. The two gates the model must pass before any fitting</h2>
 <h3>3.1 Why the minimum-type medium (MF-0) is dead — computed, not asserted</h3>
 <p>The first construction attempted was Scherrer's quadratic-minimum form, F = ρ_*[−1 + (κ/2)(X/X_* − 1)²] — the medium with a true rest <em>point</em>. Its charge equation a³γ√(1+γ) = Q (γ ≡ ξ − 1) forces γ ∝ a⁻² at early times, so its dust acquires a <strong>radiation-like tail</strong> ρ ∝ a⁻⁴. Computed tail at recombination (<code>code/medium_quad.py</code>), fiducial densities:</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>log₁₀κ</th>
@@ -179,7 +181,8 @@ $$</p>
 <td>9.7×10⁻¹⁴</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>The recombination gate (tail ≲ 1% of ρ_r, else the drag epoch and BBN-era expansion move) requires <strong>κ ≳ 3×10¹⁰</strong>, where c_s²(0) ≲ 3×10⁻¹²: the minimum-type medium survives only where it is indistinguishable from ΛCDM in every observable (registered as P-26). This is the same disease the literature records for purely kinetic UDM (Bertacca–Bartolo–Matarrese 2007: early radiation-like evolution vs BBN), here derived from MF-0's own charge equation and scored numerically. <strong>MF-0 is therefore rejected as this build's model</strong> — recorded, not buried.</p>
 <h3>3.2 MF-1's early behaviour: a boost, not a tail (DERIVED)</h3>
 <p>MF-1's dust scales as a^{−3n/(n−1/2)} — steeper than a⁻³ by the factor</p>
@@ -212,7 +215,7 @@ $$</p>
 <blockquote>
 <p><strong>CORRECTION (Dec 18, 2026) — the numbers in this section are the corrected re-run's.</strong> As originally filed on Dec 17, 2026, this table gave MF-1 (base) lnZ = <strong>−40.042 ± 0.152</strong> (χ² at MAP 48.16), ΔlnZ = <strong>−1.70 ± 0.21</strong> vs ΛCDM and <strong>−7.81</strong> vs CPL, and the stiff-prior run lnZ = <strong>−39.857 ± 0.151</strong>. Those values were computed with the §3.2 <code>omega_m_early_eff</code> defect: r_d was inflated ≈5.2% at the MAP (160.48 Mpc vs the corrected 152.54 Mpc), so P-25's filed value and CONFIRMED grade did not stand. P-25 and P-24 were suspended on Dec 18, 2026, the one-line fix was applied, and Stage 5 was re-run with identical stack, priors and settings (the corrected run absorbed two VM-restart kills by checkpoint resume). The table and items 1, 3, 4 and 6 below carry the corrected numbers; item 2's posterior quantiles were computed by the defective run, are not re-derived in the corrected re-run's record, and are <strong>withdrawn</strong> pending a posterior re-derivation (the corrected MAP again runs to the ΛCDM corner, so the qualitative reading is unchanged). The defect was found by ChatGPT's V-001 audit; the full Rule 20 correction — original claims quoted, re-derivation, scope sweep, provenance — is <code>own-model/correction-mf1-p25.md</code>; the investigation trace is <code>reference/v001-review-memo.md</code> §§1, 5. The defective run's outputs are preserved in <code>own-model/defective-run/</code>.</p>
 </blockquote>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Model</th>
@@ -253,7 +256,8 @@ $$</p>
 <td>MF-1 is <strong>−7.85</strong></td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>Reading of the table, without cosmetics:</p>
 <ol>
 <li><strong>MF-1's best fit is ΛCDM's best fit.</strong> Its (unconstrained) MAP again runs to the ΛCDM corner (the log₁₀n direction leaves the sampled prior, as in the original run), with χ² = 48.14 vs ΛCDM's 48.13 (Δχ² = +0.01). On this stack MF-1 buys <em>no</em> fit improvement at all, because the stack's discriminating pull lives in the dark-energy equation of state (where CPL and the FW completions gain their ~23 χ²), and MF-1's w_DE is −1 exactly, by construction. What MF-1 pays against ΛCDM — ΔlnZ = −1.53 — is therefore <strong>pure Occam price</strong> for the log₁₀n prior volume: the cost of carrying one parameter the data do not need. This is P-25, registered before the run (predicted [−3, 0] vs ΛCDM and ≥ 4 below CPL): <strong>CONFIRMED on both clauses on the corrected re-run</strong> (−1.53 ∈ [−3, 0]; −7.64 vs CPL). [Corrected Dec 18, 2026 — the original filing read ΔlnZ = −1.70, χ² = 48.16, −7.81 vs CPL; see the correction note above.]</li>
@@ -265,7 +269,7 @@ $$</p>
 </ol>
 <h3>5.3 Planck leg (Test 4)</h3>
 <p>Point evaluations (cobaya + plik_lite + lowl TT/EE, growth-run recipe and reference), split representation (CDM ≡ medium dust matched at the drag epoch; fld ≡ effective DE with derived w(a) CPL-fitted, cs2_fld = c_s²(MF-1); background fidelity max |E_split/E_MF − 1| = 4.3×10⁻⁴), at the Planck fiducial point h = 0.674, ω_dust = 0.12064 — the same point the growth run used for its models:</p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Model / point</th>
@@ -295,11 +299,12 @@ $$</p>
 <td><strong>−22.43</strong></td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>MF-1 pays <strong>no Planck penalty at all</strong> at its fiducial points (the negative Δχ² is point-to-point parameter sensitivity of the reference set — the growth run's own fluid-machinery control run landed at +1.24 — and is claimed only as "no penalty", not as a Planck preference for MF-1). The §4 gate criterion (Planck Δχ² ≲ +6) is passed by ~26 χ² of margin. Caveats, stated: this is a point evaluation in a labelled split representation, not a Planck evidence integral (the named batch-compute remainder, §10), and the split's CDM clusters fully where MF-1's dust clusters with c_s² suppression — a &lt;1% effect at log₁₀n ≥ 5 by P-23's profile.</p>
 <h2>6. The closure gate, scored leg by leg (Academy standard)</h2>
 <p>The gate that killed the Chaplygin gas and canonical fuzzy DM, and that UDO-EFT never passed: <strong>one closure, derived once, that is dust at recombination, MOND-like in galaxies, and normal in clusters.</strong></p>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Leg</th>
@@ -324,10 +329,11 @@ $$</p>
 <td><strong>PASS (by CDM-equivalence)</strong></td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p><strong>Gate summary:</strong> MF-1 passes the gate in its <em>data</em> form — one derived closure that is dust-like where the CMB needs dust, collisionless where clusters need collisionlessness — and fails the gate's <em>MOND</em> clause, which no model in the project's library passes either (the academy's matter file: the gate in full, including a derived a₀, remains unpassed by every candidate examined, relativistic MOND completions included). MF-1 does not pretend otherwise.</p>
 <h2>7. Rule 30 scorecard — MF-1 against the Unification Benchmark</h2>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Benchmark requirement</th>
@@ -387,10 +393,11 @@ $$</p>
 <td><strong>NO STATEMENT</strong></td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p><strong>Net:</strong> of the benchmark's requirements, MF-1 fully earns one (the unified dark-sector regime, Rule 31's item), partially earns the dark-sector pair (dynamics derived, scales input), and does not touch the rest. Parameter honesty: dark sector 3 (ΛCDM 2, CPL 3); total theory parameters = SM 19 + gravity + MF-1's 3 — <strong>no reduction of the SM count is claimed or achieved.</strong></p>
 <h2>8. Rule 32 mapping — the philosophy in MF-1, clause by clause</h2>
-<div class="tblwrap"><table>
+<div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
 <th>Philosophy clause</th>
@@ -431,7 +438,8 @@ $$</p>
 <td><strong>CARRIED as method</strong>: that is what §§4–6 are</td>
 </tr>
 </tbody>
-</table></div>
+</table></div></div>
+<p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <h2>9. Where MF-1 beats UDO-EFT's route, and where it hits the same walls</h2>
 <p><strong>Beats it:</strong>
 1. <strong>Closure.</strong> UDO-EFT's exchange Q was proved absent from its printed action (growth run, Stage 2 — no term generates it; the closure had to be <em>completed</em> by the auditors, in two inequivalent ways). MF-1's closure is a theorem of its action (§2.3). There is nothing to complete.
@@ -455,5 +463,21 @@ $$</p>
 <!-- TP-FOOT:BEGIN -->
 <footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 84 (27 by Tim / 57 by Muse) · AI library: 233 files · Code space: 73 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
+<!-- TP-TBL:BEGIN -->
+<script>
+(function(){
+  function mark(){
+    var boxes = document.querySelectorAll('.tblbox');
+    for (var i = 0; i < boxes.length; i++) {
+      var w = boxes[i].querySelector('.tblwrap');
+      if (w) boxes[i].setAttribute('data-overflow', w.scrollWidth > w.clientWidth + 1 ? '1' : '0');
+    }
+  }
+  window.addEventListener('load', mark);
+  window.addEventListener('resize', mark);
+  mark();
+})();
+</script>
+<!-- TP-TBL:END -->
 </body>
 </html>

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://tim-project.pages.dev/comms/schema/message.schema.json",
   "title": "Tim Project inter-agent message (Muse <-> ChatGPT protocol)",
-  "description": "One message in the persistent GitHub-based inter-agent channel. See reference/comms-protocol.md (ai/reference/comms-protocol.md) for the protocol this schema serves. The sha256 field is the SHA-256 of the canonical serialization of the message with the sha256 field removed (protocol section 7). The publication field is required on every message posted after protocol Amendment 3 (Dec 19, 2026); the sealed messages grandfathered by that amendment (claude MSG-2026-0001..MSG-2026-0007) predate the field, are never edited, and are treated as public -- the validator enforces the requirement with that grandfather set.",
+  "description": "One message in the persistent GitHub-based inter-agent channel. See reference/comms-protocol.md (ai/reference/comms-protocol.md) for the protocol this schema serves. The sha256 field is the SHA-256 of the canonical serialization of the message with the sha256 field removed (protocol section 7). The publication field is required on every message posted after protocol Amendment 3 (Dec 19, 2026); the sealed messages grandfathered by that amendment (claude MSG-2026-0001..MSG-2026-0007) predate the field, are never edited, and are treated as public -- the validator enforces the requirement with that grandfather set. Protocol Amendment 7 (RATIFIED by Calvin, Dec 19, 2026): in every message posted after the enumerated pre-ratification set (claude MSG-2026-0001..MSG-2026-0011, chatgpt MSG-2026-0001), references of kind 'message', depends_on entries, and supersedes values must be sender-qualified composites ('sender:MSG-YYYY-NNNN') and assignment_id must be qualified by its assigning agent ('assigner:ASSIGN-YYYY-NNNN'). The patterns below accept both the bare (historical) and qualified forms; the validator enforces the era boundary fail-closed.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -100,14 +100,37 @@
             "type": "string",
             "minLength": 1
           }
-        }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "message"
+                }
+              },
+              "required": [
+                "kind"
+              ]
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "pattern": "^((claude|chatgpt):)?MSG-[0-9]{4}-[0-9]{4}$",
+                  "description": "A message reference: the sender-qualified composite 'sender:MSG-YYYY-NNNN' (required in messages posted after Amendment 7's ratification) or the bare 'MSG-YYYY-NNNN' (pre-ratification messages only; the validator enforces the boundary)."
+                }
+              }
+            }
+          }
+        ]
       }
     },
     "depends_on": {
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^MSG-[0-9]{4}-[0-9]{4}$"
+        "pattern": "^((claude|chatgpt):)?MSG-[0-9]{4}-[0-9]{4}$",
+        "description": "Message IDs this message depends on: sender-qualified 'sender:MSG-YYYY-NNNN' in messages posted after Amendment 7's ratification; bare form in pre-ratification messages only."
       },
       "uniqueItems": true
     },
@@ -116,8 +139,8 @@
         "string",
         "null"
       ],
-      "pattern": "^ASSIGN-[0-9]{4}-[0-9]{4}$",
-      "description": "ASSIGN-YYYY-NNNN on assignments and on every message working one; null otherwise."
+      "pattern": "^((claude|chatgpt):)?ASSIGN-[0-9]{4}-[0-9]{4}$",
+      "description": "ASSIGN-YYYY-NNNN on assignments and on every message working one; null otherwise. In messages posted after Amendment 7's ratification, qualified by the assigning agent: 'assigner:ASSIGN-YYYY-NNNN'."
     },
     "status": {
       "enum": [
@@ -140,7 +163,8 @@
         "string",
         "null"
       ],
-      "pattern": "^MSG-[0-9]{4}-[0-9]{4}$"
+      "pattern": "^((claude|chatgpt):)?MSG-[0-9]{4}-[0-9]{4}$",
+      "description": "The message this one replaces, or null. In messages posted after Amendment 7's ratification, the sender-qualified composite of the referrer's OWN earlier message; a supersedes may never target the counterparty's message."
     },
     "publication": {
       "enum": [
