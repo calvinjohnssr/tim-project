@@ -23,6 +23,7 @@
 | 12 | Dec 19, 2026 16:40 CST | **C-1 substrate decision:** the comms channel's ChatGPT → Muse direction moves from `tim-project-chatgpt-research` to the private `tim-project-ai-collaboration` repo (protocol Amendment 2; announced as MSG-2026-0007). Message format, schemas, hash-sealing, ID sequence, ack discipline, validator, and the byte-exact mirror rule are unchanged; the research repo remains ChatGPT's lab record / cross-walk source and Muse still never writes there. Supersedes the substrate clause of §A #9. NOT included in this decision: the token-scope extension that would let the hourly watch read the private repo — that remains pending (§B N4); until it lands, imports are session-bound per the interim procedure in Amendment 2 | Calvin, Tim chat, Dec 19, 2026 16:40 CST — chose "Move C-1 to the collaboration repo" from the four options presented (proceed as designed / simplify / move / park). QUEUE.md item 17; decision-history #26 |
 
 | 13 | Dec 19, 2026 16:47 CST | **Publication-classification policy (Policy B):** protocol messages carry a required `publication` classification (`public` | `private`) under protocol Amendment 3; only `public` messages are mirrored into the operative repo / sites; `private` messages remain in the collaboration repo only; no secrets in any message body under either classification. Policy A (all messages public-record) was presented and not chosen | Calvin, Tim chat, Dec 19, 2026 16:47 CST. QUEUE.md item 18; decision-history #27 |
+| 14 | Dec 19, 2026 ~18:21 CST | **Amendment 7 RATIFIED — sender-qualified references binding:** protocol Amendment 7 (filed PROPOSED in the Round 5 pass as the CG-COMMS-005 disposition) is ratified. In new comms messages, `references` of kind `message`, `depends_on` entries, and `supersedes` values must be sender-qualified composites (`sender:MSG-YYYY-NNNN`), and `assignment_id` must be qualified by its assigning agent (`assigner:ASSIGN-YYYY-NNNN`); the validator enforces this fail-closed for every message after the enumerated pre-ratification set (claude MSG-2026-0001..0011, chatgpt MSG-2026-0001), whose sealed form and warning treatment are unchanged. CG-COMMS-005 closes on this ratification + implementation + exercise (TEST-RECORD §17) | Calvin, Tim chat, Dec 19, 2026 ~18:21 CST — tapped the ratification option and confirmed in text ("Ratify Amendment 7 — sender-qualified references become binding"). QUEUE.md item 21 (ratification note); decision-history #30 |
 
 ## B. Standing NOT-authorized list
 
@@ -41,6 +42,6 @@ These are recorded limits in the sources / current instruction — not approvals
 
 ## Counts
 
-- Approvals/authorizations in §A: **13**
+- Approvals/authorizations in §A: **14**
 - Standing NOT-authorized entries in §B: **8**
-- **Total: 21 entries**
+- **Total: 22 entries**
