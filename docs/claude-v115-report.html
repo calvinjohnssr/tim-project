@@ -83,14 +83,42 @@
 <p>Muse's document · 2026-12-15</p></header>
 <main>
 <p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-v115-report.pdf">Download the original file (PDF)</a></p>
+<!-- TP-FRONT:BEGIN -->
+<div class="dv2-verdict">
+<p class="r7-kicker">Muse&#x27;s document &middot; Dec 15, 2026 &middot; <span class="badge">Operative</span></p>
+<div class="dv2-tallies">
+<div class="dv2-tally">
+<p class="dv2-tally-h">Score line &mdash; 20 claims</p>
+<div class="dv2-bar" role="img" aria-label="Tally bar: 6 hold up, 7 partly, 4 do not hold, 3 cannot verify, of 20 claims"><span class="seg holds" style="width:30%"></span><span class="seg partly" style="width:35%"></span><span class="seg fails" style="width:20%"></span><span class="seg cant" style="width:15%"></span></div>
+<p class="dv2-legend"><span class="v-holds">6 hold up</span> &middot; <span class="v-partly">7 partly</span> &middot; <span class="v-fails">4 don&rsquo;t hold</span> &middot; <span class="v-cant">3 can&rsquo;t verify</span></p>
+</div></div>
+<p class="dv2-dl"><a class="dv2-btn" href="files/claude-v115-report.pdf">Download the original file (PDF)</a> <span class="small">Verdict card generated from the filed record (data.json — document note score line); the full document follows.</span></p>
+</div>
+<nav class="dv2-toc" aria-label="Contents">
+<p class="dv2-toc-h">Contents</p>
+<ol>
+<li><a href="#fact-check-the-unimodular-disformal-optical">Fact-Check: &quot;The Unimodular Disformal Optical-Metric EFT&quot; — Version 11.5, Path A Sealed &amp; Path B Framed (Dec 1</a></li>
+<li><a href="#bottom-line">Bottom line</a></li>
+<li><a href="#1-what-v11-5-genuinely-fixes">1. What v11.5 genuinely fixes ✅</a></li>
+<li><a href="#2-the-two-new-problems">2. The two new problems ❌</a></li>
+<li><a href="#3-the-static-sector-and-ppn-fixed-exponent-same">3. The static sector and PPN: fixed exponent, same definitional core 🟡</a></li>
+<li><a href="#4-answer-to-question-d1-is-path-a-closed-on-its">4. Answer to Question D1 — is Path A closed on its stated terms?</a></li>
+<li><a href="#5-answer-to-question-d2-the-finite-dirac">5. Answer to Question D2 — the finite Dirac operator challenge</a></li>
+<li><a href="#6-verdict">6. Verdict</a></li>
+<li><a href="#7-addendum-two-further-independent-checks">7. Addendum — two further independent checks</a></li>
+<li><a href="#8-conclusion-all-versions-all-data-requested">8. Conclusion — all versions, all data (requested Dec 15, 2026)</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol>
+</nav>
+<!-- TP-FRONT:END -->
 <p><span class="badge">Operative</span><span class="meta">20 claims: 6 hold, 7 partly, 4 don&#x27;t, 3 can&#x27;t verify. Contains the all-versions conclusion (§8).</span></p>
 <hr>
-<h1>Fact-Check: "The Unimodular Disformal Optical-Metric EFT" — Version 11.5, Path A Sealed &amp; Path B Framed (Dec 15, 2026)</h1>
+<h2 id="fact-check-the-unimodular-disformal-optical">Fact-Check: "The Unimodular Disformal Optical-Metric EFT" — Version 11.5, Path A Sealed &amp; Path B Framed (Dec 15, 2026)</h2>
 <p><strong>Prepared for:</strong> Calvin Lee Johns Sr.
 <strong>Document checked:</strong> <code>Polarizable_Vacuum_Gravity_Model_v11.5.txt</code> (13,982 bytes, complete — ends "END OF VERSION 11.5 MASTER SPECIFICATION LOG — PATH A SEALED &amp; PATH B FRAMED"), received Dec 15, 2026. (Note: the v11.5 header now lists Calvin Lee Johns Sr. as author; earlier versions in this series were checked as Tim Reynolds' drafts. Flagging the change in case it is a copy error.)
 <strong>Method:</strong> the embedded verifier (<code>pv_v11_5_verifier.py</code>) was extracted and run verbatim — it crashes before the grid scan (§2.1); a copy with only the two grid typos corrected was then run to completion. The static-sector algebra was re-derived from §2's G₂; the new cosmology solver was run with diagnostics (early/late splice, implied Ω_m at z = 0, CPL fit of the w(z) trajectory, Mercury/Venus screening); the DESI extended-analysis wording was checked against the published DESI DR2 extended dark-energy paper. The paper's Questions D1–D2 are answered in §4–§5. Seventh check in the series.</p>
 <hr />
-<h2>Bottom line</h2>
+<h2 id="bottom-line">Bottom line</h2>
 <p><strong>The v11.4 audit's headline item is genuinely closed — and two new problems arrived with the fixes.</strong> The §3C exponent is now the true X³ structure: G₂,ₓ = 1 + 0.75·α₂·(u/M_gal²)⁴, the flux equation is the correct u⁵ equation, and u(1 AU) = 6.251×10⁻²⁵ GeV² with K_eff = 1.001337 reproduces exactly. The DESI non-crossing sentence is accurate (the DESI extended paper's own words: non-crossing alternatives "are disfavored, [but] cannot yet be ruled out" — v11.5 omits "disfavored"). The early-universe numbers reproduce, and the early and late integrations, though spliced from different initial conditions, converge to the same present-day trajectory.</p>
 <p>But <strong>"Path A sealed" is premature</strong>, for three reasons. <strong>(1)</strong> The embedded verifier, run exactly as shipped, <strong>crashes with a NameError at the 27-point grid</strong> (<code>Dg</code>/<code>csg</code> instead of <code>D_g</code>/<code>cs2_g</code>) — the paper's 27/27 grid numbers are not produced by the script as written. They <em>are</em> genuine: with that one-line typo fix, every printed number in the paper reproduces exactly, including the grid (worst min D = 1.037713, worst min c_s² = 0.747148). <strong>(2)</strong> The cosmology solver was <strong>wholesale replaced without mention</strong>, and the new solver's Friedmann normalization is internally inconsistent — its own output implies Ω_m(z = 0) = 0.354 against its input Ω_m0 = 0.30 — while w(0) silently moved from −0.9142 (v11.4) to −0.8294, with no revision-log entry. The new trajectory may or may not survive a normalization fix; as it stands it is an output of a solver that does not recover its own inputs. <strong>(3)</strong> The quantity v11.5 calls D_kin (min ≈ 1.08) is <strong>not</strong> the Bellini–Sawicki D_kin = α_K + (3/2)α_B² of v11.3/v11.4 (whose baseline minimum was ~10⁻³–10⁻⁴ territory): it is the ODE matrix coefficient G₂,ₓ + 2X·G₂,ₓₓ + braiding terms, renamed without notice. Its positivity is a real check, but the standard ghost/gradient quantities are never computed in v11.5, so "27/27 ghost- and gradient-stable" is not established in the sense the previous versions used. On the PPN side, β_eff is still Φ_N by definition — the new (1850 GeV/M_dis)⁴ factor equals 1 by construction at the chosen M_dis — and the source J_src carries an unexplained, load-bearing Φ_N factor (§3). D1 answer: not yet; the residual list is in §4.</p>
 <h3>Scorecard — 20 claims</h3>
@@ -122,7 +150,7 @@
 </table></div></div>
 <p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <hr />
-<h2>1. What v11.5 genuinely fixes ✅</h2>
+<h2 id="1-what-v11-5-genuinely-fixes">1. What v11.5 genuinely fixes ✅</h2>
 <ol>
 <li><strong>The X³ exponent is correct now.</strong> From G₂ ⊃ (α₂/M_gal⁸)X³ with X = −u²/2: G₂,ₓ = 1 + 3α₂X²/M_gal⁸ = 1 + 0.75·α₂·u⁴/M_gal⁸ = 1 + 0.75·α₂·(u/M_gal²)⁴, and the radial equation is u·[1 + 0.75α₂(u/M_gal²)⁴] = J_src — exactly what §1/§3 state and what the script solves (Newton iteration on u + coeff·u⁵). This was v11.4 audit item 1; it is closed, and unlike v11.4 the correction is no longer numerically invisible: K_eff(1 AU) = 1.001337, a real 0.13% effect.</li>
 <li><strong>The pressure ladder and bridge are unchanged and correct.</strong> P₀ = 4.633×10¹¹³ Pa, P_gal = 2.158×10⁻¹⁰ Pa → M_gal = 1.794×10⁻¹² GeV, P_crit = 7.752×10²⁴ Pa, S_gal = 1.1848 → c₂ = 1.7548, c₃ = 0.0770 — all reproduce.</li>
@@ -131,7 +159,7 @@
 <li><strong>The luminal sector stands.</strong> G₄ = M_Pl²/2 constant, G₅ = 0 ⇒ c_T = c₀ identically, inside the GW170817 bound — the surviving Horndeski subclass, as established in earlier rounds.</li>
 <li><strong>Path B is now honestly framed.</strong> Retiring the flat ADD bridge (excluded at M_D &gt; 5.9 TeV for n = 6, per the v11.4 audit) in favour of the spectral-triple route, and posing D2 as an open question rather than a claimed result, is the correct scientific posture. The finite algebra A_F = ℂ + ℍ + M₃(ℂ) and the unimodularity condition det_{A_F}(u) = 1 reducing U(1)×SU(2)×U(3) to SU(3)_C×SU(2)_L×U(1)_Y/ℤ₆ are the standard Chamseddine–Connes results, correctly stated.</li>
 </ol>
-<h2>2. The two new problems ❌</h2>
+<h2 id="2-the-two-new-problems">2. The two new problems ❌</h2>
 <h3>2.1 The verifier as shipped does not run to completion</h3>
 <p>Run verbatim, <code>pv_v11_5_verifier.py</code> prints §§1–4 through the early-universe line and then dies:</p>
 <pre><code>File &quot;pv_v11_5_verifier.py&quot;, line 167, in &lt;module&gt;
@@ -146,14 +174,14 @@ NameError: name 'Dg' is not defined. Did you mean: 'D_g'?
 <li><strong>Its "D_kin" is a different quantity.</strong> v11.5's D = G₂,ₓ + 2X·G₂,ₓₓ + 6H²q·c₃ + 6κ² (κ = X·c₃) is the coefficient matrix element of its own ODE system. The standard ghost condition of Bellini–Sawicki, D_kin = α_K + (3/2)α_B² — the quantity v11.3 and v11.4 reported, with baseline minima of order 10⁻³–10⁻⁴ sitting at the initial point — is never computed. Reporting min "D_kin" = 1.081710 against v11.4's 0.000444 invites a comparison that does not exist. Positivity of the new D is a meaningful no-ghost signal for the k-essence part (G₂,ₓ + 2X·G₂,ₓₓ &gt; 0 is the classic condition), but the braiding contributions enter in a nonstandard combination, and no α-formalism c_s² is computed either (the script's c_s² is its own quotient formula). "Ghost- and gradient-stable" in the established sense remains <strong>uncomputed in v11.5</strong>.</li>
 </ul>
 <p>Until the normalization is fixed and the trajectory re-derived, §3C's cosmology numbers — w(z) = −0.9807 / −0.9156 / −0.8294, the stability minima, and the grid worst cases — should be read as outputs of an inconsistent solver, not as properties of the §2 model. (For reference, a CPL fit to the new trajectory gives (w₀, w_a) ≈ (−0.84, −0.21), inside the Caldwell–Linder thawing band [−0.49, −0.16] for its w₀, and w₀ coincidentally on the DESI+Pantheon+ central −0.838 — which makes repairing the solver worthwhile: if the corrected integration keeps w₀ near −0.83, the model's DESI position genuinely improves over v11.4's −0.9142. It has to be earned with a consistent solver, though.)</p>
-<h2>3. The static sector and PPN: fixed exponent, same definitional core 🟡</h2>
+<h2 id="3-the-static-sector-and-ppn-fixed-exponent-same">3. The static sector and PPN: fixed exponent, same definitional core 🟡</h2>
 <p><strong>J_src's Φ_N factor is unexplained and load-bearing.</strong> The script's source is J_src = [M_☉/(4π M_Pl r²)]·Φ_N. The bracket alone is the natural scalar-charge source (and is dimensionally right, GeV²); multiplying by Φ_N = GM_☉/(rc²) = 9.87×10⁻⁹ is what keeps 1 AU in the linear regime. Without that factor, the X³ correction at 1 AU would be ~10²⁹ and the solution would sit deep in the screened branch (u ≈ 10⁻²² GeV² by the u⁵ balance) — a completely different solar-system phenomenology. No derivation of the Φ_N factor from the disformal coupling is given in any version; it is the single most consequential unexplained factor in Path A.</p>
 <p><strong>β_eff is still a definition, now with a tautological factor.</strong> β_eff = Φ_N·(1850 GeV/M_dis)⁴ with M_dis set to 1850 GeV makes the new factor exactly 1. Writing β_eff with an M_dis dependence that vanishes at the chosen point does not derive β_eff from (1/M_dis⁴)T^μν∂_μψ∂_νψ; the Cassini total is still 2Φ_N²/K_eff, as in v11.3 and v11.4. Relatedly, |γ−1|_dis quietly changed formula again — v11.4's 1.5u²/(2Φ_N·M_dis⁴) became v11.5's u²/M_dis⁴ (= 3.34×10⁻⁶²) — with no note. Either formula passes Cassini by ~40 orders of magnitude; the point is that the PPN block remains an estimate dressed as a derivation, which is precisely v11.4 audit item 2, still open.</p>
 <p><strong>Screening inside 1 AU is unexamined.</strong> With the corrected exponent, the correction scales as r⁻⁸: K_eff ≈ 1.018 at Venus (0.723 AU) and <strong>K_eff ≈ 3.65 at Mercury (0.387 AU)</strong>. That is screening switching on — arguably the model's intended behaviour, and γ_5th stays ≲ 10⁻¹⁶ — but a "solar-system verified" claim that only evaluates 1 AU, when its own K_eff varies by a factor ~3.6 across the inner system, should show the Mercury line.</p>
 <p><strong>Early universe 🟡.</strong> Ω_ψ(z = 10⁶) = 7.55×10⁻²¹ and Ω_ψ(z_rec) = 1.32×10⁻⁹ reproduce from the script's early run, and densities that small trivially satisfy the EDE bounds (Ω_e ≲ 0.04–0.06; ACT DR6 f_EDE &lt; 0.12). Two caveats: (i) the comparison to Planck N_eff is a category slip — N_eff counts relativistic species; a frozen scalar's density is an EDE-type constraint, not an N_eff one, and the paper should cite it as such; (ii) the "z = 10⁶ → 0" trajectory is a splice: the early run starts (φ, q) = (0.05, 0) at z = 10⁶ and arrives at z = 3 with (0.058, 0.024), whereas the late run starts z = 3 at (0.05, 0.04). The splice is not exact — but the two runs converge to φ(0) ≈ 0.341 and w(0) ≈ −0.830 either way, so the thawing picture is at least self-consistent across the splice (modulo the §2.2 normalization problem, which affects both runs).</p>
 <p><strong>DESI item 4's constant-w comparison 🟡.</strong> "DESI DR2 BAO agree with w = −0.916 ± 0.078" is a constant-w fit; the model's w varies from −0.98 to −0.83 over the BAO range, so the comparison should be made through the model's distance predictions or its CPL projection (w₀, w_a) ≈ (−0.84, −0.21) — which, against DESI+CMB (−0.42 ± 0.21, −1.75 ± 0.58) and DESI+Pantheon+ (−0.838 ± 0.055, −0.62), sits ~1σ in w₀ from Pantheon+ and well off the CMB-combined centrals in w_a. The honest statement is the one from §1.4 above: non-crossing models are disfavored by the joint data but not excluded.</p>
 <p><strong>M_dis "safely above" the ATLAS disformal bound 🟡.</strong> Disformal mono-jet limits are coupling- and operator-dependent; the ~1.2 TeV figure is the paper's carried citation, and 1.85 TeV exceeds it — but "safely" overstates a bound whose value moves with the assumed coupling structure. (The flat-ADD 5.9 TeV exclusion, by contrast, is a hard published number, and retiring that bridge was correct.)</p>
-<h2>4. Answer to Question D1 — is Path A closed on its stated terms?</h2>
+<h2 id="4-answer-to-question-d1-is-path-a-closed-on-its">4. Answer to Question D1 — is Path A closed on its stated terms?</h2>
 <p>Not yet — but the remaining list is short, mechanical, and none of it needs new physics:</p>
 <ol>
 <li><strong>Fix the grid typos</strong> (<code>Dg</code> → <code>D_g</code>, <code>csg</code> → <code>cs2_g</code>) so the embedded verifier runs verbatim, end to end. (Verified here: after the fix, every number in the paper reproduces.)</li>
@@ -161,7 +189,7 @@ NameError: name 'Dg' is not defined. Did you mean: 'D_g'?
 <li><strong>Derive or relabel the PPN inputs.</strong> Either derive J_src's Φ_N factor and β_eff from the disformal coupling, or label §3B an order-of-magnitude velocity-suppression estimate (in which case, restore one fixed formula for |γ−1|_dis and note the Mercury K_eff ≈ 3.65 line).</li>
 </ol>
 <p>Closed since v11.4: the X³ exponent (the last formal error), the parameter bridge, the phantom-crossing record, full number-level reproducibility of everything the (fixed) script computes. With items 1–3 done, Path A passes on its own terms.</p>
-<h2>5. Answer to Question D2 — the finite Dirac operator challenge</h2>
+<h2 id="5-answer-to-question-d2-the-finite-dirac">5. Answer to Question D2 — the finite Dirac operator challenge</h2>
 <p>v11.5 poses D2 but constructs nothing, so there is no D_F(ψ, g̃) to verify — the question is genuinely open, and the paper is right to leave it open. Three things an external reviewer should put on the record about what a construction must survive:</p>
 <ul>
 <li><strong>N_gen = 3 is an input in the spectral-triple framework, not an output.</strong> In Chamseddine–Connes, the finite Hilbert space is built as three copies of the one-generation fermion space; the spectral action counts them, it does not select the count. A ψ-dependent D_F that "selects N_gen = 3 dynamically" would need a mechanism outside standard NCG — e.g., a potential on the space of finite geometries whose minimum sits at three copies — and no such potential is exhibited. The index route (v11.3–v11.4 audits) fixes |χ|/2 = 3 for a chosen compactification; it likewise assumes the geometry whose index is 3.</li>
@@ -169,13 +197,13 @@ NameError: name 'Dg' is not defined. Did you mean: 'D_g'?
 <li><strong>Unimodularity on A_F is real but already spent.</strong> det_{A_F}(u) = 1 is exactly the condition that removes the extra U(1) and yields the SM group with correct hypercharge assignments — a genuine, published result. But it constrains the gauge group, not the Yukawa sector or the generation number, so pairing it with det(g) = −1 is an attractive organizing principle, not yet a dynamical selection mechanism.</li>
 </ul>
 <p>Verdict on D2: well-posed, unanswered, and harder than the framing suggests — the two quantities it asks to be selected (m_H, N_gen) are, in the existing literature, respectively a boundary-condition output requiring the σ extension and an input multiplicity.</p>
-<h2>6. Verdict</h2>
+<h2 id="6-verdict">6. Verdict</h2>
 <p>v11.5 fixes the one formal error that stood between v11.4 and Path A sign-off, states its DESI position more accurately than any prior version, and frames Path B with new honesty. It then undercuts its own headline: the sealing script crashes on a typo, and the cosmology was rebuilt on a mis-normalized solver that silently moved w(0) by 0.085 and renamed the stability criterion. None of this is fatal — the typo is one line, the solver is repairable, and the corrected trajectory may even help the model with DESI — but "sealed" is a claim about exactly these instruments, and right now two of them do not do what the paper says they do. Fix §4's three items and Path A is, on its stated terms, done.</p>
 <hr />
-<h2>7. Addendum — two further independent checks</h2>
+<h2 id="7-addendum-two-further-independent-checks">7. Addendum — two further independent checks</h2>
 <p><strong>(a) The new solver's braiding term, against the standard equation.</strong> Independently of the normalization diagnostic in §2.2: the scalar density of the stated action is ρ_φ = 2XG₂,ₓ − G₂ + 6Hφ̇XG₃,ₓ (Kobayashi; Bellini–Sawicki). In e-fold variables (φ̇ = Hq, X = H²q²/2) the braiding term is 3c₃H⁴q³ — exactly what the v11.4 code computes (6E²qXc₃). The v11.5 code's constraint solver instead carries 6(H²)^{3/2}q³c₃ = 6c₃H³q³, a different term (ratio 2/H). So the replacement solver does not integrate §2's action, in two independent senses: its Friedmann normalization does not recover its own Ω_m0, and its braiding term is not the action's. Both faults point the same way — §3C must be regenerated with the standard equations before any "verified" attaches.</p>
 <p><strong>(b) The new trajectory against DESI DR2 BAO (Algorithm v1).</strong> Scored blind against DESI DR2 Table IV distances with the project's expansion-history test: the v11.5 trajectory gives χ² = 9.5 (fitted scale s = 30.30), against v11.4's 9.3, DESI's CPL 9.9, and ΛCDM's 14.6. BAO distances cannot distinguish the two solvers' trajectories — the solver fault is about the model's identity, not its current fit. The joint-fit (CMB+SN) exposure of the thawing class is unchanged.</p>
-<h2>8. Conclusion — all versions, all data (requested Dec 15, 2026)</h2>
+<h2 id="8-conclusion-all-versions-all-data-requested">8. Conclusion — all versions, all data (requested Dec 15, 2026)</h2>
 <p>Seven documents checked in this series — v7.5; v10.3; the Sm⁺ proposal; v11.0; v11.2; v11.3; v11.4; v11.5 — roughly 195 claims in total, every embedded script run, every load-bearing number recomputed, and since v11.4 every claim tested against the current empirical record (Planck/ACT, DESI DR2, ATLAS/CMS, LVK) and the project's master references in astrophysics, electrophysics, mathematics/physics, and electromagnetism. The trajectory:</p>
 <div class="tblbox"><div class="tblwrap"><table>
 <thead>
@@ -266,7 +294,7 @@ NameError: name 'Dg' is not defined. Did you mean: 'D_g'?
 </ol>
 <p><strong>Final verdict.</strong> This is not a unified field theory, and in its current form it does not solve the problem it was built to solve. It <em>is</em> — what seven rounds of hostile checking could not kill — a consistent, increasingly rigorous, empirically viable quintessence-braiding gravity EFT with an honestly framed open unification problem attached, and a registered prediction ledger (Dec 15, 2026) that future DESI and Euclid data will score. The gap between those two sentences is precisely the gap between the philosophy of 1998 and a theory of everything — and it is now measured, mapped, and stated in the author's own paper. That is what all of the data, theoretical and empirical, supports. Nothing more — and, after v10.3, considerably more than nothing.</p>
 <hr />
-<h2>Sources</h2>
+<h2 id="sources">Sources</h2>
 <ul>
 <li>DESI Collaboration, "Extended dark energy analysis using DESI DR2 BAO measurements" (Lodha et al., 2025) — quintessence (w ≥ −1) classes examined; "a clear preference for models that feature a phantom crossing; although alternatives lacking this feature are disfavored, they cannot yet be ruled out"; DESI DR2 key-paper fits (arXiv:2503.14738): DESI+CMB (w₀, w_a) = (−0.42 ± 0.21, −1.75 ± 0.58), +Pantheon+ (−0.838 ± 0.055, −0.62), BAO-alone constant-w w = −0.916 ± 0.078</li>
 <li>Planck Collaboration VI (2020) — N_eff = 2.99 ± 0.17; ACT DR6 — f_EDE &lt; 0.12 (95%); Planck-era persistent early-DE fraction Ω_e ≲ 0.04–0.06</li>
@@ -279,7 +307,7 @@ NameError: name 'Dg' is not defined. Did you mean: 'D_g'?
 <p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-v115-report.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
 </main>
 <!-- TP-FOOT:BEGIN -->
-<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 320 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 326 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
 <!-- TP-TBL:BEGIN -->
 <script>

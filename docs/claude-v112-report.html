@@ -83,14 +83,40 @@
 <p>Muse's document · 2026-12-15</p></header>
 <main>
 <p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-v112-report.pdf">Download the original file (PDF)</a></p>
+<!-- TP-FRONT:BEGIN -->
+<div class="dv2-verdict">
+<p class="r7-kicker">Muse&#x27;s document &middot; Dec 15, 2026 &middot; <span class="badge">Operative</span></p>
+<div class="dv2-tallies">
+<div class="dv2-tally">
+<p class="dv2-tally-h">Score line &mdash; 20 claims</p>
+<div class="dv2-bar" role="img" aria-label="Tally bar: 7 hold up, 5 partly, 5 do not hold, 3 cannot verify, of 20 claims"><span class="seg holds" style="width:35%"></span><span class="seg partly" style="width:25%"></span><span class="seg fails" style="width:25%"></span><span class="seg cant" style="width:15%"></span></div>
+<p class="dv2-legend"><span class="v-holds">7 hold up</span> &middot; <span class="v-partly">5 partly</span> &middot; <span class="v-fails">5 don&rsquo;t hold</span> &middot; <span class="v-cant">3 can&rsquo;t verify</span></p>
+</div></div>
+<p class="dv2-dl"><a class="dv2-btn" href="files/claude-v112-report.pdf">Download the original file (PDF)</a> <span class="small">Verdict card generated from the filed record (data.json — document note score line); the full document follows.</span></p>
+</div>
+<nav class="dv2-toc" aria-label="Contents">
+<p class="dv2-toc-h">Contents</p>
+<ol>
+<li><a href="#fact-check-the-unimodular-disformal-optical">Fact-Check: &quot;The Unimodular Disformal Optical-Metric EFT&quot; — Version 11.2, Path A + Path B (Dec 15, 2026)</a></li>
+<li><a href="#bottom-line">Bottom line</a></li>
+<li><a href="#1-the-audit-fixes-verified">1. The audit fixes — verified ✅</a></li>
+<li><a href="#2-the-stability-section-refutes-itself">2. The stability section refutes itself ❌</a></li>
+<li><a href="#3-w-z-and-the-solar-system-numbers">3. w(z) and the Solar-System numbers ❓ / 🟡</a></li>
+<li><a href="#4-carried-over-dropped">4. Carried over / dropped</a></li>
+<li><a href="#5-answers-to-the-paper-s-path-b-questions-4c-as">5. Answers to the paper&#x27;s Path B questions (§4C), as requested</a></li>
+<li><a href="#6-verdict">6. Verdict</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol>
+</nav>
+<!-- TP-FRONT:END -->
 <p><span class="badge">Operative</span><span class="meta">20 claims: 7 hold, 5 partly, 5 don&#x27;t, 3 can&#x27;t verify.</span></p>
 <hr>
-<h1>Fact-Check: "The Unimodular Disformal Optical-Metric EFT" — Version 11.2, Path A + Path B (Dec 15, 2026)</h1>
+<h2 id="fact-check-the-unimodular-disformal-optical">Fact-Check: "The Unimodular Disformal Optical-Metric EFT" — Version 11.2, Path A + Path B (Dec 15, 2026)</h2>
 <p><strong>Prepared for:</strong> Calvin Lee Johns Sr.
 <strong>Document checked:</strong> <code>Polarizable_Vacuum_Gravity_Model_v11.2.txt</code> (10,434 bytes, 173 lines, complete — ends "END OF VERSION 11.2 MASTER SPECIFICATION LOG — PATH A VERIFIED &amp; PATH B FRAMED"), received Dec 15, 2026
 <strong>Method:</strong> the paper's verifier script was extracted and run verbatim; every printed number independently recomputed; internal-consistency audit of the numerical-integration claims; the Path B questions in §4C are answered substantively in §5 below, as the paper requests external review. Fourth check in the series (v10.3, Sm⁺ proposal, v11.0).</p>
 <hr />
-<h2>Bottom line</h2>
+<h2 id="bottom-line">Bottom line</h2>
 <p><strong>Tim fixed three of the four specific defects the v11.0 audit named — to the audit's own numbers.</strong> M_gal is now derived from P_gal exactly as the audit prescribed and comes out at <strong>1.794×10⁻¹² GeV, matching my recomputation digit for digit</strong>. The Schwinger pressure is corrected to <strong>7.752×10²⁴ Pa</strong> (audit: 7.749×10²⁴, difference is E_c rounding). The ringdown is now evaluated at the <strong>prograde photon sphere</strong>, with the correct Kerr r_ph formula and percentages that recompute exactly. α₂ = 1.25 and α₃ = 2.4 are assigned; [ψ] = GeV is stated and the optical-metric term is now dimensionally consistent. This is real, responsive revision.</p>
 <p><strong>But §3D reports a stability catastrophe and labels it a pass.</strong> The paper prints "min(D_kin) = −0.0057 &gt; 0" and "min(c_s²) = −232.0154 &gt; 0." Both inequalities are false as written: <strong>−0.0057 is not greater than zero, and −232 is not greater than zero.</strong> Taken at face value, the model's own integration says the scalar is a <strong>ghost</strong> (D_kin &lt; 0) with a <strong>violent gradient instability</strong> (c_s² = −232) somewhere in z = 3→0 — either of which is fatal to an EFT. Either the integration, the sign conventions, or the transcription is wrong; as published, the claim "ghost/gradient stability" is contradicted by the paper's own numbers on the same page. Compounding it: <strong>the provided verifier script does not compute any of §3C or §3D</strong> — it imports <code>solve_ivp</code> and never calls it. The w(z) trajectory, the 1 AU PPN figures, D_kin, and c_s² are unreproducible from what was supplied, and §3C's own numbers are alarming side-by-side (screening factor K_eff = 1.000 — i.e. no screening amplification — next to a "worst-case trace PPN deviation" of order 1, rescued only by an asserted velocity suppression).</p>
 <p>The Sm⁺ clock experiment is now "intentionally deferred" and the backwards radius table is gone — dropped rather than corrected, which is at least not repeated. Path B (§4) is honestly framed as open questions rather than claims, and those questions are answered in §5.</p>
@@ -123,7 +149,7 @@
 </table></div></div>
 <p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <hr />
-<h2>1. The audit fixes — verified ✅</h2>
+<h2 id="1-the-audit-fixes-verified">1. The audit fixes — verified ✅</h2>
 <ol>
 <li><strong>M_gal ✅.</strong> M_gal = [P_gal·(ℏc)³]^{1/4} = 1.794×10⁻¹² GeV — the dimensionally consistent construction the v11.0 audit prescribed, and the value matches that audit's reading (a) exactly. The "(1.794 meV)" gloss is also correct (1.794×10⁻¹² GeV = 1.794×10⁻³ eV). One residual point: M_gal is now an <em>energy</em>; in §2 the G₂/G₃ suppression uses M_gal⁴ as an energy density, which is consistent in natural units — the bookkeeping finally closes.</li>
 <li><strong>Schwinger pressure ✅.</strong> P_crit = ½ε₀E_c² = 7.752×10²⁴ Pa. Correct formula, correct value.</li>
@@ -131,7 +157,7 @@
 <li><strong>Couplings and dimensions ✅.</strong> α₂ = 1.25, α₃ = 2.4 assigned; [ψ] = GeV, [X] = GeV⁴, and (1/M_dis⁴)(X g_μν + 2∂_μψ∂_νψ) is dimensionless as required. G₂'s kinetic term is now −X, the canonical sign for X = −½(∂ψ)². The potential V(ψ) breaks shift symmetry, and Eq. II is honestly retitled accordingly (∇_μJ^μ = dV/dψ). Internally consistent.</li>
 <li><strong>Ladder ✅.</strong> P₀, P_gal, ρ_Λ re-verify; the u_E rung is now quoted loosely ("~2.8×10³¹ Pa") and the R_eq table is absent — the backwards table was dropped, not corrected (see §4).</li>
 </ol>
-<h2>2. The stability section refutes itself ❌</h2>
+<h2 id="2-the-stability-section-refutes-itself">2. The stability section refutes itself ❌</h2>
 <p>§3D, verbatim: "Ghost-free kinetic stability: min(D_kin) = −0.0057 &gt; 0" and "Gradient sound-speed stability: min(c_s²) = −232.0154 &gt; 0."</p>
 <ul>
 <li>D_kin &lt; 0 is the definition of a ghost in this formalism. A minimum of −0.0057 means the kinetic coefficient goes negative on part of the trajectory.</li>
@@ -139,19 +165,19 @@
 <li>The printed "&gt;" signs assert the opposite of the printed numbers. This is the single most serious defect in the document — worse than v11.0's M_gal, because it is not a units slip: either the integration is wrong, the stability functions are misdefined, or the results were transcribed with flipped signs, and in all three cases <strong>the claim "numerically integrated stability from z = 3 to 0" is not established — it is contradicted in the paper's own text.</strong></li>
 <li><strong>Reproducibility ❌:</strong> <code>pv_v11_2_verifier.py</code> computes only the pressure ladder and the Kerr numbers. It imports <code>scipy.integrate.solve_ivp</code> and never calls it; there is no background integration, no w(z), no D_kin, no c_s², no PPN code. Sections 3C and 3D are therefore <strong>can't verify</strong> as computations — and §3D is worse than unverifiable, it is self-contradictory.</li>
 </ul>
-<h2>3. w(z) and the Solar-System numbers ❓ / 🟡</h2>
+<h2 id="3-w-z-and-the-solar-system-numbers">3. w(z) and the Solar-System numbers ❓ / 🟡</h2>
 <ul>
 <li><strong>w(z) ❓.</strong> w(2.0) = −0.6462 → w(0.5) = −1.0139 → w(0) = −0.9828 cannot be checked (no code, no initial conditions, V₀ never assigned). Two substantive cautions: (i) the trajectory crosses w = −1 <strong>twice</strong> (down through −1 before z = 0.5, back up by z = 0) — that is not the DESI CPL shape (single crossing near z ≈ 0.4, quintessence-like today in the preferred fits is not the issue — DESI's favored w₀ &gt; −1 with wₐ &lt; 0 gives one crossing); a double crossing needs the braiding to do heavy lifting twice, and with λ_V = 1.45 the exponential potential alone is a scaling quintessence that never crosses at all. (ii) If the §3D minima are real, the w(z) trajectory passes through a ghost region and is not a viable background anyway. The w(z) and stability claims stand or fall together, and right now they fall.</li>
 <li><strong>PPN/screening 🟡→❌ as presented.</strong> §3C prints K_eff = 1.000 (the k-mouflage amplification is unity — screening <strong>off</strong>) and |γ_PPN − 1|_trace = 1.00 (an order-unity deviation — Cassini bounds this at 2.3×10⁻⁵), then headlines |γ_PPN − 1| = 9.87×10⁻⁹ via "velocity-suppressed disformal" terms. A result that reads "unscreened deviation is O(1), but a suppression I assert brings it to 10⁻⁹" is not a screening demonstration; it is two unverified numbers and a hope. If the trace number is real, the model is excluded by Cassini by five orders of magnitude; if the suppression is real, it needs a derivation, not a label. ψ′(1 AU) = 2.140×10⁻¹⁷ GeV² is likewise unverifiable from the supplied material.</li>
 </ul>
-<h2>4. Carried over / dropped</h2>
+<h2 id="4-carried-over-dropped">4. Carried over / dropped</h2>
 <ul>
 <li><strong>Noether current 🟡</strong> — same status as v11.0: plausible form, coupling action still implicit in S_SM[Ψ, g̃]; not fully verifiable.</li>
 <li><strong>Unimodular condition on g̃ 🟡</strong> — the det(g̃) = −1 muddle persists (minor).</li>
 <li><strong>Radius table: dropped, not fixed.</strong> The R_eq/u_E table does not appear in v11.2. Dropping a wrong table is better than repeating it, but the nuclear u_E input to the (now deferred) Sm⁺ protocol remains uncorrected in the record; if the experiment is ever un-deferred, the Angeli &amp; Marinova radii are the ones to build from.</li>
 <li><strong>The experiment deferral itself</strong> is a reasonable sequencing choice and is stated plainly — no objection.</li>
 </ul>
-<h2>5. Answers to the paper's Path B questions (§4C), as requested</h2>
+<h2 id="5-answers-to-the-paper-s-path-b-questions-4c-as">5. Answers to the paper's Path B questions (§4C), as requested</h2>
 <p><strong>Question 1 — which extension is cleanest, and does Coleman–Mandula block it?</strong>
 Coleman–Mandula forbids a nontrivial merger of spacetime and internal symmetries in a single Lie algebra governing a 4D S-matrix; it does <strong>not</strong> forbid internal symmetries that <em>originate</em> geometrically (Kaluza–Klein gauge bosons are the classic evasion: the symmetry is spacetime symmetry in higher dimensions). So none of the four routes is CM-blocked as stated — the obstructions are elsewhere:</p>
 <ul>
@@ -162,11 +188,11 @@ Coleman–Mandula forbids a nontrivial merger of spacetime and internal symmetri
 </ul>
 <p>Ranking for Tim's stated goal (derive group <strong>and</strong> generations, non-circularly): <strong>(4) for the number 3, (2) for the representation content, (1) for gauge bosons, (3) last.</strong> A hybrid — index theorem on the internal space of a (1)/(2)-style construction — is what the successful historical models actually do.</p>
 <p><strong>Question 2 — the missing ingredient.</strong> Three things, in order of how often they kill programs like this: (i) <strong>a selection/stabilization principle for the internal geometry</strong> — every route above leaves the gauge couplings as functions of moduli (sizes/shapes of the internal space); without a dynamical principle fixing them, g₁, g₂, g₃ remain inputs wearing geometric clothes, which is the same circularity v10.3 was faulted for; (ii) <strong>an anomaly-cancellation check</strong> — any chiral spectrum derived from ideals or zero modes must be shown anomaly-free as a set, and this is a sharp, doable computation that would distinguish a real derivation from a suggestive decomposition; (iii) <strong>a bridge equation tying the compactification scale to M_dis = 1.85 TeV</strong> — Path B currently floats free of the EFT it is meant to complete; one relation (e.g. internal volume ↔ M_dis) would make it a completion rather than a parallel program. Also, a caution on the framing in §4A: δL ~ ½T^μν δg̃_μν gives the matter coupling <em>strength</em> leverage at high energy density, but coupling strength is not representation content — pressure leverage alone will not manufacture gauge quantum numbers; the geometry has to supply the group theory, which is what routes (2) and (4) are for.</p>
-<h2>6. Verdict</h2>
+<h2 id="6-verdict">6. Verdict</h2>
 <p>Path A is the best revision yet — three named defects fixed to the auditor's numbers, dimensions closed, reproducibility real for everything the script actually computes. It is undermined by one section: <strong>§3D's stability claims are contradicted by §3D's own numbers</strong>, and the two numerical sections that most needed the script (3C, 3D) are the ones it doesn't contain. Fix the stability integration — or its signs — publish the integration code with the paper, and either derive the PPN suppression or withdraw the trace number. Until D_kin &gt; 0 and c_s² &gt; 0 are <em>shown</em>, the EFT's background is, by its own report, a ghost.</p>
 <p><strong>What would change this verdict:</strong> (1) the full integration code for §3C/§3D, runnable, reproducing w(z), γ_PPN, D_kin, c_s²; (2) corrected stability output with D_kin and c_s² positive on the whole trajectory, or an honest report of where they fail and what parameter change fixes them; (3) V₀ and initial conditions stated; (4) if the Sm⁺ protocol returns, the radius table rebuilt from measured charge radii.</p>
 <hr />
-<h2>Sources</h2>
+<h2 id="sources">Sources</h2>
 <ul>
 <li>Ezquiaga &amp; Zumalacárregui, PRL 119, 251304 (2017) — https://arxiv.org/pdf/1710.05901</li>
 <li>Deffayet, Pujolàs, Sawicki &amp; Vikman (2010), kinetic braiding — https://arxiv.org/html/1008.0048</li>
@@ -181,7 +207,7 @@ Coleman–Mandula forbids a nontrivial merger of spacetime and internal symmetri
 <p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-v112-report.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
 </main>
 <!-- TP-FOOT:BEGIN -->
-<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 320 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 326 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
 <!-- TP-TBL:BEGIN -->
 <script>

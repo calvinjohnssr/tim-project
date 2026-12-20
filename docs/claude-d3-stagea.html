@@ -83,14 +83,31 @@
 <p>Muse's document · 2026-12-17</p></header>
 <main>
 <p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-d3-stagea.md">Download the original file (MD)</a></p>
+<!-- TP-FRONT:BEGIN -->
+<nav class="dv2-toc" aria-label="Contents">
+<p class="dv2-toc-h">Contents</p>
+<ol>
+<li><a href="#d3-stage-a-pilot-report-cdm">D3 Stage A — Pilot Report (ΛCDM)</a></li>
+<li><a href="#0-verdict-first">0. Verdict first</a></li>
+<li><a href="#1-class-per-point-cost-measured">1. CLASS per-point cost (measured)</a></li>
+<li><a href="#2-emulator-accuracy-measured">2. Emulator accuracy (measured)</a></li>
+<li><a href="#3-likelihood-per-call-costs-measured">3. Likelihood per-call costs (measured)</a></li>
+<li><a href="#4-what-the-pilot-did-not-measure">4. What the pilot did not measure</a></li>
+<li><a href="#5-costing-summary-and-labelled-alternatives-not">5. Costing summary and labelled alternatives (NOT adopted)</a></li>
+<li><a href="#6-registered-predictions-scored">6. Registered predictions — scored</a></li>
+<li><a href="#7-incidents-and-traps-for-the-stage-b-record">7. Incidents and traps (for the Stage B record)</a></li>
+<li><a href="#8-stage-a-deliverables-on-disk">8. Stage A deliverables on disk</a></li>
+</ol>
+</nav>
+<!-- TP-FRONT:END -->
 <p><span class="badge">Operative</span><span class="meta">NO-GO for the route as designed: emulator ΔlogL RMS 1228 at N = 256, ~10¹² points/model extrapolated for full-box RMS 0.1; CLASS median 3.41 s/point (n = 320); plik_lite 0.0017 s/call vs full plik 0.124 s/call. D3-P1 CONFIRMED, D3-P2 FAILED, D3-P3 FAILED as registered with surviving clauses. Alt A + B were adopted after this report (see D3 status).</span></p>
 <hr>
-<h1>D3 Stage A — Pilot Report (ΛCDM)</h1>
+<h2 id="d3-stage-a-pilot-report-cdm">D3 Stage A — Pilot Report (ΛCDM)</h2>
 <p><strong>Date:</strong> Dec 17, 2026. <strong>Design:</strong> <code>../design.md</code> §5. <strong>Registered predictions:</strong> <code>../predictions-ledger.md</code> (D3-P1…P3, scored in §6 below).</p>
-<h2>0. Verdict first</h2>
+<h2 id="0-verdict-first">0. Verdict first</h2>
 <p><strong>NO-GO — for the route exactly as designed.</strong> The design (§4–§5) trains per-model emulators on a flat Latin-hypercube over the full prior box and requires evidence-grade accuracy (|ΔlogL| ≲ 0.1 RMS) across that volume. Measured on this machine, the emulator error at N = 256 is ΔlogL RMS ≈ 1228 over the box, and the measured 128→256 scaling (exponent −0.43) extrapolates to <strong>N ≈ 10¹² points per model</strong> to reach 0.1 — at the measured 3.4 s/point that is ~10⁵ CPU-years. The route as frozen is not expensive; it is impossible. Per the brief and design §5 step 5, Stage A stops here: the measured costing and the feasible alternatives are filed in §5 for the parent&#x27;s decision. <strong>No alternative is adopted, and no likelihood is downgraded, by this report.</strong></p>
 <p>The deeper pass&#x27;s ~125 CPU-hour estimate is not thereby &quot;wrong&quot; — §5 shows it corresponds to a <em>different training design</em> (posterior-focused, the actual CONNECT/CosmoPower practice) than the flat-box design D3 froze. Closing that gap is a design change, and design changes are the parent&#x27;s call, not the pilot&#x27;s.</p>
-<h2>1. CLASS per-point cost (measured)</h2>
+<h2 id="1-class-per-point-cost-measured">1. CLASS per-point cost (measured)</h2>
 <p>320/320 pilot points computed (256 train + 64 test, LHS, seed 20261217; <code>training/pilot_lcdm/</code>, per-point wall times in <code>manifest.json</code>):</p>
 <div class="tblbox"><div class="tblwrap"><table><thead><tr><th>statistic</th><th>wall s/point</th></tr></thead><tbody>
 <tr><td>median</td><td><strong>3.41</strong></td></tr>
@@ -100,7 +117,7 @@
 </tbody></table></div></div>
 <p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>Settings: plik-grade (output tCl,pCl,lCl; lensing; halofit; l_max_scalars = 2500), stock classy in venv-d2, on the shared VM under its normal background load. <strong>At 3.41 s/point, 125 CPU-hours buys ≈ 1.3 × 10⁵ CLASS points in total</strong> (≈ 2.6 × 10⁴ per model if spread over five) — the scale the deeper-pass estimate implicitly assumed.</p>
-<h2>2. Emulator accuracy (measured)</h2>
+<h2 id="2-emulator-accuracy-measured">2. Emulator accuracy (measured)</h2>
 <p>Pipeline per design §4: D_ℓ (TT/TE/EE, ℓ = 2–2500) → per-ℓ standardisation → PCA → sklearn MLP (256,256) on standardised parameters. Metric (a): ΔlogL under plik_lite + lowl.TT + lowl.EE, emulator C_ℓ vs true C_ℓ at the same parameters, identical FixedCl cobaya harness (<code>code/fixedcl.py</code>, <code>code/pilot_emu.py</code>).</p>
 <p><strong>Harness validation:</strong> FixedCl serving the <em>true</em> spectra reproduces the classy-theory cobaya logL to |Δ| ≤ 0.07 at three held-out points (logL range −1925…−25549). The harness is sound; the numbers below are emulator error, not harness error.</p>
 <div class="tblbox"><div class="tblwrap"><table><thead><tr><th>training N</th><th>PCA components</th><th>ΔlogL RMS (all 64 test)</th><th>ΔlogL max</th></tr></thead><tbody>
@@ -118,7 +135,7 @@
 <p>\* Test points with logL_true within 500 of the best test point (best = −823; only 4 of 64 LHS test points qualify — the pilot box is so wide that almost all test points are deep-tail, logL_true down to −30228).</p>
 <p>Two conclusions, both measured:</p>
 <ol><li><strong>The representation is nearly adequate; the regression is not.</strong> PCA at 36 components already achieves ΔlogL RMS 0.25 near the peak. The sklearn MLP&#x27;s parameter→coefficient regression is the entire failure — two-plus orders of magnitude at N = 256, near the peak as well as in the tails.</li><li><strong>Brute force does not fix it.</strong> At the measured exponent, full-box RMS 0.1 needs ~10¹² points (§0). Even the near-peak subset (144 at N = 256) would need ~10¹⁰ points at the same scaling. The binding constraint is the training <em>design</em> (flat, wide, sparse), not a small multiple of more points.</li></ol>
-<h2>3. Likelihood per-call costs (measured)</h2>
+<h2 id="3-likelihood-per-call-costs-measured">3. Likelihood per-call costs (measured)</h2>
 <p>Theory held fixed; sampled inputs jittered every call to force genuine likelihood recomputation (two caching traps were found and fixed first — see §7). Stack: high-ℓ + lowl.TT + lowl.EE, cobaya, plc_3.0 data (<code>results/likelihood_timing.json</code>):</p>
 <div class="tblbox"><div class="tblwrap"><table><thead><tr><th>stack</th><th>median s/call</th><th>min s/call</th></tr></thead><tbody>
 <tr><td>plik_lite (nuisance-marginalised)</td><td><strong>0.0017</strong></td><td>0.0016</td></tr>
@@ -127,7 +144,7 @@
 <p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>Ratio ≈ <strong>73×</strong>. Full-plik logL at the fiducial with shipped-default nuisances: −1465.7 (plik_lite stack total at the same point: −513.4, of which plik_lite proper is −303.6 — different normalisations, not comparable as fits).</p>
 <p><strong>Stage C sampling cost implied</strong> (dynesty at D2-proven settings; ~10⁵–10⁶ likelihood calls/model is the realistic range for 7–12 sampled parameters): with a perfect emulator, plik_lite ≈ 0.05–0.5 CPU-h/model of likelihood time; full plik ≈ 3.4–34 CPU-h/model. Likelihood cost is therefore <strong>not</strong> the blocker for a plik_lite Stage C, and is a real but secondary cost for full plik. The blocker is training (§2).</p>
-<h2>4. What the pilot did not measure</h2>
+<h2 id="4-what-the-pilot-did-not-measure">4. What the pilot did not measure</h2>
 <ul><li>FW-E per-point cost (fork call + per-point w(a) table regeneration) —</li></ul>
 <p>Stage B item, still unmeasured; will exceed the ΛCDM 3.41 s.</p>
 <ul><li>FW-M fork extension (design §3) — not attempted; remains D3&#x27;s largest</li></ul>
@@ -136,7 +153,7 @@
 <p>unmeasured.</p>
 <ul><li>Emulator accuracy for non-ΛCDM parameter dimensions (8–10 params for</li></ul>
 <p>FW/MF-1 vs 6 here) — worse per point at fixed N, by curse of dimensionality; the ΛCDM pilot is the <em>optimistic</em> case.</p>
-<h2>5. Costing summary and labelled alternatives (NOT adopted)</h2>
+<h2 id="5-costing-summary-and-labelled-alternatives-not">5. Costing summary and labelled alternatives (NOT adopted)</h2>
 <p><strong>As designed (flat wide-box, full-box |ΔlogL| ≲ 0.1):</strong> ~10¹² points/model → <strong>infeasible at any budget this machine will ever have.</strong> NO-GO.</p>
 <p>Labelled alternatives for the parent&#x27;s decision:</p>
 <ul><li>**Alt A — posterior-focused training (the literature-standard</li></ul>
@@ -147,16 +164,16 @@
 <p>× 3.41 s ≈ 95 CPU-h/model at the low-call end — infeasible for five models; ~weeks for one. Not recommended.</p>
 <ul><li><strong>Alt D — external/batch compute</strong> for training-set generation</li></ul>
 <p>(the D2 verdict memo&#x27;s named remainder route): removes the local CPU wall; costing depends on the external resource, not measurable from here.</p>
-<h2>6. Registered predictions — scored</h2>
+<h2 id="6-registered-predictions-scored">6. Registered predictions — scored</h2>
 <ul><li><strong>D3-P1 (CLASS per-point cost 2–10 s median): CONFIRMED.</strong></li></ul>
 <p>Measured median 3.41 s. The prediction&#x27;s second clause also lands: at this cost, 125 CPU-hours ≈ 1.3 × 10⁵ points total, so the deeper-pass route estimate cannot have assumed full-box evidence-grade training at 10⁵+ points/model — it assumed a focused design (Alt A) or an optimistic per-point cost.</p>
 <ul><li>**D3-P2 (emulator accuracy at N = 256: RMS 1–10; exponent in</li></ul>
 <p>[−1, −0.4]; evidence-grade N in 10⁴–10⁵/model): FAILED.** Measured RMS 1228 — two orders above the predicted band. The exponent clause alone survives (−0.43, at the shallow edge of the band), and it is the exponent that kills the N clause: full-box extrapolation gives ~10¹² points/model, not 10⁴–10⁵. (The literature&#x27;s 10⁴–10⁵ figure is a posterior-focused number; the prediction applied it to the frozen flat-box design, and as registered against that design it fails.)</p>
 <ul><li>**D3-P3 (full plik ≥ 0.5 s/call, ≥ 30× plik_lite, ≥ 15 CPU-h/model</li></ul>
 <p>likelihood time): FAILED as registered, with surviving clauses.** Measured median 0.124 s/call — the ≥ 0.5 s headline is wrong by ~4×. The ratio clause survives (73× ≥ 30×), and the cost conclusion survives only at the high-call end (10⁶ calls → ~34 CPU-h/model; 10⁵ calls → ~3.4 CPU-h/model, below the predicted ≥ 15). Net: full plik is a secondary cost, not the dominant one the prediction claimed; training cost dominates everything.</p>
-<h2>7. Incidents and traps (for the Stage B record)</h2>
+<h2 id="7-incidents-and-traps-for-the-stage-b-record">7. Incidents and traps (for the Stage B record)</h2>
 <ol><li><strong>Driver bug (held-phase code):</strong> pilot_gen.py&#x27;s CLASS <code>output</code> was <code>&quot;tCl,lCl&quot;</code>; this classy build&#x27;s <code>lensed_cl()</code> then omits ee/te (KeyError on point 0). Fixed to <code>&quot;tCl,pCl,lCl&quot;</code>. Design §3&#x27;s recipe text inherits the correction wherever raw classy is used.</li><li><strong>Units trap:</strong> raw <code>classy.lensed_cl()</code> returns C_ℓ in <strong>K²</strong>; cobaya likelihoods consume FIRAS μK². Conversion factor (2.7255 × 10⁶)² = 7.4283 × 10¹², verified numerically against cobaya&#x27;s classy wrapper at the fiducial (ratio at ℓ = 100: 7.4283 × 10¹²). Any Stage B training pipeline must apply it at load; an unconverted spectrum yields logL ≈ −2 × 10⁵ at the fiducial with no error raised.</li><li><strong>plik ℓ-range:</strong> plik requires spectra to ℓ = 2508; CLASS pilot spectra stop at 2500. The FixedCl harness pads by constant extrapolation, identically for true and emulator spectra (common-mode in ΔlogL). Stage B emulators should be trained on spectra generated to ℓ ≥ 2508 to remove the pad entirely.</li><li><strong>cobaya caching traps (timing):</strong> parameters declared as fixed values are constants — loglikes() inputs for them are ignored and repeats are cache hits (~25 μs, logL frozen). Identical sampled inputs are likewise cached. All filed timings use sampled, per-call-jittered inputs; the naive numbers (25 μs) are artefacts and are not used anywhere in this report.</li><li><strong>VM restart at pilot point 294/320:</strong> the generation process was killed by a runtime restart; per-point disk saves meant zero work lost — the driver resumed and completed the remaining 25 points. The checkpoint discipline worked exactly as designed.</li></ol>
-<h2>8. Stage A deliverables on disk</h2>
+<h2 id="8-stage-a-deliverables-on-disk">8. Stage A deliverables on disk</h2>
 <ul><li><code>training/pilot_lcdm/</code> — 320 points + manifest (per-point walls).</li><li><code>results/pilot_emu.json</code> — emulator metrics (N = 128, 256) +</li></ul>
 <p>harness validation.</p>
 <ul><li><code>results/pilot_diag.json</code> — error decomposition (PCA vs MLP,</li></ul>
@@ -168,7 +185,7 @@
 <p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-d3-stagea.md">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
 </main>
 <!-- TP-FOOT:BEGIN -->
-<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 320 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 326 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
 <!-- TP-TBL:BEGIN -->
 <script>

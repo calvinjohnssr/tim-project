@@ -83,14 +83,27 @@
 <p>Muse's document · 2026-12-15</p></header>
 <main>
 <p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-capstone.pdf">Download the original file (PDF)</a></p>
+<!-- TP-FRONT:BEGIN -->
+<nav class="dv2-toc" aria-label="Contents">
+<p class="dv2-toc-h">Contents</p>
+<ol>
+<li><a href="#the-model-from-the-project">The Model From the Project</a></li>
+<li><a href="#the-strongest-defensible-version-of-the">The strongest defensible version of the Unimodular Disformal Optical-Metric EFT — proved as far as it goes, an</a></li>
+<li><a href="#1-the-model-stated-completely">1. The model, stated completely</a></li>
+<li><a href="#2-what-is-provable">2. What is provable</a></li>
+<li><a href="#3-the-failure-map-exactly-where-it-fails">3. The failure map — exactly where it fails</a></li>
+<li><a href="#4-verdict">4. Verdict</a></li>
+</ol>
+</nav>
+<!-- TP-FRONT:END -->
 <p><span class="badge">Operative</span><span class="meta">Growth computed for the first time: σ₈ = S₈ = 0.786.</span></p>
 <hr>
-<h1>The Model From the Project</h1>
-<h2>The strongest defensible version of the Unimodular Disformal Optical-Metric EFT — proved as far as it goes, and mapped exactly where it fails</h2>
+<h2 id="the-model-from-the-project">The Model From the Project</h2>
+<h2 id="the-strongest-defensible-version-of-the">The strongest defensible version of the Unimodular Disformal Optical-Metric EFT — proved as far as it goes, and mapped exactly where it fails</h2>
 <p><strong>Constructive capstone — Muse, for Calvin Lee Johns Sr. · December 15, 2026</strong></p>
 <p><strong>Ground rules.</strong> This document assembles, from everything the project's seven audit rounds validated, the strongest version of the framework that can actually be defended — then proves what is provable about it, at derivation level, and states its failures as theorems, missing objects, or data conflicts. Every claim is tagged <strong>PROVEN</strong> (theorem), <strong>DERIVED</strong> (computed here, from the action), <strong>ASSUMED</strong> (input, acknowledged), or <strong>OPEN</strong> (nobody has it). Every number was computed for this document (<code>model-computations.py</code>, <code>model-computations-2.py</code> in this folder; full output in the companion <code>*-output.txt</code> files). Per project Rule 29, <strong>nothing is derived from the pressure system</strong>: the vacuum-pressure ladder appears nowhere below; derivations run from the action and its field equations only, and M_gal enters as what it is — an input scale.</p>
 <hr />
-<h2>1. The model, stated completely</h2>
+<h2 id="1-the-model-stated-completely">1. The model, stated completely</h2>
 <p><strong>Action</strong> (signature −,+,+,+; X ≡ −½ g^μν ∂_μψ ∂_νψ):</p>
 <p>S = ∫ d⁴x √−g [ (M_Pl²/2) R + G₂(ψ, X) + G₃(X) □ψ ] + S_SM[Ψ, g̃],</p>
 <p>with the unimodular constraint det(g_μν) = −1 imposed on the gravitational sector, and</p>
@@ -165,7 +178,7 @@
 <p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>This is a Horndeski theory — specifically the kinetic-braiding (KGB) subclass G₂(ψ,X) + G₃(X)□ψ with constant G₄ — plus a disformal matter coupling and a unimodular constraint. That classification is not a defect; it is what makes most of §2 provable.</p>
 <hr />
-<h2>2. What is provable</h2>
+<h2 id="2-what-is-provable">2. What is provable</h2>
 <h3>2.1 Degrees of freedom: 2 tensor + 1 scalar, no Ostrogradsky ghost — PROVEN (structure), DERIVED (on-trajectory)</h3>
 <p>Horndeski's theorem: the action above is the most general local, Lorentz-invariant scalar–tensor action in 4D with <strong>second-order</strong> Euler–Lagrange equations for both g_μν and ψ. Second-order equations are the degeneracy condition: the kinetic matrix for second time derivatives is degenerate in exactly the way that removes the Ostrogradsky mode. The propagating content is therefore 2 (graviton helicities) + 1 (ψ) — there is no fourth, ghostly degree of freedom to excise, in any background, by construction rather than by tuning. <strong>PROVEN.</strong></p>
 <p>Ghost- and gradient-freedom <em>on a given background</em> is a separate, checkable statement: the tensor kinetic coefficient is Q_T = M_Pl²/4 &gt; 0 identically, and the scalar's are D_kin ≡ α_K + (3/2)α_B² &gt; 0 and c_s² &gt; 0 in the Bellini–Sawicki α-formalism. Both are computed along the model's actual trajectory in §2.3 and are positive everywhere on it. <strong>DERIVED.</strong></p>
@@ -336,7 +349,7 @@
 <p><strong>Linear growth — computed here for the first time in this project.</strong> In the α-formalism the model's only growth lever is braiding: μ_QS = 1 + α_B²/(c_s² D_kin), Σ_QS = 1 + α_B²/(2c_s² D_kin) (α_M = α_T = 0, M_* = M_Pl). Along the repaired trajectory α_B ≤ 1.1×10⁻², giving <strong>max(μ_QS − 1) = 3.3×10⁻⁴</strong> on z ∈ [0,3] (as-published trajectory: ≲ 1.4×10⁻⁵): the fifth force is a 0.03% effect — growth in this model is background-driven, full stop. Integrating the growth equation with Planck normalization (σ₈ = 0.811 anchor at z = 3, common to both): D(0)/D(3) = 3.094 (model) vs. 3.193 (ΛCDM) — the model's stronger late-time DE density (w &gt; −1) suppresses growth by ~3%, yielding <strong>σ₈(0) = 0.786, S₈ = 0.786</strong>. Against the record: Planck ΛCDM S₈ = 0.832 ± 0.013 (its own inference, not a measurement of this model); KiDS-Legacy 0.815 (+0.016/−0.021); <strong>DES Y6 0.789 ± 0.012 — the model lands on it</strong>. Redshift-space distortions (published consensus values): fσ₈ = 0.443 / 0.444 / 0.441 / 0.437 at z = 0.38 / 0.51 / 0.61 / 0.70 vs. data 0.497 ± 0.045 / 0.458 ± 0.038 / 0.436 ± 0.034 / 0.473 ± 0.041 — deviations −1.20σ / −0.38σ / +0.14σ / −0.89σ (ΛCDM on the same anchor: −0.45σ / +0.45σ / +0.99σ / −0.25σ). <strong>The model's growth is consistent with current RSD data at the same level as ΛCDM's, and its S₈ sits on the low lensing value rather than the Planck value.</strong> Caveats, stated: quasi-static approximation (excellent here, since c_s² ~ 0.75–1 and the braiding is tiny); σ₈ anchored to Planck's ΛCDM inference at z = 3 rather than computed from a primordial amplitude through a Boltzmann code — a full CMB likelihood remains undone (§3.6).</p>
 <p><strong>Early universe — DERIVED.</strong> One integration, no splice, radiation included, frozen initial conditions (ψ = 0.05, ψ̇ = 0): Ω_ψ(z = 4×10⁹, BBN) = 3.86×10⁻³⁵; Ω_ψ(z = 10⁶) = 9.85×10⁻²¹; Ω_ψ(z_rec = 1090) = 1.74×10⁻⁹ (repaired V₀*; as-published V₀: 9.86×10⁻³⁶ / 2.52×10⁻²¹ / 4.40×10⁻¹⁰). Hubble friction holds the field frozen (w = −1 to four decimals) until z ~ 3. Against the bounds — persistent early-DE fraction Ω_e ≲ 0.04–0.06, ACT DR6 f_EDE &lt; 0.12 — the model passes by <strong>seven to thirty-three orders of magnitude</strong>. (The correct comparison is to EDE bounds, not to N_eff; the papers' N_eff sentence is a category slip.) The early universe is the model's cleanest empirical surface.</p>
 <hr />
-<h2>3. The failure map — exactly where it fails</h2>
+<h2 id="3-the-failure-map-exactly-where-it-fails">3. The failure map — exactly where it fails</h2>
 <p>Each failure is stated as a theorem, a missing object, or a data conflict. Nothing here is a matter of effort or presentation; each item names the precise mathematical statement that does not exist or does not hold.</p>
 <h3>3.1 The matter sector is input, not derived — theorem-level</h3>
 <p>S_SM[Ψ, g̃] inserts the entire Standard Model by hand: the gauge group SU(3)_C × SU(2)_L × U(1)_Y/ℤ₆, sixteen left-handed Weyl states per generation with their exact hypercharges, chirality, the Higgs, and all Yukawas. The substrate (ψ, g̃, the unimodular constraint) contributes <strong>none</strong> of it, and the obstruction is proved, not merely observed (full treatment in the companion unification paper):</p>
@@ -365,7 +378,7 @@
 <h3>3.7 What the audits already killed, for the record</h3>
 <p>Not part of this model, and not revivable inside it: the Sm⁺ King-plot experiment design (underdetermined 3×3, signal ~40,000× below its own noise floor); the "Null SM Theorem" (false by numerical counterexample, det = 1.27×10³⁴ ≠ 0); Cl(1,3)-based generation claims (blocked by Distler–Garibaldi for the E₈ form and by representation theory generally); the pressure-ladder as a derivation of anything (Rule 29). The strongest defensible version is stronger for having shed all four.</p>
 <hr />
-<h2>4. Verdict</h2>
+<h2 id="4-verdict">4. Verdict</h2>
 <p><strong>What this model IS — theorem-grade statement.</strong> A unimodular Horndeski kinetic-braiding dark-energy EFT — G₂(ψ,X) = X + (α₂/M_gal⁸)X³ − V₀e^(−λ_V ψ/M_Pl), G₃(X) = (α₃/M_gal⁴)X, G₄ = M_Pl²/2, G₅ = 0 — with a disformal matter coupling at M_dis = 1.85 TeV, in exactly the subclass GW170817 leaves alive (c_T = c identically, α_M = α_T = 0). It is internally consistent (2+1 degrees of freedom, no Ostrogradsky mode by Horndeski degeneracy; D_kin &gt; 0 and 0 &lt; c_s² &lt; 1 on its whole trajectory, computed), solar-system safe on every branch of its (underived) static source, early-universe clean by seven-plus orders of magnitude, and empirically viable at current precision: DESI DR2 BAO χ² = 9.3 against ΛCDM's 14.6 and DESI-CPL's 9.9 on identical rules, with an implied r_d = 147.0 Mpc against Planck's 147.09 ± 0.26; linear growth computed and consistent with RSD data (all points within 1.2σ), with S₈ = 0.786 landing on the DES Y6 value. Its price list is explicit: the matter sector is an external input; V₀ is a fit parameter (re-fit here by a factor 3.92 after the published value failed the model's own boundary condition); and its dark-energy history is a canonical thawing trajectory that joint CMB+SN fits currently disfavor at the ~2σ level in w_a — a preference, not an exclusion, with a registered prediction ledger attached.</p>
 <p><strong>What it is NOT.</strong> Not a unified field theory: it derives no gauge group, no fermion representation, no generation number, no Higgs, and no Yukawa from its substrate — and the obstructions to doing so from any metric deformation are theorems, not gaps in effort. Not a MOND theory: a₀ appears in no equation of motion, and its fifth force is fifteen orders of magnitude too weak for galactic dynamics. Not a solution of the cosmological-constant problem: unimodularity converts Λ into initial data and the scalar's V₀* is fit, not predicted. Not — anywhere — a derivation from vacuum pressure: that language names no dynamics and this document used none.</p>
 <p><strong>The three mathematical objects whose construction would change the verdict:</strong></p>
@@ -387,7 +400,7 @@
 <p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-capstone.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
 </main>
 <!-- TP-FOOT:BEGIN -->
-<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 320 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 326 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
 <!-- TP-TBL:BEGIN -->
 <script>

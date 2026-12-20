@@ -10,7 +10,7 @@
     "label": "D2 evidence gate: FW-E / FW-M Δln Z vs ΛCDM (compressed dataset) — the registered kill condition (Δln Z < 0) did NOT occur"
    },
    {
-    "value": "+0.22 / +0.21",
+    "value": "+0.22 / +0.20",
     "label": "FW-E / FW-M Δln Z vs CPL — a statistical tie with a plain CPL dark-energy fluid"
    },
    {
@@ -426,7 +426,7 @@
    "tally": null,
    "headlines": [
     "Stage 2 proved the stated action contains NO term that generates the exchange Q — proved, not merely un-found. Two completions (E and M) were implemented and scored; a third (G) was diagnosed as double-counting and run only as a diagnostic.",
-    "Evidence gate: FW-E Δln Z = +6.33 and FW-M +6.31 vs ΛCDM; +0.22/+0.21 vs CPL (a tie). The registered kill condition (Δln Z < 0) did NOT occur.",
+    "Evidence gate: FW-E Δln Z = +6.33 and FW-M +6.31 vs ΛCDM; +0.22/+0.20 vs CPL (a tie). The registered kill condition (Δln Z < 0) did NOT occur.",
     "S₈: FW-E 0.8153 (CLASS fork) / 0.7975 (integrator); FW-M 0.8092 — against DES Y6 0.789 ± 0.012, KiDS-Legacy 0.815, Planck 0.832 ± 0.013.",
     "Not a full-Planck statement: at its fiducial point FW-E is Planck-poor by Δχ² = +61.9. The full-Planck evidence is the named remainder — now running as D3.",
     "A framework-side defect was found and is owed a repair by the framework: the fiducial background drives ρ_ψ formally negative below a ≈ 0.0104 (w₀ + wₐ = −1.048 < −1)."
@@ -1651,7 +1651,7 @@
     "fs8": "0.4746 / 0.4736 / 0.4691 / 0.4632",
     "lnz": "−32.028 ± 0.167",
     "dlnz_lcdm": "+6.31",
-    "dlnz_cpl": "+0.21 (tie)",
+    "dlnz_cpl": "+0.20 (tie)",
     "planck": "No separate number — its C_ℓ differs from E's only through horizon-scale drag (ISW/low-ℓ); full-Planck evidence outstanding (D3)"
    },
    {
@@ -3094,17 +3094,17 @@
   "description": "The Markdown (and as-received text) sources of the whole project: every report, every model, the full reference library, the D2/D3 run records, and Tim's documents exactly as received, each with author, date and project status. Internal operations files are not published.",
   "index": "ai/README.md",
   "manifest": "ai/manifest.json",
-  "file_count": 320,
+  "file_count": 326,
   "tim_files": 42,
-  "claude_files": 278,
+  "claude_files": 284,
   "areas": {
    "comms": 2,
    "models": 17,
-   "reference": 107,
+   "reference": 144,
    "registers": 11,
-   "reports": 93,
+   "reports": 95,
    "runs": 15,
-   "tim-documents": 41
+   "tim-documents": 42
   },
   "generated": "2026-12-20"
  },

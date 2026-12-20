@@ -83,9 +83,26 @@
 <p>Muse's document · 2026-12-17</p></header>
 <main>
 <p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-growth-stages.md">Download the original file (MD)</a></p>
+<!-- TP-FRONT:BEGIN -->
+<nav class="dv2-toc" aria-label="Contents">
+<p class="dv2-toc-h">Contents</p>
+<ol>
+<li><a href="#d2-growth-run-stage-by-stage-results">D2 Growth Run — Stage-by-Stage Results</a></li>
+<li><a href="#stage-2-taken-first-per-amendment-1-q">Stage 2 (taken first, per Amendment 1) — δQ derivation: COMPLETE</a></li>
+<li><a href="#stage-2-background-gate-passed-exactly">Stage 2 background gate — PASSED exactly</a></li>
+<li><a href="#stage-3-five-point-solver-verification-all">Stage 3 — five-point solver verification: ALL GATES PASSED</a></li>
+<li><a href="#stage-1-class-fork-complete-gates-passed-with">Stage 1 — CLASS fork: COMPLETE, gates passed with declared tolerances</a></li>
+<li><a href="#stage-4-emulator-scoped-out-by-design-per-the">Stage 4 — emulator: SCOPED OUT (by design, per the task brief)</a></li>
+<li><a href="#fiducial-growth-results-identical-primordial">Fiducial growth results (identical primordial ICs at a = 0.01; σ₈ anchored</a></li>
+<li><a href="#stage-5-joint-likelihood-bayesian-evidence">Stage 5 — joint likelihood + Bayesian evidence: [PENDING — filled on completion]</a></li>
+<li><a href="#stage-5b-planck-leg-complete-as-point">Stage 5b — Planck leg: COMPLETE as point evaluations (full detail:</a></li>
+<li><a href="#results-planck-leg-md">results/planck-leg.md)</a></li>
+</ol>
+</nav>
+<!-- TP-FRONT:END -->
 <p><span class="badge">Operative</span><span class="meta">Stage-by-stage record of the D2 run: gates, per-model cards summary, Planck-leg evaluations.</span></p>
 <hr>
-<h2>D2 Growth Run — Stage-by-Stage Results</h2>
+<h2 id="d2-growth-run-stage-by-stage-results">D2 Growth Run — Stage-by-Stage Results</h2>
 <p>Run executed Dec 16–17, 2026, under the deeper-pass §5 plan as amended by the
 Workstream D readiness verdict (academy-method-index / academy-01). Framework:
 the v4 UDO-EFT dark sector — condensate A at its GDM address
@@ -95,7 +112,7 @@ fluid (fiducial w₀ = −0.850, wₐ = −0.198, c_s,ψ² = 1, smooth), exchang
 constants ε_ex = 0.08, a_c = 0.676 (registered, not fitted, in base mode).
 Fiducial cosmology: h = 0.674, ω_b = 0.02236, ω_A,CMB = 0.11944.</p>
 <hr />
-<h2>Stage 2 (taken first, per Amendment 1) — δQ derivation: COMPLETE</h2>
+<h2 id="stage-2-taken-first-per-amendment-1-q">Stage 2 (taken first, per Amendment 1) — δQ derivation: COMPLETE</h2>
 <p>Document: <code>deltaQ-derivation.md</code> (this folder). Headline results:</p>
 <ul>
 <li><strong>The stated action contains no term that generates Q.</strong> (i) The aether's
@@ -140,13 +157,13 @@ Fiducial cosmology: h = 0.674, ω_b = 0.02236, ω_A,CMB = 0.11944.</p>
   consistency requires w₀ + wₐ ≥ −1 or an exchange law switching off earlier
   than u ∝ a³.</li>
 </ul>
-<h2>Stage 2 background gate — PASSED exactly</h2>
+<h2 id="stage-2-background-gate-passed-exactly">Stage 2 background gate — PASSED exactly</h2>
 <p>The constructed background reproduces the deeper-pass §5 exchange table to
 the digit: ρ_A deviations from a⁻³ of −0.67% at a = 0.3, −4.93% at a_c,
 −7.40% at a = 1, asymptote −7.69%; w_A = +0.0064 / +0.0294 / +0.0102 at the
 same points. Total conservation holds by construction (component-wise
 analytic check; independently confirmed by forward-shooting integration).</p>
-<h2>Stage 3 — five-point solver verification: ALL GATES PASSED</h2>
+<h2 id="stage-3-five-point-solver-verification-all">Stage 3 — five-point solver verification: ALL GATES PASSED</h2>
 <ul>
 <li><strong>Gate A/C:</strong> the Python miniature integrator matches stock CLASS (classy,
   .venv-d2) on ΛCDM D(z) and fσ₈(z) to &lt;0.01% at z = 0.38/0.51/0.61/0.70, and
@@ -162,7 +179,7 @@ analytic check; independently confirmed by forward-shooting integration).</p>
   5 digits over k = 0.01–0.3 h/Mpc, justifying the single-effective-k
   integrator on scored scales.</li>
 </ul>
-<h2>Stage 1 — CLASS fork: COMPLETE, gates passed with declared tolerances</h2>
+<h2 id="stage-1-class-fork-complete-gates-passed-with">Stage 1 — CLASS fork: COMPLETE, gates passed with declared tolerances</h2>
 <p>Implementation: CLASS 3.4.5.0 source in <code>class-fork/class_src</code>, patch script
 <code>class-fork/apply_patch.py</code> (idempotent; reproduces the tree exactly).
 Contents: (i) input parameters <code>gdm_eps</code>, <code>gdm_ac</code> — background.c multiplies
@@ -206,7 +223,7 @@ apply_patch.py:
   growth <em>shape</em> D(z)/D(0) agrees fork-vs-integrator to 0.75–1.27% over
   z = 0.38–0.70; Stage 5's fσ₈ predictions therefore carry a declared
   ~1% theory-shape systematic, small against the 7–9% RSD errors.</p>
-<h2>Stage 4 — emulator: SCOPED OUT (by design, per the task brief)</h2>
+<h2 id="stage-4-emulator-scoped-out-by-design-per-the">Stage 4 — emulator: SCOPED OUT (by design, per the task brief)</h2>
 <p>Local compute is 1.5 shared CPUs. The run proceeds on the direct solver (the
 validated Python integrator for sampling + the patched CLASS for
 Boltzmann-grade checks), which the brief explicitly permits. What Stage 4
@@ -216,7 +233,7 @@ full Planck likelihood) — a batch/external-compute job, not a local one.
 Consequence: Stage 5 evidence is computed on the compressed dataset the local
 stack can honestly carry (below), with the full-Planck leg reduced to a
 Δχ²-at-best-fit evaluation (Stage 5b) rather than a full Planck evidence.</p>
-<h2>Fiducial growth results (identical primordial ICs at a = 0.01; σ₈ anchored</h2>
+<h2 id="fiducial-growth-results-identical-primordial">Fiducial growth results (identical primordial ICs at a = 0.01; σ₈ anchored</h2>
 <p>to CLASS ΛCDM σ₈(0) = 0.8233 at A_s = 2.1×10⁻⁹, ω_c = 0.1200, h = 0.674 —
 growth-only integrator; fork values where noted)</p>
 <div class="tblbox"><div class="tblwrap"><table>
@@ -293,7 +310,7 @@ growth-only integrator; fork values where noted)</p>
 (0.51), 0.436 ± 0.034 (0.61), 0.473 ± 0.041 (0.70).
 S₈ data (academy-02 filed values): DES Y6 3×2pt 0.789 ± 0.012;
 KiDS-Legacy 0.815 ± 0.019 (symmetrised); HSC Y3 recalibrated 0.805 ± 0.018.</p>
-<h2>Stage 5 — joint likelihood + Bayesian evidence: [PENDING — filled on completion]</h2>
+<h2 id="stage-5-joint-likelihood-bayesian-evidence">Stage 5 — joint likelihood + Bayesian evidence: [PENDING — filled on completion]</h2>
 <p>Dataset (the honestly-carried set): DESI DR2 BAO (6 bins × (D_M/r_d, D_H/r_d)
 with published correlations + BGS D_V/r_d); Pantheon+ 9 published compressed
 bins (Nguyen 2026 representation) with the offset dSN sampled, not profiled;
@@ -556,8 +573,8 @@ complete in all modes: base + narrow + freeex for CPL/FW-E/FW-M, base
 for ΛCDM, both estimators, prior scan done. <strong>The D2 growth run is
 complete</strong>; the closing verdict memo is <code>verdict-memo.md</code> in this
 folder.</p>
-<h2>Stage 5b — Planck leg: COMPLETE as point evaluations (full detail:</h2>
-<h2><code>results/planck-leg.md</code>)</h2>
+<h2 id="stage-5b-planck-leg-complete-as-point">Stage 5b — Planck leg: COMPLETE as point evaluations (full detail:</h2>
+<h2 id="results-planck-leg-md"><code>results/planck-leg.md</code>)</h2>
 <p>cobaya-install outcome: planck_2018_highl_plik.TTTEEE data, planck_2018_lowl.TT
 and planck_2018_lowl.EE installed successfully into
 <code>growth-run/cobaya_packages</code> (119 MB); the bare name <code>planck_2018_lensing</code>
@@ -631,7 +648,7 @@ horizon-scale matter-perturbation drag (ISW/low-ℓ), bounded and stated.</p>
 <p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-growth-stages.md">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
 </main>
 <!-- TP-FOOT:BEGIN -->
-<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 320 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 326 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
 <!-- TP-TBL:BEGIN -->
 <script>

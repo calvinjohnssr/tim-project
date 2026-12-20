@@ -83,12 +83,27 @@
 <p>Muse's document · 2026-12-17</p></header>
 <main>
 <p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-hydro.md">Download the original file (MD)</a></p>
+<!-- TP-FRONT:BEGIN -->
+<nav class="dv2-toc" aria-label="Contents">
+<p class="dv2-toc-h">Contents</p>
+<ol>
+<li><a href="#hydrophobicity-and-interface-physics-phd-level">Hydrophobicity and Interface Physics — PhD-Level Study</a></li>
+<li><a href="#0-verdicts-first">0. Verdicts first</a></li>
+<li><a href="#1-classical-interface-thermodynamics">1. Classical interface thermodynamics</a></li>
+<li><a href="#2-the-hydrophobic-interaction-proper">2. The hydrophobic interaction proper</a></li>
+<li><a href="#3-nucleation-bubble-dynamics-and-the-medium">3. Nucleation, bubble dynamics, and the medium under tension</a></li>
+<li><a href="#4-the-field-theory-continuations">4. The field-theory continuations</a></li>
+<li><a href="#5-project-mapping-construct-by-construct">5. Project mapping, construct by construct</a></li>
+<li><a href="#6-sources-primary-and-canonical-only">6. Sources (primary and canonical only)</a></li>
+</ol>
+</nav>
+<!-- TP-FRONT:END -->
 <p><span class="badge">Operative</span><span class="meta">Commissioned before D3. Verdict for D3: no design change — no model in D3&#x27;s space has an interface parameter.</span></p>
 <hr>
-<h1>Hydrophobicity and Interface Physics — PhD-Level Study</h1>
+<h2 id="hydrophobicity-and-interface-physics-phd-level">Hydrophobicity and Interface Physics — PhD-Level Study</h2>
 <p><em>Commissioned by Calvin, Dec 17, 2026 (17:24 CST), as a prerequisite study before the D3 full-Planck run starts. Scope: the physics of interfaces between a medium and what sits in it — surface tension, wetting, the hydrophobic interaction, nucleation, cavitation — and its field-theory continuations, mapped onto the project's core philosophy (Rule 32: vacuum as invisible fluid/pressure system; particles as bubbles in the fluid; mass gathering in low pressure; scale changing the regime) and onto the project's two constructed frameworks (UDO-EFT's condensate; MF-1). Standards: primary literature only; every mapping verdicted HOLDS / PARTLY / ANALOGY ONLY / CLOSED; nothing upgraded without a derivation or data (PROJECT-RULES.md §C). Companion files: <code>fluids-pressure-magnetism-phd.md</code> (pressure as dynamics — this study is its interface complement), <code>sweep/phd2-11-core-philosophy-mapping.md</code> (the philosophy's five rigorous addresses — this study adds the interface address and prices it), <code>academy/academy-01-superfluidity-bec-media.md</code> (the Φ transition's finite-T machinery, whose item (iii) — "if first-order, nucleation theory applies" — this study supplies). Nothing here was emailed.</em></p>
 <hr />
-<h2>0. Verdicts first</h2>
+<h2 id="0-verdicts-first">0. Verdicts first</h2>
 <ol>
 <li><strong>Interface physics is real, exact, and already inside the project's mathematics at exactly one place: the gradient term of a scalar action.</strong> For a scalar with potential $V(\phi)$, the static wall between two phases has tension $\sigma = \int d\phi\,\sqrt{2V}$ — the gradient (interface) energy <em>is</em> surface tension, not an analogy for it (Cahn–Hilliard 1958; Coleman 1977). Coleman's thin-wall vacuum decay is the Young–Laplace/nucleation competition $\sigma$ vs $\Delta p$ transplanted into field theory <em>verbatim</em>, with the critical radius $R_b = 3S_1/\epsilon$ replacing $R^* = 2\sigma/\Delta p$ by one dimension count. <strong>HOLDS — this is the philosophy's "bubble" image at its one theorem-grade address.</strong></li>
 <li><strong>The hydrophobic <em>interaction</em> proper — the entropic, water-specific part — does not transfer to a vacuum medium.</strong> Its small-length-scale regime is a theorem about water's hydrogen-bond network (Frank–Evans 1945; Lum–Chandler–Weeks 1999): a generic medium with no internal network, no temperature, and no molecular granularity has no iceberg entropy to lose. What transfers is the <em>generic</em> statistical mechanics LCW uncovered underneath it: density fluctuations near a soft interface, dewetting as a liquid–vapour-like phenomenon, and the volume→area scaling crossover at a medium-specific length. <strong>PARTLY — the interface fluctuation physics is generic; the hydrophobicity is water's.</strong></li>
@@ -98,7 +113,7 @@
 <li><strong>D3 relevance: NO CHANGE.</strong> Nothing in this study alters D3's emulator inputs, its likelihood, or its model space. D3 samples cosmological parameters of MF-1 and the FW completions; neither action contains an interface degree of freedom for D3 to sample, and no interface observable enters the Planck likelihood. This study is filed as background and as a <em>gate for future constructions</em>: any later model that gives the medium a surface (a spacelike-$X$ extension, a two-field medium, a wall-bearing condensate) inherits the nucleation constraint of verdict 3 and the wetting bookkeeping of §1 as obligations. (§5(e).)</li>
 </ol>
 <hr />
-<h2>1. Classical interface thermodynamics</h2>
+<h2 id="1-classical-interface-thermodynamics">1. Classical interface thermodynamics</h2>
 <h3>1.1 Surface tension as free energy per area</h3>
 <p>For a system with an interface of area $A$ between two bulk phases, the Helmholtz free energy decomposes as $F = F_{\rm bulk} + \sigma A + \mathcal O(\text{edge, curvature})$, defining the surface tension (surface free-energy density)</p>
 <p>$$\sigma \equiv \left(\frac{\partial F}{\partial A}\right)_{T,V,N} .$$</p>
@@ -116,7 +131,7 @@
 <h3>1.5 Line tension and the small-scale corrections</h3>
 <p>At sufficiently small scales two corrections enter. (i) <strong>Line tension</strong> $\tau$: the excess free energy per unit length of the three-phase contact line, $F \supset \tau L$; it modifies Young's equation by $-\tau/(\sigma_{LV} R_{\rm base})$ and matters only when the contact-line radius approaches $\tau/\sigma \sim$ nm–μm (measured $|\tau| \sim 10^{-12}$–$10^{-10}$ N, sign system-dependent; Borůvka &amp; Neumann 1977; review: Amirfazli &amp; Neumann 2004). (ii) <strong>Tolman length</strong> $\delta$: the surface tension of a curved interface is $\sigma(R) = \sigma_\infty(1 - 2\delta/R + \cdots)$ (Tolman 1949); for water $\delta$ is sub-ångström to ångström scale with a still-debated sign — small, but it is the leading term in the nucleation barrier's curvature correction, and the Azouzi–Caupin cavitation data (§3.3) are fit by CNT with $\sigma$ reduced $\lesssim 10\%$, i.e. by exactly this class of correction. <strong>Bookkeeping rule for the project: any claimed interface effect at radius $R$ must state whether it survives the Tolman/line-tension corrections at that $R$ — below $\sim$1 nm, "surface tension" is an asymptotic concept, not a local one.</strong></p>
 <hr />
-<h2>2. The hydrophobic interaction proper</h2>
+<h2 id="2-the-hydrophobic-interaction-proper">2. The hydrophobic interaction proper</h2>
 <h3>2.1 What the phenomenon is</h3>
 <p>Nonpolar solutes in water aggregate and minimize their water-exposed area, with a strength ($\sim$25 cal mol⁻¹ Å⁻² $\approx$ 100 J mol⁻¹ Å⁻² of buried nonpolar surface, from protein-folding and transfer-free-energy data) far exceeding any direct solute–solute attraction. The interaction is <em>solvent-mediated</em>: it is a property of water, visited upon the solute. Kauzmann (1959) identified it as the dominant driver of protein folding; Tanford's <em>The Hydrophobic Effect</em> (1973/1980) is the classical monograph.</p>
 <h3>2.2 The entropic origin: Frank–Evans to the modern picture</h3>
@@ -175,7 +190,7 @@
 <p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p><strong>Bottom line of §2:</strong> "hydrophobic" names a <em>solvent's</em> refusal to interface, quantified by its $\sigma$ and its fluctuation statistics. A vacuum-medium model earns the word only by supplying (i) a second phase or an excluded region for objects to be solvated <em>against</em>, (ii) a derived $\sigma$ for that interface, and (iii) the medium's fluctuation statistics. Supplying the word without (i)–(iii) is vocabulary, not physics.</p>
 <hr />
-<h2>3. Nucleation, bubble dynamics, and the medium under tension</h2>
+<h2 id="3-nucleation-bubble-dynamics-and-the-medium">3. Nucleation, bubble dynamics, and the medium under tension</h2>
 <h3>3.1 Classical nucleation theory (CNT)</h3>
 <p>Forming a spherical bubble of the new phase, radius $R$, inside a metastable parent at pressure difference $\Delta p$ (parent pressure minus bubble-phase pressure, with sign such that the bulk term favours growth) costs surface and gains volume:</p>
 <p>$$\Delta G(R) = 4\pi R^2\sigma - \tfrac{4\pi}{3}R^3\Delta p .$$</p>
@@ -198,7 +213,7 @@
 <p>$$R\ddot R + \tfrac{3}{2}\dot R^2 = \frac{1}{\rho_\ell}\left[p_g(R) - p_\infty(t) - \frac{4\mu\dot R}{R} - \frac{2\sigma}{R}\right],$$</p>
 <p>with the $2\sigma/R$ Laplace term as the bubble's restoring/collapsing pressure and $p_g$ its internal gas/vapour pressure. Its linearized limit gives the Minnaert resonance (1933), $f_0 R \approx 3.26\ \mathrm{m\,s^{-1}}$ for air bubbles in water — a bubble is an oscillator whose stiffness is the medium's pressure and whose mass is the medium's displaced inertia. Its violent limit is cavitation collapse: near-adiabatic compression to thousands of kelvin, shock emission, and (contested at the margins) sonoluminescence. <strong>For the project:</strong> Rayleigh–Plesset is what "a bubble in the medium" <em>quantitatively means</em> once it moves. Any future bubble-language in a project model must be translatable into a statement at this level — an equation for $R(t)$ with the medium's $\rho$, $p$, $\sigma$ in it — or it is not yet a claim. (The acoustic cavitation threshold in a driven liquid, the Blake threshold, is the same equation's static-instability limit: above a critical ambient-pressure amplitude the Laplace balance has no solution and the bubble grows explosively — another exact sense in which surface tension sets a <em>stability boundary</em>, not a restoring force, for bubbles.)</p>
 <hr />
-<h2>4. The field-theory continuations</h2>
+<h2 id="4-the-field-theory-continuations">4. The field-theory continuations</h2>
 <h3>4.1 Vacuum decay: Coleman thin-wall is CNT in one dimension higher</h3>
 <p>Coleman (Phys. Rev. D <strong>15</strong>, 2929 (1977)) computed the decay of a metastable (false) vacuum by bubble nucleation of the true vacuum. In the thin-wall regime (nearly degenerate vacua, splitting $\epsilon$), the Euclidean bounce action for a bubble of radius $R$ is</p>
 <p>$$B(R) = 2\pi^2 R^3 S_1 - \frac{\pi^2}{2}R^4\epsilon, \qquad R_b = \frac{3S_1}{\epsilon}, \qquad B = \frac{27\pi^2 S_1^4}{2\epsilon^3}, \qquad \frac{\Gamma}{V} \sim A\,e^{-B/\hbar},$$</p>
@@ -225,7 +240,7 @@
 </ul>
 <p><strong>What §4.4 establishes for the project:</strong> if the vacuum is a medium with phases, its interfaces behave like $^3$He's — tensions derived from the bulk theory, wetting that rewrites local phase stability, nucleation dominated by seeds, annihilation products. None of these is optional or tunable; they are what "having an interface" means. A model may decline to have interfaces (MF-1 does, §5(c)); it may not have them decoratively.</p>
 <hr />
-<h2>5. Project mapping, construct by construct</h2>
+<h2 id="5-project-mapping-construct-by-construct">5. Project mapping, construct by construct</h2>
 <h3>(a) Particles as bubbles (Rule 32, claim 7)</h3>
 <p><strong>What interface physics predicts for a literal bubble-particle.</strong> Take the philosophy's image literally: a particle is a bubble of one phase inside the vacuum medium, stabilized by the medium. §3.1 + §1.2 then dictate, with no free choices:</p>
 <ul>
@@ -263,7 +278,7 @@
 <li><strong>Model space:</strong> unchanged. The study's one forward product is a <em>gate</em>, not a model: any post-D3 construction that gives the medium a surface (spacelike-$X$ extension, potential-bearing second phase, two-field medium) must file, before scoring, (i) its derived $\sigma$, (ii) its nucleation audit incl. heterogeneous sites, (iii) its wall-domination check against the Zel'dovich–Kobzarev–Okun bound, (iv) its wetting statement at matter boundaries. Filed as background and as that gate. This conclusion is reported as a result, not an omission: the study was commissioned to check, and the check returns negative.</li>
 </ul>
 <hr />
-<h2>6. Sources (primary and canonical only)</h2>
+<h2 id="6-sources-primary-and-canonical-only">6. Sources (primary and canonical only)</h2>
 <p><strong>Interface thermodynamics &amp; wetting.</strong> Young, Phil. Trans. R. Soc. <strong>95</strong> (1805) 65 · Laplace, <em>Mécanique Céleste</em>, suppl. (1806) · Wenzel, Ind. Eng. Chem. <strong>28</strong> (1936) 988 · Cassie &amp; Baxter, Trans. Faraday Soc. <strong>40</strong> (1944) 546 · Tolman, J. Chem. Phys. <strong>17</strong> (1949) 333 · Borůvka &amp; Neumann, J. Chem. Phys. <strong>66</strong> (1977) 5464 · Cahn, J. Chem. Phys. <strong>66</strong> (1977) 3667 (critical wetting) · Rowlinson &amp; Widom, <em>Molecular Theory of Capillarity</em> (Oxford, 1982) · de Gennes, Rev. Mod. Phys. <strong>57</strong> (1985) 827 · Dietrich, in <em>Phase Transitions and Critical Phenomena</em> <strong>12</strong> (1988) · Amirfazli &amp; Neumann, Adv. Colloid Interface Sci. <strong>110</strong> (2004) 121 (line tension review).</p>
 <p><strong>Hydrophobic interaction.</strong> Frank &amp; Evans, J. Chem. Phys. <strong>13</strong> (1945) 507 · Kauzmann, Adv. Protein Chem. <strong>14</strong> (1959) 1 · Reiss, Frisch &amp; Lebowitz, J. Chem. Phys. <strong>31</strong> (1959) 369 (scaled particle) · Stillinger, J. Solution Chem. <strong>2</strong> (1973) 141 · Tanford, <em>The Hydrophobic Effect</em> (Wiley, 1973/1980) · Pratt &amp; Chandler, J. Chem. Phys. <strong>67</strong> (1977) 3683 · Lum, Chandler &amp; Weeks, J. Phys. Chem. B <strong>103</strong> (1999) 4570 · Lum &amp; Chandler, Int. J. Thermophys. <strong>19</strong> (1998)/JPCB lineage on capillary evaporation between hydrophobic plates · Huang &amp; Chandler, J. Phys. Chem. B <strong>104</strong> (2000) 9801 (temperature/length-scale dependence) · ten Wolde &amp; Chandler, PNAS <strong>99</strong> (2002) 6539 (drying in hydrophobic collapse) · Huang, Margulis &amp; Chandler, J. Phys. Chem. B <strong>107</strong> (2003) 11742 · Chandler, Nature <strong>437</strong> (2005) 640 (review) · Mittal &amp; Hummer, PNAS <strong>105</strong> (2008) 8421 (dewetting in a protein pocket) · Patel, Varilly &amp; Chandler, J. Phys. Chem. B <strong>114</strong> (2010) 1632 (fluctuations near hydrophobic surfaces) · Rajamani, Truskett &amp; Garde, PNAS <strong>102</strong> (2005) 9475.</p>
 <p><strong>Nucleation, cavitation, bubble dynamics.</strong> Volmer &amp; Weber, Z. Phys. Chem. <strong>119</strong> (1926) 277 · Becker &amp; Döring, Ann. Phys. <strong>24</strong> (1935) 719 · Rayleigh, Phil. Mag. <strong>34</strong> (1917) 94 · Minnaert, Phil. Mag. <strong>16</strong> (1933) 235 · Plesset, J. Appl. Mech. <strong>16</strong> (1949) 277 · Blake, Acoustics Res. Lab. Harvard Tech. Memo 12 (1949) · Kashchiev, <em>Nucleation: Basic Theory with Applications</em> (Butterworth-Heinemann, 2000) · Caupin &amp; Herbert, C. R. Physique <strong>7</strong> (2006) 1000 (stretched-water review) · Azouzi, Ramboz, Lenain &amp; Caupin, Nature Phys. <strong>9</strong> (2013) 38 (homogeneous cavitation at ≈ −140 MPa, CNT with σ reduced ≲10%) · Caupin et al., J. Phys. Condens. Matter <strong>17</strong> (2005) S3597 (metastability limits; Speedy spinodal ≈ −212 MPa at 30 °C as cited there).</p>
@@ -274,7 +289,7 @@
 <p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-hydro.md">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
 </main>
 <!-- TP-FOOT:BEGIN -->
-<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 320 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 326 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
 <!-- TP-TBL:BEGIN -->
 <script>

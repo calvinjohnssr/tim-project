@@ -8,13 +8,13 @@
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 320,
+  "total": 326,
   "tim": 42,
-  "Muse": 278,
+  "Muse": 284,
   "by_area": {
    "comms": 2,
    "models": 17,
-   "reference": 138,
+   "reference": 144,
    "registers": 11,
    "reports": 95,
    "runs": 15,
@@ -3861,6 +3861,78 @@
    "source": "ai/tim-documents/udo-eft-v244-void-protocol-email-2026-12-20.txt",
    "bytes": 7682,
    "sha256": "28ddb7e455bb64c095aee5ee655b5884350434ea2ab3382dccbd91d13e3fbe37"
+  },
+  {
+   "path": "reference/design-audit-2026-12-20.md",
+   "title": "Design audit — design-v2 pass (Dec 20, 2026)",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "The design pass audit of the live site: the homepage triplication finding, ranked findings 1–10, and the design-v2 staging build it produced. Filed with the design ship.",
+   "source": "tim-project/site-staging/design-v2/design-audit.md",
+   "bytes": 9775,
+   "sha256": "cf6d4f43a425c1cf5a5009cf588ae9d5071d65ed1bd675ad44dba1e45ee186ba"
+  },
+  {
+   "path": "reference/design-notes-2026-12-20.md",
+   "title": "Design notes — design-v2 integration (Dec 20, 2026)",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "Integration instructions for the design-v2 homepage and article front matter: dv2 style block, single-scroll + anchor strip (approvals #17), article template rules, table system untouched. Filed with the design ship.",
+   "source": "tim-project/site-staging/design-v2/DESIGN-NOTES.md",
+   "bytes": 8577,
+   "sha256": "5d6359c59b48d11168323847741d826f4ad63399393296400b33b193de7b5e53"
+  },
+  {
+   "path": "reference/gate-hardening-report-2026-12-20.md",
+   "title": "Gate-hardening report — structure gate A–H (Dec 20, 2026)",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "The hardened validator report: checks A–H, fixture results, the pre-ship census (74 errors), and the transition policy the design ship enforced. Filed with the design ship.",
+   "source": "tim-project/site-staging/gate-hardening/gate-hardening-report.md",
+   "bytes": 9589,
+   "sha256": "455bc3c6fb9554546b99420979b84b3d5f929b33d6134de767498207ccd545f6"
+  },
+  {
+   "path": "reference/design-ship-census-before-2026-12-20.csv",
+   "title": "Design-ship census — before (Dec 20, 2026)",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "Per-page structure census of the pre-ship tree: 115 pages, D1-fail 64, A/C/E failures on the homepage. Baseline for the known-defect register.",
+   "source": "tim-project/expansion/design-ship/census-before.csv",
+   "bytes": 5339,
+   "sha256": "ae7c0994997fe3582ea1d2e4889de93215e05f9e34cb7e04ec51e8924ec40e39"
+  },
+  {
+   "path": "reference/design-ship-census-after-2026-12-20.csv",
+   "title": "Design-ship census — after (Dec 20, 2026)",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "Per-page structure census after the design ship: 115 pages, zero failing checks, exactly one h1 per page.",
+   "source": "tim-project/expansion/design-ship/census-after.csv",
+   "bytes": 5094,
+   "sha256": "4277c506fe67ffdba8a6af722c3f69a5f8eb5ad4c768312fea373f7bc7b125df"
+  },
+  {
+   "path": "reference/known-defect-register-2026-12-20.md",
+   "title": "Known-defect register (Dec 20, 2026)",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "The published known-defect register under the adopted transition policy: before 74 gate errors, after 0 — the register opens empty; it may only shrink.",
+   "source": "tim-project/expansion/design-ship/known-defect-register-2026-12-20.md",
+   "bytes": 3939,
+   "sha256": "9bf8c22b38af844fb5a3cbcc246b390ae00f5d5a1b158ad2c8c32ca5c286c1a4"
   }
  ]
 }

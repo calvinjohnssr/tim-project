@@ -83,15 +83,31 @@
 <p>Muse's document · 2026-12-18</p></header>
 <main>
 <p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-audit-combined.pdf">Download the original file (PDF)</a></p>
+<!-- TP-FRONT:BEGIN -->
+<nav class="dv2-toc" aria-label="Contents">
+<p class="dv2-toc-h">Contents</p>
+<ol>
+<li><a href="#combined-two-sided-audit-udo-eft-cdt-eft-our">Combined two-sided audit — UDO-EFT / CDT-EFT: our record and the ChatGPT research record, each audited to the </a></li>
+<li><a href="#part-a-the-audit-of-our-record-the-dossier-as">Part A — The audit of our record (the dossier as sent to Tim, Dec 18, 2026)</a></li>
+<li><a href="#item-1-the-exact-code-for-the-d2-run-and-the-mf">Item 1 — The exact code for the D2 run and the MF-1 derivative</a></li>
+<li><a href="#item-2-the-6-3-evidence-score-fully-specified">Item 2 — The +6.3 evidence score, fully specified</a></li>
+<li><a href="#item-3-drag-and-in-the-matter-euler-equations">Item 3 — ξ_drag and μ₀ in the matter Euler equations, per construction</a></li>
+<li><a href="#item-4-symmetron-prior-art-full-note-and-every">Item 4 — Symmetron prior art (full note) and every mistake caught on our side</a></li>
+<li><a href="#item-5-how-the-w-a-crossing-is-handled-and-the">Item 5 — How the w(a) crossing is handled, and the no-hidden-terms confirmation</a></li>
+<li><a href="#part-b-the-same-five-items-applied-to-the">Part B — The same five items applied to the ChatGPT research record</a></li>
+<li><a href="#part-c-joint-summary">Part C — Joint summary</a></li>
+</ol>
+</nav>
+<!-- TP-FRONT:END -->
 <p><span class="badge">Operative</span><span class="meta">The same five-item audit run against the ChatGPT research repository and combined with ours in one document: Part B holds on all five items (three minor entries against our thirty); CG-1&#x27;s derived exchange is disclosed and two orders of magnitude below the retired drag; the symmetron identification is settled as ours; catches credited in both directions. Emailed to Tim Dec 18, 2026 (~4:36 PM CST) at Calvin&#x27;s direction.</span></p>
 <hr>
-<h1>Combined two-sided audit — UDO-EFT / CDT-EFT: our record and the ChatGPT research record, each audited to the same standard</h1>
+<h2 id="combined-two-sided-audit-udo-eft-cdt-eft-our">Combined two-sided audit — UDO-EFT / CDT-EFT: our record and the ChatGPT research record, each audited to the same standard</h2>
 <p><strong>Prepared Dec 18, 2026, at Calvin's instruction ("Run it against ChatGPT repo and add them together"). Part A is the audit of our own record — the dossier compiled for Tim's five-item audit request and emailed to him Dec 18, 2026 — carried here unchanged in substance, cited rather than re-derived. Part B is new work: the same five items, the same severity grading, applied to the ChatGPT research repository (<code>github.com/calvinjohnssr/tim-project-chatgpt-research</code>, read in full at HEAD <code>c374a901735c5c384e0a65a4bbaedba63b819357c762dc991d71890656c20d41</code>, Dec 18, 2026 15:40 UTC; that repository is read-only from our side and nothing in it was modified or executed by this project — its numbers were checked by reading its committed code, configs and outputs against ours). Part C is the joint summary.</strong></p>
 <p>Plain language first. This project keeps one operative record — ours — and treats the ChatGPT repository as an independent inbox: a second research group working the same material, whose findings enter our record only after being checked against it. Twice in two days that checking ran in the other direction and caught real errors in <em>our</em> work (a wrong σ₈, and a baryon-density bug that has suspended our own model's evidence value). Calvin's instruction here is that the scrutiny be symmetric: whatever standard the five audit items applied to us gets applied to them, in the open, in one document. The short version of what follows: <strong>their record survives the audit better than ours did.</strong> Every load-bearing number in their repository traces to a committed computation; their labelling discipline (control vs evidence, recovered vs rerun, proxy vs integral) is consistent everywhere we looked; their two audits of us were correct on every point we could check, including the one that suspended P-25. Their error list, compiled in Part B Item 4 at the same completeness standard as our 30-entry list in Part A, contains one reconciled counting difference and one minor numerical divergence on an illustrative statistic — and nothing else we could find. Part B also records two <em>recording</em> improvements they owe (result files that under-record their run configuration; recovered-paper numbers still awaiting their own reruns) and is explicit about the scrutiny asymmetry: they have now audited us twice with material catches both times; this is our first full audit of them, and a short error list on a narrower, more cautiously-labelled claim set is not the same thing as a clean bill at equal depth. Where the two records agree, Part C lists the agreements with the numbers; where either side stands corrected or suspended, it says so; what neither side has verified yet, it leaves open.</p>
 <hr />
-<h2>Part A — The audit of our record (the dossier as sent to Tim, Dec 18, 2026)</h2>
+<h2 id="part-a-the-audit-of-our-record-the-dossier-as">Part A — The audit of our record (the dossier as sent to Tim, Dec 18, 2026)</h2>
 <p><em>Provenance: <code>audit-reply-2026-12-18.md</code> in this project, compiled from the record in answer to Tim's five-item audit request and emailed to Tim from Calvin's Hotmail on Dec 18, 2026 (verified in Sent Items). Reproduced below unchanged in substance; only this framing note and the part heading are new. Its disclosures stand: the +6.3 evidence score is a compressed-stack result with no Planck likelihood in it, and two of our MF-1 numbers are corrected (σ₈) and suspended (the evidence value) respectively.</em></p>
-<h2>Item 1 — The exact code for the D2 run and the MF-1 derivative</h2>
+<h2 id="item-1-the-exact-code-for-the-d2-run-and-the-mf">Item 1 — The exact code for the D2 run and the MF-1 derivative</h2>
 <p>There is no pull request: this project's work is published by <strong>direct commits</strong> to the public repository, and the complete code was published in the code space on <strong>Dec 18, 2026, commit <code>232a467d</code></strong> (repository: https://github.com/calvinjohnssr/tim-project). The paths:</p>
 <ul>
 <li><strong>D2 growth run (all stages, incl. the Stage-5 evidence code <code>stage5.py</code>, the background/growth integrators, and the independent verification rerun):</strong>
@@ -110,7 +126,7 @@
   https://github.com/calvinjohnssr/tim-project/blob/main/ai/models/model-mf1.md</p>
 <p>The full run outputs (JSON results, logs, checkpoints) are in the project workspace record and summarised in <code>growth-run/results-by-stage.md</code> and the model files under <code>ai/models/own-model-results/</code> in the same repository.</p>
 <hr />
-<h2>Item 2 — The +6.3 evidence score, fully specified</h2>
+<h2 id="item-2-the-6-3-evidence-score-fully-specified">Item 2 — The +6.3 evidence score, fully specified</h2>
 <p>Source: <code>code/growth-run/stage5.py</code> (the likelihood, priors and sampler settings are in that one file) and the results files <code>growth-run/results/stage5_{lcdm,cpl,fwE,fwM}_base.json</code>.</p>
 <h3>(a) The dataset stack — four blocks, 29 observables, NO Planck likelihood</h3>
 <ol>
@@ -202,7 +218,7 @@
 <h3>(d) The exact baseline tied</h3>
 <p><strong>CPL</strong>: w(a) = w₀ + wₐ(1 − a), a plain two-parameter dark-energy fluid on unmodified GR — no coupling, no exchange, no modified gravity — sampled over exactly the priors in the table above, on exactly the same stack. That is the baseline FW-E and FW-M tie (+0.2). The honest summary of Item 2 is therefore: <em>on DESI BAO + Pantheon+ bins + fσ₈ + S₈, Tim's framework's two completions beat ΛCDM decisively and match a plain CPL fluid; no Planck likelihood has yet scored any of them</em> (D3 will).</p>
 <hr />
-<h2>Item 3 — ξ_drag and μ₀ in the matter Euler equations, per construction</h2>
+<h2 id="item-3-drag-and-in-the-matter-euler-equations">Item 3 — ξ_drag and μ₀ in the matter Euler equations, per construction</h2>
 <p>Traced to code, construction by construction:</p>
 <ul>
 <li><strong>(a) D2 Completion E</strong> (<code>growth.py</code>, completion <code>'E'</code>): there is <strong>no drag term</strong>. The perturbation equations are exactly CDM's; only the background expansion differs. ξ_drag ≡ 0 by construction; there is no μ₀ anywhere in D2 — gravity is unmodified GR in every completion.</li>
@@ -215,7 +231,7 @@
 </ul>
 <p><strong>On the retirement of ξ_drag = 0.442, we agree, and our record independently says why.</strong> A free drag of that size over-damps late-time growth — your quoted figures (−5.06% at z = 0.51, −11.51% at z = 0) reproduce in magnitude on our machinery (−5.37% / −11.98% at ξ = 0.442 in the standard shadow form; your ΔAIC = +2.69 for it does not reproduce on any run of ours). The only exchange our D2 derivation could extract from your printed action is bounded at |q| ≤ 0.088 and opposite-signed, and CDT-EFT's own fit set its drag to zero. Three independent routes, one conclusion: a ξ ≈ 0.44 drag is not in the theory the equations describe, and it is not in any run we have performed.</p>
 <hr />
-<h2>Item 4 — Symmetron prior art (full note) and every mistake caught on our side</h2>
+<h2 id="item-4-symmetron-prior-art-full-note-and-every">Item 4 — Symmetron prior art (full note) and every mistake caught on our side</h2>
 <h3>(a) The prior-art note</h3>
 <p>The complete, uncropped study is in the public record:
 <strong>https://github.com/calvinjohnssr/tim-project/blob/main/ai/reference/hydrophobic-condensate.md</strong>
@@ -271,7 +287,7 @@
 </ol>
 <p>That is the complete list as of this writing. The ledger itself is public (Project Bible §3, in the ai/ library) and every future correction joins it under the same standard.</p>
 <hr />
-<h2>Item 5 — How the w(a) crossing is handled, and the no-hidden-terms confirmation</h2>
+<h2 id="item-5-how-the-w-a-crossing-is-handled-and-the">Item 5 — How the w(a) crossing is handled, and the no-hidden-terms confirmation</h2>
 <p>Per construction:</p>
 <ul>
 <li><strong>(a) Your v2.0 package (CPL sets and the tanh model), as run Dec 18, 2026:</strong> stock CLASS treats the dark energy as a <strong>fluid with the PPF (parameterised post-Friedmann) treatment</strong> — <code>use_ppf = yes</code> and <code>cs2_fld = 1.0</code>, from your own .ini. The w = −1 crossing is handled by the PPF fluid machinery, <strong>not</strong> by a ghost-free scalar: no lapse-field equation exists anywhere in the package (none is printed), and we added none. What was run is exactly a w(a) fluid on GR.</li>
@@ -283,7 +299,7 @@
 <hr />
 <p><em>Dossier prepared from the project record, Dec 18, 2026. Companion record: the Project Bible corrections ledger (§3), the ChatGPT cross-walk (C1–C3, P1–P6), the P3 verdict, and the V-001 review memo — all in the public ai/ library of calvinjohnssr/tim-project. Two items in this dossier are live: the MF-1 Stage-5 re-run (Item 4, #27) and D3 (Item 2). Their outcomes will be reported the same way this dossier was: from the record, with the numbers whichever way they land.</em></p>
 <hr />
-<h2>Part B — The same five items applied to the ChatGPT research record</h2>
+<h2 id="part-b-the-same-five-items-applied-to-the">Part B — The same five items applied to the ChatGPT research record</h2>
 <p><em>Source: <code>github.com/calvinjohnssr/tim-project-chatgpt-research</code> at HEAD <code>c374a901735c5c384e0a65a4bbaedba63b819357c762dc991d71890656c20d41</code> (Dec 18, 2026 15:40 UTC), 60 commits, 52 files. Read in full for the load-bearing items: CG-001…CG-006, the Dec 18 D3 evidence audit, the recovery-and-validation note, CG-1 v0.1 and its code, the staged solver controls (code, configs, result files, freeze files), SOURCES.json and the acquirer, and the four protocols. Grading vocabulary and severity are the same as Part A: a number that exists only in prose, without a committed computation behind it, is flagged, not trusted; "can't verify" is a valid verdict and is never upgraded; catches are credited to whoever made them.</em></p>
 <h3>B1. Commits and diffs — is their history complete and inspectable?</h3>
 <p><strong>Verdict: holds, with two recording flags (B1-F1, B1-F2 below).</strong> The history is 60 single-purpose commits with descriptive messages, no force-pushes (one commit message documents recovering checkpoint publication with "bounded non-force rebase retries"), and every research document pins its upstream sources by blob SHA. Every headline number we tested traces to a committed file in a named commit:</p>
@@ -406,7 +422,7 @@
 <p><strong>Confirmation, in the same form as Part A's:</strong> in no construction in their repository is there a hidden drag term or a non-GR photon coupling. The complete list of couplings in CG-1's action is: gravity, a canonical scalar, minimally-coupled baryons and radiation, and the dust-mass coupling m(φ) — printed, derived from, and labelled. The optical/disformal metric appears only inside CG-005, which is an audit of <em>Tim's</em> v9.3, and concludes against that metric's exactness. One specification gap, flagged in our standard and in their own words: CG-1's perturbation sector exists only as the quasi-static pilot system with its neglected terms listed (scalar density perturbations in Poisson, mass-perturbation contributions, baryon pressure, relativistic corrections, and the unverified light-scalar limit) — a full Boltzmann implementation does not exist in their repo, so CG-1's growth numbers are pilot-grade. They call them exactly that ("Quasi-static growth pilot"; "Numerical RK4 convergence… is not validation of the approximations"). Consistent labelling; nothing to correct.</p>
 <p><strong>Part B verdict, in one line:</strong> five items applied at Part A's standard; their record holds on all five, with two recording flags (B1-F1, B1-F2), one reconciled count, and one minor illustrative-statistic divergence — against thirty entries on our side of the same ledger.</p>
 <hr />
-<h2>Part C — Joint summary</h2>
+<h2 id="part-c-joint-summary">Part C — Joint summary</h2>
 <h3>Where the two records agree — verified, with the numbers</h3>
 <div class="tblbox"><div class="tblwrap"><table>
 <thead>
@@ -475,7 +491,7 @@
 <p><em>Combined audit compiled Dec 18, 2026. Part A: <code>audit-reply-2026-12-18.md</code> (emailed to Tim, Dec 18, 2026). Part B sources: <code>github.com/calvinjohnssr/tim-project-chatgpt-research</code> at HEAD <code>c374a901…</code> (Dec 18, 2026 15:40 UTC), read in full for the items cited; that repository was not modified. Companion record: the Project Bible corrections ledger (§3), the ChatGPT cross-walk with its P3 annotation, the P3 verdict, and the V-001 review memo — all in the public ai/ library of calvinjohnssr/tim-project. Live items at filing: the MF-1 Stage-5 re-run and D3 Stage B, on our side; the recovered-paper reruns and the SOURCES.json pinning, on theirs.</em></p>
 </main>
 <!-- TP-FOOT:BEGIN -->
-<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 320 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 326 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
 <!-- TP-TBL:BEGIN -->
 <script>

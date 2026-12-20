@@ -83,13 +83,27 @@
 <p>Muse's document · 2026-12-16</p></header>
 <main>
 <p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-v4-review.pdf">Download the original file (PDF)</a></p>
+<!-- TP-FRONT:BEGIN -->
+<nav class="dv2-toc" aria-label="Contents">
+<p class="dv2-toc-h">Contents</p>
+<ol>
+<li><a href="#udo-eft-v4-revised-specification-review">UDO-EFT V4 — Revised Specification: Review</a></li>
+<li><a href="#what-holds-up-recomputed-or-verified-against">What holds up (recomputed or verified against primary sources)</a></li>
+<li><a href="#what-partly-holds">What partly holds</a></li>
+<li><a href="#what-doesn-t-hold">What doesn&#x27;t hold</a></li>
+<li><a href="#can-t-verify">Can&#x27;t verify</a></li>
+<li><a href="#the-plain-verdict-uft-benchmark-rule-30-and">The plain verdict — UFT benchmark (Rule 30) and unified dark sector (Rule 31), for the portion received</a></li>
+<li><a href="#exact-fixes-needed">Exact fixes needed</a></li>
+</ol>
+</nav>
+<!-- TP-FRONT:END -->
 <p><span class="badge">Parallel report</span><span class="meta">14 hold, 6 partly, 1 doesn&#x27;t, 3 can&#x27;t verify. A parallel review of V4 produced and sent by the main chat, separate from this record&#x27;s V4 build.</span></p>
 <hr>
-<h1>UDO-EFT V4 — Revised Specification: Review</h1>
+<h2 id="udo-eft-v4-revised-specification-review">UDO-EFT V4 — Revised Specification: Review</h2>
 <p><strong>Score line: 24 points checked in the portion received — 14 hold up, 6 partly, 1 doesn't hold up, 3 can't verify.</strong>
 <strong>Headline first: the file as received is incomplete.</strong> It ends mid-sentence inside §2.4, item (5) of the computational agenda ("…once gates (1)–(4) pass)."). There is no §2.5, §2.6, §2.7, no §3, no §4, and no END marker — yet the text references all of them (§2.5's photon sector, §2.7's RGE work, §4.1, §4.3, §4.4). Per project Rule 5, no verdict is drawn from an incomplete document: everything below is a verdict on §§1–2.4 only, and the missing sections are scored "can't verify," not failed on their merits. Send the complete file and the rest gets the same treatment.</p>
 <p>That said — what did arrive is the most honest version of this framework the project has produced. Its own text now states, at every address, what is derived, what is input, and what is closed. Most of the recomputation below confirms its arithmetic to the last digit.</p>
-<h2>What holds up (recomputed or verified against primary sources)</h2>
+<h2 id="what-holds-up-recomputed-or-verified-against">What holds up (recomputed or verified against primary sources)</h2>
 <ol start="2">
 <li><strong>Planck pressure.</strong> P_Pl = c⁷/(ħG²) = 4.633×10¹¹³ Pa. The printed 4.63×10¹¹³ Pa is exact.</li>
 <li><strong>§1.1 fluid/gravity lineage.</strong> Membrane paradigm and fluid/gravity with η/s = 1/(4π) are theorem-grade — about horizons and dual boundaries, exactly the bounded scope the document claims. No galactic mechanism is imported from them. Holds as stated.</li>
@@ -106,7 +120,7 @@
 <li><strong>§2.4 covariant Q^μ closure.</strong> The requirement is stated correctly: total conservation ∇_μ(T_A^μν + T_ψ^μν) = 0 split by a covariant exchange four-vector; a background Q(a) alone does not fix linear perturbations; the Newtonian↔synchronous gauge transforms printed are the standard forms. This is the right gate to put in front of any Boltzmann implementation.</li>
 <li><strong>§2.4 DES Y6.</strong> Verified: DES Y6 3×2pt (arXiv:2601.14559) gives S₈ = 0.789 ± 0.012 in ΛCDM. The exchange's sign (suppressed late growth relative to the CDM corner) is indeed the direction of that reading. Holds — as a direction, not yet as a fit; the document says exactly that.</li>
 </ol>
-<h2>What partly holds</h2>
+<h2 id="what-partly-holds">What partly holds</h2>
 <ol start="9">
 <li><strong>§2.2 optical metric and linear source.</strong> The Bekenstein-form metric and the conformal linear source (δS_SM/δψ ⊃ −(d ln A/dψ)T, source ∝ βM/(4πM_Pl r²), no Φ_N factor) are traced to the repair [R10] and Model v2, and the gain over the purely disformal action (which has no linear source at all) is real. But the X-dependent metric coefficient's non-degeneracy and causal checks are still owed — the document notes this itself — and no computation file came with this send to re-run.</li>
 <li><strong>§2.2 PPN γ(r) profile.</strong> Every printed number recomputes exactly from the printed formula: γ−1 = −1.18×10⁻⁹ at the Cassini closest approach (b = 1.6 R_☉; printed −1.2×10⁻⁹), −6.57×10⁻⁷ at Mercury (printed −6.5×10⁻⁷), −3.0×10⁻⁶ at 1 AU, and −3.98×10⁻¹⁵ at 1 AU for the drift-allowed β = 4×10⁻⁸ (printed ~−4×10⁻¹⁵). The registered null prediction stands. What does not yet close is the formula itself: the r^(8/5) exponent does not follow naively from a u ∝ r^(−2/5) profile (gradient ∝ r^(−7/5)), and the document's own audit note flags this. Numbers hold; derivation of the exponent is still open, as printed.</li>
@@ -115,20 +129,20 @@
 <li><strong>§2.4 GDM coordinates.</strong> The algebra checks: c_s,A² = c₂(2−c₁₄)/[c₁₄(2+3c₂)] is identically 0 at c₂ = 0, and π_A = 0 follows from c₁₃ = 0. The derivation via Jacobson's mode speeds is traced to repair §2.6, which was not part of this send. The document's own caveat is correct and important: c₂ = 0 is protected by no symmetry, and any nonzero c₂ is a ~10⁻⁶-measure tuning against the CMB/Lyα requirement c_s,A² ≲ 10⁻⁶–10⁻⁹.</li>
 <li><strong>§2.4 density deviations.</strong> Independent integration of ρ_A'/ρ_A = −3(1+w_A)/a with the exchange law gives deviations from a⁻³ of −0.66%, −4.86%, −7.29% at a = 0.3, a_c, 1. Printed: −0.67%, −4.93%, −7.40%. Direction and size are right; the last digits drift, most likely ε_ex rounding in the source. Fix: state ε_ex explicitly in the document (it currently has to be reverse-engineered from the peak value).</li>
 </ol>
-<h2>What doesn't hold</h2>
+<h2 id="what-doesn-t-hold">What doesn't hold</h2>
 <ol>
 <li><strong>The document as a complete specification.</strong> As received it is §§1–2.4 only, ending mid-sentence. A "revised specification" whose §2.5 (the derived photon sector — described in the preamble as a genuine result of v23.1), §2.7 (the two-stage RGE work), and §4 (the scorecard and liabilities) are absent is not yet the document its own preamble describes.</li>
 </ol>
-<h2>Can't verify</h2>
+<h2 id="can-t-verify">Can't verify</h2>
 <ol start="22">
 <li><strong>v4-computations.py / v4-computations-output.txt</strong> — named in the preamble as the script of record for all new arithmetic; not attached to this send. The recomputations above were done independently, but Rule 14 (run the author's scripts verbatim) could not be applied.</li>
 <li><strong>§2.5, the photon sector</strong> — absent from the received file.</li>
 <li><strong>§§2.7, 3, 4</strong> — absent from the received file, including the Rule 30 benchmark statement §4 is expected to carry.</li>
 </ol>
-<h2>The plain verdict — UFT benchmark (Rule 30) and unified dark sector (Rule 31), for the portion received</h2>
+<h2 id="the-plain-verdict-uft-benchmark-rule-30-and">The plain verdict — UFT benchmark (Rule 30) and unified dark sector (Rule 31), for the portion received</h2>
 <p>Against what a true unified field theory must derive: the gauge group, three chiral generations, the Yukawa/mass spectrum, and the Higgs sector are <strong>not touched</strong> in the received portion. Dark energy is <strong>accommodated, not predicted</strong>: Λ = 0 is a choice of integration constant and V₀ is shot to Ω_DE,0 = 0.68645 — the document says so itself. Dark matter is <strong>an input</strong>: inserted a⁻³ dust sitting identically at the CDM corner of GDM space — the document says so itself. Quantum gravity is not touched. On Rule 31, the document's own §2.1 restatement is correct: no single-regime structure in the total stress-energy produces both the dust regime and the acceleration regime from one dynamics — a unified dark sector is structurally excluded for this action, in every gauge.</p>
 <p><strong>So, plainly: V4 solves nothing toward a unified field theory — and it is the first version of this framework that says exactly that, in its own text, at every address.</strong> That is its strength. What it actually is: an honest EFT specification of a quintessence-braiding dark-energy sector plus CDM-equivalent dust, with one live empirical discriminator — the Q(a) exchange (w_A peaking at +0.029 at z = 0.48, −7.4% present-day density deviation) — and one gated computation plan (D2, the CLASS/GDM pipeline) that will decide whether that discriminator earns its parameter. Until gates (1)–(4) of that plan are run, the exchange is a registered prediction, not a result.</p>
-<h2>Exact fixes needed</h2>
+<h2 id="exact-fixes-needed">Exact fixes needed</h2>
 <ol>
 <li>Send the complete file — §§2.5 to the end, with the END marker. The rest gets checked on arrival, same standard.</li>
 <li>Attach v4-computations.py and its output file.</li>
@@ -142,7 +156,7 @@
 <p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-v4-review.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
 </main>
 <!-- TP-FOOT:BEGIN -->
-<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 320 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 326 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
 <!-- TP-TBL:BEGIN -->
 <script>

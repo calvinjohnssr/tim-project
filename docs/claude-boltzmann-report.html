@@ -83,20 +83,36 @@
 <p>Muse's document · 2026-12-18</p></header>
 <main>
 <p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-boltzmann-report.pdf">Download the original file (PDF)</a></p>
+<!-- TP-FRONT:BEGIN -->
+<nav class="dv2-toc" aria-label="Contents">
+<p class="dv2-toc-h">Contents</p>
+<ol>
+<li><a href="#udo-eft-v2-0-boltzmann-test-package-full-run">UDO-EFT v2.0 Boltzmann Test Package — Full Run and Fact-Check</a></li>
+<li><a href="#the-plain-answer-first">The plain answer first</a></li>
+<li><a href="#1-claims-table">1. Claims table</a></li>
+<li><a href="#2-pre-flight-his-checklist-executed">2. Pre-flight (his checklist, executed)</a></li>
+<li><a href="#3-the-runs">3. The runs</a></li>
+<li><a href="#4-the-gates-one-by-one">4. The gates, one by one</a></li>
+<li><a href="#5-the-gate-that-remains">5. The gate that remains</a></li>
+<li><a href="#6-the-package-s-own-claims-checked">6. The package&#x27;s own claims, checked</a></li>
+<li><a href="#7-reproducibility">7. Reproducibility</a></li>
+</ol>
+</nav>
+<!-- TP-FRONT:END -->
 <p><span class="badge">Operative</span><span class="meta">16 claims: 7 hold, 4 partly, 3 don&#x27;t, 1 not run, 1 split. DESI-like CPL ties ΛCDM (ΔAIC +0.50, S₈ = 0.790); the Lapse-Tangent set fails at its own point (Δχ² = +47.61); the tanh primary is not excluded and not preferred (ΔAIC +7.70). Report emailed to Tim Dec 18, 2026.</span></p>
 <hr>
-<h1>UDO-EFT v2.0 Boltzmann Test Package — Full Run and Fact-Check</h1>
+<h2 id="udo-eft-v2-0-boltzmann-test-package-full-run">UDO-EFT v2.0 Boltzmann Test Package — Full Run and Fact-Check</h2>
 <p><strong>Package:</strong> "UDO-EFT: Full Model Specification &amp; Boltzmann Test Package, Version 2.0 (Background Pressure/Lapse Branch — Pure Drag Retired)", dated 2026-12-18, sent by Timothy Reynolds with the message: <em>"My AI cannot do a full boltzmann test run but maybe one of yours can. Here's the component information of where I'm stuck."</em>
 <strong>Run and report:</strong> Muse, Dec 18, 2026. Solver: stock CLASS v3.4.5 (pip <code>classy</code>, project venv — <em>not</em> the growth-run fork), plus the project's background/growth integrator for the parts stock CLASS cannot take as input.</p>
 <hr />
-<h2>The plain answer first</h2>
+<h2 id="the-plain-answer-first">The plain answer first</h2>
 <p><strong>What we ran.</strong> Everything in the package that can be run with the tools that exist, at the exact parameter values Tim supplied: the ΛCDM reference his gates require (same base parameters, w = −1), Option 1 with the DESI DR2-like CPL values, Option 1 with the Lapse-Tangent CPL values, and Option 2 — the primary tanh crossing-lapse model — through the background and growth machinery, with its X(a) integrated numerically exactly as the package prescribes.</p>
 <p><strong>What passed.</strong> The DESI-like CPL set is a healthy dark-energy point: it fits the DESI DR2 BAO distances slightly better than the ΛCDM reference at the same base (Δχ² = −2.6 on the BAO block), lands S₈ = 0.790 — essentially on DES Y6's central value — keeps fσ₈ consistent with every growth measurement we hold, and moves the CMB acoustic scale by less than a ten-thousandth relative to the reference. His quoted DESI modified-gravity bounds are verbatim correct. His drag-retirement numbers are the right size (we reproduce −5.4% and −12.0% where he prints −5.06% and −11.51%). The ISW sign flip he predicts is real: it appears, with the claimed signs, in both the DESI CPL run and the tanh primary model.</p>
 <p><strong>What failed.</strong> Three things. (1) The ".ini, ready to run" is not ready as printed: CLASS refuses it (two dark-energy densities specified at once), and its budget does not close once his own neutrino is counted — CLASS silently absorbs the excess as a small <em>negative</em> cosmological constant (−0.00149) in every run. (2) The Lapse-Tangent CPL set fails almost every gate it was offered as passing: it is a tangent to the primary model only in w at the present day — as a density history it departs from the tanh model by up to 23%, its own phantom crossing sits at z = 1.20 rather than 0.37, it shifts the acoustic scale by +0.94% against the identical reference, and it is worse than ΛCDM on the scored data stack by Δχ² = +47.6. (3) The acoustic gate in its absolute form fails for <em>every</em> model at the supplied base — including ΛCDM itself (100θ_s = 1.0372 against Planck's 1.0411 ± 0.0003, a 13σ miss). That failure belongs to the base parameters (ω_cdm = 0.11435 is a DESI-flavoured base, not a Planck fit), not to Tim's dark-energy sector; the gate only becomes informative relative to the identical reference, which is how we report it.</p>
 <p><strong>What remains.</strong> The final gate — a Cobaya chain over DESI DR2 BAO + Planck PR4 + supernovae with full posteriors — was not run. It is the same class of computation as the project's already-active D3 full-Planck evidence job and joins that queue; what we report instead are point evaluations at his supplied values on the data stack the project holds locally (DESI DR2 BAO + the fσ₈ set + the S₈ set), labelled as point evaluations, not posteriors.</p>
 <p><strong>Does it solve anything toward a unified field theory? No.</strong> With the drag retired and μ₀ = Σ₀ = 0, and with no field equation for the lapse/pressure field printed anywhere in the package, what remains is — exactly, equation for equation — general relativity plus a smooth dark-energy fluid with a chosen w(a): the CPL family, or a three-parameter tanh curve in the same family. Cold dark matter is a separate, standard component; nothing couples the "field" to anything; no gauge sector, no generations, no dark-matter identity is addressed. That is not a criticism of the package's honesty — v2.0 is the cleanest, most falsifiable document Tim has sent, and its hygiene (retiring falsified branches with the failure numbers attached) is exactly right. But the surviving empirical question is the ordinary DESI question — <em>is w(a) ≠ −1?</em> — not a unification question.</p>
 <hr />
-<h2>1. Claims table</h2>
+<h2 id="1-claims-table">1. Claims table</h2>
 <div class="tblbox"><div class="tblwrap"><table>
 <thead>
 <tr>
@@ -190,7 +206,7 @@
 </table></div></div>
 <p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <hr />
-<h2>2. Pre-flight (his checklist, executed)</h2>
+<h2 id="2-pre-flight-his-checklist-executed">2. Pre-flight (his checklist, executed)</h2>
 <ul>
 <li><strong>Ω_m0 recompute.</strong> (ω_b + ω_cdm)/h² = (0.02229 + 0.11435)/0.6777² = <strong>0.29751</strong> — his 0.2975 exactly. CLASS's derived Ω_m today, counting his one 0.06 eV neutrino, is <strong>0.29891</strong>, inside his stated ±0.0086 band (which is DESI DR2's own Ω_m uncertainty). Claim 1 holds.</li>
 <li><strong>The .ini does not run verbatim.</strong> Stock CLASS v3.4.5 rejects it: <em>" 'Omega_Lambda' or 'Omega_fld' must be left unspecified"</em> — the file sets <code>Omega_Lambda = 0</code> <strong>and</strong> <code>Omega_fld = 0.7025</code>. Dropping the <code>Omega_Lambda = 0</code> line is the minimal faithful fix; the three .ini files used are in <code>ini/</code> with the change documented in each header. Claim 2 fails on this point.</li>
@@ -199,7 +215,7 @@
 <li><strong>Flatness / no MG patch.</strong> All runs used the pip-stock classy v3.4.5 in the project venv — not the growth-run's patched fork. Derived Ω_k = 0.000000 in every run. The perturbation equations are stock GR + PPF fluid: μ₀ = Σ₀ = 0 identically. Claim 4 holds for these runs.</li>
 </ul>
 <hr />
-<h2>3. The runs</h2>
+<h2 id="3-the-runs">3. The runs</h2>
 <p>Base parameters (his .ini, all runs): h = 0.6777, ω_b = 0.02229, ω_cdm = 0.11435, one 0.06 eV neutrino, A_s = 2.10×10⁻⁹, n_s = 0.9649, τ_reio = 0.0544, Ω_fld = 0.7025, c_s² = 1, PPF on, lensing on, ℓ_max = 2500.</p>
 <div class="tblbox"><div class="tblwrap"><table>
 <thead>
@@ -303,7 +319,7 @@
 <p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>The DESI CPL set tracks the primary model's X(a) within ~3% everywhere; the "Lapse Tangent" overshoots it by up to <strong>+23%</strong> at a ≈ 0.5. Nearly everything the tangent set fails below traces back to this table.</p>
 <hr />
-<h2>4. The gates, one by one</h2>
+<h2 id="4-the-gates-one-by-one">4. The gates, one by one</h2>
 <h3>4.1 Acoustic scale (100θ_s, r_d)</h3>
 <p>Planck's acoustic scale is 100θ* = 1.0411 ± 0.0003 (project benchmark, Planck; PR4 is the same number). At the supplied base:</p>
 <div class="tblbox"><div class="tblwrap"><table>
@@ -556,10 +572,10 @@
 <p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <p>(BAO per-bin D_M/r_d and D_H/r_d for all four models are tabulated in <code>output/integrator_results.json</code>.) The DESI-like set is the only one that improves the fit at all, and even it does not beat ΛCDM once its two parameters are charged: ΔAIC = +0.5 — a statistical tie, the same verdict the project's D2 evidence run reached for CPL by the full Bayesian route (Δln Z = +0.22, a tie). The tanh primary is mildly worse than ΛCDM at its own best-fit point on this stack (+1.7 in χ², +7.7 in AIC) — not excluded, not preferred. The tangent set is excluded by this stack at its supplied point, decisively.</p>
 <hr />
-<h2>5. The gate that remains</h2>
+<h2 id="5-the-gate-that-remains">5. The gate that remains</h2>
 <p>The package's final gate — Cobaya/MontePython with DESI DR2 BAO + Planck PR4 (plik/commander + lensing) + supernovae, full posteriors, Δχ²/ΔAIC from chains — <strong>was not run</strong>. It is the same computational class as the project's active D3 full-Planck evidence programme (five models, emulator route, already consuming this machine), and it joins that queue behind it rather than jumping it. Two honest warnings attach to it. First, the point evaluations above say the chain's likely outcome at these parameter values is already visible in outline: DESI-like ≈ tie, tanh mildly behind, tangent out. Second, the acoustic result in §4.1 says a <em>joint</em> chain will not land on Tim's supplied point: any chain that includes Planck will pull ω_cdm/h until θ_s is repaired, and the (w₀, wₐ) it reports will be the joint-fit values (as DESI's own −0.838/−0.620 already are, from <em>their</em> joint fit at <em>their</em> base) — not a confirmation of the point as supplied. The Option 2 Boltzmann spectra (hi_class/EFTCAMB or a w(a)-table CLASS build) are scoped into the same remainder.</p>
 <hr />
-<h2>6. The package's own claims, checked</h2>
+<h2 id="6-the-package-s-own-claims-checked">6. The package's own claims, checked</h2>
 <h3>6.1 The retired drag numbers</h3>
 <p>The package retires ξ_drag = 0.442 (pure Euler drag) with fσ₈ over-damping of −5.06% at z = 0.51 and −11.51% at z = 0, and ΔAIC = +2.69 vs ΛCDM. Against the project record: <strong>no run of ours contains ξ_drag = 0.442, and no document we hold prints those percentages.</strong> CDT-EFT — the drag's previous home — quoted a pure-drag branch at ξ_drag = 0.24 (χ² = 3.01, graded "can't verify" in our audit because the operator was never written as an equation) and a best fit of ξ_drag = <strong>0.00</strong>; its AIC figures were −0.54 as printed and +1.46 on our recount. +2.69 matches neither. The D2 growth run never ran a positive Euler drag at all (its Completion M was an anti-drag, q ≤ 0).</p>
 <p>What we could do, we did: we ran the standard shadow form of the term — extra friction ξ_drag·Ω_DE(a)·D′ in the growth equation, the functional place the CDT-EFT audit identified — at ξ = 0.442 on the ΛCDM background. Result: fσ₈ suppression of <strong>−5.37% at z = 0.51 and −11.98% at z = 0</strong>, against his −5.06% and −11.51%. The magnitudes are right; the exact figures trace to a run we have never seen (presumably his AI's), on a background and equation variant we cannot reconstruct. <strong>Verdict: partly</strong> — the retirement itself is consistent with everything in the record (every drag we have ever scored either fitted to zero or cost more than it bought), the sizes are reproducible, the precise numbers are unverifiable from anything we hold, and ΔAIC = +2.69 is not reproducible at all.</p>
@@ -575,7 +591,7 @@
 </ul>
 <p><strong>Verdict: v2.0 does not solve anything toward a unified field theory, and what remains is not a theory distinct from w(a)CDM.</strong> What it <em>is</em> — and this should be said as plainly — is the most honest document in the series: the falsified machinery is retired with its failure numbers attached, the surviving claim is small, testable, and stated with its own falsification gates, and most of those gates, run here, behave the way the package says they should. The DESI-like point it carries is a perfectly good dark-energy point. It is just not Tim's theory any more; it is DESI's parameterization, wearing the theory's name.</p>
 <hr />
-<h2>7. Reproducibility</h2>
+<h2 id="7-reproducibility">7. Reproducibility</h2>
 <ul>
 <li>Exact .ini files used: <code>ini/</code> (the two package files with the single forced change documented in their headers; the reference file documents its construction).</li>
 <li>Code: <code>code/run_class.py</code> (CLASS runs), <code>code/integrator.py</code> (backgrounds, growth, scoring, drag check), <code>code/cl_analysis.py</code> (spectra gates), <code>code/fix_rd.py</code> (r_d route). Environment: <code>~/workspace/tim-project/.venv-d2</code> (classy v3.4.5, stock pip build).</li>
@@ -585,7 +601,7 @@
 </ul>
 </main>
 <!-- TP-FOOT:BEGIN -->
-<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 320 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 326 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
 <!-- TP-TBL:BEGIN -->
 <script>

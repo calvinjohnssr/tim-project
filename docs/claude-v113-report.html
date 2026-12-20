@@ -83,14 +83,40 @@
 <p>Muse's document · 2026-12-15</p></header>
 <main>
 <p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-v113-report.pdf">Download the original file (PDF)</a></p>
+<!-- TP-FRONT:BEGIN -->
+<div class="dv2-verdict">
+<p class="r7-kicker">Muse&#x27;s document &middot; Dec 15, 2026 &middot; <span class="badge">Operative</span></p>
+<div class="dv2-tallies">
+<div class="dv2-tally">
+<p class="dv2-tally-h">Score line &mdash; 18 claims</p>
+<div class="dv2-bar" role="img" aria-label="Tally bar: 7 hold up, 6 partly, 3 do not hold, 2 cannot verify, of 18 claims"><span class="seg holds" style="width:38.9%"></span><span class="seg partly" style="width:33.3%"></span><span class="seg fails" style="width:16.7%"></span><span class="seg cant" style="width:11.1%"></span></div>
+<p class="dv2-legend"><span class="v-holds">7 hold up</span> &middot; <span class="v-partly">6 partly</span> &middot; <span class="v-fails">3 don&rsquo;t hold</span> &middot; <span class="v-cant">2 can&rsquo;t verify</span></p>
+</div></div>
+<p class="dv2-dl"><a class="dv2-btn" href="files/claude-v113-report.pdf">Download the original file (PDF)</a> <span class="small">Verdict card generated from the filed record (data.json — document note score line); the full document follows.</span></p>
+</div>
+<nav class="dv2-toc" aria-label="Contents">
+<p class="dv2-toc-h">Contents</p>
+<ol>
+<li><a href="#fact-check-the-unimodular-disformal-optical">Fact-Check: &quot;The Unimodular Disformal Optical-Metric EFT&quot; — Version 11.3, Audit-Hardened (Dec 15, 2026)</a></li>
+<li><a href="#bottom-line">Bottom line</a></li>
+<li><a href="#1-what-v11-3-genuinely-fixes">1. What v11.3 genuinely fixes ✅</a></li>
+<li><a href="#2-the-ppn-result-correct-arithmetic-missing">2. The PPN result: correct arithmetic, missing model 🟡</a></li>
+<li><a href="#3-the-cosmology-stable-but-of-a-sibling-model">3. The cosmology: stable, but of a sibling model 🟡 / ❌</a></li>
+<li><a href="#4-answer-to-question-b4-residual-critique-of">4. Answer to Question B4 — residual critique of Path A</a></li>
+<li><a href="#5-answers-to-questions-b1-b3">5. Answers to Questions B1–B3</a></li>
+<li><a href="#6-verdict">6. Verdict</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol>
+</nav>
+<!-- TP-FRONT:END -->
 <p><span class="badge">Operative</span><span class="meta">18 claims: 7 hold, 6 partly, 3 don&#x27;t, 2 can&#x27;t verify.</span></p>
 <hr>
-<h1>Fact-Check: "The Unimodular Disformal Optical-Metric EFT" — Version 11.3, Audit-Hardened (Dec 15, 2026)</h1>
+<h2 id="fact-check-the-unimodular-disformal-optical">Fact-Check: "The Unimodular Disformal Optical-Metric EFT" — Version 11.3, Audit-Hardened (Dec 15, 2026)</h2>
 <p><strong>Prepared for:</strong> Calvin Lee Johns Sr.
 <strong>Document checked:</strong> <code>Polarizable_Vacuum_Gravity_Model_v11.3.txt</code> (12,794 bytes, 228 lines, complete — ends "END OF VERSION 11.3 MASTER SPECIFICATION LOG — FULL CODE &amp; STABILITY VERIFIED"), received Dec 15, 2026
 <strong>Method:</strong> the embedded verifier (<code>pv_v11_3_verifier.py</code>) was extracted and run verbatim, and its cosmology block was re-run with raw-value diagnostics to confirm the printed minima are genuinely positive and to locate where on the trajectory they occur. The paper's Question B4 asks whether Path A is now resolved; §4 below is the direct answer, and §5 answers B1–B3. Fifth check in the series.</p>
 <hr />
-<h2>Bottom line</h2>
+<h2 id="bottom-line">Bottom line</h2>
 <p><strong>The reproducibility failure is fixed, and the stability numbers are real this time.</strong> The v11.3 script runs end-to-end and reproduces <strong>every</strong> number in §3A–3D exactly — ladder, Kerr percentages, ψ′(1 AU) = 1.607×10⁻⁴⁴ GeV², γ_PPN deviation 1.95×10⁻¹⁶, w(z) at all three redshifts, and the stability minima. I re-ran the integration printing raw values: <strong>min D_kin = +4.746×10⁻⁴ and min c_s² = +0.8940 — genuinely positive</strong>, not sign-formatted. The likely root cause of v11.2's ghost is also now visible: v11.2's G₂ carried a <strong>−X</strong> kinetic term in (−,+,+,+) signature, which <em>is</em> a ghost; v11.3 restores +X and adds an X³ self-interaction whose derivative G₂,ₓ = 1 + 3α₂X²/M_gal⁸ ≥ 1 in both timelike and spacelike regimes — that algebraic claim is correct.</p>
 <p>What remains is a model-identity problem, stated plainly in §3–§4: <strong>the system the script integrates is a dimensionless sibling of the §2 model, not the §2 model itself</strong> (the integration runs on c₂ = 0.1, c₃ = 0.08 with no M_gal anywhere in it; §2's α₂ = 1.25, α₃ = 2.4 and M_gal = 1.794 meV never enter the ODEs), the PPN "derivation" never uses M_dis at all, both stability minima occur at the initial point z = 3 (the margin is inherited from the initial conditions), and v11.3's own w(z) <strong>never crosses −1</strong> — the DESI phantom-crossing selling point of v11.0–11.2 has quietly disappeared from the model's output. Path A is closer than it has ever been; it is not yet signed off, and §4 (the B4 answer) lists exactly why.</p>
 <h3>Scorecard — 18 claims</h3>
@@ -122,7 +148,7 @@
 </table></div></div>
 <p class="tblhint" aria-hidden="true">Table scrolls sideways →</p>
 <hr />
-<h2>1. What v11.3 genuinely fixes ✅</h2>
+<h2 id="1-what-v11-3-genuinely-fixes">1. What v11.3 genuinely fixes ✅</h2>
 <ol>
 <li><strong>Full reproducibility.</strong> Every §3 number is produced by the embedded script, run as written: P₀, M_gal, P_crit, the three Kerr values, the §3C triple (ψ′, K_eff, γ), w(2.0/0.5/0), and both stability minima. This was the v11.2 audit's central demand and it is met.</li>
 <li><strong>The stability signs are honest.</strong> Raw re-run: min D_kin = +0.0004746, min c_s² = +0.89405. (The f-string still hardcodes a "+" character — cosmetic only this time, since the values are truly positive; it should still be removed, see §4, because in a future version that formatting would print "+−0.0057" and hide a failure.)</li>
@@ -131,20 +157,20 @@
 <li><strong>The u_E rung now defers to Angeli &amp; Marinova 2013 explicitly.</strong> The backwards table is gone and the citation points at the correct source. When the Sm⁺ protocol returns, that is the table to build from.</li>
 <li><strong>Path B adopts the review's hybrid</strong> (division-algebra representations + index-theorem generation count) accurately, including the no-go results it routes around. The framing as questions (B1–B4) rather than claims is the right scientific posture.</li>
 </ol>
-<h2>2. The PPN result: correct arithmetic, missing model 🟡</h2>
+<h2 id="2-the-ppn-result-correct-arithmetic-missing">2. The PPN result: correct arithmetic, missing model 🟡</h2>
 <p>§3C's chain — β_eff = GM_☉/(rc²) = 9.87×10⁻⁹ at 1 AU, |γ−1| = 2β_eff²/K_eff = 1.95×10⁻¹⁶ — reproduces exactly, and the underlying physical premise has literature support: tree-level disformal couplings do not mediate a force between static non-relativistic sources, so velocity-suppression is a real feature of this coupling class. Three qualifications keep it at "partly":</p>
 <ul>
 <li><strong>M_dis never appears.</strong> The disformal scale — the framework's own coupling constant — drops out of its own PPN test entirely. β_eff is defined as GM/(rc²) (which is (v_orb/c)² for Earth's orbit), not derived from (1/M_dis⁴)∂ψ∂ψ·T. A bound that doesn't contain the coupling can't constrain or confirm it.</li>
 <li><strong>K_eff = 1.000 means no k-mouflage screening occurs at 1 AU.</strong> The section title says "k-Mouflage &amp; Disformal Screening"; what actually passes Cassini is velocity suppression alone, with the screening factor identically 1. That's fine physics, but it should be labeled what it is.</li>
 <li><strong>The §3C algebra is carried over from the X² era.</strong> The code's K_eff structure (0.75·α₂·(u/M_gal)⁴, fifth-root solve) matches the derivative structure of v11.2's X² self-interaction, not v11.3's X³ (whose G₂,ₓ − 1 ∝ X² ∝ u⁴ with different coefficients and powers in the static equation). At 1 AU u/M_gal ~ 10⁻³², so every correction is ~10⁻¹²⁸ and the inconsistency has <strong>zero numerical effect</strong> — but formally, §3C integrates a different function than §2 defines.</li>
 </ul>
-<h2>3. The cosmology: stable, but of a sibling model 🟡 / ❌</h2>
+<h2 id="3-the-cosmology-stable-but-of-a-sibling-model">3. The cosmology: stable, but of a sibling model 🟡 / ❌</h2>
 <ul>
 <li><strong>The integrated coefficients are not the paper's coefficients.</strong> §2 defines the theory with α₂ = 1.25, α₃ = 2.4 and suppression scale M_gal = 1.794×10⁻¹² GeV. The ODE system in the script uses <strong>c₂ = 0.1, c₃ = 0.08 in dimensionless H₀ = M_Pl = 1 units, and M_gal appears nowhere in the integration.</strong> In the stated model, X/M_gal⁴ on a cosmological background is astronomically small or large depending on the field's actual excursion — either way, the X³ and braiding terms would contribute at levels utterly different from the c₂/c₃ toy system. What v11.3 demonstrates is: <em>a</em> shift-symmetric braiding model with these toy coefficients is ghost- and gradient-stable on <em>this</em> trajectory. That is a meaningful existence proof. It is not a stability proof of the §2 action.</li>
 <li><strong>Both minima sit at the initial point.</strong> Raw diagnostics: min D_kin and min c_s² both occur at z = 3.0, the first step. The trajectory's stability margin is therefore set by the initial conditions, and D_kin's margin (+4.7×10⁻⁴) is thin — a factor-of-two change in coefficients or ICs could plausibly flip it. Robustness across the IC/coefficient neighborhood is <strong>can't verify</strong> from one trajectory.</li>
 <li><strong>The phantom crossing is gone ❌ (as a claim about this model).</strong> v11.3's w(z) = −0.9905 → −0.9657 → −0.9147 never crosses −1. v11.0–11.2 advertised DESI-style phantom crossing as a benchmark success; v11.3's own output no longer has it, and the text does not remark on the loss. w(0) = −0.9147 is a perfectly respectable quintessence-like value — but the record should say plainly that the crossing claim was retired by the stability fix, because that trade (crossing ↔ stability in shift-symmetric braiding) is exactly the tension the literature flags, and this model has now landed on the stability side of it.</li>
 </ul>
-<h2>4. Answer to Question B4 — residual critique of Path A</h2>
+<h2 id="4-answer-to-question-b4-residual-critique-of">4. Answer to Question B4 — residual critique of Path A</h2>
 <p>Not fully resolved. Resolved: reproducibility, sign honesty, kinetic-sign correctness, input disclosure. Residual, in order of weight:</p>
 <ol>
 <li><strong>Integrate the stated model.</strong> Put α₂, α₃, and M_gal into the ODEs (or publish the explicit map from (α₂, α₃, M_gal) to (c₂, c₃) and show the systems coincide). Until then §3D verifies a sibling.</li>
@@ -155,14 +181,14 @@
 <li><strong>Say what happened to the phantom crossing</strong> — one sentence in the revision log: "v11.3's stability fix retires the w = −1 crossing of v11.0–11.2."</li>
 </ol>
 <p>None of these require new physics. Items 1–3 are the difference between "a stable model exists nearby" and "this model is stable and Cassini-safe."</p>
-<h2>5. Answers to Questions B1–B3</h2>
+<h2 id="5-answers-to-questions-b1-b3">5. Answers to Questions B1–B3</h2>
 <p><strong>B1 — Can vacuum pressure stabilize the moduli?</strong> Not with P₀, and the obstruction is inside Path A itself: the unimodular projection exists precisely to <em>remove</em> P₀ from the dynamics — a quantity decoupled from the field equations cannot also be the agent that stabilizes R_int. What can work is the <em>finite, geometry-dependent</em> part — Casimir energies of the actual field content on the internal space — but Casimir terms scale like ±1/R⁴ with signs set by field content and boundary conditions, and a single such term gives runaway, not a minimum. Every working stabilization in the literature uses <strong>two competing R-dependences</strong> (the Goldberger–Wise bulk scalar is the template; flux + Casimir, or Casimir + curvature, are others) plus a computed radion mass. So: pressure balance is a viable <em>genre</em> of mechanism, but the paper would need (i) two named competing terms with opposite R-scaling, (ii) a demonstrated minimum, (iii) m_radion² &gt; 0 at it. One more caution: Casimir stabilization generically lands at small radius / large coupling unless the field content is tuned — the numbers have to be run, not gestured at.</p>
 <p><strong>B2 — Cleanest anomaly-cancellation route.</strong> Simpler than the question fears. The Dixon-ideal spectrum is, by construction, <strong>one exact Standard Model generation</strong>, and one SM generation with the standard hypercharge assignment is already anomaly-free: Tr(Y) = Tr(Y³) = Tr(SU(3)²Y) = Tr(SU(2)²Y) = 0 hold generation by generation (this is a property of the charge assignment, and it is one of the strongest hints the assignment is right). Embedding three copies via an index theorem multiplies every trace by 3 — still zero. So the proof is: (i) exhibit the zero-mode spectrum explicitly as 3 × (one generation); (ii) evaluate the four traces once, for one generation; done. Green–Schwarz / Bianchi machinery is only needed if the geometry contributes <strong>additional anomalous U(1)s</strong> (common in heterotic compactifications, where a single anomalous U(1) is cancelled by GS) — so the real task is a census: list every U(1) the internal geometry produces, and check each one's traces; the SM ones vanish identically, and any extra one is where GS earns its keep. The mixed gravitational anomaly Tr(Y) = 0 is in the same list and also vanishes per generation.</p>
 <p><strong>B3 — Tying V_int to M_dis.</strong> The standard bridge is the ADD-type relation the question quotes: M_Pl² ~ M_<em>^{2+d}·V_int, with M_</em> the fundamental (internal) gravity scale. Two clean options: (a) <em><em>identify M_</em> = M_dis</em>*: then V_int = M_Pl²/M_dis^{2+d}; for d = 6 (the CY case Path B wants), V_int ≈ 4.2×10¹⁰ GeV⁻⁶, i.e. a linear internal size R_int ~ 59 GeV⁻¹ ≈ <strong>1.2×10⁻¹⁴ m</strong> — intriguingly nuclear-scale, and it makes M_dis the genuine fundamental scale of both sectors, which is what "UV completion" should mean. (b) <strong>Warped bridge</strong>: a throat redshift e^{−kL} maps a Planckian fundamental scale down to 1.85 TeV at the throat's end (Randall–Sundrum pattern), with V_int staying large. Either is publishable geometry; what is not optional is the consequence that comes with (a): a fundamental scale at 1.85 TeV implies Kaluza–Klein excitations of gravitons (and, if gauge fields propagate in the bulk, of gauge bosons) starting near that scale — squarely in LHC territory, where KK resonance searches already set multi-TeV bounds in several channels. Path B should state which fields are bulk vs brane-localized, because that decides whether the bridge is already experimentally constrained. That is a feature, not a bug: it would make Path B falsifiable, which has been this framework's best quality all along.</p>
-<h2>6. Verdict</h2>
+<h2 id="6-verdict">6. Verdict</h2>
 <p>v11.3 is the first version whose <em>verification apparatus</em> fully survives audit: the code runs, the numbers are real, the signs are honest, the inputs are disclosed. The remaining gap is identity, not integrity — the stability and screening results are proven for systems adjacent to the stated action (toy coefficients in the cosmology, X²-era algebra in the static block, a PPN formula the coupling never enters). Close that gap and Path A can be signed off on the terms the paper itself sets. Path B's questions are well-posed and are answered above; its hardest near-term task is B3's collider consequence, not the geometry.</p>
 <hr />
-<h2>Sources</h2>
+<h2 id="sources">Sources</h2>
 <ul>
 <li>Ezquiaga &amp; Zumalacárregui, PRL 119, 251304 (2017) — https://arxiv.org/pdf/1710.05901</li>
 <li>Deffayet, Pujolàs, Sawicki &amp; Vikman (2010) — https://arxiv.org/html/1008.0048</li>
@@ -177,7 +203,7 @@
 <p class="meta">Full text, copied faithfully from the project record. <a href="files/claude-v113-report.pdf">Download the original file</a> · <a href="../docs.html">Back to the document library</a></p>
 </main>
 <!-- TP-FOOT:BEGIN -->
-<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 320 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 326 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
 <!-- TP-TBL:BEGIN -->
 <script>

@@ -9,7 +9,7 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**320 files** — 42 by Tim, 278 by Muse.
+**326 files** — 42 by Tim, 284 by Muse.
 
 ## Fact-Check Reports & Analyses (Muse) (95)
 
@@ -134,7 +134,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [predictions-ledger.md](predictions-ledger.md) | MF-1 Predictions Ledger (P-21…P-26) | Muse | 2026-12-17 | Operative | MF-1's registered predictions, frozen before scoring; P-25 confirmed on both clauses on the corrected re-run (Dec 18, 2026); P-24 consistent on the corrected code. |
 | [roadmap-utilization.md](roadmap-utilization.md) | Roadmap Utilization — MF-1 Working Note | Muse | 2026-12-17 | Operative | How Tim's Dec 17 roadmap was assessed and used in the project's own-model work. |
 
-## Reference Library (Muse) (138)
+## Reference Library (Muse) (144)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -277,6 +277,12 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [r4-p1-frozen-package/output/sparc_err.txt](r4-p1-frozen-package/output/sparc_err.txt) | R4-P1 Frozen Package — sparc_err.txt (derived results, as filed) | Muse | 2026-12-20 | Operative | Byte-exact copy of the filed passes' derived numerical results — evidentiary level (e); frozen Dec 20, 2026. |
 | [r4-p1-frozen-package/output/sparc_results.json](r4-p1-frozen-package/output/sparc_results.json) | R4-P1 Frozen Package — sparc_results.json (derived results, as filed) | Muse | 2026-12-20 | Operative | Byte-exact copy of the filed passes' derived numerical results — evidentiary level (e); frozen Dec 20, 2026. |
 | [r4-p1-frozen-package/upstream/mm.mrt](r4-p1-frozen-package/upstream/mm.mrt) | R4-P1 Frozen Package — Upstream Artefact (failed retrieval, NOT catalogue data) | Muse | 2026-12-20 | Operative | Evidentiary level (a) artefact: the 14-byte '404: Not Found' body from the filed passes' direct-download attempt. It is NOT the upstream SPARC catalogue file — it stands in the package, labelled, where the catalogue would have been. |
+| [design-audit-2026-12-20.md](design-audit-2026-12-20.md) | Design audit — design-v2 pass (Dec 20, 2026) | Muse | 2026-12-20 | Reference | The design pass audit of the live site: the homepage triplication finding, ranked findings 1–10, and the design-v2 staging build it produced. Filed with the design ship. |
+| [design-notes-2026-12-20.md](design-notes-2026-12-20.md) | Design notes — design-v2 integration (Dec 20, 2026) | Muse | 2026-12-20 | Reference | Integration instructions for the design-v2 homepage and article front matter: dv2 style block, single-scroll + anchor strip (approvals #17), article template rules, table system untouched. Filed with the design ship. |
+| [gate-hardening-report-2026-12-20.md](gate-hardening-report-2026-12-20.md) | Gate-hardening report — structure gate A–H (Dec 20, 2026) | Muse | 2026-12-20 | Reference | The hardened validator report: checks A–H, fixture results, the pre-ship census (74 errors), and the transition policy the design ship enforced. Filed with the design ship. |
+| [design-ship-census-before-2026-12-20.csv](design-ship-census-before-2026-12-20.csv) | Design-ship census — before (Dec 20, 2026) | Muse | 2026-12-20 | Reference | Per-page structure census of the pre-ship tree: 115 pages, D1-fail 64, A/C/E failures on the homepage. Baseline for the known-defect register. |
+| [design-ship-census-after-2026-12-20.csv](design-ship-census-after-2026-12-20.csv) | Design-ship census — after (Dec 20, 2026) | Muse | 2026-12-20 | Reference | Per-page structure census after the design ship: 115 pages, zero failing checks, exactly one h1 per page. |
+| [known-defect-register-2026-12-20.md](known-defect-register-2026-12-20.md) | Known-defect register (Dec 20, 2026) | Muse | 2026-12-20 | Reference | The published known-defect register under the adopted transition policy: before 74 gate errors, after 0 — the register opens empty; it may only shrink. |
 ## Registers (Muse) (11)
 
 | File | Title | Author | Date | Status | Description |
