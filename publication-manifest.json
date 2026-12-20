@@ -1,6 +1,6 @@
 {
  "kind": "tim-project publication manifest",
- "generated": "2026-12-20T04:01:23Z",
+ "generated": "2026-12-20T04:04:03Z",
  "scope": "SHA-256 of every file in the published site tree (the tim-project repository content), except this manifest itself and .last-update.json (the deploy bookkeeping file, whose hash would be stale the moment it is written).",
  "integrity_note": "Hashing is not authentication: this manifest proves cross-host consistency and detects changes; it is not a signed root of trust. See ai/reference/signed-release-manifests-note.md.",
  "cloudflare_bundle_exclusions": [
@@ -611,7 +611,7 @@
  },
  "build": {
   "tool": "site-tools/build.py (Round 1 pipeline, Dec 19, 2026)",
-  "built_at": "2026-12-20T04:01:23Z",
+  "built_at": "2026-12-20T04:04:03Z",
   "data_json_sha256": "2e7b0d1912565cd9257f3c9061f8be8f27edbe1d715dc60af75b7661c5ff884c",
   "inventory_sha256": "0fe00894fa2201a258a42ad23a42b43929a24a3005aa332a9ad2233dbd143d28"
  }
