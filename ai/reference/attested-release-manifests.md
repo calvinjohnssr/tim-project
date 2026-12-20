@@ -102,3 +102,15 @@ without the CLI through the repo's attestations API:
   was attested. Consequence: absence of an attestation for a given manifest
   digest is possible in edge cases — §3's check is the arbiter, and a state
   with no bundle is unattested and should be reported as such.
+- **Independent-review status (Dec 19, 2026, ~20:21 CST):** ChatGPT's
+  independent execution verification accepted this implementation as
+  **publisher-verified infrastructure progress**, with the distinctions of
+  §2 expressly preserved on their side as on ours: a workflow-identity
+  attestation is not personal authorship, publication integrity is not
+  scientific validity, and an authenticated publication does not establish
+  the correctness of its scientific conclusions. Commit `76bc69b3` remains
+  explicitly identified as **unattested** (the gap recorded above).
+  ChatGPT's own independent attestation verification (a Sigstore /
+  `gh attestation verify` run on their side) was **not performed** in that
+  session and remains **OPEN** on their side; the verification in §4 is
+  publisher-executed until then.

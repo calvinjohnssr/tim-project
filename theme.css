@@ -245,34 +245,32 @@ tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
    caption block sits ABOVE the wrapper as normal wrapping text (a
    <caption> inside the scroller scrolled sideways with the table and
    rendered cut mid-word). The table sits in .tblwrap (the scroller),
-   which sits in .tblbox (position:relative, does not scroll). The cue
-   shows only when the table actually overflows: a small per-page
-   script (site-tools/fix_tables.py) sets data-overflow="1" on
-   overflowing boxes and wraps; with JS off at <=640px the cue and
-   the "Table scrolls sideways" hint show unconditionally (see the
-   phone media query). The first pass's background-attachment
+   which sits in .tblbox (position:relative, does not scroll). A
+   small per-page script (site-tools/fix_tables.py) sets
+   data-overflow="1" on boxes whose table actually overflows, and
+   the "Table scrolls sideways" hint shows under those boxes at
+   <=640px; with JS off at <=640px the hint shows unconditionally
+   (see the phone media query). The first pass's background-attachment
    scroll-shadow layers did not visibly render and are removed.
-   THIRD PASS (Dec 19-20, 2026): the cue mechanism changed. The
-   second pass's positioned ::after gradient overlay on .tblbox
-   rendered in Chromium but not at all in the device WebKit, so it
-   is replaced by a mask fade on the scroller itself: when a
-   .tblwrap overflows and is not scrolled to its end, its own
-   content fades out over the last 46px at the right edge
-   (mask-image, with the -webkit- prefix the device engine needs).
-   Fading the content itself cannot be painted over or under
-   anything — there is no overlay layer for an engine to drop.
-   The mask lifts at the scroll end (data-end="1") so the final
-   column is never faded once it is fully in view. */
+   FOURTH PASS (Dec 20, 2026): the fade experiment is OVER. The
+   second pass's positioned ::after gradient overlay cue rendered
+   in Chromium but not at all in the device WebKit; the third pass
+   replaced it with a fade applied to the scroller's own content
+   via the CSS mask properties, and the third device re-inspection
+   (Dec 19, 2026) found that worse — the wide tables rendered as
+   empty black rectangles at 540px in the device WebKit, their
+   content masked out of the initial viewport entirely. Every mask
+   rule is therefore REMOVED from this file and from ai.html's
+   inline copy. The shipped behaviour is plain scrollable tables:
+   the scroller below, the caption above it, the hint under it,
+   and the styled scrollbar. No fade. The closing verification is
+   the fourth device re-inspection, still owed. */
 .tblcap{
   font-family:var(--sans);font-size:.88rem;color:var(--mut);text-align:left;
   margin:.7rem 0 .3rem;line-height:1.45;
 }
 .tblcap + .tblbox{margin-top:0}
 .tblbox{position:relative;margin:.7rem 0 1.2rem}
-.tblwrap[data-overflow="1"]:not([data-end="1"]){
-  -webkit-mask-image:linear-gradient(to right, black calc(100% - 46px), transparent 100%);
-  mask-image:linear-gradient(to right, black calc(100% - 46px), transparent 100%);
-}
 .tblwrap{
   overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;
   margin:0;border:1px solid var(--line);border-radius:8px;background:var(--surface);
@@ -350,15 +348,12 @@ footer a{color:var(--acc)}
   /* wide tables scroll inside their own box — page never scrolls sideways */
   table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
   .tblwrap>table{display:table;overflow-x:visible;max-width:none}
-  /* table scroll cue at phone width (fix F-2; mechanism replaced in
-     the third pass): with JS, the mask fade and the hint show only on
-     wraps whose table actually overflows (data-overflow set by the
-     per-page script); without JS the mask and the hint apply
-     unconditionally as the fallback */
-  html:not(.js) .tblwrap{
-    -webkit-mask-image:linear-gradient(to right, black calc(100% - 46px), transparent 100%);
-    mask-image:linear-gradient(to right, black calc(100% - 46px), transparent 100%);
-  }
+  /* table scroll hint at phone width (fix F-2; the third pass's
+     fade mechanism was removed in the fourth pass — see the
+     wide-table section above): with JS, the hint shows only under
+     boxes whose table actually overflows (data-overflow set by the
+     per-page script); without JS it shows unconditionally as the
+     fallback */
   html:not(.js) .tblhint{display:block}
   .tblbox[data-overflow="1"] + .tblhint{display:block}
   th,td{padding:.4rem .5rem}
@@ -391,7 +386,6 @@ footer a{color:var(--acc)}
   nav.main{display:none}
   header.site{background:#fff;color:#111;padding:0 0 .6rem;overflow:visible}
   header.site::after{display:none}
-  .tblwrap{-webkit-mask-image:none;mask-image:none}
   header.site h1{color:#111}
   header.site p{color:#444}
   header.site a{color:#20509e}
@@ -441,11 +435,11 @@ footer a{color:var(--acc)}
 .readernav a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 .path{font-family:var(--sans);font-size:.9rem;color:var(--mut);margin-top:.9rem}
 .path b{color:var(--body)}
-.score{display:grid;gap:.7rem;margin:1rem 0}
-@media(min-width:700px){.score{grid-template-columns:repeat(2,1fr)}}
-.score .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem}
-.score .big{font-size:2.1rem;font-weight:700;color:var(--ink);line-height:1.1;font-family:var(--sans)}
-.score .cap{color:var(--body);margin-top:.35rem}
+.score{display:grid;gap:.7rem;margin:1rem 0;grid-template-columns:minmax(0,1fr)}
+@media(min-width:700px){.score{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.score .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;min-width:0}
+.score .big{font-size:2.1rem;font-weight:700;color:var(--ink);line-height:1.1;font-family:var(--sans);overflow-wrap:break-word}
+.score .cap{color:var(--body);margin-top:.35rem;overflow-wrap:break-word}
 .score .cap b{color:var(--ink)}
 .tl{position:relative;margin:1rem 0 1rem .4rem;padding-left:1.4rem;border-left:2px solid var(--line)}
 .tl .node{position:relative;margin:0 0 1.3rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem}
@@ -460,9 +454,11 @@ footer a{color:var(--acc)}
 .tl .node.open .chg{display:block}
 .tl button.chgbtn{font-family:var(--sans);font-size:.85rem;font-weight:600;background:var(--surface-3);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;cursor:pointer;margin-top:.5rem}
 .tl button.chgbtn:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
-.pipe{display:grid;gap:.6rem;margin:1rem 0}
-@media(min-width:700px){.pipe{grid-template-columns:repeat(4,1fr)}}
-.pipe .stage{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:.85rem .9rem}
+.pipe{display:grid;gap:.6rem;margin:1rem 0;grid-template-columns:minmax(0,1fr)}
+@media(min-width:700px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1100px){.pipe{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pipe .stage{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:.85rem .9rem;min-width:0}
+.pipe .stage .chip{white-space:normal}
 .pipe .stage h3{margin:.15rem 0 .35rem;font-size:1.02rem;color:var(--ink)}
 .pipe .stage p{margin:.25rem 0;color:var(--body);font-size:.94rem}
 .views{margin:1rem 0}

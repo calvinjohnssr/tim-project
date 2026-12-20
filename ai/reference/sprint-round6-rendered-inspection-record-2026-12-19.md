@@ -142,3 +142,41 @@ Shipped through the Round 1 pipeline (`sprint_ship.py`, build gate PASS, publica
 The parent session's **third narrow-width re-inspection** is the closing step for F-1 and F-2. This pass's Defect A fix is mechanism-level (pigment + trigger both removed, each verified by measurement in two engines) but the device paint fault itself was **not reproduced in this VM** — WebKitGTK is not the iOS in-app WebKit — so the redesign is **not** called fully verified until the device re-inspection passes. **Wide width remains uninspected and unclaimed.**
 
 *Third fix pass filed Dec 20, 2026. Ship identifiers above; design-change register execution record and QUEUE item 24 carry the same identifiers.*
+
+---
+
+## Fourth pass — Dec 20, 2026 (the fade is abandoned; plain scrollable tables)
+
+### Third re-inspection — findings (input to this pass)
+
+The parent session's **third narrow-width re-inspection** (live device browser, 540×1097, cache-busted loads, Dec 19, 2026 ~20:19–20:24 CST) returned a split verdict:
+
+- **Defect A (the blue block) is GONE — CLOSED.** The third pass's two-layer fix (pigment removed from the `body` background; the Search overflow trigger removed) holds in the device engine. Captions fully readable; the "Table scrolls sideways" hints visible.
+- **F-2 is WORSE, not better.** The D3 status table, the D2 evidence table, and the S₈ table each render as a large **empty black rectangle** — no visible text, no fade. After a horizontal drag, the D3 table's content appeared at **full contrast with a sharp cut** (no fade); the D2 table's content **never appeared** despite drags. The table cells exist in the extracted page text, and in desktop Chromium the same served pages show the mask fade working as designed.
+
+**Determination:** the mask treatment on the `.tblwrap` scroller (third pass) breaks rendering in the target engine — the mask is computed against the full scroll width / fails compositing, so the content is masked out of the initial viewport. WebKitGTK in this VM did not reproduce it (the third pass verified the mask there and it looked correct); the device WebKit is the only engine that exhibits the fault, and it has now rejected **both** fade mechanisms.
+
+### Fix — every mask rule removed; the fade experiment is over
+
+The fade was abandoned after failing in the target engine twice: the second pass's positioned overlay cue never rendered there at all, and the third pass's mask made the content itself invisible — strictly worse. **The shipped behaviour is plain scrollable tables.** Exactly what was removed:
+
+- **`theme.css` (3 rules):** the base rule `.tblwrap[data-overflow="1"]:not([data-end="1"])` carrying the mask declarations; the ≤640 px no-JS fallback rule `html:not(.js) .tblwrap` carrying the same declarations; and the print rule `.tblwrap{…mask…:none}` (dead once the base rules are gone). The section comment now records the fourth-pass disposition.
+- **`ai.html`'s inline style copy (3 rules):** the same base rule, the same ≤640 px no-JS fallback rule, and the same print rule, in its minified copies.
+- **Kept, untouched:** `.tblwrap` horizontal scrolling, the `.tblcap` captions above the tables, the `.tblhint` lines, and the styled scrollbar.
+- **Cue script trimmed to its surviving function (v4).** Its only remaining consumer is the hint: `data-overflow` on the `.tblbox` keys `.tblbox[data-overflow="1"] + .tblhint` at ≤640 px. The third pass's additions existed only for the mask — `data-overflow` on the wrap itself, `data-end` scroll-end tracking, and the scroll listener (`data-tblbound`) that maintained it — and are **removed** from the script in both generators. Verified by grep: the removed mask rule was the sole consumer of the wrap's `data-overflow` and of `data-end`; no other CSS or JS reads them.
+
+**Durability.** `site-tools/fix_tables.py` (docstring + `BODY_SNIPPET`) and `site-tools/sprint_gen.py` (comments + `TBL_BODY_SCRIPT` + `data_table()` docstring) are patched in step — the two script copies are byte-identical after the patch, so regeneration cannot reintroduce the mask rules or the v3 script. `site-tools/round7_gen.py` was checked: it carries no body-script copy (only the TP-TBL head snippet), and its pages converge through the sweep like every other page. The sweep converged all **94 HTML pages** to script v4 (script blocks only — zero boxes added, zero captions moved), is idempotent (a second run changes zero files), and its structural verify passes (table = `.tblwrap` = `.tblbox` counts on every page, no caption inside a table). Grep over the whole tree: **zero mask declarations** in `theme.css` and `ai.html`; no `data-end` or `data-tblbound` remains in any site HTML or CSS.
+
+### Local verification (strongest available in this VM)
+
+Chromium (the sandbox Chromium + puppeteer-core, as used by the Round 7 verification) at **540×1097**, loading the fixed tree: on `dashboard.html` (4 wraps) the overflowing wrap's computed mask is **`none`** (standard and `-webkit-` prefixed alike), `overflow-x` is `auto`, its box carries `data-overflow="1"`, and the hint computes to `display:block`; the document scroll width is 540 (no page-level sideways scroll); the screenshot shows the D3 status table **fully painted** — text at full contrast, sharp cut at the scroller's edge, no black rectangle. On `ai.html` (7 wraps) the same computed results hold, and the screenshot shows the wide claim-ledger table fully painted the same way. **WebKitGTK is not obtainable in this VM** (after `apt-get update`, `python3-gi` and `gir1.2-webkit2-4.1` have no installation candidate) — recorded as an environment limit, the same honesty pattern as the third pass's Playwright note. Chromium is not the failing engine; this verification establishes that the removal is clean and the tables paint, **not** that the device renders them correctly.
+
+### Ship and served-byte verification
+
+Shipped through the Round 1 pipeline (`sprint_ship.py`): build gate PASS (validate_data 0 errors; link check 94 pages / 3,836 links / 0 problems; chrome 0 pages changed; publication manifest regenerated, 565 files). **Cloudflare deployment `ac975ad8-f932-4f4f-a7c5-d49253088edc` — success.** Served-byte verification on Cloudflare: `ai.html` and `dashboard.html` are **sha256-identical to the local tree**; the served `theme.css` carries the mask removal (grep: zero mask declarations, zero `data-end`) and differs from the local file only in the `.score`/`.pipe` grid-guard hunks — a Round 7 edit that landed in the local tree at 02:36 UTC while this ship was staging, and rides the next ship; the table fix is present in both copies. **GitHub leg FAILED — rate limit:** `gh.py push-site` aborted on a 403 "API rate limit exceeded" during blob upload (ai.html); **no commit landed**, the repository head is unchanged, and github.io therefore still serves the pre-pass tree (mask still present there) until a later pass or the daily updater re-runs the push — this pass made no further GitHub API requests after the rate-limit response. The ship tool aborted before its watermark step, so **`.last-update.json` was NOT advanced** (still the CG-D2-002 follow-on state, 02:26 UTC) — the correct failure mode: the next updater run re-ships the whole change, GitHub leg included. This record and the register entry ship in the pass's Cloudflare follow-up deploy.
+
+## Closing step — still open (fourth)
+
+The parent session's **fourth narrow-width device re-inspection** is the closing step. This pass does **not** claim the phone-width rendering is fixed: the fault lived only in the device WebKit, the mask is gone, and the tables are now the plainest possible construction — but only the device render is the verdict. **Wide width remains uninspected and unclaimed.**
+
+*Fourth fix pass filed Dec 20, 2026.*

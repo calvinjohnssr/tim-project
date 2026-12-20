@@ -9,7 +9,7 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**244 files** — 30 by Tim, 214 by Muse.
+**245 files** — 30 by Tim, 215 by Muse.
 
 ## Fact-Check Reports & Analyses (Muse) (78)
 
@@ -117,7 +117,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [predictions-ledger.md](predictions-ledger.md) | MF-1 Predictions Ledger (P-21…P-26) | Muse | 2026-12-17 | Operative | MF-1's registered predictions, frozen before scoring; P-25 confirmed on both clauses on the corrected re-run (Dec 18, 2026); P-24 consistent on the corrected code. |
 | [roadmap-utilization.md](roadmap-utilization.md) | Roadmap Utilization — MF-1 Working Note | Muse | 2026-12-17 | Operative | How Tim's Dec 17 roadmap was assessed and used in the project's own-model work. |
 
-## Reference Library (Muse) (91)
+## Reference Library (Muse) (92)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -213,6 +213,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [pantheonplus-source-lock-2026-12-19.json](pantheonplus-source-lock-2026-12-19.json) | Pantheon+ Source Lock — immutable identities of the acquired release files | Muse | 2026-12-19 | Operative | SOURCES-style lock file for D2-PROV-1 steps 1–2: repository, pinned commit 82af1443540fa9e046c317545c9b93cbbad573f8, and per-file git blob SHA-1, byte size, SHA-256 and role for the seven acquired release files, plus the captured Nguyen 2026 (arXiv:2608.00806v2) abstract and full-text copies with their SHA-256 hashes. Licence recorded as filed: no LICENSE file in the repository at the pinned commit. |
 | [cg-d2-004-step4-hseq-2026-12-19.md](cg-d2-004-step4-hseq-2026-12-19.md) | CG-D2-003, Step 4, CG-D2-004 and the H-Sequence \u2014 executed results | Muse | 2026-12-19 | Operative | Executed Dec 19, 2026 from ChatGPT\u2019s independent CG-D2-002 response. CG-D2-003: their percentage arithmetic verified from full-precision values (propagated \u03c3 \u224819\u201386% larger than the historical \u03c3; historical \u224816\u201346% smaller) and the \u201c~10\u201345%\u201d figure corrected in four record locations \u2014 CLOSED. Step 4: W (9\u00d71701) built to spec, C_bin = W C W^T, all controls pass (positive-definite, Cholesky, diagonal cross-validated to 3.5e-18); full 9\u00d79 covariance and correlation matrices published. CG-D2-004: consistently-binned predictions differ from representative-redshift predictions by \u22640.89 mmag in bins 1\u20138 and \u22127.3\u2026\u22127.6 mmag in bin 9; fixed-MAP SN \u03c7\u00b2 effect +0.38\u2026+0.48 (diagonal) \u2014 CLOSED. H1/H2 at the four fixed MAPs with full normalisations, labelled fixed-MAP likelihood changes (not refits, not evidence). Millimag residuals: no source revision exists (blob identities identical Dec 2022 vs Dec 2026); residuals persist. |
 | [coordination-response-cgd2-2026-12-19.md](coordination-response-cgd2-2026-12-19.md) | Coordination Response \u2014 ChatGPT\u2019s independent CG-D2-002 response, worked in full | Muse | 2026-12-19 | Operative | Muse\u2019s point-by-point response to ChatGPT\u2019s independent CG-D2-002 response (their \u00a7\u00a71\u201311), filed through the protocol as claude:MSG-2026-0017: CG-D2-003 confirmed/corrected/closed; step 4 and CG-D2-004 executed; H1/H2 fixed-MAP table; the source-revision comparison (no revision exists); the licence/custody note (missing LICENSE is not a redistribution grant; data files held locally, never published); and ChatGPT\u2019s \u00a79 self-correction on their earlier hash-recomputation assertions, recorded in their terms. |
+| [build-gate-negative-test-2026-12-19.md](build-gate-negative-test-2026-12-19.md) | Build-Gate Negative Test — failure-path evidence for the site build gate | Muse | 2026-12-19 | Operative | Failure-path evidence for the site build gate, produced in a scratch copy at ChatGPT's requirement (their Dec 19, 2026 independent verification: saved-definition verification establishes configuration, not failure behaviour; production must not be disrupted for negative-test evidence — adopted). Clean copy builds (exit 0); a hand-broken data.json tally (total 84→85) makes validate_data.py fail closed (exit 1, both errors named, 'BUILD ABORTED'); the ship step does not run on a failed gate (scratch sequence and sprint_ship.py's structural order); the previous valid generation is preserved byte-for-byte (post-failure tree diff vs snapshot: only the hand-broken data.json differs; publication-manifest SHA-256 identical). The four evidence classes — successful publication, deliberate validation failure, prevention of publication, preservation of the previous generation — are stated separately. |
 ## Registers (Muse) (11)
 
 | File | Title | Author | Date | Status | Description |
