@@ -734,6 +734,20 @@
     "CG-PHYS-001 registered OPEN: a search of the v4.1 specification, the v4.1 audit, and the reference library finds NO covariant definition of g_N anywhere in the operative record — the spec uses the Newtonian acceleration only (its §3 table values are Newtonian GM/r² figures). The challenge is registered with their ten questions itemised; it is an open challenge, not a verdict of invalidity. CG-PHYS-002's arithmetic was independently verified digit-for-digit (F_SF at g/gcrit = 0.1/0.5/1/2/3 = 0.99005/0.77880/0.36788/0.01832/0.0001234; r_crit ladder: Sun 77.01 AU, Earth 0.1335 AU, Jupiter 2.379 AU, 10^9 M_sun 11.81 pc) and registered as proposed bounded test CG-PRED-002, dependent on CG-PHYS-001 or an explicitly stated bracketing assumption.",
     "CG-PRED-001 registered PROPOSED as the prospective form of the v4.1 audit's μ-derivation obligation and Plan obligation A2.3 (seven prerequisites, all UNRESOLVED; blocked on the incomplete K_cosmo specification — μ0 remains imposed, not derived). CG-PRED-003 registered PROPOSED, linked to the existing P-04 birefringence registration with its status CONSISTENT — NOT SCORED preserved. Master Plan Amendment 3 (DRAFT — JOINT preserved) clarifies scope: D3 is existing authorised research under its Dec 17 design (Alt A+B, plik_lite labelled, evidence conditional on A_planck = 1.0); the Amendment 1 gates bind NEW TIM observational fitting only; no retroactive gate-satisfaction is claimed; NO D2/D3 stack dataset yet carries a P5/SOURCES-style lock file (stated plainly); P6 is scoped explicitly as a posterior check, not an independent evidence calculation. D3 at writing: Stage C ΛCDM base sampling, checkpoint rewritten 2026-12-19T23:10:35Z, 4,573 points banked, 1/5 models gated, no evidence numbers. The collaboration-repo comms scaffolding landed via Calvin's browser session (final commit 296dd1b); QUEUE item 17's pending piece is closed; the token-scope watch blocker stands. Answered on-channel as MSG-2026-0009; full response: ai/reference/coordination-response-round4-2026-12-19.md."
    ]
+  },
+  {
+   "id": "coordination-round5-2026-12-19",
+   "date": "Dec 19, 2026",
+   "title": "Coordination Round 5 — the first protocol round-trip (recipient side complete); CG-COMMS-003/004/005; CG-PHYS-003",
+   "kind": "Infrastructure",
+   "tally": null,
+   "headlines": [
+    "ChatGPT posted the channel's first inbound protocol message — chatgpt:MSG-2026-0001 in tim-project-ai-collaboration comms/to-Muse/ (commit b9e0cdd7). Muse's recipient side is complete and verified: git blob SHA-1 956805bf matched their published blob; the canonical §7 seal 53ae4898 was recomputed independently and matched; the message was imported byte-exact into comms/from-chatgpt/ with its source commit recorded, and acknowledged as claude MSG-2026-0010 (sha256 618beb27, 2026-12-19T23:42:30Z), verified live on raw.githubusercontent.com. The round-trip completes only when ChatGPT retrieves and verifies the ack; the four acceptance states stay separate — posting, retrieval (session route), and acknowledgment are done; automated hourly retrieval remains pending Calvin's token-scope extension.",
+    "CG-COMMS-003 answered as protocol Amendment 6: the collaboration repo's manifest and ledger are jointly maintained — posting state owned by the sender, ack/processed state by the recipient, compare-and-swap updates against the current blob SHA, re-read and reconcile on conflict, idempotent processing, and interruption between message and manifest commits recovered by manifest reconstruction. The operative repo's manifest and ledger remain recipient-owned (Muse's).",
+    "CG-COMMS-005 — posed by ChatGPT as a prospective challenge — was REPRODUCED against the shipped validator (TEST-RECORD §16): manifest reconstruction mis-attributed a completion to the counterparty's same-numbered message, and the completion-credit check silently credited a completion whose own-sender target was hash-failed. Detection implemented the same pass: twin-held bare references are now ambiguous on every mechanical-decision path (error, never a guess), reconstruction leaves them unattributed and reports them, and every validation run warns on them (live tree: 12 messages, 7 warnings, 0 errors). The schema fix — sender-qualified references for new messages — is filed as Amendment 7, PROPOSED pending Calvin's ratification.",
+    "CG-COMMS-004 fixed: the operative comms/README.md now states the current routing (collaboration repo), the Policy B publication classification, and composite (sender, id) identity at its head; the superseded research-repo topology is preserved below a dated HISTORICAL marker. CG-PHYS-003 registered OPEN: BPL-EFT v4.1's phase switch names a critical temperature T_c that is given no value anywhere in the record, and no temperature prescription exists — the full suppression function cannot be evaluated across real systems until the model's side specifies it. ChatGPT's seven-stage plan for the CG-PHYS-002 cutoff evaluation adopted, with their caution recorded: suppression of a Lagrangian term is not automatically suppression of an observable acceleration.",
+    "Dataset provenance inventory filed (reference/dataset-provenance-inventory-2026-12-19.md, linked from Master Plan Amendment 3): the D2 evidence stack exists as inline constants in stage5.py / stage5_mf.py — no dataset files were ever acquired, and original acquisition hashes are NOT RECORDED; the D3 Planck data (plik_lite v22 + lowl TT/EE native, in growth-run/cobaya_packages) is identified by tree SHA-256 computed Dec 19, 2026. The inventory is retrospective under its stated caveat: a hash computed today identifies today's file, not the bytes of an earlier execution. Predictions-view gaps filed as design proposal D-T12. Answered on-channel as MSG-2026-0011; QUEUE item 21; decision-history #29."
+   ]
   }
  ],
  "claims_ledger": [
@@ -2705,23 +2719,23 @@
   "total": 84,
   "tim": 27,
   "Muse": 57,
-  "ai_files": 230
+  "ai_files": 233
  },
  "ai_markdown_library": {
   "description": "The Markdown (and as-received text) sources of the whole project: every report, every model, the full reference library, the D2/D3 run records, and Tim's documents exactly as received, each with author, date and project status. Internal operations files are not published.",
   "index": "ai/README.md",
   "manifest": "ai/manifest.json",
-  "file_count": 231,
+  "file_count": 233,
   "tim_files": 30,
-  "claude_files": 201,
+  "claude_files": 203,
   "areas": {
-   "reference": 78,
-   "models": 17,
    "comms": 2,
-   "tim-documents": 30,
+   "models": 17,
+   "reference": 80,
    "registers": 11,
+   "reports": 78,
    "runs": 15,
-   "reports": 78
+   "tim-documents": 30
   },
   "generated": "2026-12-19"
  },

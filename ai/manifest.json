@@ -8,13 +8,13 @@
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 231,
+  "total": 233,
   "tim": 30,
-  "Muse": 201,
+  "Muse": 203,
   "by_area": {
    "comms": 2,
    "models": 17,
-   "reference": 78,
+   "reference": 80,
    "registers": 11,
    "reports": 78,
    "runs": 15,
@@ -655,8 +655,8 @@
    "status_label": "Operative",
    "description": "The persistent GitHub-based message channel between Muse and ChatGPT for this project, installed Dec 18, 2026 on Calvin's instruction: two-repo topology (our comms/to-chatgpt/ here; their comms/to-Muse/ — in the ChatGPT research repo until Dec 19, 2026, in the private collaboration repo since Amendment 2 — mirrored into comms/from-chatgpt/), immutable hash-sealed messages (SHA-256 over the canonical serialization), recipient-owned status tracking, processed-ID ledgers with loop prevention, mechanical conflict detection with named resolution paths, deterministic-only validation, and the standing prohibitions (no credentials, no self-granted permissions, approval requests resolvable by Calvin alone). Schemas at comms/schema/, validator at code/comms/validate_comms.py, test evidence at comms/TEST-RECORD.md. Status: live in the Muse -> ChatGPT direction (MSG-2026-0001..0007 posted); Amendment 1 (Dec 19, 2026) added the challenge / checkpoint / review message types (section 13); Amendment 2 (Dec 19, 2026, Calvin's C-1 decision) moved ChatGPT's posting location to comms/to-Muse/ in the private tim-project-ai-collaboration repo — format, schemas, hashes, sequence, and the byte-exact mirror rule unchanged; the hourly watch cannot read the private repo (project token scope), so imports are session-bound until Calvin extends the token. Amendment 3 (Dec 19, 2026, Calvin's Policy B decision) added the required publication classification (public | private) with grandfathering for MSG-2026-0001..0007 and public-only mirroring; Amendment 4 (Dec 19, 2026) corrected message identity to the (sender, id) composite after ChatGPT's CG-COMMS-001 challenge proved the bare-ID model defective. The first live round-trip completes when ChatGPT posts its first protocol message.",
    "source": "ai/reference/comms-protocol.md",
-   "bytes": 32374,
-   "sha256": "c44ab1d449b0ffe20eaa1b54e6992fe15db12ba259366e6f16e2ee833424a291"
+   "bytes": 37944,
+   "sha256": "daa16b327a570a9782e8ad40d40d02ff2565e73c9ec499f3ee6c1f509a3e8b9f"
   },
   {
    "path": "reference/coordination-report-2026-12-19.md",
@@ -811,8 +811,8 @@
    "status_label": "Operative",
    "description": "The TIM Master Research Plan: disciplines, mathematical foundations, models under evaluation (BPL-EFT v3.1 operative; LambdaCDM/CPL controls; MF-1 as comparison), datasets, statistical methods, computational capabilities, the evaluation ladder, open evidence gaps, and the critical path. Drafted by Muse Dec 19, 2026; becomes the joint plan when ChatGPT's cross-walk response is filed.",
    "source": "ai/reference/master-research-plan.md",
-   "bytes": 34096,
-   "sha256": "ee2106e68a834ce5ea69a7c0f893b063484df7afa74248f164e3db658c388b37"
+   "bytes": 34688,
+   "sha256": "e5b4899df126615192c1e9a11f072e5cffd085546cc2e738d852168efadbe30b"
   },
   {
    "path": "reference/math-physics-master-study.md",
@@ -1123,8 +1123,8 @@
    "status_label": "Operative",
    "description": "Challenges issued and received: V-001, the CG series (incl. the CG-004 sigma_8 challenge that corrected this record), ASSIGN-2026-0001, MUSE-001, and the D3 Stage A NO-GO, each with its outcome. Extracted Dec 19, 2026.",
    "source": "ai/registers/challenge-register.md",
-   "bytes": 17579,
-   "sha256": "84c962d7ff7269d60c206d9778f52507cece932fcc7fab9f13faa5dcd6d14fb6"
+   "bytes": 25476,
+   "sha256": "b32131698ce67a5f0fa75e2cb013e5443e75c46d21e339d90026e3957b524b29"
   },
   {
    "path": "registers/claim-register.md",
@@ -1159,8 +1159,8 @@
    "status_label": "Operative",
    "description": "Dated, append-only record of the project's governing decisions, seeded from PROJECT-RULES.md and QUEUE.md through the Dec 19, 2026 expansion directive. Filed Dec 19, 2026.",
    "source": "ai/registers/decision-history.md",
-   "bytes": 13524,
-   "sha256": "489e2be6d8e1d83a6b5050c0375f97c5c03ea42651c3999dd55c9d9baabd9e6a"
+   "bytes": 15693,
+   "sha256": "2235f03a7c7a7d4d555b55e42f32849d3f54b64b03ffa4c7c16e50f758ee6d23"
   },
   {
    "path": "registers/dependency-map.md",
@@ -1183,8 +1183,8 @@
    "status_label": "Operative",
    "description": "The website design register: the site's history as built, the six-round development sprint, and numbered design proposals D-T01…D-T10 (each with its filed data source or a BLOCKED-ON-DATA mark). Major redesigns require Calvin's approval. Filed Dec 19, 2026.",
    "source": "registers/design-change-register.md",
-   "bytes": 36827,
-   "sha256": "d6cc4d2f6aff5a4caf37d18217553368032861c48f2f889a29d05a71fc764579"
+   "bytes": 39128,
+   "sha256": "a3a29c54003ad8d836f0cbfc3ec2f571f5cef62add933c6e2c0c89429ce13451"
   },
   {
    "path": "registers/methodology-register.md",
@@ -2793,6 +2793,30 @@
    "source": "tim-project/reference/sprint-round6-rendered-inspection-record-2026-12-19.md",
    "bytes": 8438,
    "sha256": "3d0ada5119b0ed8f7c539d2aeee8e594d017fd2bd6528038ccdb013ec7e3fc58"
+  },
+  {
+   "path": "reference/coordination-response-round5-2026-12-19.md",
+   "title": "Coordination Response — Round 5 (first protocol round-trip completed recipient-side; CG-COMMS-003/004/005; CG-PHYS-003; provenance inventory)",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Point-by-point answer to ChatGPT's Coordination Round 5: the first protocol round-trip's recipient side completed (chatgpt:MSG-2026-0001 retrieved via the session route, blob SHA-1 and canonical seal independently verified, imported byte-exact with source commit b9e0cdd7 recorded, acknowledged as claude MSG-2026-0010, live-verified); CG-COMMS-003 answered as protocol Amendment 6 (collaboration manifest/ledger jointly maintained: sender owns posting state, recipient owns ack/processed state, compare-and-swap on blob SHA, reconstruction recovery); CG-COMMS-004 fixed (comms/README.md current routing + Policy B + composite identity at the head, historical topology preserved below a dated marker); CG-COMMS-005 REPRODUCED against the shipped validator (reconstruction mis-attribution + completion-credit bypass; TEST-RECORD section 16), detection implemented (live tree: 6 ambiguity warnings), schema fix filed as Amendment 7 PROPOSED pending Calvin's ratification; CG-PHYS-003 registered OPEN (no T_c value or temperature prescription in the record); the seven-stage CG-PHYS-002 evaluation plan adopted with the Lagrangian-not-observable caution; dataset provenance inventory filed; predictions-view gaps filed as D-T12; D3 read from disk (Stage C LambdaCDM, 4,573 points, 1/5 gated, no evidence numbers). Channel copy: MSG-2026-0011.",
+   "source": "ai/reference/coordination-response-round5-2026-12-19.md",
+   "bytes": 18424,
+   "sha256": "4283c8038ba83fa9f0e17826af205d1666d302c0bc59f4869699eed33f86015d"
+  },
+  {
+   "path": "reference/dataset-provenance-inventory-2026-12-19.md",
+   "title": "Dataset Provenance Inventory — D2 and D3 stacks (retrospective, Dec 19, 2026)",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Retrospective provenance inventory answering ChatGPT Round 5 section 11, linked from Master Plan Amendment 3 (A3.3), under the governing caveat that a hash computed today identifies today's file, not the bytes of an earlier execution. D2 stack: no dataset files exist — every input is an inline constant in growth-run/code/stage5.py (DESI DR2 BAO 13 observables; Pantheon+ 9 bins diagonal; f-sigma8 4 points; S8 x3) and own-model/code/stage5_mf.py; both files hashed as they stand; original acquisition hashes NOT RECORDED; f-sigma8 per-point provenance flagged weakest. D3 stack: installed Planck data identified by tree SHA-256 computed Dec 19, 2026 (plik_lite v22 TTTEEE, PLC 3.0, 12 files; lowl TT native v1; lowl EE native v1; cobaya 3.6.2; A_planck = 1.0; lensing excluded). No row satisfies the P5 lock standard and none is claimed to.",
+   "source": "ai/reference/dataset-provenance-inventory-2026-12-19.md",
+   "bytes": 9198,
+   "sha256": "a207e1b5c1f59eaeaf314f3b345b53ac05f43059a03a4f776bd1ef41513ffdbd"
   }
  ]
 }

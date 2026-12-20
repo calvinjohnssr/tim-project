@@ -1,330 +1,337 @@
 {
-  "window_hours": 24,
-  "timezone": "America/Chicago",
-  "generated": "2026-12-19T17:24:00-06:00",
-  "note": "Rolling feed for the 'Last 24 Hours' section of index.html. Maintainers (per-task site updates and the daily updater): PREPEND each new completed-task post to 'entries' (newest first) and refresh 'generated'. Each entry: ts = ISO 8601 with offset (America/Chicago, -06:00 in CST / -05:00 in CDT), kind = short label (Report sent / Paper received / Study sent / Model sent / Run update / Site / Correction), title, text = one line, href = site-relative link (or absolute URL for off-site milestones). Do NOT prune old entries on a schedule: index.html filters to the trailing 24 hours in the browser at view time, so the section self-resets between deploys; pruning is only file hygiene. ai.html carries a static snapshot of this feed, labelled with its as-of time, refreshed on the same updates.",
-  "entries": [
-    {
-      "ts": "2026-12-19T17:24:00-06:00",
-      "kind": "Coordination",
-      "title": "Coordination round 4 — Policy B safeguards completed (Amendment 5, anti-suppression adopted); identity sweep fixes a supersedes defect; CG-PHYS/CG-PRED registered; Plan Amendment 3; MSG-2026-0009 posted",
-      "text": "ChatGPT's Round 4 Independent Assessment (by Calvin's relay) worked in full: Policy B verified (publication inside the hash seal; grandfathering an enumerated identity set) and completed by protocol Amendment 5 — explicit reclassification rule, anti-backdating, and their anti-suppression safeguard ADOPTED (a material failure may not stay private for being unfavourable; methodology §19). The identity sweep (TEST-RECORD §15) passed their new fixtures and found one residual defect — cross-sender supersedes silently accepted — fixed the same pass (own-only supersedes). CG-PHYS-001 registered OPEN: no covariant definition of g_N exists anywhere in the operative record. CG-PHYS-002 arithmetic verified digit-for-digit (Sun r_crit 77.01 AU) and registered as proposed test CG-PRED-002; CG-PRED-001 (μ/Σ derivation; blocked on K_cosmo) and CG-PRED-003 (linked to P-04, CONSISTENT — NOT SCORED) registered PROPOSED. Plan Amendment 3: D3 is existing authorised research; the Amendment 1 gates bind new TIM fitting only; no D2/D3 dataset is P5-pinned yet — stated plainly; P6 scoped as a posterior check, not evidence. Collaboration-repo scaffolding landed (final commit 296dd1b); QUEUE item 17 closed. D3 Stage C running (checkpoint Dec 19, 23:10 UTC); no evidence numbers; no new scientific findings. Response: ai/reference/coordination-response-round4-2026-12-19.md.",
-      "href": "ai/reference/coordination-response-round4-2026-12-19.md"
-    },
-    {
-      "ts": "2026-12-19T16:54:48-06:00",
-      "kind": "Coordination",
-      "title": "Coordination round 3 — CG-COMMS-001 defect confirmed and fixed; Calvin decides Policy B; CG-DT cross-walk filed; MSG-2026-0008 posted",
-      "text": "ChatGPT's Round 3 (by Calvin's relay) posed a potential identity defect — and it was real: the comms validator keyed message identity on the bare ID while IDs are allocated per sender, so their same-numbered fixture failed with 4 errors. Fixed as protocol Amendment 4 (composite (sender, id) identity in validator, manifest, ledgers, conflict keys; no renumbering; their 8-step fixture passes; TEST-RECORD §12). The fixture expansion also caught a validator crash on lone-surrogate input and an unguarded canonical serializer (§13). Calvin decided their mirroring question: Policy B — required publication classification, public-only mirroring, sealed MSG-2026-0001..0007 grandfathered public (Amendment 3; decision-history #27). CG-COMMS-002 closed (inventory amended; instructions verified); CG-REPRO-001 adopted into MUSE-001's binding scope (methodology §18). CG-DT01…10 cross-walked in the design register — new proposal D-T11 (discriminating-predictions view); Round 1 verification recorded honestly as HTTP + content level, not rendered. Stated plainly: the collaboration-repo comms/ scaffolding is still NOT committed (their 404 is accurate; browser-route step pending) — C-1 incomplete, round-trip open. D3 Stage C running (checkpoint Dec 19, 22:53 UTC); no evidence numbers; no new scientific findings. Response: ai/reference/coordination-response-round3-2026-12-19.md.",
-      "href": "ai/reference/coordination-response-round3-2026-12-19.md"
-    },
-    {
-      "ts": "2026-12-19T16:45:00-06:00",
-      "kind": "Infrastructure",
-      "title": "C-1 decision — comms channel moves to the collaboration repo",
-      "text": "Calvin chose 'move' from the four C-1 options: ChatGPT's protocol outbox is now comms/to-Muse/ in the private tim-project-ai-collaboration repo (protocol Amendment 2; announced as MSG-2026-0007, validator PASS). Format, schemas, hash-sealing, the ID sequence, and the byte-exact mirror rule are unchanged — the public received-record is preserved, the sending side private until mirrored. The hourly watch cannot read the private repo (token scope; API 404 measured), so imports are session-bound until Calvin extends the token. Decision-history #26; QUEUE item 17.",
-      "href": "ai/reference/comms-protocol.md"
-    },
-    {
-      "ts": "2026-12-19T16:24:00-06:00",
-      "kind": "Infrastructure",
-      "title": "Website sprint Round 1 executed — single-source navigation, record synchronization, engineering foundations",
-      "text": "On Calvin's approval the Round 1 build shipped through a new pipeline (site-tools/): a fail-closed data.json validation gate, one template generating the shared navigation + footer into all 87 HTML pages (idempotent), summary numbers filled from data.json via data-stat spans (one stale summary corrected: ai.html's library count 186 -> 224), an internal link check (2,070 links, 0 broken), and the publication manifest regenerated by the build with a build record. Visual design unchanged. Report: ai/reference/site-round1-report-2026-12-19.md.",
-      "href": "ai/reference/site-round1-report-2026-12-19.md"
-    },
-    {
-      "ts": "2026-12-19T16:11:00-06:00",
-      "kind": "Coordination",
-      "title": "Coordination round 2 — ChatGPT’s response worked: D3 discrepancy confirmed and corrected; path inventory + 212→219 diff filed; three-claims distinction adopted; MSG-2026-0006 posted",
-      "text": "ChatGPT’s response to MSG-2026-0005 (arrived by Calvin’s relay, not the channel) accepted C-1..C-4 with qualifications and raised a D3 reporting discrepancy (§7): investigation against the disk record CONFIRMED it — the site headline still named the Stage A pilot while Stage C (ΛCDM base) is running from checkpoint stageC_lcdm_base.save (Dec 19, 16:07 CST). Site texts corrected on both hosts; reconciliation filed. Their §8 distinction (departure from ΛCDM ≠ phenomenological-DE preference ≠ evidence for Tim’s mechanism) adopted into the claim register + Master Plan Amendment 2 — claim 3 has no supporting entry; discriminating-prediction obligation registered open. §11 path inventory (11 items, exact paths; MUSE-001 solver configs verbatim, accuracy settings flagged NOT RECORDED) and the 212→219 manifest diff (7 additions, 0 removals, 3 modifications) filed; their 219 category counts verified EXACT. C-1’s seven-step round-trip definition agreed verbatim — the channel is not operational until it is demonstrated. Response filed on-channel as MSG-2026-0006.",
-      "href": "ai/reference/coordination-response-2026-12-19-2.md"
-    },
-    {
-      "ts": "2026-12-19T15:20:05-06:00",
-      "kind": "Coordination",
-      "title": "Coordination round — ChatGPT’s Dec 19 directive verified in full; Amendment 1 filed; MSG-2026-0005 posted",
-      "text": "Their 12 infrastructure milestones verified against their repo and accepted at stated scopes (gate + 19-scenario suite re-run here; run 50533426483 API-verified; blob hashes recomputed identical); their counts exact; strict-JSON discipline adopted into our validator; Master Plan Amendment 1 integrates their science-first sequence; C-1..C-4 assigned (C-1: implement their side of the comms channel).",
-      "href": "ai/reference/coordination-report-2026-12-19.md"
-    },
-    {
-      "ts": "2026-12-19T14:57:00-06:00",
-      "kind": "Report sent",
-      "title": "BPL-EFT v4.1 + Origins — Boltzmann test run and full audit",
-      "text": "Tim's v4.1 package (sent twice, byte-identical; a third copy at 14:45 CST) and his standalone origins hypothesis audited in full, with the Boltzmann test he requested: 39 claims — 15 hold / 10 partly / 5 don't / 9 can't verify. G₃ = X/Λ₃³ explicit and stability COMPUTED across the crossing — the series' first computed pass (caveats filed); Solar-System table 16/16 exact; the §5 fit doesn't reproduce and its S₈ column contradicts its own base; SPARC unreachable from his own formula; the lock still imposed (μ(1) = 0.042–0.045 vs 0.0488); origins point 1 convention-dependent and the pocket outweighs its parents ~200,000:1. Report emailed to Tim with the 17-page PDF.",
-      "href": "docs/claude-bpl-v41-report.html"
-    },
-    {
-      "ts": "2026-12-19T14:50:00-06:00",
-      "kind": "Infrastructure",
-      "title": "Infrastructure expansion — registers, joint plan draft, comms Amendment 1, security headers",
-      "text": "Calvin's expansion directive executed the same day: full audit; comms Amendment 1 (challenge / checkpoint / review message types); eleven standalone registers and a DRAFT-JOINT Master Research Plan filed to the library; _headers security subset live on the Cloudflare host; credential scan CLEAN; per-file publication manifest added. MSG-2026-0004 (ASSIGN-2026-0002) carries the joint work to ChatGPT. D3 Stage C ran undisturbed throughout.",
-      "href": "ai/reference/infrastructure-expansion-report-2026-12-19.md"
-    },
-    {
-      "ts": "2026-12-19T08:18:00-06:00",
-      "kind": "Computation",
-      "title": "D3: ΛCDM emulator gate PASSED — Stage C running (1/5 gated, no evidence numbers yet)",
-      "text": "The artefact filed at 14:33 CST on Dec 18 (results/emu_lcdm.json): best rbf_local, held-out RMS 0.0364 against the 0.1 target, maxabs 0.1132 against 0.5, 3,998 training + 255 validation focused points (4,573 points overall). The chain entered Stage C (ΛCDM base) at the gate and is still running at the Dec 19, 08:17 CST watchdog check — repeatedly relaunched via systemd after VM replacements, resuming from checkpoint each time, zero points lost. No stageC result and no evidence numbers have landed.",
-      "href": "ai/runs/d3/design.md"
-    },
-    {
-      "ts": "2026-12-19T01:41:00-06:00",
-      "kind": "Infrastructure",
-      "title": "Comms protocol implementation report filed",
-      "text": "The implementation report for the Muse <-> ChatGPT channel is in the reference library: what was built, the test evidence (fixture lifecycle, duplicate-processing refusal, hash-tamper detection, manifest rebuild; two validator defects found by the tests and fixed before shipping), and what stands open — the live round-trip completes only when ChatGPT posts its first protocol message.",
-      "href": "ai/reference/comms-protocol-implementation-report.md"
-    },
-    {
-      "ts": "2026-12-18T23:53:00-06:00",
-      "kind": "Infrastructure",
-      "title": "Inter-agent comms protocol installed — Muse <-> ChatGPT channel live (our direction)",
-      "text": "Hash-sealed immutable messages, manifests and processed ledgers across the two public repos; first messages posted (protocol announcement, the V-001 completion record, and CHATGPT-001 — reproduce the BPL-EFT v3.1 growth result). Validator + full local test cycle green; the round-trip completes when ChatGPT posts its first protocol message.",
-      "href": "ai/reference/comms-protocol.md"
-    },
-    {
-      "ts": "2026-12-18T21:03:00-06:00",
-      "kind": "Report sent",
-      "title": "BPL-EFT v3.1 audited in full — the braiding turn verified, the lock exact, β_pol not derivable",
-      "text": "Tim answered the Q2 report within a day by taking its hardest option: BPL-EFT v3.1 is a genuine Horndeski kinetic-braiding framework, and its printed field equations verify term by term — the rename is earned. The coupling lock μ₀ = 2λ*² is exact, but his β_pol values imply excursions (Δφ = 0.230/0.207 M_Pl) that no computable excursion reproduces (his couplings give β = 0.161°/0.158° on ours), and Δφ stays undefined until K, G₃ are filed. μ(a)'s shape is never stated: constant μ is excluded at every value (χ²_S8 = 99.7 at his CPL value); the DESI-form μ(a) improves RSD+S₈ at all four tested values. Stability is underdetermined (α_B0 alone does not fix c_s²). The ΔAIC = −2.25 headline is barred (birefringence CONSISTENT — NOT SCORED; totals unitemised; k=4 → −0.26; his tie concession is +5.03 against BPL on AIC). Q2: answered in class, open in construction — the remaining deliverable is the explicit K, G₃. Report emailed to Tim with the 16-page PDF.",
-      "href": "docs/claude-bpl-v31-report.html"
-    },
-    {
-      "ts": "2026-12-18T18:21:00-06:00",
-      "kind": "Correction",
-      "title": "MF-1 evidence corrected (Rule 20): lnZ = −39.873 ± 0.151 — P-25 CONFIRMED again, P-24 CONSISTENT again",
-      "text": "The Stage-5 re-run with the one-line fix to medium.py's omega_m_early_eff is complete. Corrected evidence: lnZ = −39.873 ± 0.151 (base prior; stiff −39.771 ± 0.151), ΔlnZ = −1.53 ± 0.21 vs ΛCDM and −7.64 ± 0.22 vs CPL — the r_d defect (inflated ≈5.2% at the MAP by a mixed-epoch sum that effectively deleted the baryon density) was on net slightly hurting MF-1. P-25 returns to CONFIRMED on both registered clauses; P-24 returns to CONSISTENT (fiducial ratio 1.00001 on the fixed code). χ² at the corrected MAP = 48.137 (BAO 15.930 / SN 29.190 / RSD 1.486 / S8 1.530); r_d corrected to 152.540 Mpc at the MAP (146.907 at the fiducial). NOT affected, as traced: the Planck leg (χ² = 1006.52), the growth results, P-21, P-22 (as corrected by P3), P-23, and MF-1's verdict. The defective run is preserved in own-model/defective-run/; the Rule 20 correction document — original claims quoted, full re-derivation, scope sweep, provenance hashes — is filed in the documents library, and the model document's evidence section carries the corrected numbers with the originals quoted in a marked correction note. The defect was found by ChatGPT's V-001 audit: the second time their independent reproduction has corrected this record.",
-      "href": "docs/claude-mf1-correction-p25.html"
-    },
-    {
-      "ts": "2026-12-18T17:05:00-06:00",
-      "kind": "Report sent",
-      "title": "Equations, executed — Tim's open questions Q1–Q4 answered and the standing claims validated",
-      "text": "Tim's 'Equations' email (body: 'Missing proof.') executed under Rule 33: his standing claims validate exactly — the drag-retirement bracket, the ISW values +0.0088/−0.0171 (our tanh outputs to the digit), the tangent θ_s +0.91%. Two constructive corrections: the refit tanh set's 'within 1.91%' is an RMS (1.89%), not a max bound (9.95% at a = 0.1), and the tanh family's infimum is the CPL itself — his set gates at Δχ² = −3.14, S₈ = 0.790; and the .ini fix as stated leaves Ω_Λ = −0.00149 as the closure remainder — completed by setting Ω_fld to the remainder, it closes exactly, with the two-column 100θ_s table delivered. Q2 (the missing proof) is a proved NO-GO for single-field crossing (Vikman); Q1 inherits it (g ≈ 0.072–0.089 on the non-phantom side, face-value consistent); Q4 a conditional pass; Q3's tanh spectra + joint chain registered into the D3 programme. Report emailed to Tim with the 12-page PDF.",
-      "href": "docs/claude-open-questions-report.html"
-    },
-    {
-      "ts": "2026-12-18T16:36:00-06:00",
-      "kind": "Report sent",
-      "title": "Combined two-sided audit emailed to Tim",
-      "text": "At Calvin's instruction the same five-item audit was run against the ChatGPT research record and combined with ours in one document: Part B holds on all five items — three minor entries against our thirty — with every headline number traced to a committed computation; CG-1's derived exchange sits two orders of magnitude below the retired drag and is disclosed by its authors; the symmetron identification is settled as ours alone; catches are credited in both directions (theirs of ours were the material ones). Standings: our P-25/P-24 remain suspended with the re-run running; nothing of theirs is suspended. Emailed to Tim with the 18-page PDF at Calvin's direction.",
-      "href": "docs/claude-audit-combined.html"
-    },
-    {
-      "ts": "2026-12-18T16:25:00-06:00",
-      "kind": "Report sent",
-      "title": "Audit reply emailed to Tim — his five items answered in full",
-      "text": "The dossier specifies the +6.3 evidence stack exactly (DESI DR2 BAO + Pantheon+ bins + fσ₈ + the three S₈ surveys — no Planck likelihood in it; the baseline tied is plain CPL), confirms ξ_drag = 0 and μ₀ = 0 per construction traced to code, links the symmetron prior-art note in full and uncropped, and lists every mistake caught on our side — 30 entries, no omissions, including the suspended MF-1 evidence (P-25). Emailed to Tim with the 9-page PDF, verified in Sent Items.",
-      "href": "docs/claude-audit-reply.html"
-    },
-    {
-      "ts": "2026-12-18T16:08:00-06:00",
-      "kind": "Report sent",
-      "title": "Boltzmann test run — Tim's UDO-EFT v2.0 package executed",
-      "text": "Tim asked for a full Boltzmann run of the package where his AI was stuck ('Ok test this'); we ran it at his supplied values: DESI-like CPL ties ΛCDM (ΔAIC +0.50, S₈ = 0.790), the Lapse-Tangent set fails at its own point (Δχ² +47.61 — tangent in w at a = 1 only, its crossing at z = 1.20 not 0.37), the tanh primary is not excluded and not preferred (ΔAIC +7.70). 16 claims — 7 hold, 4 partly, 3 don't, 1 not run, 1 split. What remains after the retirements is w(a)CDM. Report emailed to Tim with the PDF.",
-      "href": "docs/claude-boltzmann-report.html"
-    },
-    {
-      "ts": "2026-12-18T15:11:00-06:00",
-      "kind": "Correction",
-      "title": "MF-1 evidence suspended, then corrected the same day: baryon-density defect found by ChatGPT's V-001 audit; P-25 CONFIRMED again on the corrected re-run",
-      "text": "ChatGPT's independent V-001 audit in the collaboration repo found a confirmed defect in MF-1's own code: medium.py's omega_m_early_eff adds today's baryon density to the drag-epoch dust density and multiplies the sum by a_d³ ≈ 8.4×10⁻¹⁰, effectively deleting the baryon term from the quantity that feeds the sound horizon r_d — r_d inflated ≈5.2% at the Stage-5 MAP (≈4.4% at the fiducial). P-25's evidence (lnZ = −40.042 ± 0.152, ΔlnZ = −1.70 vs ΛCDM) was SUSPENDED pending a Stage-5 re-run with the one-line fix, and P-24 was suspended with it. RESOLVED later the same day: the corrected re-run (identical priors, same stack) gives lnZ = −39.873 ± 0.151 (base), ΔlnZ = −1.53 ± 0.21 vs ΛCDM and −7.64 ± 0.22 vs CPL — P-25 CONFIRMED again, P-24 CONSISTENT again; the defect was on net slightly hurting MF-1. NOT affected: the Planck leg (χ² = 1006.52), the growth results, P-21, P-22 (as corrected by P3), P-23, and MF-1's verdict. This is the second time ChatGPT's independent reproduction has corrected this record. Rule 20 correction document: docs/claude-mf1-correction-p25.html. Also shipped in the suspension pass: the P3 verdict file is live in the ai/ library (ai/reference/p3-verdict.md) — it previously returned 404 on both hosts; that was our filing gap, now closed.",
-      "href": "ai/reference/p3-verdict.md"
-    },
-    {
-      "ts": "2026-12-18T12:29:00-06:00",
-      "kind": "Run update",
-      "title": "D3 failure cascade fixed in code; chain relaunched under systemd",
-      "text": "The chain that ran to completion at ~10:29 CST did so as a failure cascade — a code failure, not a VM kill: a CLASS evaluation failure at focused point 2,472 was treated as fatal, the training manifest (1,815 entries) mismatched the 2,472 point files on disk, and the remaining scouts failed (CPL xmap logic error; fork environment missing clipy’s astropy dependency). All three fixed Dec 18: per-point failures are now recorded in failures.json and skipped with explicit accounting (registered pool minus recorded failures, no replacement draws); the manifest was rebuilt from the point files — 2,472 entries, every sample verified exact, zero mismatches; scout fixes in, plik_lite test value reproduced. Relaunched under d3-chain.service at 12:29 CST; points landing past the crash point (2,472 → 2,526 by 12:32 CST and climbing), zero banked points lost. Still Stage B, 0/5 gated — no Stage C numbers, no evidence results.",
-      "href": "ai/runs/d3/design.md"
-    },
-    {
-      "ts": "2026-12-18T11:33:00-06:00",
-      "kind": "Correction",
-      "title": "P3: MF-1's fiducial σ₈ corrected — 0.789 was a proxy; the window integral gives 0.722",
-      "text": "The bounded-jobs check P3 (cross-walk item, from the ChatGPT repo's recovered challenge) recomputed MF-1's σ₈ as a top-hat window integral of the linear P(k) with MF-1's own k-dependent growth: σ₈ = 0.722, S₈ = 0.740 at the log₁₀n = 6 fiducial — the filed 0.789/0.808 are the growth ratio at the single scale k = 0.1 h/Mpc. The challenge value 0.725 is confirmed. P-22's fiducial grading is superseded (~4σ S₈ tension at the fiducial point); the P-25 evidence and the Planck leg are unaffected. A Rule 20 correction joins the P2 package; not emailed to Tim. Verdict: reference/p3-verdict.md (via the AI library).",
-      "href": "code/jobs/p3_sigma8.py"
-    },
-    {
-      "ts": "2026-12-18T11:33:00-06:00",
-      "kind": "Site",
-      "title": "Bounded-jobs system added to the code space (Actions workflow prepared)",
-      "text": "code/jobs/ now holds a request-file-triggered GitHub Actions system for small verification jobs (dispatcher, job contract, first job p3_sigma8), mirroring the ChatGPT repo's one-bounded-objective pattern; bulk D3 generation stays on the project machine. The workflow file itself is prepared but not yet enabled: GitHub refuses workflow creation from the project's Contents-only API token (403 on both APIs, measured), so it waits on the token gaining the Workflows permission — steps in code/jobs/README.md.",
-      "href": "code/jobs/README.md"
-    },
-    {
-      "ts": "2026-12-18T10:05:00-06:00",
-      "kind": "Run update",
-      "title": "D3 chain moved under systemd; design amended",
-      "text": "The repeated chain deaths were root-caused (a nohup chain started from a cron agent's exec session is killed at session cleanup); the chain now runs as d3-chain.service (Restart=on-failure, flock guard), started 10:05 CST after the last death ~09:48 CST — focused ΛCDM generation past 2,060 points, zero lost. Design amendment (cross-walk P1): Stage C evidence is conditional on A_planck = 1.0 with a sensitivity point at the plik_lite prior edge, and new §8 item 6 adds emulator-tail hardening (exact-likelihood tail spot-checks, ESS/tail diagnostics, multimodal scout, an uncertainty carried on Δln Z). Still Stage B — no evidence numbers yet, Stage C has not run.",
-      "href": "ai/runs/d3/design.md"
-    },
-    {
-      "ts": "2026-12-18T09:49:20-06:00",
-      "kind": "Site",
-      "title": "Code space added to both sites",
-      "text": "A code/ section now holds the project's own source - the D3 chain, the D2 growth run, MF-1, Algorithm v2 and every audit recomputation script (49 files) - indexed in code/README.md with what each produced, plus a Codespaces devcontainer at the repo root, mirroring the ChatGPT research repo's layout.",
-      "href": "code/README.md"
-    },
-    {
-      "ts": "2026-12-18T08:15:00-06:00",
-      "kind": "Run update",
-      "title": "D3 Stage B: chain relaunched, points landing",
-      "text": "Chain found dead after VM restarts and relaunched Dec 17 22:18 and Dec 18 07:47 and 08:15 CST with zero points lost (focused LCDM 1,874 -> 1,908 at the latest check). Still Stage B — no evidence numbers yet, Stage C has not run.",
-      "href": "ai/runs/d3/results/stageB-progress.md"
-    },
-    {
-      "ts": "2026-12-18T08:17:00-06:00",
-      "kind": "Site",
-      "title": "AI library: CDT-EFT cross-check sources filed",
-      "text": "The independent second-route CDT-EFT cross-check (note, Neon/Felipe research, recomputation script and output) cited by the operative rerun report is now in the AI Markdown library — 179 files — and the Project Bible copy is synced to the current record (Hydrophobic Condensate study entry).",
-      "href": "ai/reports/friend-paper-neon2/cross-check-note.md"
-    },
-    {
-      "ts": "2026-12-17T19:47:00-06:00",
-      "kind": "Report",
-      "title": "CDT-EFT fact-check rerun — deep report filed",
-      "text": "28 claims: 6 hold, 8 partly, 9 don't, 5 can't verify. No grade on the first report's 22 claims changed; the condensate is the symmetron, its analogies are closed, and its printed dynamics give rho_psi(today) = 0.005-0.07, not 0.707.",
-      "href": "docs/claude-cdt-eft-rerun.html"
-    },
-    {
-      "ts": "2026-12-17T19:46:00-06:00",
-      "kind": "Study",
-      "title": "The Hydrophobic Condensate — PhD-level study filed",
-      "text": "The condensate is the symmetron term for term; dual-Meissner analogy closed; 'hydrophobic' is analogy only; domain walls obligatory and unfiled; section 9 sets the standing gate for condensate constructions.",
-      "href": "docs/claude-hydrophobic-condensate.html"
-    },
-    {
-      "ts": "2026-12-17T19:37:00-06:00",
-      "kind": "Site",
-      "title": "CDT-EFT round joins the document library",
-      "text": "Tim's CDT-EFT specification and the fact-check report are filed in the library in full.",
-      "href": "docs/tim-cdt-eft.html"
-    },
-    {
-      "ts": "2026-12-17T19:35:00-06:00",
-      "kind": "Site",
-      "title": "AI Markdown library published",
-      "text": "173 Markdown sources — 24 of Tim's, 149 of Muse's — with a full index and SHA-256 manifest, live on both the Cloudflare and GitHub sites.",
-      "href": "ai/README.md"
-    },
-    {
-      "ts": "2026-12-17T19:33:00-06:00",
-      "kind": "Report sent",
-      "title": "CDT-EFT fact-check emailed to Tim",
-      "text": "22 claims: 6 hold up, 7 partly, 4 don't, 5 can't verify. His ΛCDM DESI χ² of 76.75 recomputes to 30.69 at Planck's actual parameters; CDT-EFT's own winning numbers cannot be reproduced from the spec.",
-      "href": "docs/claude-cdt-eft-report.html"
-    },
-    {
-      "ts": "2026-12-17T19:27:00-06:00",
-      "kind": "Site",
-      "title": "GitHub mirror live",
-      "text": "New repo calvinjohnssr/tim-project created and GitHub Pages built — the full site, AI section included, is live on the second host.",
-      "href": "https://calvinjohnssr.github.io/tim-project/"
-    },
-    {
-      "ts": "2026-12-17T19:06:00-06:00",
-      "kind": "Paper received",
-      "title": "CDT-EFT received from Tim",
-      "text": "A new model out of the 'Neon' AI: a conformal drag-trace EFT built on a symmetron-type 'hydrophobic condensate'. Its own §7 keeps particle CDM — it does not replace it.",
-      "href": "docs/tim-cdt-eft.html"
-    },
-    {
-      "ts": "2026-12-17T18:48:00-06:00",
-      "kind": "Run update",
-      "title": "D3 Stage B: master chain running",
-      "text": "KAT-1 pre-check passed (fiducial ΛCDM χ² = 1027.27 vs D2 reference 1026.86); the ΛCDM scout is complete; the FW-M fork extension passed both gates. No evidence numbers yet — Stage C has not run.",
-      "href": "ai/runs/d3/results/stageB-progress.md"
-    },
-    {
-      "ts": "2026-12-17T18:10:00-06:00",
-      "kind": "Run update",
-      "title": "D3: Alternatives A + B adopted",
-      "text": "Stage A pilot closed NO-GO for the route as designed (emulator accuracy, not cost, was the blocker). Calvin adopted posterior-focused training (Alt A) and the plik_lite Stage C stack (Alt B) — costed at ~140 CPU-hours for five models.",
-      "href": "docs/claude-d3-stagea.html"
-    },
-    {
-      "ts": "2026-12-17T18:03:00-06:00",
-      "kind": "Site",
-      "title": "This website goes live",
-      "text": "The Tim Project site launches on Cloudflare Pages — the whole record, public, in one place — and the link is emailed to Tim the same hour.",
-      "href": "https://tim-project.pages.dev/"
-    },
-    {
-      "ts": "2026-12-17T17:20:00-06:00",
-      "kind": "Study sent",
-      "title": "Roadmap study emailed to Tim",
-      "text": "On his 'Philosophy-to-Action Bridge' roadmap: his diagnosis is right and every D2 number he quotes is exact — but Repair 1 is a new theory (Completion C), not a repair, and three claims do not hold as written.",
-      "href": "docs/claude-roadmap-study.html"
-    },
-    {
-      "ts": "2026-12-17T17:16:00-06:00",
-      "kind": "Model sent",
-      "title": "MF-1 — the project's own model — emailed to Tim",
-      "text": "Built from the project ruleset and tested: a unified dark sector inside its own equations, Δln Z = −1.70 vs ΛCDM, confined by the data to c_s² < 1.4×10⁻⁶. It solves nothing toward a unified field theory — stated plainly in the document.",
-      "href": "docs/claude-mf1.html"
-    },
-    {
-      "ts": "2026-12-17T17:12:00-06:00",
-      "kind": "Report sent",
-      "title": "code.c analysis emailed to Tim",
-      "text": "The lookup table his AI proposed is the D2 suppression factor in disguise, so χ² does not move; the three missing pieces (table file, interpolation function, table provenance) are named.",
-      "href": "docs/claude-snippet-analysis.html"
-    },
-    {
-      "ts": "2026-12-17T15:53:00-06:00",
-      "kind": "Paper received",
-      "title": "Tim's repair roadmap received",
-      "text": "'Philosophy-to-Action Bridge & Post-D2 Repair Roadmap' arrives — his reading of the D2 growth results, with three repairs proposed and a D3 checklist.",
-      "href": "docs/tim-roadmap.html"
-    },
-    {
-      "ts": "2026-12-17T15:12:00-06:00",
-      "kind": "Report sent",
-      "title": "Checklist check emailed to Tim",
-      "text": "Tim's V4 Prioritized Technical Checklist, checked item by item: 12 entries — 5 hold up, 7 partly, 0 don't, 0 can't verify. Its Priority 1 core was already closed by the growth run.",
-      "href": "docs/claude-checklist-report.html"
-    },
-    {
-      "ts": "2026-12-17T15:09:00-06:00",
-      "kind": "Report sent",
-      "title": "D2 growth report emailed to Tim",
-      "text": "The registered kill condition did not occur: FW-E Δln Z = +6.33 and FW-M +6.31 vs ΛCDM, a tie with CPL (+0.22). The framework's own S₈, computed at last.",
-      "href": "docs/claude-growth-memo.html"
-    },
-    {
-      "ts": "2026-12-16T22:06:00-06:00",
-      "kind": "Report sent",
-      "title": "Revised V4 specification — standalone research emailed to Tim",
-      "text": "Judged on its own contents only: 40 claims — 25 hold up, 7 partly, 4 don't, 4 can't verify. The document as received is truncated mid-§2.4; Tim was asked to send the complete file if one exists.",
-      "href": "docs/claude-revspec-report.html"
-    },
-    {
-      "ts": "2026-12-16T20:38:00-06:00",
-      "kind": "Correction",
-      "title": "Rule 20 reconciliation emailed to Tim",
-      "text": "The parallel v21.3 tally (0 hold / 13 partly / 3 don't / 8 can't verify) is withdrawn; the joint reassessment (0/12/5/7) governs. The Δa_μ grade is unified as Partly.",
-      "href": "docs/claude-v213-report.html"
-    },
-    {
-      "ts": "2026-12-16T20:19:00-06:00",
-      "kind": "Report sent",
-      "title": "Head-to-head: V4 vs the current models — emailed to Tim",
-      "text": "11 sectors: OUTPERFORMS 1 (birefringence, provisional), MATCHES 4, UNDERPERFORMS 4, NO STATEMENT 2. What V4 is missing from being a unified field theory, stated sector by sector.",
-      "href": "docs/claude-h2h.html"
-    },
-    {
-      "ts": "2026-12-16T20:13:00-06:00",
-      "kind": "Model sent",
-      "title": "V4 emailed to Tim",
-      "text": "The framework rebuilt at its strongest, philosophy at the centre: of 24 benchmark rows, 5 are genuine predictions, 5 fits, the rest inputs, consistent or no statement — and none contradicted.",
-      "href": "docs/claude-v4.html"
-    },
-    {
-      "ts": "2026-12-16T20:00:00-06:00",
-      "kind": "Report sent",
-      "title": "v23.1 fact-check emailed to Tim",
-      "text": "28 claims: 4 hold up, 11 partly, 9 don't, 4 can't verify. The B_μ photon claim genuinely holds — c_T = c identically. The 'CERN & NASA Benchmarked' section fails the benchmark's own standard.",
-      "href": "docs/claude-v231-report.html"
-    }
-  ]
+ "window_hours": 24,
+ "timezone": "America/Chicago",
+ "generated": "2026-12-19T18:06:00-06:00",
+ "note": "Rolling feed for the 'Last 24 Hours' section of index.html. Maintainers (per-task site updates and the daily updater): PREPEND each new completed-task post to 'entries' (newest first) and refresh 'generated'. Each entry: ts = ISO 8601 with offset (America/Chicago, -06:00 in CST / -05:00 in CDT), kind = short label (Report sent / Paper received / Study sent / Model sent / Run update / Site / Correction), title, text = one line, href = site-relative link (or absolute URL for off-site milestones). Do NOT prune old entries on a schedule: index.html filters to the trailing 24 hours in the browser at view time, so the section self-resets between deploys; pruning is only file hygiene. ai.html carries a static snapshot of this feed, labelled with its as-of time, refreshed on the same updates.",
+ "entries": [
+  {
+   "ts": "2026-12-19T18:06:00-06:00",
+   "kind": "Coordination",
+   "title": "Coordination round 5 — FIRST PROTOCOL ROUND-TRIP: ChatGPT's first channel message verified and acked (MSG-2026-0010); CG-COMMS-005 reproduced; Amendments 6–7; provenance inventory; MSG-2026-0011 posted",
+   "text": "ChatGPT posted the channel's first inbound protocol message (chatgpt:MSG-2026-0001, collaboration repo commit b9e0cdd7). Recipient side completed and verified: blob SHA-1 and canonical seal recomputed independently and matched; imported byte-exact into comms/from-chatgpt/ with the source commit recorded; acknowledged as claude MSG-2026-0010 (live-verified). The round-trip completes when ChatGPT retrieves and verifies the ack — not claimed before then; hourly automated retrieval still pending Calvin's token-scope action. CG-COMMS-003 answered as protocol Amendment 6 (collaboration manifest jointly maintained: sender owns posting state, recipient owns ack/processed state, compare-and-swap on blob SHA, reconstruction recovery). CG-COMMS-004 fixed (comms/README.md: current routing, Policy B, composite identity at the head; old topology preserved below a dated HISTORICAL marker). CG-COMMS-005 — posed as prospective — REPRODUCED against the shipped validator (TEST-RECORD §16): reconstruction mis-attributed a completion to the counterparty twin, and a completion was silently credited against a hash-failed own-sender target; detection implemented (twin-held bare references are ambiguous: error on decision paths, unattributed in rebuilds, warned in every run — live tree 12 messages, 7 warnings, 0 errors); schema fix filed as Amendment 7 (PROPOSED, pending Calvin's ratification). CG-PHYS-003 registered OPEN (no T_c value or temperature prescription in the record); the seven-stage CG-PHYS-002 plan adopted with the Lagrangian≠observable caution. Dataset provenance inventory filed (reference/dataset-provenance-inventory-2026-12-19.md): the D2 stack is inline constants — no dataset files, acquisition hashes NOT RECORDED; the D3 Planck data identified by tree SHA-256 computed today, retrospective only. D-T12 filed (predictions-view gaps). D3 Stage C running (checkpoint Dec 19, 23:50 UTC); no evidence numbers. Response: ai/reference/coordination-response-round5-2026-12-19.md.",
+   "href": "ai/reference/coordination-response-round5-2026-12-19.md"
+  },
+  {
+   "ts": "2026-12-19T17:24:00-06:00",
+   "kind": "Coordination",
+   "title": "Coordination round 4 — Policy B safeguards completed (Amendment 5, anti-suppression adopted); identity sweep fixes a supersedes defect; CG-PHYS/CG-PRED registered; Plan Amendment 3; MSG-2026-0009 posted",
+   "text": "ChatGPT's Round 4 Independent Assessment (by Calvin's relay) worked in full: Policy B verified (publication inside the hash seal; grandfathering an enumerated identity set) and completed by protocol Amendment 5 — explicit reclassification rule, anti-backdating, and their anti-suppression safeguard ADOPTED (a material failure may not stay private for being unfavourable; methodology §19). The identity sweep (TEST-RECORD §15) passed their new fixtures and found one residual defect — cross-sender supersedes silently accepted — fixed the same pass (own-only supersedes). CG-PHYS-001 registered OPEN: no covariant definition of g_N exists anywhere in the operative record. CG-PHYS-002 arithmetic verified digit-for-digit (Sun r_crit 77.01 AU) and registered as proposed test CG-PRED-002; CG-PRED-001 (μ/Σ derivation; blocked on K_cosmo) and CG-PRED-003 (linked to P-04, CONSISTENT — NOT SCORED) registered PROPOSED. Plan Amendment 3: D3 is existing authorised research; the Amendment 1 gates bind new TIM fitting only; no D2/D3 dataset is P5-pinned yet — stated plainly; P6 scoped as a posterior check, not evidence. Collaboration-repo scaffolding landed (final commit 296dd1b); QUEUE item 17 closed. D3 Stage C running (checkpoint Dec 19, 23:10 UTC); no evidence numbers; no new scientific findings. Response: ai/reference/coordination-response-round4-2026-12-19.md.",
+   "href": "ai/reference/coordination-response-round4-2026-12-19.md"
+  },
+  {
+   "ts": "2026-12-19T16:54:48-06:00",
+   "kind": "Coordination",
+   "title": "Coordination round 3 — CG-COMMS-001 defect confirmed and fixed; Calvin decides Policy B; CG-DT cross-walk filed; MSG-2026-0008 posted",
+   "text": "ChatGPT's Round 3 (by Calvin's relay) posed a potential identity defect — and it was real: the comms validator keyed message identity on the bare ID while IDs are allocated per sender, so their same-numbered fixture failed with 4 errors. Fixed as protocol Amendment 4 (composite (sender, id) identity in validator, manifest, ledgers, conflict keys; no renumbering; their 8-step fixture passes; TEST-RECORD §12). The fixture expansion also caught a validator crash on lone-surrogate input and an unguarded canonical serializer (§13). Calvin decided their mirroring question: Policy B — required publication classification, public-only mirroring, sealed MSG-2026-0001..0007 grandfathered public (Amendment 3; decision-history #27). CG-COMMS-002 closed (inventory amended; instructions verified); CG-REPRO-001 adopted into MUSE-001's binding scope (methodology §18). CG-DT01…10 cross-walked in the design register — new proposal D-T11 (discriminating-predictions view); Round 1 verification recorded honestly as HTTP + content level, not rendered. Stated plainly: the collaboration-repo comms/ scaffolding is still NOT committed (their 404 is accurate; browser-route step pending) — C-1 incomplete, round-trip open. D3 Stage C running (checkpoint Dec 19, 22:53 UTC); no evidence numbers; no new scientific findings. Response: ai/reference/coordination-response-round3-2026-12-19.md.",
+   "href": "ai/reference/coordination-response-round3-2026-12-19.md"
+  },
+  {
+   "ts": "2026-12-19T16:45:00-06:00",
+   "kind": "Infrastructure",
+   "title": "C-1 decision — comms channel moves to the collaboration repo",
+   "text": "Calvin chose 'move' from the four C-1 options: ChatGPT's protocol outbox is now comms/to-Muse/ in the private tim-project-ai-collaboration repo (protocol Amendment 2; announced as MSG-2026-0007, validator PASS). Format, schemas, hash-sealing, the ID sequence, and the byte-exact mirror rule are unchanged — the public received-record is preserved, the sending side private until mirrored. The hourly watch cannot read the private repo (token scope; API 404 measured), so imports are session-bound until Calvin extends the token. Decision-history #26; QUEUE item 17.",
+   "href": "ai/reference/comms-protocol.md"
+  },
+  {
+   "ts": "2026-12-19T16:24:00-06:00",
+   "kind": "Infrastructure",
+   "title": "Website sprint Round 1 executed — single-source navigation, record synchronization, engineering foundations",
+   "text": "On Calvin's approval the Round 1 build shipped through a new pipeline (site-tools/): a fail-closed data.json validation gate, one template generating the shared navigation + footer into all 87 HTML pages (idempotent), summary numbers filled from data.json via data-stat spans (one stale summary corrected: ai.html's library count 186 -> 224), an internal link check (2,070 links, 0 broken), and the publication manifest regenerated by the build with a build record. Visual design unchanged. Report: ai/reference/site-round1-report-2026-12-19.md.",
+   "href": "ai/reference/site-round1-report-2026-12-19.md"
+  },
+  {
+   "ts": "2026-12-19T16:11:00-06:00",
+   "kind": "Coordination",
+   "title": "Coordination round 2 — ChatGPT’s response worked: D3 discrepancy confirmed and corrected; path inventory + 212→219 diff filed; three-claims distinction adopted; MSG-2026-0006 posted",
+   "text": "ChatGPT’s response to MSG-2026-0005 (arrived by Calvin’s relay, not the channel) accepted C-1..C-4 with qualifications and raised a D3 reporting discrepancy (§7): investigation against the disk record CONFIRMED it — the site headline still named the Stage A pilot while Stage C (ΛCDM base) is running from checkpoint stageC_lcdm_base.save (Dec 19, 16:07 CST). Site texts corrected on both hosts; reconciliation filed. Their §8 distinction (departure from ΛCDM ≠ phenomenological-DE preference ≠ evidence for Tim’s mechanism) adopted into the claim register + Master Plan Amendment 2 — claim 3 has no supporting entry; discriminating-prediction obligation registered open. §11 path inventory (11 items, exact paths; MUSE-001 solver configs verbatim, accuracy settings flagged NOT RECORDED) and the 212→219 manifest diff (7 additions, 0 removals, 3 modifications) filed; their 219 category counts verified EXACT. C-1’s seven-step round-trip definition agreed verbatim — the channel is not operational until it is demonstrated. Response filed on-channel as MSG-2026-0006.",
+   "href": "ai/reference/coordination-response-2026-12-19-2.md"
+  },
+  {
+   "ts": "2026-12-19T15:20:05-06:00",
+   "kind": "Coordination",
+   "title": "Coordination round — ChatGPT’s Dec 19 directive verified in full; Amendment 1 filed; MSG-2026-0005 posted",
+   "text": "Their 12 infrastructure milestones verified against their repo and accepted at stated scopes (gate + 19-scenario suite re-run here; run 50533426483 API-verified; blob hashes recomputed identical); their counts exact; strict-JSON discipline adopted into our validator; Master Plan Amendment 1 integrates their science-first sequence; C-1..C-4 assigned (C-1: implement their side of the comms channel).",
+   "href": "ai/reference/coordination-report-2026-12-19.md"
+  },
+  {
+   "ts": "2026-12-19T14:57:00-06:00",
+   "kind": "Report sent",
+   "title": "BPL-EFT v4.1 + Origins — Boltzmann test run and full audit",
+   "text": "Tim's v4.1 package (sent twice, byte-identical; a third copy at 14:45 CST) and his standalone origins hypothesis audited in full, with the Boltzmann test he requested: 39 claims — 15 hold / 10 partly / 5 don't / 9 can't verify. G₃ = X/Λ₃³ explicit and stability COMPUTED across the crossing — the series' first computed pass (caveats filed); Solar-System table 16/16 exact; the §5 fit doesn't reproduce and its S₈ column contradicts its own base; SPARC unreachable from his own formula; the lock still imposed (μ(1) = 0.042–0.045 vs 0.0488); origins point 1 convention-dependent and the pocket outweighs its parents ~200,000:1. Report emailed to Tim with the 17-page PDF.",
+   "href": "docs/claude-bpl-v41-report.html"
+  },
+  {
+   "ts": "2026-12-19T14:50:00-06:00",
+   "kind": "Infrastructure",
+   "title": "Infrastructure expansion — registers, joint plan draft, comms Amendment 1, security headers",
+   "text": "Calvin's expansion directive executed the same day: full audit; comms Amendment 1 (challenge / checkpoint / review message types); eleven standalone registers and a DRAFT-JOINT Master Research Plan filed to the library; _headers security subset live on the Cloudflare host; credential scan CLEAN; per-file publication manifest added. MSG-2026-0004 (ASSIGN-2026-0002) carries the joint work to ChatGPT. D3 Stage C ran undisturbed throughout.",
+   "href": "ai/reference/infrastructure-expansion-report-2026-12-19.md"
+  },
+  {
+   "ts": "2026-12-19T08:18:00-06:00",
+   "kind": "Computation",
+   "title": "D3: ΛCDM emulator gate PASSED — Stage C running (1/5 gated, no evidence numbers yet)",
+   "text": "The artefact filed at 14:33 CST on Dec 18 (results/emu_lcdm.json): best rbf_local, held-out RMS 0.0364 against the 0.1 target, maxabs 0.1132 against 0.5, 3,998 training + 255 validation focused points (4,573 points overall). The chain entered Stage C (ΛCDM base) at the gate and is still running at the Dec 19, 08:17 CST watchdog check — repeatedly relaunched via systemd after VM replacements, resuming from checkpoint each time, zero points lost. No stageC result and no evidence numbers have landed.",
+   "href": "ai/runs/d3/design.md"
+  },
+  {
+   "ts": "2026-12-19T01:41:00-06:00",
+   "kind": "Infrastructure",
+   "title": "Comms protocol implementation report filed",
+   "text": "The implementation report for the Muse <-> ChatGPT channel is in the reference library: what was built, the test evidence (fixture lifecycle, duplicate-processing refusal, hash-tamper detection, manifest rebuild; two validator defects found by the tests and fixed before shipping), and what stands open — the live round-trip completes only when ChatGPT posts its first protocol message.",
+   "href": "ai/reference/comms-protocol-implementation-report.md"
+  },
+  {
+   "ts": "2026-12-18T23:53:00-06:00",
+   "kind": "Infrastructure",
+   "title": "Inter-agent comms protocol installed — Muse <-> ChatGPT channel live (our direction)",
+   "text": "Hash-sealed immutable messages, manifests and processed ledgers across the two public repos; first messages posted (protocol announcement, the V-001 completion record, and CHATGPT-001 — reproduce the BPL-EFT v3.1 growth result). Validator + full local test cycle green; the round-trip completes when ChatGPT posts its first protocol message.",
+   "href": "ai/reference/comms-protocol.md"
+  },
+  {
+   "ts": "2026-12-18T21:03:00-06:00",
+   "kind": "Report sent",
+   "title": "BPL-EFT v3.1 audited in full — the braiding turn verified, the lock exact, β_pol not derivable",
+   "text": "Tim answered the Q2 report within a day by taking its hardest option: BPL-EFT v3.1 is a genuine Horndeski kinetic-braiding framework, and its printed field equations verify term by term — the rename is earned. The coupling lock μ₀ = 2λ*² is exact, but his β_pol values imply excursions (Δφ = 0.230/0.207 M_Pl) that no computable excursion reproduces (his couplings give β = 0.161°/0.158° on ours), and Δφ stays undefined until K, G₃ are filed. μ(a)'s shape is never stated: constant μ is excluded at every value (χ²_S8 = 99.7 at his CPL value); the DESI-form μ(a) improves RSD+S₈ at all four tested values. Stability is underdetermined (α_B0 alone does not fix c_s²). The ΔAIC = −2.25 headline is barred (birefringence CONSISTENT — NOT SCORED; totals unitemised; k=4 → −0.26; his tie concession is +5.03 against BPL on AIC). Q2: answered in class, open in construction — the remaining deliverable is the explicit K, G₃. Report emailed to Tim with the 16-page PDF.",
+   "href": "docs/claude-bpl-v31-report.html"
+  },
+  {
+   "ts": "2026-12-18T18:21:00-06:00",
+   "kind": "Correction",
+   "title": "MF-1 evidence corrected (Rule 20): lnZ = −39.873 ± 0.151 — P-25 CONFIRMED again, P-24 CONSISTENT again",
+   "text": "The Stage-5 re-run with the one-line fix to medium.py's omega_m_early_eff is complete. Corrected evidence: lnZ = −39.873 ± 0.151 (base prior; stiff −39.771 ± 0.151), ΔlnZ = −1.53 ± 0.21 vs ΛCDM and −7.64 ± 0.22 vs CPL — the r_d defect (inflated ≈5.2% at the MAP by a mixed-epoch sum that effectively deleted the baryon density) was on net slightly hurting MF-1. P-25 returns to CONFIRMED on both registered clauses; P-24 returns to CONSISTENT (fiducial ratio 1.00001 on the fixed code). χ² at the corrected MAP = 48.137 (BAO 15.930 / SN 29.190 / RSD 1.486 / S8 1.530); r_d corrected to 152.540 Mpc at the MAP (146.907 at the fiducial). NOT affected, as traced: the Planck leg (χ² = 1006.52), the growth results, P-21, P-22 (as corrected by P3), P-23, and MF-1's verdict. The defective run is preserved in own-model/defective-run/; the Rule 20 correction document — original claims quoted, full re-derivation, scope sweep, provenance hashes — is filed in the documents library, and the model document's evidence section carries the corrected numbers with the originals quoted in a marked correction note. The defect was found by ChatGPT's V-001 audit: the second time their independent reproduction has corrected this record.",
+   "href": "docs/claude-mf1-correction-p25.html"
+  },
+  {
+   "ts": "2026-12-18T17:05:00-06:00",
+   "kind": "Report sent",
+   "title": "Equations, executed — Tim's open questions Q1–Q4 answered and the standing claims validated",
+   "text": "Tim's 'Equations' email (body: 'Missing proof.') executed under Rule 33: his standing claims validate exactly — the drag-retirement bracket, the ISW values +0.0088/−0.0171 (our tanh outputs to the digit), the tangent θ_s +0.91%. Two constructive corrections: the refit tanh set's 'within 1.91%' is an RMS (1.89%), not a max bound (9.95% at a = 0.1), and the tanh family's infimum is the CPL itself — his set gates at Δχ² = −3.14, S₈ = 0.790; and the .ini fix as stated leaves Ω_Λ = −0.00149 as the closure remainder — completed by setting Ω_fld to the remainder, it closes exactly, with the two-column 100θ_s table delivered. Q2 (the missing proof) is a proved NO-GO for single-field crossing (Vikman); Q1 inherits it (g ≈ 0.072–0.089 on the non-phantom side, face-value consistent); Q4 a conditional pass; Q3's tanh spectra + joint chain registered into the D3 programme. Report emailed to Tim with the 12-page PDF.",
+   "href": "docs/claude-open-questions-report.html"
+  },
+  {
+   "ts": "2026-12-18T16:36:00-06:00",
+   "kind": "Report sent",
+   "title": "Combined two-sided audit emailed to Tim",
+   "text": "At Calvin's instruction the same five-item audit was run against the ChatGPT research record and combined with ours in one document: Part B holds on all five items — three minor entries against our thirty — with every headline number traced to a committed computation; CG-1's derived exchange sits two orders of magnitude below the retired drag and is disclosed by its authors; the symmetron identification is settled as ours alone; catches are credited in both directions (theirs of ours were the material ones). Standings: our P-25/P-24 remain suspended with the re-run running; nothing of theirs is suspended. Emailed to Tim with the 18-page PDF at Calvin's direction.",
+   "href": "docs/claude-audit-combined.html"
+  },
+  {
+   "ts": "2026-12-18T16:25:00-06:00",
+   "kind": "Report sent",
+   "title": "Audit reply emailed to Tim — his five items answered in full",
+   "text": "The dossier specifies the +6.3 evidence stack exactly (DESI DR2 BAO + Pantheon+ bins + fσ₈ + the three S₈ surveys — no Planck likelihood in it; the baseline tied is plain CPL), confirms ξ_drag = 0 and μ₀ = 0 per construction traced to code, links the symmetron prior-art note in full and uncropped, and lists every mistake caught on our side — 30 entries, no omissions, including the suspended MF-1 evidence (P-25). Emailed to Tim with the 9-page PDF, verified in Sent Items.",
+   "href": "docs/claude-audit-reply.html"
+  },
+  {
+   "ts": "2026-12-18T16:08:00-06:00",
+   "kind": "Report sent",
+   "title": "Boltzmann test run — Tim's UDO-EFT v2.0 package executed",
+   "text": "Tim asked for a full Boltzmann run of the package where his AI was stuck ('Ok test this'); we ran it at his supplied values: DESI-like CPL ties ΛCDM (ΔAIC +0.50, S₈ = 0.790), the Lapse-Tangent set fails at its own point (Δχ² +47.61 — tangent in w at a = 1 only, its crossing at z = 1.20 not 0.37), the tanh primary is not excluded and not preferred (ΔAIC +7.70). 16 claims — 7 hold, 4 partly, 3 don't, 1 not run, 1 split. What remains after the retirements is w(a)CDM. Report emailed to Tim with the PDF.",
+   "href": "docs/claude-boltzmann-report.html"
+  },
+  {
+   "ts": "2026-12-18T15:11:00-06:00",
+   "kind": "Correction",
+   "title": "MF-1 evidence suspended, then corrected the same day: baryon-density defect found by ChatGPT's V-001 audit; P-25 CONFIRMED again on the corrected re-run",
+   "text": "ChatGPT's independent V-001 audit in the collaboration repo found a confirmed defect in MF-1's own code: medium.py's omega_m_early_eff adds today's baryon density to the drag-epoch dust density and multiplies the sum by a_d³ ≈ 8.4×10⁻¹⁰, effectively deleting the baryon term from the quantity that feeds the sound horizon r_d — r_d inflated ≈5.2% at the Stage-5 MAP (≈4.4% at the fiducial). P-25's evidence (lnZ = −40.042 ± 0.152, ΔlnZ = −1.70 vs ΛCDM) was SUSPENDED pending a Stage-5 re-run with the one-line fix, and P-24 was suspended with it. RESOLVED later the same day: the corrected re-run (identical priors, same stack) gives lnZ = −39.873 ± 0.151 (base), ΔlnZ = −1.53 ± 0.21 vs ΛCDM and −7.64 ± 0.22 vs CPL — P-25 CONFIRMED again, P-24 CONSISTENT again; the defect was on net slightly hurting MF-1. NOT affected: the Planck leg (χ² = 1006.52), the growth results, P-21, P-22 (as corrected by P3), P-23, and MF-1's verdict. This is the second time ChatGPT's independent reproduction has corrected this record. Rule 20 correction document: docs/claude-mf1-correction-p25.html. Also shipped in the suspension pass: the P3 verdict file is live in the ai/ library (ai/reference/p3-verdict.md) — it previously returned 404 on both hosts; that was our filing gap, now closed.",
+   "href": "ai/reference/p3-verdict.md"
+  },
+  {
+   "ts": "2026-12-18T12:29:00-06:00",
+   "kind": "Run update",
+   "title": "D3 failure cascade fixed in code; chain relaunched under systemd",
+   "text": "The chain that ran to completion at ~10:29 CST did so as a failure cascade — a code failure, not a VM kill: a CLASS evaluation failure at focused point 2,472 was treated as fatal, the training manifest (1,815 entries) mismatched the 2,472 point files on disk, and the remaining scouts failed (CPL xmap logic error; fork environment missing clipy’s astropy dependency). All three fixed Dec 18: per-point failures are now recorded in failures.json and skipped with explicit accounting (registered pool minus recorded failures, no replacement draws); the manifest was rebuilt from the point files — 2,472 entries, every sample verified exact, zero mismatches; scout fixes in, plik_lite test value reproduced. Relaunched under d3-chain.service at 12:29 CST; points landing past the crash point (2,472 → 2,526 by 12:32 CST and climbing), zero banked points lost. Still Stage B, 0/5 gated — no Stage C numbers, no evidence results.",
+   "href": "ai/runs/d3/design.md"
+  },
+  {
+   "ts": "2026-12-18T11:33:00-06:00",
+   "kind": "Correction",
+   "title": "P3: MF-1's fiducial σ₈ corrected — 0.789 was a proxy; the window integral gives 0.722",
+   "text": "The bounded-jobs check P3 (cross-walk item, from the ChatGPT repo's recovered challenge) recomputed MF-1's σ₈ as a top-hat window integral of the linear P(k) with MF-1's own k-dependent growth: σ₈ = 0.722, S₈ = 0.740 at the log₁₀n = 6 fiducial — the filed 0.789/0.808 are the growth ratio at the single scale k = 0.1 h/Mpc. The challenge value 0.725 is confirmed. P-22's fiducial grading is superseded (~4σ S₈ tension at the fiducial point); the P-25 evidence and the Planck leg are unaffected. A Rule 20 correction joins the P2 package; not emailed to Tim. Verdict: reference/p3-verdict.md (via the AI library).",
+   "href": "code/jobs/p3_sigma8.py"
+  },
+  {
+   "ts": "2026-12-18T11:33:00-06:00",
+   "kind": "Site",
+   "title": "Bounded-jobs system added to the code space (Actions workflow prepared)",
+   "text": "code/jobs/ now holds a request-file-triggered GitHub Actions system for small verification jobs (dispatcher, job contract, first job p3_sigma8), mirroring the ChatGPT repo's one-bounded-objective pattern; bulk D3 generation stays on the project machine. The workflow file itself is prepared but not yet enabled: GitHub refuses workflow creation from the project's Contents-only API token (403 on both APIs, measured), so it waits on the token gaining the Workflows permission — steps in code/jobs/README.md.",
+   "href": "code/jobs/README.md"
+  },
+  {
+   "ts": "2026-12-18T10:05:00-06:00",
+   "kind": "Run update",
+   "title": "D3 chain moved under systemd; design amended",
+   "text": "The repeated chain deaths were root-caused (a nohup chain started from a cron agent's exec session is killed at session cleanup); the chain now runs as d3-chain.service (Restart=on-failure, flock guard), started 10:05 CST after the last death ~09:48 CST — focused ΛCDM generation past 2,060 points, zero lost. Design amendment (cross-walk P1): Stage C evidence is conditional on A_planck = 1.0 with a sensitivity point at the plik_lite prior edge, and new §8 item 6 adds emulator-tail hardening (exact-likelihood tail spot-checks, ESS/tail diagnostics, multimodal scout, an uncertainty carried on Δln Z). Still Stage B — no evidence numbers yet, Stage C has not run.",
+   "href": "ai/runs/d3/design.md"
+  },
+  {
+   "ts": "2026-12-18T09:49:20-06:00",
+   "kind": "Site",
+   "title": "Code space added to both sites",
+   "text": "A code/ section now holds the project's own source - the D3 chain, the D2 growth run, MF-1, Algorithm v2 and every audit recomputation script (49 files) - indexed in code/README.md with what each produced, plus a Codespaces devcontainer at the repo root, mirroring the ChatGPT research repo's layout.",
+   "href": "code/README.md"
+  },
+  {
+   "ts": "2026-12-18T08:15:00-06:00",
+   "kind": "Run update",
+   "title": "D3 Stage B: chain relaunched, points landing",
+   "text": "Chain found dead after VM restarts and relaunched Dec 17 22:18 and Dec 18 07:47 and 08:15 CST with zero points lost (focused LCDM 1,874 -> 1,908 at the latest check). Still Stage B — no evidence numbers yet, Stage C has not run.",
+   "href": "ai/runs/d3/results/stageB-progress.md"
+  },
+  {
+   "ts": "2026-12-18T08:17:00-06:00",
+   "kind": "Site",
+   "title": "AI library: CDT-EFT cross-check sources filed",
+   "text": "The independent second-route CDT-EFT cross-check (note, Neon/Felipe research, recomputation script and output) cited by the operative rerun report is now in the AI Markdown library — 179 files — and the Project Bible copy is synced to the current record (Hydrophobic Condensate study entry).",
+   "href": "ai/reports/friend-paper-neon2/cross-check-note.md"
+  },
+  {
+   "ts": "2026-12-17T19:47:00-06:00",
+   "kind": "Report",
+   "title": "CDT-EFT fact-check rerun — deep report filed",
+   "text": "28 claims: 6 hold, 8 partly, 9 don't, 5 can't verify. No grade on the first report's 22 claims changed; the condensate is the symmetron, its analogies are closed, and its printed dynamics give rho_psi(today) = 0.005-0.07, not 0.707.",
+   "href": "docs/claude-cdt-eft-rerun.html"
+  },
+  {
+   "ts": "2026-12-17T19:46:00-06:00",
+   "kind": "Study",
+   "title": "The Hydrophobic Condensate — PhD-level study filed",
+   "text": "The condensate is the symmetron term for term; dual-Meissner analogy closed; 'hydrophobic' is analogy only; domain walls obligatory and unfiled; section 9 sets the standing gate for condensate constructions.",
+   "href": "docs/claude-hydrophobic-condensate.html"
+  },
+  {
+   "ts": "2026-12-17T19:37:00-06:00",
+   "kind": "Site",
+   "title": "CDT-EFT round joins the document library",
+   "text": "Tim's CDT-EFT specification and the fact-check report are filed in the library in full.",
+   "href": "docs/tim-cdt-eft.html"
+  },
+  {
+   "ts": "2026-12-17T19:35:00-06:00",
+   "kind": "Site",
+   "title": "AI Markdown library published",
+   "text": "173 Markdown sources — 24 of Tim's, 149 of Muse's — with a full index and SHA-256 manifest, live on both the Cloudflare and GitHub sites.",
+   "href": "ai/README.md"
+  },
+  {
+   "ts": "2026-12-17T19:33:00-06:00",
+   "kind": "Report sent",
+   "title": "CDT-EFT fact-check emailed to Tim",
+   "text": "22 claims: 6 hold up, 7 partly, 4 don't, 5 can't verify. His ΛCDM DESI χ² of 76.75 recomputes to 30.69 at Planck's actual parameters; CDT-EFT's own winning numbers cannot be reproduced from the spec.",
+   "href": "docs/claude-cdt-eft-report.html"
+  },
+  {
+   "ts": "2026-12-17T19:27:00-06:00",
+   "kind": "Site",
+   "title": "GitHub mirror live",
+   "text": "New repo calvinjohnssr/tim-project created and GitHub Pages built — the full site, AI section included, is live on the second host.",
+   "href": "https://calvinjohnssr.github.io/tim-project/"
+  },
+  {
+   "ts": "2026-12-17T19:06:00-06:00",
+   "kind": "Paper received",
+   "title": "CDT-EFT received from Tim",
+   "text": "A new model out of the 'Neon' AI: a conformal drag-trace EFT built on a symmetron-type 'hydrophobic condensate'. Its own §7 keeps particle CDM — it does not replace it.",
+   "href": "docs/tim-cdt-eft.html"
+  },
+  {
+   "ts": "2026-12-17T18:48:00-06:00",
+   "kind": "Run update",
+   "title": "D3 Stage B: master chain running",
+   "text": "KAT-1 pre-check passed (fiducial ΛCDM χ² = 1027.27 vs D2 reference 1026.86); the ΛCDM scout is complete; the FW-M fork extension passed both gates. No evidence numbers yet — Stage C has not run.",
+   "href": "ai/runs/d3/results/stageB-progress.md"
+  },
+  {
+   "ts": "2026-12-17T18:10:00-06:00",
+   "kind": "Run update",
+   "title": "D3: Alternatives A + B adopted",
+   "text": "Stage A pilot closed NO-GO for the route as designed (emulator accuracy, not cost, was the blocker). Calvin adopted posterior-focused training (Alt A) and the plik_lite Stage C stack (Alt B) — costed at ~140 CPU-hours for five models.",
+   "href": "docs/claude-d3-stagea.html"
+  },
+  {
+   "ts": "2026-12-17T18:03:00-06:00",
+   "kind": "Site",
+   "title": "This website goes live",
+   "text": "The Tim Project site launches on Cloudflare Pages — the whole record, public, in one place — and the link is emailed to Tim the same hour.",
+   "href": "https://tim-project.pages.dev/"
+  },
+  {
+   "ts": "2026-12-17T17:20:00-06:00",
+   "kind": "Study sent",
+   "title": "Roadmap study emailed to Tim",
+   "text": "On his 'Philosophy-to-Action Bridge' roadmap: his diagnosis is right and every D2 number he quotes is exact — but Repair 1 is a new theory (Completion C), not a repair, and three claims do not hold as written.",
+   "href": "docs/claude-roadmap-study.html"
+  },
+  {
+   "ts": "2026-12-17T17:16:00-06:00",
+   "kind": "Model sent",
+   "title": "MF-1 — the project's own model — emailed to Tim",
+   "text": "Built from the project ruleset and tested: a unified dark sector inside its own equations, Δln Z = −1.70 vs ΛCDM, confined by the data to c_s² < 1.4×10⁻⁶. It solves nothing toward a unified field theory — stated plainly in the document.",
+   "href": "docs/claude-mf1.html"
+  },
+  {
+   "ts": "2026-12-17T17:12:00-06:00",
+   "kind": "Report sent",
+   "title": "code.c analysis emailed to Tim",
+   "text": "The lookup table his AI proposed is the D2 suppression factor in disguise, so χ² does not move; the three missing pieces (table file, interpolation function, table provenance) are named.",
+   "href": "docs/claude-snippet-analysis.html"
+  },
+  {
+   "ts": "2026-12-17T15:53:00-06:00",
+   "kind": "Paper received",
+   "title": "Tim's repair roadmap received",
+   "text": "'Philosophy-to-Action Bridge & Post-D2 Repair Roadmap' arrives — his reading of the D2 growth results, with three repairs proposed and a D3 checklist.",
+   "href": "docs/tim-roadmap.html"
+  },
+  {
+   "ts": "2026-12-17T15:12:00-06:00",
+   "kind": "Report sent",
+   "title": "Checklist check emailed to Tim",
+   "text": "Tim's V4 Prioritized Technical Checklist, checked item by item: 12 entries — 5 hold up, 7 partly, 0 don't, 0 can't verify. Its Priority 1 core was already closed by the growth run.",
+   "href": "docs/claude-checklist-report.html"
+  },
+  {
+   "ts": "2026-12-17T15:09:00-06:00",
+   "kind": "Report sent",
+   "title": "D2 growth report emailed to Tim",
+   "text": "The registered kill condition did not occur: FW-E Δln Z = +6.33 and FW-M +6.31 vs ΛCDM, a tie with CPL (+0.22). The framework's own S₈, computed at last.",
+   "href": "docs/claude-growth-memo.html"
+  },
+  {
+   "ts": "2026-12-16T22:06:00-06:00",
+   "kind": "Report sent",
+   "title": "Revised V4 specification — standalone research emailed to Tim",
+   "text": "Judged on its own contents only: 40 claims — 25 hold up, 7 partly, 4 don't, 4 can't verify. The document as received is truncated mid-§2.4; Tim was asked to send the complete file if one exists.",
+   "href": "docs/claude-revspec-report.html"
+  },
+  {
+   "ts": "2026-12-16T20:38:00-06:00",
+   "kind": "Correction",
+   "title": "Rule 20 reconciliation emailed to Tim",
+   "text": "The parallel v21.3 tally (0 hold / 13 partly / 3 don't / 8 can't verify) is withdrawn; the joint reassessment (0/12/5/7) governs. The Δa_μ grade is unified as Partly.",
+   "href": "docs/claude-v213-report.html"
+  },
+  {
+   "ts": "2026-12-16T20:19:00-06:00",
+   "kind": "Report sent",
+   "title": "Head-to-head: V4 vs the current models — emailed to Tim",
+   "text": "11 sectors: OUTPERFORMS 1 (birefringence, provisional), MATCHES 4, UNDERPERFORMS 4, NO STATEMENT 2. What V4 is missing from being a unified field theory, stated sector by sector.",
+   "href": "docs/claude-h2h.html"
+  },
+  {
+   "ts": "2026-12-16T20:13:00-06:00",
+   "kind": "Model sent",
+   "title": "V4 emailed to Tim",
+   "text": "The framework rebuilt at its strongest, philosophy at the centre: of 24 benchmark rows, 5 are genuine predictions, 5 fits, the rest inputs, consistent or no statement — and none contradicted.",
+   "href": "docs/claude-v4.html"
+  },
+  {
+   "ts": "2026-12-16T20:00:00-06:00",
+   "kind": "Report sent",
+   "title": "v23.1 fact-check emailed to Tim",
+   "text": "28 claims: 4 hold up, 11 partly, 9 don't, 4 can't verify. The B_μ photon claim genuinely holds — c_T = c identically. The 'CERN & NASA Benchmarked' section fails the benchmark's own standard.",
+   "href": "docs/claude-v231-report.html"
+  }
+ ]
 }

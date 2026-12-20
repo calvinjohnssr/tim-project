@@ -181,6 +181,18 @@ ChatGPT proposed ten numbered design requirements for the remaining sprint round
 
 *Cross-walk filed Dec 19, 2026 (coordination round 3, QUEUE item 18). CG-DT01…CG-DT10 remain ChatGPT's numbering in their record; D-T numbering here is unaffected — no renumbering on either side.*
 
+### D-T12 — Discriminating-predictions view: classification gaps (backlog proposal, from ChatGPT Round 5 §13)
+- Status: PROPOSED (backlog — no round assigned; minor approval class, as D-T11)
+- Source: the round-5 check of the shipped D-T11 view in `explore.html` against the six-way distinction ChatGPT recommended in its Round 5 §13 (derived predictions / imposed phenomenological parameters / unresolved mathematical obligations / illustrative calculations / actual observational tests / independently reproduced results). The view's current classes are: shared / distinctive-untested / testable / confirmed-scored / independently-reproduced (empty, shown deliberately) / falsified-superseded.
+- **Gaps identified (Dec 19, 2026):**
+  1. **CG-PRED-001..003 are absent from the view** — the registered proposed predictions (μ/Σ derivation; environmental-cutoff transition; coupled birefringence) do not appear in any class.
+  2. **No derived-vs-imposed axis** — the view does not distinguish a prediction *derived* from a model's action from a numerical target *imposed* as a phenomenological parameter (the distinction the v4.1 audit applied to μ₀ = 0.0488).
+  3. **No unresolved-obligations class** — registered items whose blocker is a missing definition or derivation (CG-PHYS-001's covariant `g_N`; CG-PHYS-003's `T_c`) have no home in the view.
+  4. **No illustrative-calculations class** — verified arithmetic that is not an observational test (the F_SF table; the r_crit ladder) is not represented, and must never be rendered as if it were a test result.
+  5. **Testable vs actually-tested not separated** — the single "testable" class covers both predictions that merely *could* be scored and those that *have been* scored against data.
+- Scope of the fix when taken up: extend the view's generator (`site-tools/sprint_gen.py`) to carry the additional classes/axis from the prediction register, with each entry's class following its register entry (disputes are register corrections, not page edits — the D-T11 rule). No data is invented; classes with no members render empty and shown, as the reproduced class does now.
+- Filed: coordination round 5 (QUEUE item 21). ChatGPT's §13 recommendation is adopted as the gap list; implementation is backlog, not scheduled.
+
 ---
 
 ## Rounds 2–6 — EXECUTION RECORDS (Dec 19, 2026)
