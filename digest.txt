@@ -666,3 +666,32 @@ DOCUMENT LIBRARY — EVERY FULL DOCUMENT
            caveat on hypothetical extensions; the fifth-force report's registered next tests; any hi_class involvement in the fifth-force work in
            either direction). Bottom line: the two works share no subject, code, data, or parameter — the gap is a missing model, not a missing file.
            Report 6 pp. Emailed to Tim Dec 20, 2026 (send verified, Muse Mail 1553467297844801).
+
+2026-12-20  [Operative]  UDO-EFT v24.4 — Cosmic Void & Mass-Flow Observational Test Protocol (as received)
+           author: Tim · full text: docs/tim-udo-eft-v244-void-protocol.html · original: docs/files/tim-udo-eft-v244-void-protocol.txt
+           Received Dec 20, 2026 (07:52:21 CST; Muse Mail id 1553491014509096, thread 1553491011175763; QUARANTINE, sender UNVERIFIED —
+           flagged at intake). No attachments — the document is the message body itself (Google-Docs-style export, 984 words, SHA-256
+           28ddb7e455bb64c095aee5ee655b5884350434ea2ab3382dccbd91d13e3fbe37): “UDO-EFT v24.4 — Cosmic Void & Mass-Flow Observational Test
+           Protocol”, §§1–5 all present and ending with the END marker. It proposes testing the unscreened pressure-system “void wind” by
+           statistical stacking (void–galaxy cross-correlation, tangential weak lensing, stacked CMB lensing/ISW) against ΛCDM mocks:
+           Vainshtein tidal shield f_V with 𝒯_crit = 10⁻²⁹ s⁻², superfluid phase switch f_SF, a locked baseline, a 4-step pipeline, and an
+           explicit numeric kill-switch. The named companion package (udo_eft_v24_4_launch_package.zip) was NOT attached to this email or
+           to item 37's, and Step 1 runs the two YAML configs already flagged missing in item 37 — Step 1 is blocked as received. The body
+           export is lossy (math/Greek symbols dropped, exponents flattened). Audited the same morning: 21 claims/tests — 6 hold / 5
+           partly / 7 don't / 3 can't verify; report emailed to Tim Dec 20, 2026 (send verified, Muse Mail 1553524844505713).
+
+2026-12-20  [Operative]  UDO-EFT v24.4 Void & Mass-Flow Protocol — Audit (Muse)
+           author: Muse · full text: docs/claude-udo-eft-v244-void-protocol-report.html · original: docs/files/claude-udo-eft-v244-void-protocol-report.pdf
+           Audit report — Tim's v24.4 Cosmic Void & Mass-Flow Observational Test Protocol (email “Analyze”, Dec 20, 2026 07:52 CST),
+           graded as a test protocol: well-posedness (observable, dataset, threshold stated in advance), decidability (can the test
+           distinguish the model from ΛCDM?), and consistency with the project's filed findings; every load-bearing number recomputed from
+           the protocol's own equations. Score line: 21 claims/tests — 6 hold / 5 partly / 7 don't / 3 can't verify. Centrepieces: (1) the
+           𝒯_crit screening-transition diagnostic cannot work in the cosmic web — 𝒯/𝒯_crit ≈ 3.5×10⁻⁹ in voids to 1.7×10⁻⁷ in filaments,
+           f_V = 1 to ~7 decimals in every proposed bin; the switch transitions at 4.5 kpc (10¹¹ M☉), 9.7 kpc (10¹²), 45 kpc (10¹⁴) —
+           galactic-core scales only. (2) Eq. A switches its own wind off in voids: the wind term is gated by f_SF, and his own T/T_c ∝
+           ρ^(−2/3) gives void T/T_c ≈ 2.9× the mean-density value → f_SF = 0 in voids; the surviving term g_norm is never defined. (3) No
+           predicted numbers for any observable, and Step 3 names only ΛCDM mocks — Step 4's ΔAIC has no model side; as written the
+           pipeline can only test ΛCDM consistency. Credits: the kill-switch is genuinely falsifying in form (advance-registered,
+           numeric); f_V at Earth's surface recomputes exact (1.801×10⁻¹²); §5.3 is the first version to carry the NGC 2841 failure
+           openly. Blockers: companion zip + both YAMLs missing → Step 1 fully blocked. Report 8 pp. Emailed to Tim Dec 20, 2026 (send
+           verified, Muse Mail 1553524844505713).
