@@ -1183,8 +1183,8 @@
    "status_label": "Operative",
    "description": "The website design register: the site's history as built, the six-round development sprint, and numbered design proposals D-T01…D-T10 (each with its filed data source or a BLOCKED-ON-DATA mark). Major redesigns require Calvin's approval. Filed Dec 19, 2026.",
    "source": "registers/design-change-register.md",
-   "bytes": 32667,
-   "sha256": "c47dc86e63085883290d307b56e352aee7ad0983b9ae74f0b56e0d14c6af0797"
+   "bytes": 36827,
+   "sha256": "d6cc4d2f6aff5a4caf37d18217553368032861c48f2f889a29d05a71fc764579"
   },
   {
    "path": "registers/methodology-register.md",
