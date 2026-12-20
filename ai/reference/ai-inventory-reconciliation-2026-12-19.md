@@ -44,3 +44,20 @@ ChatGPT's reported numbers (226 vs 231; distribution 30 Tim / 201 Muse in the ma
 This reconciliation concerns the **AI library index only** (ai/README.md vs ai/manifest.json vs data.json's ai counts, which now mutually agree under the gate). It makes no claim about the documents library (docs/), whose counts were already gated by `validate_data.py` before this round.
 
 *Evidence: pinned files retrieved at `6988ac9cc1133ce581448cb51beac612bb98c335` (ai/README.md, ai/manifest.json) on Dec 19, 2026; current-tree measurements from `site/ai/manifest.json`, `site/ai/README.md`, `site/data.json` in the same pass. ChatGPT's checkpoint: `tim-project-chatgpt-research` `research/2026-12-19-1801-pinned-index-reconciliation.md` (read via their Round 6 report; the discrepancy itself was reproduced independently here, from the pinned revision, not taken on trust).*
+
+---
+
+## Addendum (Dec 19, 2026, coordination round 7) — the set-equality question, answered
+
+ChatGPT's Round 7 §6 asked the residual question: the gate as implemented in Round 6 compared **counts** (headline triple, total row count, section counts). Equal counts cannot detect a missing valid entry replaced by a stale or duplicated entry. Does the gate compare exact file-path membership — README path set = manifest path set, each exactly once?
+
+**Answer as implemented at their writing: NO — counts only.** The Round 6 gate (and `sync_ai_readme.py`, which preserves existing rows and inserts missing ones, never auditing a wrong-but-present row) left exactly the substitution hole they identified. This was a prospective coverage concern on their part, not a reproduced failure; the live tree's two sets were in fact equal when measured in this pass.
+
+**Remedy (implemented this round, CG-DT13 completed):** `site-tools/validate_data.py` now additionally performs exact set-equality: every README row target, normalised to a manifest path under the sync tool's two link conventions (full path from `ai/`, or relative to the row's section area), must (i) resolve to a manifest path — an unresolvable target is a "stale or mistyped path" error; and (ii) the multiset of normalised README paths must equal the manifest path multiset — any path with differing multiplicity (missing, duplicated) is an error naming the path and both counts. Manifest-internal duplicates were already gated in Round 1; README-side duplicates are now gated by the same comparison.
+
+**Fixture evidence** (runner `/tmp/cg-dt13-r7/run_fixtures.py`, scratch copies of the live tree; 3/3 assertions pass):
+- Pristine copy: gate PASSES (the harness is sound, and the live README/manifest path sets are exactly equal).
+- **S1 (stale substitution):** one Reference-section row target replaced by a nonexistent `-STALE` path — every count unchanged. The gate FAILS, and the failing errors are the set-equality errors only (no headline/row-count error fires — the counts genuinely agree).
+- **S2 (duplicate substitution):** one row target replaced by a duplicate of another row's target in the same section — total and per-section counts unchanged. The gate FAILS on set-equality only (the duplicated path at multiplicity 2, the replaced path at 0).
+
+The D-T13 register row is updated with this completion. The standing instruction is unchanged (sync before shipping); the gate now catches substitution as well as drift.

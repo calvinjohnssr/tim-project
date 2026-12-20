@@ -56,7 +56,21 @@ by reference/comms-protocol.md:
     message present in the tree is an error -- the reference itself
     would disclose the private message's existence and identity on a
     public surface (Amendment 3 / Policy B interplay); depends_on
-    cycles are errors (a cyclic dependency can never be acted on).
+    cycles are errors (a cyclic dependency can never be acted on);
+  * acknowledgment-state cross-check (CG-COMMS-006 boundary F4 remedy,
+    Dec 19, 2026): recorded manifest state must not contradict valid
+    message evidence. An ack is the recipient's terminal receipt
+    notice (protocol section 6): it evidences RECEIVED / HASH-VERIFIED
+    / ACKNOWLEDGED for its target -- never PROCESSED, which is
+    evidenced only by the recipient-owned processed ledger. A valid
+    (seal-verifying, non-private) ack or completion whose target
+    resolves exactly or unambiguously, found in the tree while the
+    manifest still records that target "posted" (or, for an ack,
+    acked_by_recipient not true), is an ERROR naming both. A
+    hash-invalid ack, a private ack, and an ambiguous bare reference
+    (CG-COMMS-005) are never evidence: they trigger no finding and
+    no recovery. Rebuild applies the same evidence rules when it
+    derives status, and never derives processed from an ack.
 
 Usage:
     python3 validate_comms.py [--root PATH] [--rebuild-manifest] [--quiet]
@@ -794,6 +808,107 @@ def check_manifest(root, messages):
                         err(f"ledger.json: processed identity {item} is not an inbound message -- the ledger records messages this keeper received and acted on")
 
 
+def check_ack_state(root, messages):
+    """Acknowledgment-state cross-check (CG-COMMS-006 boundary F4
+    remedy, implemented Dec 19, 2026 in coordination round 7, to the
+    state discipline of ChatGPT's Round 7 section 5).
+
+    The gap (TEST-RECORD section 19): an ack could exist in the tree
+    while the manifest and ledger held an earlier, internally
+    consistent unacknowledged state for its target -- validation
+    passed, because no check compared message evidence against
+    recorded state, and rebuild attributes status only under its own
+    rules.
+
+    Protocol ack semantics (section 6): an ack is the recipient's
+    terminal receipt notice for one message. It evidences exactly
+    three states for its target -- RECEIVED, HASH-VERIFIED,
+    ACKNOWLEDGED. It does NOT evidence substantive processing:
+    "processed" is a separate state, evidenced only by the
+    recipient-owned processed ledger (protocol section 6: a ledgered
+    composite ID is never processed twice), and neither this check
+    nor rebuild may promote processed from an ack. The lifecycle
+    states stay distinct -- received / hash-verified / acknowledged /
+    in-progress / completed / completion-filed / processed are
+    separate facts. Recorded state may be REJECTED for contradicting
+    evidence; it is never PROMOTED beyond what the evidence supports
+    (this check mutates nothing).
+
+    Evidence rules -- an ack or completion counts as evidence only if:
+      * its own seal recomputes (a hash-invalid ack triggers NO
+        recovery and NO contradiction finding);
+      * it is not classified private (a private ack present in this
+        tree already fails the Amendment 3 placement check; private
+        correspondence never moves public recorded state);
+      * its target reference resolves EXACTLY (sender-qualified) or
+        UNAMBIGUOUSLY (a bare ID held by only one sender). A bare
+        reference to a twin-held ID is ambiguous (CG-COMMS-005) and
+        triggers NO recovery and NO contradiction finding -- the
+        session-start manual reconciliation remains the route for
+        the sealed historical cases, by design;
+      * the target is present in this tree and is not itself private.
+
+    Finding: for each evidence target, the manifest entry must not
+    record a state BELOW what the evidence establishes -- a valid
+    ack or completion in the tree with the target still recorded
+    "posted" is a contradiction (error naming both), and ack
+    evidence with acked_by_recipient recorded not-true is likewise
+    a contradiction."""
+    mpath = root / "manifest.json"
+    if not mpath.is_file():
+        return  # check_manifest already reported the missing manifest
+    manifest = load_json(mpath, "manifest.json (ack-state cross-check)")
+    if not isinstance(manifest, dict) or not isinstance(manifest.get("messages"), list):
+        return  # a malformed manifest is check_manifest's finding
+    entries = {}
+    for e in manifest["messages"]:
+        if isinstance(e, dict) and e.get("sender") in SENDERS and isinstance(e.get("id"), str):
+            entries[(e["sender"], e["id"])] = e
+    # Valid evidence requires a verifying seal -- recompute exactly as
+    # check_conflicts pass 1 does.
+    failed_hash_keys = set()
+    for key, (msg, _rel) in messages.items():
+        stored = msg.get("sha256")
+        if isinstance(stored, str) and HASH_RE.match(stored):
+            try:
+                if canonical_hash(msg) != stored:
+                    failed_hash_keys.add(key)
+            except (ValueError, UnicodeEncodeError):
+                failed_hash_keys.add(key)
+    for key, (msg, rel) in sorted(messages.items()):
+        if msg.get("type") not in ("ack", "completion"):
+            continue
+        if key in failed_hash_keys:
+            continue  # a hash-invalid ack triggers no recovery
+        if msg.get("publication") == "private":
+            continue  # private correspondence never moves public state
+        targets = set(msg.get("depends_on") or [])
+        targets |= {r["value"] for r in msg.get("references", [])
+                    if r.get("kind") == "message"}
+        for t in sorted(targets):
+            resolved, ambiguous = resolve_reference_checked(messages, msg, t)
+            if resolved is None or ambiguous:
+                continue  # dangling (warned elsewhere) or ambiguous
+                # (CG-COMMS-005: never guessed, never recovered from)
+            if messages[resolved][0].get("publication") == "private":
+                continue
+            entry = entries.get(resolved)
+            if entry is None:
+                continue  # check_manifest reports the missing entry
+            if entry.get("status") == "posted":
+                err(f"{rel}: {msg['type']} {composite(*key)} is in the tree referencing "
+                    f"{composite(*resolved)}, but manifest.json records that target as "
+                    "'posted' -- recorded state contradicts valid message evidence "
+                    "(CG-COMMS-006 F4 ack-existence cross-check; advance the state by "
+                    "reconciliation or --rebuild-manifest, which derives "
+                    "acknowledged/completed from exactly this evidence -- and never "
+                    "derives processed from an ack)")
+            if msg.get("type") == "ack" and entry.get("acked_by_recipient") is not True:
+                err(f"{rel}: ack {composite(*key)} acknowledges {composite(*resolved)}, "
+                    "but manifest.json records acked_by_recipient as not true for that "
+                    "target (CG-COMMS-006 F4 ack-existence cross-check)")
+
+
 def rebuild_manifest(root, messages):
     """Protocol section 11 recovery: regenerate manifest.json from files.
 
@@ -801,10 +916,34 @@ def rebuild_manifest(root, messages):
     References in messages are bare IDs; they are attributed to a
     composite target with resolve_reference (counterparty preferred),
     so an ack from claude of MSG-2026-0001 marks chatgpt's message --
-    never claude's own same-numbered one."""
+    never claude's own same-numbered one.
+
+    Evidence discipline (CG-COMMS-006 F4 remedy, Dec 19, 2026): status
+    is derived only from VALID referrers -- a referrer whose seal
+    fails, or that is classified private, derives nothing (a
+    hash-invalid ack must not trigger recovery; private correspondence
+    never moves public state), and ambiguous bare references are left
+    unattributed (CG-COMMS-005). "processed" is NEVER derived from an
+    ack or completion: it is preserved from the prior manifest /
+    ledger only, because an ack evidences receipt, not processing."""
+    # Valid-evidence set for status derivation: exclude referrers
+    # whose seal fails and referrers classified private.
+    invalid_referrers = set()
+    for key, (msg, _rel) in messages.items():
+        stored = msg.get("sha256")
+        bad = False
+        if isinstance(stored, str) and HASH_RE.match(stored):
+            try:
+                bad = canonical_hash(msg) != stored
+            except (ValueError, UnicodeEncodeError):
+                bad = True
+        if bad or msg.get("publication") == "private":
+            invalid_referrers.add(key)
     referenced_by = {}
     ambiguous_refs = []
     for key, (msg, _rel) in messages.items():
+        if key in invalid_referrers:
+            continue
         targets = set(msg.get("depends_on") or [])
         targets |= {r["value"] for r in msg.get("references", []) if r.get("kind") == "message"}
         for t in targets:
@@ -953,6 +1092,7 @@ def main(argv=None):
     check_reference_targets(real)
     check_dependency_cycles(real)
     check_manifest(root, real)
+    check_ack_state(root, real)
 
     if not args.quiet:
         for w in warnings:
