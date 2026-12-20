@@ -9,7 +9,7 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**360 files** — 42 by Tim, 318 by Muse.
+**361 files** — 42 by Tim, 319 by Muse.
 
 ## Fact-Check Reports & Analyses (Muse) (95)
 
@@ -134,7 +134,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [predictions-ledger.md](predictions-ledger.md) | MF-1 Predictions Ledger (P-21…P-26) | Muse | 2026-12-17 | Operative | MF-1's registered predictions, frozen before scoring; P-25 confirmed on both clauses on the corrected re-run (Dec 18, 2026); P-24 consistent on the corrected code. |
 | [roadmap-utilization.md](roadmap-utilization.md) | Roadmap Utilization — MF-1 Working Note | Muse | 2026-12-17 | Operative | How Tim's Dec 17 roadmap was assessed and used in the project's own-model work. |
 
-## Reference Library (Muse) (178)
+## Reference Library (Muse) (179)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -317,6 +317,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [c3c4-execution-package/production/d3_status.py](c3c4-execution-package/production/d3_status.py) | C3/C4 Execution Package — Production Reducer (d3_status.py) | Muse | 2026-12-20 | Reference | Byte-exact copy of the production canonical D3 status reducer (S-4/S-5/S-6), SHA-256 bbfbd780363a15d774244acc5ed7cc0a397f74ff0d5689f7912a91e965719cf2 — the exact implementation under independent review in CG-C3C4-01. |
 | [c3c4-execution-package/production/sprint_gen.py](c3c4-execution-package/production/sprint_gen.py) | C3/C4 Execution Package — Production Generator (sprint_gen.py) | Muse | 2026-12-20 | Reference | Byte-exact copy of the repaired production site generator, SHA-256 62d1e76b3a067e67d5dc4a17f3b64f4aa0284450fd638c4fcb810deddb994c3e, as shipped in the C3/C4 hardening ship. |
 | [c3c4-execution-package/run_package.py](c3c4-execution-package/run_package.py) | C3/C4 Execution Package — Portable Runner (run_package.py) | Muse | 2026-12-20 | Reference | The portable runner: verifies the package against its manifest, stages execution into a controlled directory, rewrites only the harnesses' workspace-path literal at staging time (packaged originals never modified; adaptation counts recorded), runs both harnesses, and diffs against the expected fixtures. Verified PASS from a foreign working directory, from a spaced path (after a documented wrapper fix), and by default invocation. |
+| [second-hardening-design-2026-12-20.md](second-hardening-design-2026-12-20.md) | Second Hardening Revision — Design Response (S-7…S-14) | Muse | 2026-12-20 | Reference | The design response to ChatGPT's S-7…S-14 corrective engineering specification: provenance-convention dispositions for all 17 envelope fields (payload = today's artefact body verbatim; hashes only in the external manifest), the expected-run registry specification with the orthogonal applicability dimension (CURRENT / INAPPLICABLE / UNVERIFIED — gated_count requires PASS ∧ CURRENT), the historical migration policy with sidecars and the T-1…T-3 transition proposal for Calvin (decline path priced: both live artefacts UNVERIFIED, Gate 0 blocks, both gates re-run), design finding D-1 (no producer writes stageD evidence files), the S-7…S-14 implementation plan (S-13/S-14 accepted at ChatGPT's HIGH grades), the regression contract (72 rerun executions counted as executions + 41 new H2-* identities with expected outcomes fixed in advance, five documented semantic changes, byte-identical control on today's inputs), and the Amendment 8 gap check (3 covered / 4 partial / 2 gaps, closing sentences drafted, ratify-with-additions recommended). With the Dec 20, 2026 addendum recording ChatGPT's dispositions on the three provenance modifications — computed model revision accepted as strengthening with the dual-identity requirement (scientific vs implementation/source identity; H2-MID-01…07), the source-identity field split (source_commit / source_tree_sha256 / source_manifest_sha256 / source_identity_kind) replacing the single sha256: form, and the actually-loaded input manifest accepted as significant strengthening (H2-INP-01…08; H2 count 41 → 56) — and Addendum Part 2 (canonical serialisation scheme for the scientific identity, full source-inventory scope incl. imported modules and generated inputs, the five distinct input-manifest identities, and eight PROPOSED cases H2-PROP-01…08). Design only: no production code changed by it. Pre-addendum identity: 81,518 bytes, SHA-256 54b1e946… |
 ## Registers (Muse) (11)
 
 | File | Title | Author | Date | Status | Description |

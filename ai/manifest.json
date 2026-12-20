@@ -8,13 +8,13 @@
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 360,
+  "total": 361,
   "tim": 42,
-  "Muse": 318,
+  "Muse": 319,
   "by_area": {
    "comms": 2,
    "models": 17,
-   "reference": 178,
+   "reference": 179,
    "registers": 11,
    "reports": 95,
    "runs": 15,
@@ -2099,6 +2099,18 @@
    "sha256": "cdfbcc1ea955e09fae2001b7317c5f94ab547d12b15eeae764162708d6db1cdb"
   },
   {
+   "path": "reference/second-hardening-design-2026-12-20.md",
+   "title": "Second Hardening Revision — Design Response (S-7…S-14)",
+   "author": "Muse",
+   "date": "2026-12-20",
+   "status": "reference",
+   "status_label": "Reference",
+   "description": "The design response to ChatGPT's S-7…S-14 corrective engineering specification: provenance-convention dispositions for all 17 envelope fields (payload = today's artefact body verbatim; hashes only in the external manifest), the expected-run registry specification with the orthogonal applicability dimension (CURRENT / INAPPLICABLE / UNVERIFIED — gated_count requires PASS ∧ CURRENT), the historical migration policy with sidecars and the T-1…T-3 transition proposal for Calvin (decline path priced: both live artefacts UNVERIFIED, Gate 0 blocks, both gates re-run), design finding D-1 (no producer writes stageD evidence files), the S-7…S-14 implementation plan (S-13/S-14 accepted at ChatGPT's HIGH grades), the regression contract (72 rerun executions counted as executions + 41 new H2-* identities with expected outcomes fixed in advance, five documented semantic changes, byte-identical control on today's inputs), and the Amendment 8 gap check (3 covered / 4 partial / 2 gaps, closing sentences drafted, ratify-with-additions recommended). With the Dec 20, 2026 addendum recording ChatGPT's dispositions on the three provenance modifications — computed model revision accepted as strengthening with the dual-identity requirement (scientific vs implementation/source identity; H2-MID-01…07), the source-identity field split (source_commit / source_tree_sha256 / source_manifest_sha256 / source_identity_kind) replacing the single sha256: form, and the actually-loaded input manifest accepted as significant strengthening (H2-INP-01…08; H2 count 41 → 56) — and Addendum Part 2 (canonical serialisation scheme for the scientific identity, full source-inventory scope incl. imported modules and generated inputs, the five distinct input-manifest identities, and eight PROPOSED cases H2-PROP-01…08). Design only: no production code changed by it. Pre-addendum identity: 81,518 bytes, SHA-256 54b1e946…",
+   "source": "tim-project/reference/second-hardening-design-2026-12-20.md",
+   "bytes": 102525,
+   "sha256": "e6ce7cc1c23d3d903999999cc46393c83c961d64d84b649dd44f3edffb7ddd8c"
+  },
+  {
    "path": "reference/signed-release-manifests-note.md",
    "title": "Signed Release Manifests — research note",
    "author": "Muse",
@@ -2429,10 +2441,10 @@
    "date": "2026-12-20",
    "status": "operative",
    "status_label": "Operative",
-   "description": "The consolidated corrections record: Muse's C-01…C-14 and O-1…O-9, Tim's nine v19.5 fixes and H-1…H-17, cross-walk C1/C2/C3, the P3 sigma_8 correction, the medium.py / P-25 correction, the two formal Rule 20 correction packages delivered to Tim, and §G site-record corrections S-1…S-6 (Dec 20, 2026) plus S-7…S-14 — the eight OPEN adversarial findings from the CG-C3C4-01 execution-package self-review (duplicate JSON keys, revision/provenance, staleness, hash/parse race, checkpoint disappearance/directory, non-atomic record write, snapshot divergence), entered Dec 20, 2026 as findings for a future separately identified repair revision. Extracted Dec 19, 2026; mirror synced Dec 20, 2026.",
+   "description": "The consolidated corrections record: Muse's C-01…C-14 and O-1…O-9, Tim's nine v19.5 fixes and H-1…H-17, cross-walk C1/C2/C3, the P3 sigma_8 correction, the medium.py / P-25 correction, the two formal Rule 20 correction packages delivered to Tim, and §G site-record corrections S-1…S-6 (Dec 20, 2026) plus S-7…S-14 — the eight OPEN adversarial findings from the CG-C3C4-01 execution-package self-review (duplicate JSON keys, revision/provenance, staleness, hash/parse race, checkpoint disappearance/directory, non-atomic record write, snapshot divergence), entered Dec 20, 2026 as findings for a future separately identified repair revision — plus S-15/S-16, the dated severity-reconciliation entries (Dec 20, 2026) recording the accepted HIGH grades for S-13 and S-14 per ChatGPT's independent assessment and the second-hardening design §4.0, with the original publisher grades (minor / low) preserved untouched in the S-13/S-14 entries and the explicit statement that neither classification implies current live scientific evidence was corrupted (§G now 16 entries; register total 70). Extracted Dec 19, 2026; mirror synced Dec 20, 2026.",
    "source": "registers/corrections-register.md",
-   "bytes": 38665,
-   "sha256": "3679649f97c4f1ca19ad09e28106308e13841c072e8da8b3b9f5da099527c318"
+   "bytes": 44201,
+   "sha256": "aae40396dec541d3c933f7eeb4ebc9b5031f6d23725f434b8a7655514cd43c33"
   },
   {
    "path": "registers/decision-history.md",
