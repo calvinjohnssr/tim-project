@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UDO-EFT v23.4 — Full Abstract &amp; Boltzmann-Verified Technical Summary (as received) — Tim Project Documents</title>
+<meta name="description" content="Received Dec 19, 2026 with Tim&#x27;s email &#x27;Work on missing parameters&#x27; (18:40 CST); text 10,207 B, complete. &#x27;UDO-EFT v23.4 — Full Abstract &amp; Boltzmann-Verified Technical Summary&#x27;: the thawing branch, the +2% early electron-mass (m_e) profile, birefringence and CAST arithmetic, and the hi_class-only outputs. Audited as one round with the v23.2 verification report the same day (see Muse&#x27;s report).">
+<meta property="og:title" content="UDO-EFT v23.4 — Full Abstract &amp; Boltzmann-Verified Technical Summary (as received) — Tim Project Documents">
+<meta property="og:description" content="Received Dec 19, 2026 with Tim&#x27;s email &#x27;Work on missing parameters&#x27; (18:40 CST); text 10,207 B, complete. &#x27;UDO-EFT v23.4 — Full Abstract &amp; Boltzmann-Verified Technical Summary&#x27;: the thawing branch, the +2% early electron-mass (m_e) profile, birefringence and CAST arithmetic, and the hi_class-only outputs. Audited as one round with the v23.2 verification report the same day (see Muse&#x27;s report).">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<!-- TP-NAV:BEGIN -->
+<nav class="tp-nav" aria-label="Site"><div class="tp-wrap"><span class="tp-brand">The Tim Project</span><a href="../index.html">Home</a><a href="../dashboard.html">Dashboard</a><a href="../search.html">Search</a><a href="../explore.html">Explore</a><a href="../journey.html">Journey</a><a href="../models.html">Models</a><a href="../reproduce.html">Reproduce</a><a href="../glossary.html">Glossary</a><a href="../docs.html" class="active" aria-current="page">Documents</a><a href="../ai.html">AI library</a><a href="../code/README.md">Code space</a><a href="../digest.txt">Digest</a></div></nav>
+<style>
+.tp-nav{background:#0e1626;border-bottom:1px solid #263453;padding:.45rem 1rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.92rem}
+.tp-nav .tp-wrap{max-width:880px;margin:0 auto;display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center}
+.tp-nav a{color:#9dacc9;text-decoration:none;padding:.15rem .55rem;border:1px solid transparent;border-radius:999px}
+.tp-nav a:hover{color:#eaf0fa;border-color:#263453}
+.tp-nav a.active{color:#eaf0fa;border-color:#63b9de}
+.tp-nav .tp-brand{color:#eaf0fa;font-weight:600;margin-right:.4rem}
+.tp-foot{background:#0e1626;border-top:1px solid #263453;color:#9dacc9;padding:1.1rem 1rem 1.4rem;margin-top:2.5rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9rem;line-height:1.55}
+.tp-foot .tp-wrap{max-width:880px;margin:0 auto}
+.tp-foot a{color:#63b9de;text-decoration:none}
+.tp-foot p{margin:.3rem 0}
+</style>
+<!-- TP-NAV:END -->
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/tim-v234-summary.txt">Download the original file (TXT)</a></p>
+<p><span class="badge">Operative</span><span class="meta">Received Dec 19, 2026 with Tim&#x27;s email &#x27;Work on missing parameters&#x27; (18:40 CST); text 10,207 B, complete. &#x27;UDO-EFT v23.4 — Full Abstract &amp; Boltzmann-Verified Technical Summary&#x27;: the thawing branch, the +2% early electron-mass (m_e) profile, birefringence and CAST arithmetic, and the hi_class-only outputs. Audited as one round with the v23.2 verification report the same day (see Muse&#x27;s report).</span></p>
+<hr>
+<pre>========================================================================
+UDO-EFT v23.4 — FULL ABSTRACT &amp; BOLTZMANN-VERIFIED TECHNICAL SUMMARY
+========================================================================
+Author: Timothy Reynolds
+Date:   December 19, 2026
+Status: Boltzmann-Verified Dark-Sector Baseline (hi_class v3.4.0.1)
+        + Early Optical-Clock Shift (me = 1.02) &amp; Cosmic Birefringence
+
+========================================================================
+ABSTRACT
+========================================================================
+We present the Boltzmann-verified baseline of the Unimodular Disformal
+Optical-Metric Effective Field Theory (UDO-EFT v23.4), an alternative
+cosmological framework modeling gravity, dark matter, and dark energy
+as a unified complex scalar field Phi = rho * exp(i * psi) acting as an
+invisible vacuum-pressure medium coupled to electromagnetism. The theory
+enforces exact luminal gravitational-wave propagation (c_T = c,
+alpha_T = 0) and exact weak-field gravitational lensing
+(Phi_tilde = Psi_tilde), passing local Solar-System (Cassini PPN),
+Event Horizon Telescope (EHT), binary pulsar, GW170817, Bullet Cluster
+(sigma/m = 1.5e-13 cm^2/g), and laboratory subatomic precision bounds
+(local optical potential phi_tilde ~ -1.39e-15; preferred-frame shift
+~ 6.09e-12).
+
+Direct numerical verification using the hi_class (v3.4.0.1) Einstein-
+Boltzmann solver demonstrates a decisive separation between dark-energy
+branches. A deep phantom-crossing Horndeski branch (BPL-EFT v4.1:
+w0 = -0.838, wa = -0.620) requires braiding x_b &gt;= +0.400 and Planck-
+mass running x_m &gt;= 0 to avoid early-universe gradient instabilities
+(c_s^2 &lt; 0), which unavoidably boosts late-time gravitational growth
+to S8 &gt;= 0.8623 and CMB lensing excess &gt;= +5.87%—ruling out that branch
+at &gt; 3.9 sigma against Planck PR4 and ACT DR6 lensing data.
+
+In contrast, the non-phantom thawing branch of UDO-EFT (w0 = -0.933,
+wa = -0.060, strictly w &gt;= -1; x_k = 1.0, x_b = x_m = x_t = 0.0) clears
+all ghost and gradient stability tests across cosmic history. Without
+early-universe modifications (v23.3), the model locks onto a joint CMB +
+DESI DR2 BAO sweet spot at h = 0.667 (r_s = 147.10 Mpc, S8 = 0.8277,
+PP540 = -0.93%, DESI BAO chi^2 = 19.22).
+
+In v23.4, we introduce a transient +2.0% early-universe atomic/optical
+clock shift (varying_me = 1.02 at recombination, relaxing cleanly to 0%
+before z = 5 to satisfy quasar absorption, Oklo, and atomic-clock
+bounds). Live hi_class verification confirms this shrinks the sound
+horizon to r_s = 144.2 Mpc and lifts the Hubble constant to
+H_0 = 70.1 km/s/Mpc—cutting the Hubble tension in half—while keeping
+high-ell CMB temperature (TT1500 = -0.25%) and CMB lensing
+(PP540 = -0.65%) sub-percent against LCDM, lowering structure growth to
+S8 = 0.8123, and slashing DESI DR2 BAO chi^2 down to 13.86 (outperforming
+both flat LCDM&#x27;s 25.11 and w0waCDM&#x27;s 19.28).
+
+Integrating the verified thawing trajectory from recombination
+(z = 1090) to today yields a total scalar excursion Delta_phi / M_Pl
+= 0.2739. Coupling the phase mode to electromagnetism via a natural
+Chern-Simons term (c_EM = 0.0353) reproduces the joint ACT DR6 + Planck
+PR4 cosmic birefringence angle (beta = 0.277 +/- 0.057 deg) while
+remaining 4.55e9 times below the CAST solar-axion laboratory bound
+(g_phi_gamma = 1.45e-20 GeV^-1). Decomposing Phi into an ultralight
+macro phase mode (m_psi ~ H_0 ~ 10^-33 eV) and a heavy micro radial
+modulus (keV-MeV scale, setting the superfluid healing length
+xi = hbar / (sqrt(2) * m * c_s)) explains why the medium acts as a
+smooth dark-energy/gravity fluid on cosmic scales while remaining
+heavily screened locally.
+
+Finally, a Big Bang origin modeled as a low-entropy pocket inside a
+gravitational tidal bridge between two supermassive parent black
+holes—with early expansion driven by the radial mode rho of Phi—is
+mathematically consistent with the verified CMB quadrupole
+(ell = 2: TT = +0.92%) and 10^-5 isotropy bound for parent masses
+M &gt;= 7.65e18 M_sun at 93.0 Gly separation (or M ~ 2.55e54 M_sun at
+horizon-scale separation D ~ 2 R_s ~ 1.59e33 Gly).
+
+========================================================================
+1. LOCKED PARAMETER SET (UDO-EFT v23.4 — JOINT SWEET SPOT)
+========================================================================
+- Expansion History: w0 = -0.933, wa = -0.060 (non-phantom thawing)
+- Early Clock Shift: varying_me = 1.02 (+2.0% at z ~ 1100; 0% for z &lt; 50)
+- Hubble Parameter:  h = 0.701 (H_0 = 70.1 km/s/Mpc)
+- Matter Density:    omega_b = 0.02282, omega_cdm = 0.1224
+                     Omega_m = 0.2965, Omega_DE = 0.7035
+- Neutrinos:         N_ur = 2.0328, N_ncdm = 1, m_ncdm = 0.06 eV
+- Horndeski Alpha:   x_k = 1.0, x_b = 0.0, x_m = 0.0, x_t = 0.0
+- EM Twist Coupling: c_EM = 0.0353 (g_phi_gamma = 1.45e-20 GeV^-1)
+- Stability:         PASSED (zero ghost/gradient instabilities)
+- Sound Horizon:     r_s(drag) = 144.2 Mpc (LCDM: 147.10 Mpc)
+- Structure Growth:  S8 = 0.8123 (LCDM: 0.8312)
+- CMB Residuals:     TT(1500) = -0.25% | PP(540) = -0.65%
+
+========================================================================
+2. LIVE HI_CLASS EARLY-CLOCK SWEEP (UDO-EFT v23.4 vs. FLAT LCDM)
+========================================================================
+LCDM Baseline: h = 0.674 | S8 = 0.8312 | r_s = 147.10 Mpc
+
+  me  |   h   |  r_s  |   S8   | TT1500 | PP540  | DESI BAO chi2
+------+-------+-------+--------+--------+--------+--------------
+ 1.00 | 0.659 | 147.1 | 0.8356 | +0.06% | -0.23% |     35.79
+ 1.01 | 0.680 | 145.6 | 0.8237 | -0.12% | -0.45% |     12.84
+ 1.02 | 0.701 | 144.2 | 0.8123 | -0.25% | -0.65% |     13.86  [Joint Best]
+ 1.03 | 0.723 | 142.8 | 0.8006 | -0.52% | -0.90% |     37.43
+
+Key Takeaway:
+- me = 1.02 (+2% early atomic tick) cuts the Hubble tension in half
+  (H_0 = 70.1 km/s/Mpc), keeps CMB damping and lensing sub-percent,
+  lowers S8 to 0.8123, and beats both LCDM and w0waCDM on DESI DR2 BAO.
+- Pushing to me = 1.03 (H_0 = 72.3) still keeps the CMB sub-percent,
+  but drags Omega_m down to 0.282 where DESI DR2 BAO pushes back.
+
+========================================================================
+3. HEAD-TO-HEAD BENCHMARK (DESI DR2 BAO + HI_CLASS S8 &amp; LENSING)
+========================================================================
+Model                      |  H_0  | BAO chi2 |   S8   | PP540  | Biref.
+---------------------------+-------+----------+--------+--------+-------
+UDO-EFT v23.4 (me = 1.02)  | 70.1  |  13.86   | 0.8123 | -0.65% | 0.277d
+UDO-EFT v23.3 (me = 1.00)  | 66.7  |  19.22   | 0.8277 | -0.93% | 0.277d
+w0waCDM (DESI+CMB)         | ~66.5 |  19.28   | 0.8250 | -0.50% | 0.000d
+LCDM (Planck baseline)     | 67.4  |  25.11   | 0.8312 |  0.00% | 0.000d
+BPL-EFT v4.1 (x_b = +0.40) | 67.4  |  19.28   | 0.8623 | +5.87% | 0.000d*
+
+*BPL-EFT v4.1 Eliminated: Deep phantom crossing forces x_b &gt;= +0.400
+ and x_m &gt;= 0 for stability, locking in &gt;= +5.87% CMB over-lensing
+ and S8 &gt;= 0.8623 (&gt; 3.9 sigma failure).
+
+========================================================================
+4. COSMIC ELECTROMAGNETIC TWIST (BIREFRINGENCE PREDICTION)
+========================================================================
+- Coupling Term:     L_int = -(1/4) * (c_EM / M_Pl) * phi * F * F_tilde
+- Integrated Roll:   Delta_phi / M_Pl = 0.2739 (from z = 1090 to z = 0)
+- Predicted Angle:   beta = 0.277 deg (matches ACT DR6 + Planck PR4
+                     measurement of 0.277 +/- 0.057 deg)
+- Required c_EM:     0.0353 (natural O(10^-2) EFT value)
+- Physical Coupling: g_phi_gamma = 1.45e-20 GeV^-1
+- Lab Safety Margin: 4.55e9 times weaker than CAST solar-axion bound
+                     (6.6e-11 GeV^-1); invisible in Earth labs.
+
+========================================================================
+5. MACRO-TO-MICRO TWO-SCALE (rho, psi) HEALING-LENGTH SPLIT
+========================================================================
+- Macro Phase Mode (psi):
+  * Mass: m_psi ~ H_0 ~ 10^-33 eV
+  * Role: Drives smooth dark-energy thawing (w0 = -0.933, wa = -0.060),
+          long-range gravity, and 0.277 deg cosmic birefringence.
+- Micro Radial Modulus (rho):
+  * Superfluid Healing Length: xi = hbar / (sqrt(2) * m * c_s)
+  * Role: Sets core size of quantized vortices / topological knots;
+          heavily screened locally to prevent detectable lab winds.
+  * Required Core Mass Scale:
+      - Bohr Radius (xi = 5.29e-11 m):
+          m = 2.64 keV (if c_s = c)  |  m = 7.91 MeV (if c_s = 100 km/s)
+      - Proton Radius (xi = 8.41e-16 m):
+          m = 166 MeV  (if c_s = c)  |  m = 497 GeV  (if c_s = 100 km/s)
+
+========================================================================
+6. COSMIC ORIGIN: TWO-SUPERMASSIVE-BLACK-HOLE TIDAL BRIDGE
+========================================================================
+- Mechanism: Big Bang pocket formed inside a gravitational tidal bridge
+  between two colossal parent black holes; early inflationary washout
+  driven by the radial mode (rho) of Phi without an extra inflaton.
+- Isotropy &amp; Quadrupole Check:
+  * Keeping midpoint tidal shear below the 10^-5 CMB isotropy limit
+    requires M &gt;= 7.65e18 M_sun at 93.0 Gly separation, or
+    M ~ 2.55e54 M_sun at horizon-scale separation D ~ 2 R_s
+    (~1.59e33 Gly).
+  * Residual quadrupole signal is far below Planck, Euclid, and DESI
+    detection thresholds—fully compatible with UDO-EFT&#x27;s clean
+    ell = 2 (+0.92%) output.
+
+========================================================================
+7. REMAINING OPEN FRONTIERS
+========================================================================
+1. First-Principles Optical-Clock Coupling: Derive the exact disformal
+   coupling in g_tilde_uv that shifts the atomic tick rate by +2% at
+   recombination (z ~ 1100) and relaxes to 0% before z = 5.
+2. Galaxies (SPARC): BEC halo behaves like CDM at galactic scales;
+   requires baryonic feedback to reproduce the Radial Acceleration
+   Relation.
+3. Subatomic / Standard Model: Imports SU(3) x SU(2) x U(1) unchanged;
+   deriving particle masses and gauge symmetries from the medium
+   remains an open theoretical problem.
+========================================================================</pre>
+</main>
+<!-- TP-FOOT:BEGIN -->
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 87 (29 by Tim / 58 by Muse) · AI library: 250 files · Code space: 78 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<!-- TP-FOOT:END -->
+</body>
+</html>

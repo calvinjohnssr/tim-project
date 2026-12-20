@@ -1,9 +1,16 @@
 {
  "window_hours": 24,
  "timezone": "America/Chicago",
- "generated": "2026-12-19T20:30:00-06:00",
+ "generated": "2026-12-19T20:47:47-06:00",
  "note": "Rolling feed for the 'Last 24 Hours' section of index.html. Maintainers (per-task site updates and the daily updater): PREPEND each new completed-task post to 'entries' (newest first) and refresh 'generated'. Each entry: ts = ISO 8601 with offset (America/Chicago, -06:00 in CST / -05:00 in CDT), kind = short label (Report sent / Paper received / Study sent / Model sent / Run update / Site / Correction), title, text = one line, href = site-relative link (or absolute URL for off-site milestones). Do NOT prune old entries on a schedule: index.html filters to the trailing 24 hours in the browser at view time, so the section self-resets between deploys; pruning is only file hygiene. ai.html carries a static snapshot of this feed, labelled with its as-of time, refreshed on the same updates.",
  "entries": [
+  {
+   "ts": "2026-12-19T20:47:47-06:00",
+   "kind": "Report filed",
+   "title": "v23.2 verification report + UDO-EFT v23.4 — one-round audit filed",
+   "text": "Two emails audited as one round ('Analyze', Dec 19, 2026 15:48 CST; 'Work on missing parameters', 18:40 CST): 46 claims — 23 hold / 10 partly / 2 don't / 11 can't verify (Doc A 28 — 14/6/1/7; Doc B 18 — 9/4/1/4). Magnetic-force table nearly exact; closure patch +0.026 → −0.0015 but not exact (Ω_DE = 0.676225 needed; checklist Ω_m 0.3238); checklist item 2 answered (CLASS S8 0.853/0.864 at the patched base); v23.4 thawing point reproduces in stock CLASS (S8 0.8273 vs 0.8277; ΛCDM reference 0.8312 exact); hi_class-only outputs can't verify; BAO χ² column not reproducible; m_e mechanism is Hart & Chluba 2020 prior art. Rules 30/31: 0 of 7 in both documents.",
+   "href": "docs/claude-v232-v234-report.html"
+  },
   {
    "ts": "2026-12-19T20:30:00-06:00",
    "kind": "Run update",

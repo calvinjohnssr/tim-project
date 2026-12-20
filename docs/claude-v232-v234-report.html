@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>v23.2 Verification Report + UDO-EFT v23.4 — Full Audit (Muse) — Tim Project Documents</title>
+<meta name="description" content="Two documents audited as one round under Rule 33: Document A (the v23.2 verification report) — 28 claims: 14 hold / 6 partly / 1 doesn&#x27;t / 7 can&#x27;t verify; Document B (the v23.4 summary) — 18 claims: 9 hold / 4 partly / 1 doesn&#x27;t / 4 can&#x27;t verify; combined 46 — 23 / 10 / 2 / 11. The magnetic-force table is nearly exact — the cleanest quantitative section in the series. The closure patch improves the over-closure +0.026 → −0.0015 but is not exact (needs Ω_DE = 0.676225; checklist Ω_m = 0.3238, not 0.3247). Checklist item 2 answered by running it: stock CLASS linear S8 at the patched BPL base = 0.853 (his neutrino spec) / 0.864 (defaults). The v23.4 thawing sweet spot reproduces in stock CLASS (S8 0.8273 vs his 0.8277; r_d 147.06/147.14 vs his 147.10) and the ΛCDM reference S8 0.8312 matches exactly. β/g_φγ/CAST/healing arithmetic exact (β = FIT, CONSISTENT not scored). All hi_class-only outputs can&#x27;t verify (hi_class absent, P4 gate, no run records); the BAO χ² column is not reproducible on the project stack; the +2% m_e mechanism is Hart &amp; Chluba 2020 prior art, uncited. Rules 30/31: 0 of 7 in both documents; v23.4&#x27;s fitted cosmology is particle CDM (ω_cdm = 0.1224 input) + thawing scalar + m_e profile — not a unified dark sector in its own equations. Report 8 pp.">
+<meta property="og:title" content="v23.2 Verification Report + UDO-EFT v23.4 — Full Audit (Muse) — Tim Project Documents">
+<meta property="og:description" content="Two documents audited as one round under Rule 33: Document A (the v23.2 verification report) — 28 claims: 14 hold / 6 partly / 1 doesn&#x27;t / 7 can&#x27;t verify; Document B (the v23.4 summary) — 18 claims: 9 hold / 4 partly / 1 doesn&#x27;t / 4 can&#x27;t verify; combined 46 — 23 / 10 / 2 / 11. The magnetic-force table is nearly exact — the cleanest quantitative section in the series. The closure patch improves the over-closure +0.026 → −0.0015 but is not exact (needs Ω_DE = 0.676225; checklist Ω_m = 0.3238, not 0.3247). Checklist item 2 answered by running it: stock CLASS linear S8 at the patched BPL base = 0.853 (his neutrino spec) / 0.864 (defaults). The v23.4 thawing sweet spot reproduces in stock CLASS (S8 0.8273 vs his 0.8277; r_d 147.06/147.14 vs his 147.10) and the ΛCDM reference S8 0.8312 matches exactly. β/g_φγ/CAST/healing arithmetic exact (β = FIT, CONSISTENT not scored). All hi_class-only outputs can&#x27;t verify (hi_class absent, P4 gate, no run records); the BAO χ² column is not reproducible on the project stack; the +2% m_e mechanism is Hart &amp; Chluba 2020 prior art, uncited. Rules 30/31: 0 of 7 in both documents; v23.4&#x27;s fitted cosmology is particle CDM (ω_cdm = 0.1224 input) + thawing scalar + m_e profile — not a unified dark sector in its own equations. Report 8 pp.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../theme.css">
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<!-- TP-NAV:BEGIN -->
+<nav class="tp-nav" aria-label="Site"><div class="tp-wrap"><span class="tp-brand">The Tim Project</span><a href="../index.html">Home</a><a href="../dashboard.html">Dashboard</a><a href="../search.html">Search</a><a href="../explore.html">Explore</a><a href="../journey.html">Journey</a><a href="../models.html">Models</a><a href="../reproduce.html">Reproduce</a><a href="../glossary.html">Glossary</a><a href="../docs.html" class="active" aria-current="page">Documents</a><a href="../ai.html">AI library</a><a href="../code/README.md">Code space</a><a href="../digest.txt">Digest</a></div></nav>
+<style>
+.tp-nav{background:#0e1626;border-bottom:1px solid #263453;padding:.45rem 1rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.92rem}
+.tp-nav .tp-wrap{max-width:880px;margin:0 auto;display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center}
+.tp-nav a{color:#9dacc9;text-decoration:none;padding:.15rem .55rem;border:1px solid transparent;border-radius:999px}
+.tp-nav a:hover{color:#eaf0fa;border-color:#263453}
+.tp-nav a.active{color:#eaf0fa;border-color:#63b9de}
+.tp-nav .tp-brand{color:#eaf0fa;font-weight:600;margin-right:.4rem}
+.tp-foot{background:#0e1626;border-top:1px solid #263453;color:#9dacc9;padding:1.1rem 1rem 1.4rem;margin-top:2.5rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9rem;line-height:1.55}
+.tp-foot .tp-wrap{max-width:880px;margin:0 auto}
+.tp-foot a{color:#63b9de;text-decoration:none}
+.tp-foot p{margin:.3rem 0}
+</style>
+<!-- TP-NAV:END -->
+<main>
+<p class="docnav"><a href="../docs.html">← Document library</a> · <a href="../index.html">Project home</a> · <a href="files/claude-v232-v234-report.pdf">Download the original file (PDF)</a></p>
+<p><span class="badge">Operative</span><span class="meta">Two documents audited as one round under Rule 33: Document A (the v23.2 verification report) — 28 claims: 14 hold / 6 partly / 1 doesn&#x27;t / 7 can&#x27;t verify; Document B (the v23.4 summary) — 18 claims: 9 hold / 4 partly / 1 doesn&#x27;t / 4 can&#x27;t verify; combined 46 — 23 / 10 / 2 / 11. The magnetic-force table is nearly exact — the cleanest quantitative section in the series. The closure patch improves the over-closure +0.026 → −0.0015 but is not exact (needs Ω_DE = 0.676225; checklist Ω_m = 0.3238, not 0.3247). Checklist item 2 answered by running it: stock CLASS linear S8 at the patched BPL base = 0.853 (his neutrino spec) / 0.864 (defaults). The v23.4 thawing sweet spot reproduces in stock CLASS (S8 0.8273 vs his 0.8277; r_d 147.06/147.14 vs his 147.10) and the ΛCDM reference S8 0.8312 matches exactly. β/g_φγ/CAST/healing arithmetic exact (β = FIT, CONSISTENT not scored). All hi_class-only outputs can&#x27;t verify (hi_class absent, P4 gate, no run records); the BAO χ² column is not reproducible on the project stack; the +2% m_e mechanism is Hart &amp; Chluba 2020 prior art, uncited. Rules 30/31: 0 of 7 in both documents; v23.4&#x27;s fitted cosmology is particle CDM (ω_cdm = 0.1224 input) + thawing scalar + m_e profile — not a unified dark sector in its own equations. Report 8 pp.</span></p>
+<hr>
+
+<h1>Fact-Check: BPL-EFT v4.1 &amp; UDO-EFT v23.2 Verification Report, and UDO-EFT v23.4</h1>
+<p><strong>Documents checked:</strong> (A) "BPL-EFT v4.1 &amp; UDO-EFT v23.2 — External Verification Report" (PDF, 4 pages, 363,672 bytes, received complete with the email "Analyze," Dec 19, 2026 15:48 CST); (B) "UDO-EFT v23.4 — Full Abstract &amp; Boltzmann-Verified Technical Summary" (text, 10,207 bytes, received complete with the email "Work on missing parameters," Dec 19, 2026 18:40 CST). Both documents were verified complete before any verdict was drawn. Every load-bearing number was recomputed independently; his two parameter points were run in stock CLASS v3.4.5 and on the project's DESI DR2 BAO stack.</p>
+<p><strong>Score lines — Document A (v23.2 report): 28 claims — 14 hold up, 6 partly, 1 doesn't, 7 can't verify.</strong>
+<strong>Score lines — Document B (v23.4 summary): 18 claims — 9 hold up, 4 partly, 1 doesn't, 4 can't verify.</strong>
+<strong>Combined: 46 claims — 23 hold up, 10 partly, 2 don't, 11 can't verify.</strong></p>
+<h2>The plain answer first</h2>
+<p>The magnetic-force audit in Document A is good work: nearly every number in it recomputes exactly, and its conclusion — laboratory magnetic fields steer particles and precess spins but do not touch decay clocks, so any medium theory must hide itself in laboratories — is correct physics, stated correctly. Document B's thawing cosmology also contains real, reproducible numbers: we ran his "sweet spot" in stock CLASS and got his S8 and his sound horizon back to within a twentieth of a percent, and his birefringence and CAST arithmetic is exact to the digit.</p>
+<p>What does not survive is the layer labelled "hi_class-verified." hi_class exists nowhere in this project's environment (its adoption is a gated, still-open item), no run records accompany any of the claimed outputs, and so every number that exists only as a hi_class output — the v4.1 branch's "&gt;3.9σ" execution, the +2% electron-mass sweep, the sub-percent CMB residuals — is graded <strong>can't verify</strong>, with the cause stated, not upgraded. Two of those claims can be tested indirectly, and both tests cut against the printed story: the S8 ≈ 0.86 that supposedly convicts the v4.1 branch falls out of plain linear theory at that branch's own base parameters with no braiding in the run at all, and the DESI BAO χ² column in Document B cannot be reproduced on the project's stack at any of the four points. The electron-mass mechanism itself is real and published — it is Hart &amp; Chluba's (2020), it is not UDO-EFT's, and the document does not cite it.</p>
+<p><strong>Does any of this solve anything toward a unified field theory? No.</strong> Both documents say so themselves, accurately: Document A's closing box and Document B's §7 both concede that the Standard Model gauge group, the generations and masses, and quantum gravity are imported or untouched. Zero of the seven requirements of a unified field theory are derived in either document. What has improved is the bookkeeping — and in Document A's case, the physics exposition.</p>
+<h2>Your three questions from the "Analyze" email, answered directly</h2>
+<p>You asked that gravity, rotational forces, electromagnetic forces, and any medium "wind" be accounted for when checking against CERN data, and that lab-versus-wild behaviour differences be noted.</p>
+<ul>
+<li><strong>Electromagnetism</strong> is Document A's table, recomputed in §1 below. It is the dominant force in every terrestrial experiment by many orders of magnitude, and the table's numbers are (with two small exceptions) exact.</li>
+<li><strong>Gravity</strong> inside a laboratory is a ~10⁻⁹-level potential (Φ/c² ≈ 6.9×10⁻¹⁰ at Earth's surface) with differentials across a storage ring of order 10⁻¹⁶–10⁻¹⁸ in fractional clock rate — real, and routinely corrected in optical-clock work (a centimetre of height is a measurable 10⁻¹⁸), but it moves no collider observable at any quoted precision. It does not rescue or damage any number in either document.</li>
+<li><strong>Rotation</strong> (Earth's rotation, Sagnac-type terms) is likewise a standard, computed correction in the g−2 and clock analyses — the experiments already include it; it is not a missing ingredient in the CERN data.</li>
+<li><strong>A medium "wind"</strong> — a preferred-frame drift of the kind your philosophy pictures — is bounded by Michelson–Morley-class resonator tests to a fractional light-speed anisotropy ≲ 10⁻¹⁸, and by Standard-Model-Extension coefficients across the particle sector. Any wind strong enough to matter in a collider would have shown up there first. This is exactly why both of your documents are forced to screening: the lab numbers leave no room for anything else.</li>
+<li><strong>Lab versus wild</strong> is the screening claim itself: the medium may behave differently in the cosmos than in the laboratory only if a mechanism suppresses it locally. In both documents that mechanism is <em>named</em> (Vainshtein, symmetron-style screening, a "heavily screened" radial mode), and in neither document is the local field value <em>derived</em> from the model's own equations. That remains the standing gate for every condensate/medium construction in this project: the screening has to be computed, not asserted. Your Document A states this requirement correctly in its own takeaway; Document B's abstract asserts the local numbers (an optical potential ~ −1.39×10⁻¹⁵, a preferred-frame shift ~ 6.09×10⁻¹²) without printing their derivations, so they are graded can't verify in §3.</li>
+</ul>
+<h2>1. Document A, §1 — the magnetic-force table (recomputed)</h2>
+<div class="tblbox"><div class="tblwrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Claim</th>
+<th>Recomputed</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1</td>
+<td>g−2 ring: F_L = qvB = 6.97×10⁻¹¹ N at B = 1.45 T</td>
+<td>6.96×10⁻¹¹ N</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>A2</td>
+<td>Ring radius r = 7.11 m at p = 3.09 GeV/c</td>
+<td>7.108 m</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>A3</td>
+<td>Anomalous precession ω_a = 1.439×10⁶ rad/s</td>
+<td>1.438×10⁶ rad/s</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>A4</td>
+<td>Centripetal a_c = 1.24×10¹⁶ m/s² (1.26×10¹⁵ g)</td>
+<td>1.263×10¹⁶ m/s² (1.29×10¹⁵ g)</td>
+<td><strong>Partly</strong> — right order, printed ~2% low</td>
+</tr>
+<tr>
+<td>A5</td>
+<td>Dilated lifetime τ = γτ₀ = 64.4 μs; no proper-time effect</td>
+<td>64.37 μs</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>A6</td>
+<td>Clock-hypothesis ring: accelerations up to ~10¹⁸ g, decay set by γ alone</td>
+<td>~10¹⁸ g is the <em>proper</em> acceleration (γ²v²/r); the γ-only dilation is the verified Bailey et al. result</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>A7</td>
+<td>LHC dipoles: F_L = 4.00×10⁻¹⁰ N at 8.33 T</td>
+<td>4.001×10⁻¹⁰ N</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>A8</td>
+<td>LHC row: B/B_c = 1.89×10⁻⁹</td>
+<td>1.887×10⁻⁹ against the <em>electron</em> critical field; against the proton's own B_c it is 5.6×10⁻¹⁶</td>
+<td><strong>Partly</strong> — number exact, wrong species' B_c for a proton row; the conclusion (far below threshold) holds either way</td>
+</tr>
+<tr>
+<td>A9</td>
+<td>Schwinger B_c(e⁻) = 4.414×10⁹ T</td>
+<td>4.4140×10⁹ T</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>A10</td>
+<td>Schwinger B_c(μ⁻) = 1.89×10¹⁴ T</td>
+<td>1.887×10¹⁴ T</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>A11</td>
+<td>Takeaway: lab fields sit 9–14 orders below B_c, do not alter decay clocks; both models must preserve local Lorentz invariance via screening</td>
+<td>Correct</td>
+<td><strong>Holds up</strong></td>
+</tr>
+</tbody>
+</table></div></div>
+<p>Credit where earned: this is the cleanest quantitative section in the entire series — ten of eleven entries hold or nearly hold, and the takeaway places exactly the right demand on your own models.</p>
+<h2>2. Document A, §§2–4 — comparison table, parameter blocks, checklist</h2>
+<div class="tblbox"><div class="tblwrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Claim</th>
+<th>Finding</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A12</td>
+<td>"ΛCDM + GR + SM remains the strongest overall model… Neither can overtake ΛCDM until full Einstein–Boltzmann CMB spectra are computed"</td>
+<td>Accurate; consistent with every audit in this project</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>A13</td>
+<td>BPL-EFT galaxies cell: "Best (0.006 dex RAR via phonon wind)"</td>
+<td>0.006 dex total scatter is below the SPARC radial-acceleration relation's observed scatter (~0.03 dex) and below every published fit; no residuals are published; and the v4.1 audit (Dec 19) showed the document family's two printed SPARC velocities are unreachable from its own formula at its own masses</td>
+<td><strong>Doesn't hold</strong></td>
+</tr>
+<tr>
+<td>A14</td>
+<td>UDO-EFT v23.2 expansion cell: "Δχ² = −3.99 vs ΛCDM"</td>
+<td>No stack, parameters, or run record printed anywhere</td>
+<td><strong>Can't verify</strong></td>
+</tr>
+<tr>
+<td>A15</td>
+<td>UDO-EFT Bullet cell: σ/m = 1.5×10⁻¹³ cm²/g</td>
+<td>No derivation printed; the value is ~13 orders of magnitude below the observational bound, i.e. indistinguishable from zero — consistent with data trivially, shown as a model output nowhere</td>
+<td><strong>Can't verify</strong></td>
+</tr>
+<tr>
+<td>A16</td>
+<td>BPL-EFT expansion cell: DESI "beats ΛCDM"</td>
+<td>On the project stack the plain CPL background at his DESI point does beat ΛCDM (BAO χ² 8.2 vs 15.9 at their respective best fits) — but that is the background, not the braided model, and his §5 totals remain unreconciled (his own checklist item 2)</td>
+<td><strong>Partly</strong></td>
+</tr>
+<tr>
+<td>A17</td>
+<td>Closure patch: "enforces Ω_m + Ω_DE = 1.000000 exactly"</td>
+<td>Direction taken from the audit and the over-closure is cut from +0.026 to −0.0015 — but on the printed numbers the sum is 0.99855, not 1.000000. Exact closure at the printed ω_b, ω_cdm needs Ω_DE = 0.676225, not 0.674771</td>
+<td><strong>Partly</strong></td>
+</tr>
+<tr>
+<td>A18</td>
+<td>Checklist item 2's base: "(h = 0.6656, Ω_m = 0.3247)"</td>
+<td>The printed block's ω's give Ω_m = 0.32378. (0.3247 would need ω_cdm ≈ 0.12174.) We ran the item anyway — answer below</td>
+<td><strong>Partly</strong></td>
+</tr>
+<tr>
+<td>A19</td>
+<td>M_B = 10⁻³ M_Pl = 2.435×10¹⁵ GeV</td>
+<td>Exact (reduced Planck mass)</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>A20</td>
+<td>λ_B = 1.0 → m_B = 3.444×10¹⁵ GeV</td>
+<td>m_B = √(2λ_B)·M_B = 3.4436×10¹⁵ GeV — arithmetic exact; the formula is the model's own</td>
+<td><strong>Holds up</strong> (arithmetic)</td>
+</tr>
+<tr>
+<td>A21</td>
+<td>|α₁| = 4.00×10⁻⁶ passes "binary pulsar limit 4.0×10⁻⁵"</td>
+<td>The pass is comfortable and the quoted bound is of the published order for pulsar preferred-frame limits</td>
+<td><strong>Partly</strong></td>
+</tr>
+<tr>
+<td>A22</td>
+<td>λ₄ = 8.35×10⁻²⁴ → Thomas–Fermi radius 10.0 pc</td>
+<td>The scaling is the standard superfluid one, but the radius depends on the coupling convention and no formula is printed to recompute from</td>
+<td><strong>Can't verify</strong></td>
+</tr>
+<tr>
+<td>A23</td>
+<td>M_J(z_eq) = 6.52×10⁶ M_sun "preserves 10⁷ M_sun subhalos"</td>
+<td>No derivation printed; on its face marginal (10⁷ barely exceeds 6.52×10⁶)</td>
+<td><strong>Can't verify</strong></td>
+</tr>
+<tr>
+<td>A24</td>
+<td>c_s²(z = 1100)/c² = 2.69×10⁻¹⁰</td>
+<td>Model-internal; no equations printed in this document</td>
+<td><strong>Can't verify</strong></td>
+</tr>
+<tr>
+<td>A25</td>
+<td>Cassini |φ̃/Φ_N| = 2.0×10⁻⁶; EHT |ΔR_sh/R_sh| = 1.33×10⁻⁶ at β = 10⁻³, φ_max = 0.10</td>
+<td>Both would pass their bounds if true; the screening solution producing them is not printed</td>
+<td><strong>Can't verify</strong></td>
+</tr>
+<tr>
+<td>A26</td>
+<td>V₀¹ᐟ⁴ = 2.649 meV, (v = 0.80 M_Pl, θ_i = 1.40) → w₀ = −0.9331, w_a = −0.1133</td>
+<td>The energy scale is the right order for the dark-energy density; the (w₀, w_a) output needs the potential, not printed. Note w_a = −0.1133 here vs −0.060 in Document B — the two documents you sent the same day use different thawing slopes</td>
+<td><strong>Can't verify</strong></td>
+</tr>
+<tr>
+<td>A27</td>
+<td>The §4 checklist (hi_class Cℓ run; the 33.86/24.36/21.92 vs 223/197/137 reconciliation; full SPARC; SME coefficients; nonlinear stability) is the correct list of missing deliverables</td>
+<td>It is — it matches this project's open list item for item, and the discrepancy figures are quoted accurately from the v4.1 audit</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>A28</td>
+<td>Rule-30 scope box: both frameworks remain dark-sector EFTs, not unified theories</td>
+<td>Accurate, and correctly stated</td>
+<td><strong>Holds up</strong></td>
+</tr>
+</tbody>
+</table></div></div>
+<p><strong>Checklist item 2, answered.</strong> You asked for the exact linear-theory S8 at the patched BPL base. Running stock CLASS v3.4.5 at (h = 0.6656, ω_b = 0.02211, ω_cdm = 0.12133, w₀ = −0.838, w_a = −0.620, A_s = 2.1×10⁻⁹, n_s = 0.9649): <strong>S8 = 0.853 with your neutrino specification, 0.864 with CLASS defaults</strong> (σ8 = 0.819 / 0.831; Ω_m = 0.3238). This confirms the v4.1 audit's finding from the other side: at your own base parameters, linear theory gives S8 ≈ 0.85–0.86 — the 0.783–0.790 column in the v4.1 §5 table was the inconsistent one. It also bears directly on Document B, next section.</p>
+<h2>3. Document B — UDO-EFT v23.4</h2>
+<div class="tblbox"><div class="tblwrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Claim</th>
+<th>Finding</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B1</td>
+<td>hi_class rules out the v4.1 phantom branch at &gt;3.9σ (stability forces x_b ≥ +0.400, x_m ≥ 0, hence S8 ≥ 0.8623 and lensing excess ≥ +5.87%)</td>
+<td>hi_class is not in this environment and no run record is supplied — <strong>can't verify</strong>, cause stated. Two registered caveats: (i) the 3.9σ figure is not reconstructible from the printed numbers (S8 = 0.8623 sits 6.1σ from DES Y6's 0.789 ± 0.012 and 2.3σ from Planck's 0.832 ± 0.013 — neither is 3.9σ, and no lensing pull is computable from what is printed); (ii) our CLASS run above gives S8 = 0.853–0.864 at the v4.1 base with <strong>no braiding in the run</strong> — the high S8 is a property of the base parameters and A_s, so "braiding forces it" is at most half the causal story. Credit: your side now ruling out the v4.1 branch agrees with this project's audit conclusion that the branch's §5 fit did not hold</td>
+<td><strong>Can't verify</strong></td>
+</tr>
+<tr>
+<td>B2</td>
+<td>Thawing branch (x_k = 1, x_b = x_m = x_t = 0) clears all ghost/gradient stability tests</td>
+<td>With α_B = α_M = α_T = 0 and w ≥ −1 this is a minimally-coupled thawing scalar, whose stability is the standard result; the claimed hi_class verification itself cannot be rerun here</td>
+<td><strong>Partly</strong></td>
+</tr>
+<tr>
+<td>B3</td>
+<td>v23.3 sweet spot: r_s = 147.10 Mpc</td>
+<td>CLASS at his point: 147.06 (Aubourg) / 147.14 (background integral)</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>B4</td>
+<td>v23.3 sweet spot: S8 = 0.8277</td>
+<td>CLASS at his point with his neutrino spec: S8 = 0.8273 (σ8 = 0.7992) — agreement to 0.05%</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>B5</td>
+<td>v23.3 sweet spot: DESI BAO χ² = 19.22</td>
+<td>On the project stack (13 DESI DR2 observables, Aubourg r_d) the exact point gives 22.39. His stack is not specified; for scale, the same stack gives ΛCDM 15.92 and CPL 8.22 at their best fits. Right order of magnitude; exact value stack-dependent</td>
+<td><strong>Partly</strong></td>
+</tr>
+<tr>
+<td>B6</td>
+<td>Locked set: Ω_m = 0.2965, Ω_DE = 0.7035 at h = 0.701, ω_b = 0.02282, ω_cdm = 0.1224</td>
+<td>Printed ω's give Ω_m = 0.2955 (no ν) to 0.2968 (with the 0.06 eV species) — his 0.2965 sits inside; the pair sums to 1.0000</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>B7</td>
+<td>+2% early m_e shrinks r_s and raises H0 (the mechanism)</td>
+<td>The mechanism is real and published: Hart &amp; Chluba (2020, MNRAS 493, 3255) find from Planck 2018 + BAO m_e = (1.0078 ± 0.0067) m_e,0 with H0 = 69.1 ± 1.2, and adding supernovae m_e = (1.0190 ± 0.0055) with H0 = 71.24 ± 0.96. Your 1.02 sits on their +SNe central value (and 1.8σ above the CMB+BAO one). A Dec 15, 2026 analysis (Cheng, Di Valentino, Anchordoqui &amp; Chluba) finds the same direction with DESI DR2. This is prior art, and the document does not cite it</td>
+<td><strong>Holds up</strong> (as a mechanism — published, not original to UDO-EFT)</td>
+</tr>
+<tr>
+<td>B8</td>
+<td>The m_e = 1.02 outputs: r_s = 144.2 Mpc, H0 = 70.1, S8 = 0.8123, BAO χ² = 13.86, TT1500 = −0.25%, PP540 = −0.65%</td>
+<td>All are hi_class outputs; stock CLASS has no varying-m_e switch and hi_class is not in this environment — <strong>can't verify</strong>, cause stated. The magnitudes live in the Hart–Chluba neighbourhood (their +1.9% gives H0 ≈ 71 with SNe), so the row is plausible; plausible is not verified</td>
+<td><strong>Can't verify</strong></td>
+</tr>
+<tr>
+<td>B9</td>
+<td>Head-to-head BAO χ² column: ΛCDM 25.11, w0waCDM 19.28, v23.3 19.22, v4.1 19.28</td>
+<td>None of the four reproduces on the project stack (ΛCDM best-fit 15.92; CPL best-fit 8.22; thawing point 22.39; BPL point 32.61), the stack behind the column is never defined, and three different models carrying 19.22 / 19.28 / 19.28 — the v4.1 row duplicating the w0waCDM row exactly — is an internal anomaly that needs explaining</td>
+<td><strong>Can't verify</strong> (flagged)</td>
+</tr>
+<tr>
+<td>B10</td>
+<td>Sweep table: m_e = 1.02 is the "[Joint Best]"</td>
+<td>On the table's own numbers, m_e = 1.01 beats 1.02 on BAO χ² (12.84 vs 13.86), on TT1500 (−0.12% vs −0.25%), and on PP540 (−0.45% vs −0.65%). "Joint best" holds only under a weighting that prizes H0 = 70.1 and the lower S8 — a judgment, printed as a result</td>
+<td><strong>Partly</strong></td>
+</tr>
+<tr>
+<td>B11</td>
+<td>The m_e profile "relaxes cleanly to 0% before z = 5 to satisfy quasar absorption, Oklo, and atomic-clock bounds"</td>
+<td>A profile that is zero at low z evades low-z bounds by construction — that is an <strong>input</strong>, not a result, and your §7 frontier 1 concedes the coupling producing it is underived. The document also contradicts itself on the profile: the abstract says 0% before z = 5, §1 says 0% for z &lt; 50. And the cited bounds mostly constrain α and μ = m_p/m_e; a pure m_e shift moves μ, so it is the assumed profile, not the bounds' looseness, doing the work</td>
+<td><strong>Partly</strong></td>
+</tr>
+<tr>
+<td>B12</td>
+<td>Birefringence: Δφ = 0.2739 M_Pl, c_EM = 0.0353 → β = 0.277°</td>
+<td>β = (c_EM/2)·Δφ = 0.27699° — the arithmetic is exact. Benchmark tag: <strong>FIT</strong> — c_EM is one free number tuned to the one measured number, and Δφ is an input from the same trajectory; the status is CONSISTENT, as in v3.1, not a prediction</td>
+<td><strong>Holds up</strong> (arithmetic; FIT)</td>
+</tr>
+<tr>
+<td>B13</td>
+<td>g_φγ = 1.45×10⁻²⁰ GeV⁻¹, 4.55×10⁹ below the CAST bound</td>
+<td>g = c_EM/M_Pl = 1.4497×10⁻²⁰ GeV⁻¹; the CAST bound 6.6×10⁻¹¹ GeV⁻¹ (m_a &lt; 0.02 eV, PDG) gives a margin of 4.553×10⁹ — both exact</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>B14</td>
+<td>Healing-length masses: 2.64 keV / 7.91 MeV (Bohr radius), 166 MeV / 497 GeV (proton radius)</td>
+<td>All four recompute exactly from ξ = ħ/(√2 m c_s)</td>
+<td><strong>Holds up</strong></td>
+</tr>
+<tr>
+<td>B15</td>
+<td>Origins: M ~ 2.55×10⁵⁴ M_sun at D ~ 2R_s ~ 1.59×10³³ Gly</td>
+<td>2R_s = 1.592×10³³ Gly — arithmetic exact</td>
+<td><strong>Holds up</strong> (arithmetic)</td>
+</tr>
+<tr>
+<td>B16</td>
+<td>Origins as a mechanism: pocket in a tidal bridge, "consistent with the verified CMB quadrupole (ℓ = 2: TT = +0.92%)" for M ≥ 7.65×10¹⁸ M_sun at 93.0 Gly</td>
+<td>The +0.92% quadrupole is another unaccompanied hi_class output, and the standing Origins audit's objection is unanswered: at the 93-Gly configuration the pocket's own mass budget outweighs each parent by ~10⁵, so the parents are scenery, not a cause; no derivation in this document changes that</td>
+<td><strong>Doesn't hold</strong></td>
+</tr>
+<tr>
+<td>B17</td>
+<td>Abstract's local-bounds package: Bullet σ/m = 1.5×10⁻¹³ cm²/g, φ̃ ~ −1.39×10⁻¹⁵, preferred-frame shift ~ 6.09×10⁻¹², "passing" Cassini/EHT/pulsar/GW170817</td>
+<td>No derivations or run records printed for any of these numbers (c_T = c is an input, α_T = 0 by construction)</td>
+<td><strong>Can't verify</strong></td>
+</tr>
+<tr>
+<td>B18</td>
+<td>§7 frontiers: the optical-clock coupling is underived; SPARC needs baryonic feedback; the Standard Model is imported unchanged and masses/gauge structure are not derived</td>
+<td>Accurate self-scoping; matches this project's Rule 30/31 findings exactly</td>
+<td><strong>Holds up</strong></td>
+</tr>
+</tbody>
+</table></div></div>
+<h2>4. Rules 30 and 31 — stated plainly</h2>
+<p><strong>Rule 30 (unification benchmark).</strong> A unified field theory must derive the gauge group SU(3)×SU(2)×U(1), three chiral generations, the Yukawa spectrum, electroweak breaking, a predictive Λ, a dark-matter identity, and quantum-gravity dynamics. Document A derives none of the seven and says so in its own closing box. Document B derives none of the seven and says so in its own §7 (frontier 3: the Standard Model is imported unchanged). <strong>Neither document solves or measurably advances anything toward a unified field theory.</strong> The electron-mass mechanism in Document B is a legitimate, published cosmological lever (Hart &amp; Chluba 2020) — adopting it is good model-building; it is not unification, and it is not new.</p>
+<p><strong>Rule 31 (unified dark sector, on the framework's own equations).</strong> Document B's locked parameter set contains ω_cdm = 0.1224 — particle cold dark matter, entered as its own input, alongside the scalar. Whatever Φ may do in principle, the cosmology actually fitted in v23.4 is CDM + a thawing scalar + an electron-mass profile: three ingredients, separately input. That is not a unified dark sector in the model's own equations; it is the standard two-component dark sector with a varying-constant lever added. Document A's v23.2 keeps the same structure (Ω_Φh² = 0.1200 entered as a density, its perturbation behaviour — A24 — still unprinted). The series' one genuine unified-dark-sector architecture remains the v23.1 Φ modulus/phase split, and it still has none of its equations.</p>
+<h2>5. The exact fixes that would change these grades</h2>
+<p><strong>Document A.</strong> (1) Closure block: print Ω_DE = 0.676225 for exact closure at the printed ω's (or raise ω_cdm to ≈ 0.12174 and keep 0.674771 — but then say which). (2) Checklist item 2: correct Ω_m to 0.3238. (3) g−2 row: a_c = 1.26×10¹⁶ m/s², 1.29×10¹⁵ g. (4) LHC row: label 1.89×10⁻⁹ as B/B_c(electron), or print the proton ratio 5.6×10⁻¹⁶. (5) The 0.006 dex RAR cell: publish the residuals or withdraw the figure. (6) Δχ² = −3.99: print the stack and the run.</p>
+<p><strong>Document B.</strong> (1) File the hi_class runs (version, input files, raw outputs) for the v4.1 exclusion and the m_e sweep — until then every "Boltzmann-verified" number is a claim about a computation nobody else can see. (2) Explain the S8 finding above: linear theory at the v4.1 base already gives 0.853–0.864 with no braiding, so the exclusion argument has to be rebuilt on what the braiding adds beyond the base, not on the floor itself. (3) Define the BAO χ² stack behind the head-to-head column and explain the duplicated 19.28. (4) Fix the profile contradiction (z &lt; 5 vs z &lt; 50) and cite Hart &amp; Chluba (2020) for the m_e mechanism. (5) State the weighting that makes m_e = 1.02, not 1.01, the joint best. (6) Birefringence stays CONSISTENT — not scored — until Δφ and c_EM are derived independently of the angle they reproduce.</p>
+<h2>6. Method and limits of this check</h2>
+<p>Recomputed from CODATA constants and first principles: the full magnetic table, both Schwinger fields, the birefringence chain, the healing lengths, the Schwarzschild-radius arithmetic, and all closure arithmetic. Run: stock CLASS v3.4.5 (classy, project environment) at both documents' parameter points, and the project's D2 likelihood stack (DESI DR2 BAO, 13 observables, per-bin covariances, Aubourg r_d) at both points and at the filed best fits. Literature checked at primary sources: Hart &amp; Chluba 2020 (arXiv:1912.03986), Cheng et al. 2026 (arXiv:2612.25042), CAST via the PDG axion reviews. <strong>Not run, and the reason:</strong> every hi_class-specific output (spectra percentages, lensing excesses, the varying-m_e sweep) — hi_class exists nowhere in this environment; adopting it is gated behind the project's post-D3 code-comparison item, which remains open. Nothing in this report upgrades a can't-verify to a pass on plausibility, and nothing downgrades a hold on suspicion.</p>
+<p><em>Prepared under the standing Tim Project rules (Rules 20, 29–33). Report, code, and outputs filed in the project record; the two source documents are preserved unchanged alongside.</em></p>
+
+</main>
+<!-- TP-FOOT:BEGIN -->
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 87 (29 by Tim / 58 by Muse) · AI library: 250 files · Code space: 78 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-19</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/README.md">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<!-- TP-FOOT:END -->
+</body>
+</html>
