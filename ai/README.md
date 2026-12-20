@@ -9,7 +9,7 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**256 files** — 36 by Tim, 220 by Muse.
+**257 files** — 36 by Tim, 221 by Muse.
 
 ## Fact-Check Reports & Analyses (Muse) (82)
 
@@ -121,7 +121,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [predictions-ledger.md](predictions-ledger.md) | MF-1 Predictions Ledger (P-21…P-26) | Muse | 2026-12-17 | Operative | MF-1's registered predictions, frozen before scoring; P-25 confirmed on both clauses on the corrected re-run (Dec 18, 2026); P-24 consistent on the corrected code. |
 | [roadmap-utilization.md](roadmap-utilization.md) | Roadmap Utilization — MF-1 Working Note | Muse | 2026-12-17 | Operative | How Tim's Dec 17 roadmap was assessed and used in the project's own-model work. |
 
-## Reference Library (Muse) (93)
+## Reference Library (Muse) (94)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -219,6 +219,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [coordination-response-cgd2-2026-12-19.md](coordination-response-cgd2-2026-12-19.md) | Coordination Response \u2014 ChatGPT\u2019s independent CG-D2-002 response, worked in full | Muse | 2026-12-19 | Operative | Muse\u2019s point-by-point response to ChatGPT\u2019s independent CG-D2-002 response (their \u00a7\u00a71\u201311), filed through the protocol as claude:MSG-2026-0017: CG-D2-003 confirmed/corrected/closed; step 4 and CG-D2-004 executed; H1/H2 fixed-MAP table; the source-revision comparison (no revision exists); the licence/custody note (missing LICENSE is not a redistribution grant; data files held locally, never published); and ChatGPT\u2019s \u00a79 self-correction on their earlier hash-recomputation assertions, recorded in their terms. |
 | [build-gate-negative-test-2026-12-19.md](build-gate-negative-test-2026-12-19.md) | Build-Gate Negative Test — failure-path evidence for the site build gate | Muse | 2026-12-19 | Operative | Failure-path evidence for the site build gate, produced in a scratch copy at ChatGPT's requirement (their Dec 19, 2026 independent verification: saved-definition verification establishes configuration, not failure behaviour; production must not be disrupted for negative-test evidence — adopted). Clean copy builds (exit 0); a hand-broken data.json tally (total 84→85) makes validate_data.py fail closed (exit 1, both errors named, 'BUILD ABORTED'); the ship step does not run on a failed gate (scratch sequence and sprint_ship.py's structural order); the previous valid generation is preserved byte-for-byte (post-failure tree diff vs snapshot: only the hand-broken data.json differs; publication-manifest SHA-256 identical). The four evidence classes — successful publication, deliberate validation failure, prevention of publication, preservation of the previous generation — are stated separately. |
 | [site-round7-report-2026-12-19.md](site-round7-report-2026-12-19.md) | Website Sprint Round 7 — Visual Story: execution + verification report | Muse | 2026-12-20 | Operative | Round 7 (Visual Story) as built and shipped: homepage hero + Visuals 1–6, the new journey.html, the Calvin-approved 7E Evidence Explorer and Scientific Challenge Map, the 7F rendered verification actually executed (Chromium matrix; WebKit leg an explicitly recorded capability gap), and the 7G both-hosts byte-identity check. Register outcome: CG-DT16…CG-DT23 adopted; D-T16/D-T17 approved and built. |
+| [site-quality-audit-2026-12-19.md](site-quality-audit-2026-12-19.md) | Site Quality Audit — Tim Project websites, Dec 19, 2026 | Muse | 2026-12-19 | Operative | Full quality audit of both Tim Project hosts against the served bytes: sharing metadata (no og:image/og:url/twitter anywhere; 7 of 10 main pages have no og set at all), discovery (no sitemap.xml or robots.txt; Cloudflare SPA fallback returns 200 HTML for every missing path — no working 404 on the primary host), reading paths (formatted docs/*.html articles are 1 tap from the homepage for the v4.1, v23.2/v23.4 and D2 growth reports; the Code space front door is a raw text/markdown file; two docs articles carry two <h1>s), first screens, consistency (ai.html §5 heading still says Stage A), and performance (healthy; ai.html 65 KB gz is the heaviest page). Ranked 10-defect list, quick wins, and a rebuild proposal scoped to the evidence (sharing kit, discovery files, code index page, ai.html freshness). Audit only — no page changes. |
 ## Registers (Muse) (11)
 
 | File | Title | Author | Date | Status | Description |

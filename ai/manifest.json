@@ -8,13 +8,13 @@
  ],
  "index": "ai/README.md",
  "counts": {
-  "total": 256,
+  "total": 257,
   "tim": 36,
-  "Muse": 220,
+  "Muse": 221,
   "by_area": {
    "comms": 2,
    "models": 17,
-   "reference": 93,
+   "reference": 94,
    "registers": 11,
    "reports": 82,
    "runs": 15,
@@ -1171,8 +1171,8 @@
    "status_label": "Operative",
    "description": "The parent browser session's live rendered inspections of the redesigned site at 540 px (Dec 19, 2026): first inspection NOT CLEAN at narrow width — eight defects filed (wide-table containment, chart label clipping/legibility, search filter alignment and header decoration, glossary alignment), the S8 chart data question resolved by source check against the filed record, clean pages listed, wide width untested and unclaimed — then the full fix-pass line (passes 1–5: table containment, cue redesign, header decoration removal, mask-fade removal, S8 Anchor-column fix) and the closing fifth device re-inspection (Dec 19, 2026), which PASSED on every item: the rendered-verification line is CLOSED at phone width; wide width is verified only in desktop Chromium and wide-width WebKit remains uninspected.",
    "source": "tim-project/reference/sprint-round6-rendered-inspection-record-2026-12-19.md",
-   "bytes": 42585,
-   "sha256": "9610d9c7544f6310bada8d37552b557b5213355e32fcf3024ee5074b850549d1"
+   "bytes": 44675,
+   "sha256": "8a5e12dadf7ca325a6bc7cf2046ca7ee37c42453bfcbf84bceca49e97378d487"
   },
   {
    "path": "reference/sweep/deeper-pass-computations-output.txt",
@@ -1428,15 +1428,15 @@
   },
   {
    "path": "registers/design-change-register.md",
-   "title": "Design-Change Register — site history, sprint, proposals D-T01…D-T17",
+   "title": "Design-Change Register — site history, sprint, proposals D-T01…D-T18",
    "author": "Muse",
    "date": "2026-12-19",
    "status": "operative",
    "status_label": "Operative",
-   "description": "The website design register: the site's history as built, the development sprint, numbered design proposals D-T01…D-T17, the CG-DT cross-walks (CG-DT01…CG-DT23), and the execution records for Rounds 1–7 including the Visual Story round. Major redesigns require Calvin's approval. Updated Dec 20, 2026 (Round 7).",
+   "description": "The website design register: the site's history as built, the development sprint, numbered design proposals D-T01…D-T18, the CG-DT cross-walks (CG-DT01…CG-DT23), and the execution records for Rounds 1–7 including the Visual Story round and the D-T18 sidebar navigation. Major redesigns require Calvin's approval. Updated Dec 20, 2026 (sidebar navigation).",
    "source": "registers/design-change-register.md",
-   "bytes": 73373,
-   "sha256": "7c40bbf519f23e2ae0714f99b225bd182ab86fca1d2fa2e19ce10cffb3971d8f"
+   "bytes": 76982,
+   "sha256": "988cf4c8d3f907844fc8b66c16c98f2783f20be845d0e2f2bd0d299b91134d0b"
   },
   {
    "path": "registers/methodology-register.md",
@@ -3093,6 +3093,18 @@
    "source": "friend-paper-run-sparc/4-Screenshot_20261219-204839.png",
    "bytes": 329751,
    "sha256": "176edf0f7b374dd80b703922f0bc18db25383f25e3b7668adde275e16047fa32"
+  },
+  {
+   "path": "reference/site-quality-audit-2026-12-19.md",
+   "title": "Site Quality Audit — Tim Project websites, Dec 19, 2026",
+   "author": "Muse",
+   "date": "2026-12-19",
+   "status": "operative",
+   "status_label": "Operative",
+   "description": "Full quality audit of both Tim Project hosts against the served bytes: sharing metadata (no og:image/og:url/twitter anywhere; 7 of 10 main pages have no og set at all), discovery (no sitemap.xml or robots.txt; Cloudflare SPA fallback returns 200 HTML for every missing path — no working 404 on the primary host), reading paths (formatted docs/*.html articles are 1 tap from the homepage for the v4.1, v23.2/v23.4 and D2 growth reports; the Code space front door is a raw text/markdown file; two docs articles carry two <h1>s), first screens, consistency (ai.html §5 heading still says Stage A), and performance (healthy; ai.html 65 KB gz is the heaviest page). Ranked 10-defect list, quick wins, and a rebuild proposal scoped to the evidence (sharing kit, discovery files, code index page, ai.html freshness). Audit only — no page changes.",
+   "source": "reference/site-quality-audit-2026-12-19.md",
+   "bytes": 17046,
+   "sha256": "25c85eba1fb37b2bfa062d18a66d037079302835fe32bbd0b1790aa216ec46cd"
   }
  ]
 }

@@ -244,3 +244,13 @@ Rendered inspection by the parent session in the device browser (540×1097, devi
 - **Scoped remainder, recorded so the closure is not over-read:** the reproduce page's priors-table "Notes" column — the second latent instance flagged by the fifth fix pass — was **not** among this inspection's items and remains device-uninspected. It is a flagged latent instance of the same generator pattern, not an observed defect; the D2 Reading column, the other flagged instance, was checked in this inspection and paints.
 
 *Fifth re-inspection and closure filed Dec 19, 2026. Ship outcome appended below.*
+
+### Ship outcome (closure filing)
+
+Shipped through the Round 1 pipeline (`sprint_ship.py`): build gate PASS (validate_data 0 errors; link check 99 pages / 4,016 links / 0 problems; publication manifest regenerated, 594 files). **Cloudflare deployment `d1ebdbd5-120e-4b4b-a318-fa73fc26189f` — success. GitHub push COMPLETE — commit `78625e5e21ab7abd124af9db7dee4d04076cd5c6`** (no rate-limit block this time). At the ship's own verify step pages.dev already served the new bytes while github.io still served the previous generation (Pages build lag — the ship tool warned on the byte mismatch and advanced the watermark); **re-verified after the Pages build settled: this record and the design-change register are sha256-identical across the local tree, pages.dev, and github.io** (record `9610d9c7544f…`, register `7c40bbf519f2…` at this filing). The watermark was advanced to this pass by the ship tool and has since been superseded by the next filing's ship (last-ship-wins, as designed). After this ship, the D-T18 sidebar pass appended its addendum to this record and its entry to the register in the local tree; those appends — and this outcome paragraph — ride the next whole-tree ship. The closure content itself is live on both hosts.
+
+---
+
+## Addendum — header chrome replaced by sidebar navigation (Dec 19, 2026, after closure)
+
+The fifth re-inspection above verified the site with the wrapping pill-bar header. Later the same evening (21:20 CST) Calvin directed a sidebar navigation, built as design-change register entry **D-T18**: the global header is now a slim one-row bar (site title · current page name · Menu button) with a CSS-only slide-in drawer. The historical entries in this record that describe the old nav bar (including the second re-inspection's blue-block narrative around the bar's right end) describe the pre-sidebar header and stand as written. The table findings and the Round 6 closure are unaffected — the table system was not touched. Device verification of the new header is the parent's next re-inspection; it is not claimed here.
