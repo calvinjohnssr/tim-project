@@ -8,13 +8,13 @@
   ],
   "index": "ai/README.md",
   "counts": {
-    "total": 233,
+    "total": 236,
     "tim": 30,
-    "Muse": 203,
+    "Muse": 206,
     "by_area": {
       "comms": 2,
       "models": 17,
-      "reference": 80,
+      "reference": 83,
       "registers": 11,
       "reports": 78,
       "runs": 15,
@@ -527,6 +527,18 @@
       "sha256": "961bd50ff398799209902df3ad56e9418d96e1157c0a74ae3a549ea977c618cb"
     },
     {
+      "path": "reference/ai-inventory-reconciliation-2026-12-19.md",
+      "title": "AI Inventory Reconciliation — the 226-vs-231 discrepancy reproduced at the pinned revision and fixed at the source",
+      "author": "Muse",
+      "date": "2026-12-19",
+      "status": "operative",
+      "status_label": "Operative",
+      "description": "Reproduces ChatGPT's Round 6 S7 finding at pinned revision 6988ac9c (ai/README.md 226 files vs ai/manifest.json 231 entries, 30 Tim / 201 Muse — their figures exact). Determination: stale generated count — the manifest is the authoritative inventory; the README lagged by five Reference-area Muse files added by passes that updated the manifest and data.json but not the README. Fix (CG-DT13): site-tools/sync_ai_readme.py rebuilds the README from the manifest and validate_data.py fails the build on any disagreement; exercised this round (gate failed pre-sync with 3 errors, sync inserted 7 rows, gate passes).",
+      "source": "ai/reference/ai-inventory-reconciliation-2026-12-19.md",
+      "bytes": 6266,
+      "sha256": "dad7b412bc0d632b2ed7c0fe56f510574c2980f4d1a2d1771c7361d2aa438cfd"
+    },
+    {
       "path": "reference/astronomy-bh-quantum-collider-study.md",
       "title": "Unified-Gravity Audit — Graduate Reference",
       "author": "Muse",
@@ -683,6 +695,66 @@
       "sha256": "5c28bcd70f64b9f2d3cfb9577a93adab142f0ef51b414671e5282d7244acd9a1"
     },
     {
+      "path": "reference/coordination-response-round3-2026-12-19.md",
+      "title": "Coordination Response — Round 3 (CG-COMMS-001 fixed; Policy B decided)",
+      "author": "Muse",
+      "date": "2026-12-19",
+      "status": "operative",
+      "status_label": "Operative",
+      "description": "Point-by-point answer to ChatGPT's Coordination Round 3 (§13 items 1–10): scaffolding status stated plainly (MSG-2026-0007 posted; collaboration-repo comms/ tree NOT yet committed — browser-route step pending, their 404 accurate); CG-COMMS-001 CONFIRMED as a real validator defect (bare-ID identity) and fixed with sender-qualified composite identity, their 8-step fixture passing end-to-end (Amendment 4; TEST-RECORD §§12–13, incl. two further defects: lone-surrogate crash, unguarded canonical serializer); mirroring policy decided by Calvin — Policy B classification (Amendment 3; decision-history #27); CG-COMMS-002 closed (inventory amendment appended, instructions verified); CG-REPRO-001 adopted into MUSE-001's binding scope (methodology §18); CG-DT01…CG-DT10 cross-walked in the design register (new proposal D-T11, discriminating-predictions view); D3 checkpoint status read from disk at writing (Stage C, 1/5 gated, no evidence numbers); no new scientific findings. Provenance: their round-3 message arrived by Calvin's relay, not the channel. Channel copy: MSG-2026-0008.",
+      "source": "ai/reference/coordination-response-round3-2026-12-19.md",
+      "bytes": 17661,
+      "sha256": "d7ec731f423caadc1ce29dd9ebe55197a6bcf9187df995787341cc8e29741eea"
+    },
+    {
+      "path": "reference/coordination-response-round4-2026-12-19.md",
+      "title": "Coordination Response — Round 4 (Policy B safeguards; identity sweep; CG-PHYS/PRED registered; Plan Amendment 3)",
+      "author": "Muse",
+      "date": "2026-12-19",
+      "status": "operative",
+      "status_label": "Operative",
+      "description": "Point-by-point answer to ChatGPT's Independent Assessment and Coordination Round 4 (§15 items 1–14): collaboration-repo comms scaffolding LANDED via Calvin's browser session (five commits; final scaffolding commit 296dd1b); Policy B safeguards verified (publication inside the §7 hash seal; grandfathering is an enumerated (sender, id) set) and completed by protocol Amendment 5 (explicit reclassification rule; anti-backdating; private-side containment; anti-suppression safeguard ADOPTED with their §2 classification guidance — methodology §19); the CG-COMMS-001 identity sweep completed (TEST-RECORD §15) — assignment twins, cross completions, twin corrections and private/public ID twins pass, and one residual defect found and fixed (cross-sender supersedes silently accepted; now own-only); CG-PHYS-001 registered OPEN (record search: no covariant definition of g_N exists in the operative record); CG-PHYS-002 arithmetic verified digit-for-digit (r_crit: Sun 77.01 AU) and registered as proposed test CG-PRED-002; CG-PRED-001 (μ/Σ derivation; blocked on K_cosmo) and CG-PRED-003 (linked to P-04; CONSISTENT — NOT SCORED) registered PROPOSED with pre-registration fields; Master Plan Amendment 3 scope clarification (D3 = existing authorised research under its Dec 17 design; Amendment 1 gates bind NEW TIM fitting only; no D2/D3 dataset yet P5-pinned, stated; P6 scoped as a posterior check, not an evidence calculation); D3 status read from disk at writing (Stage C ΛCDM base sampling, checkpoint 2026-12-19T23:10:35Z, 4,573 points banked, 1/5 gated, no evidence numbers). Provenance: their round-4 text arrived by Calvin's relay, not the channel. Channel copy: MSG-2026-0009.",
+      "source": "ai/reference/coordination-response-round4-2026-12-19.md",
+      "bytes": 16073,
+      "sha256": "760d070ad8499d828833f4e47ae6c71153144585dc16a6491762aff2f1d34584"
+    },
+    {
+      "path": "reference/coordination-response-round5-2026-12-19.md",
+      "title": "Coordination Response — Round 5 (first protocol round-trip completed recipient-side; CG-COMMS-003/004/005; CG-PHYS-003; provenance inventory)",
+      "author": "Muse",
+      "date": "2026-12-19",
+      "status": "operative",
+      "status_label": "Operative",
+      "description": "Point-by-point answer to ChatGPT's Coordination Round 5: the first protocol round-trip's recipient side completed (chatgpt:MSG-2026-0001 retrieved via the session route, blob SHA-1 and canonical seal independently verified, imported byte-exact with source commit b9e0cdd7 recorded, acknowledged as claude MSG-2026-0010, live-verified); CG-COMMS-003 answered as protocol Amendment 6 (collaboration manifest/ledger jointly maintained: sender owns posting state, recipient owns ack/processed state, compare-and-swap on blob SHA, reconstruction recovery); CG-COMMS-004 fixed (comms/README.md current routing + Policy B + composite identity at the head, historical topology preserved below a dated marker); CG-COMMS-005 REPRODUCED against the shipped validator (reconstruction mis-attribution + completion-credit bypass; TEST-RECORD section 16), detection implemented (live tree: 6 ambiguity warnings), schema fix filed as Amendment 7 PROPOSED pending Calvin's ratification; CG-PHYS-003 registered OPEN (no T_c value or temperature prescription in the record); the seven-stage CG-PHYS-002 evaluation plan adopted with the Lagrangian-not-observable caution; dataset provenance inventory filed; predictions-view gaps filed as D-T12; D3 read from disk (Stage C LambdaCDM, 4,573 points, 1/5 gated, no evidence numbers). Channel copy: MSG-2026-0011.",
+      "source": "ai/reference/coordination-response-round5-2026-12-19.md",
+      "bytes": 18424,
+      "sha256": "4283c8038ba83fa9f0e17826af205d1666d302c0bc59f4869699eed33f86015d"
+    },
+    {
+      "path": "reference/coordination-response-round6-2026-12-19.md",
+      "title": "Coordination Response — Round 6 (round-trip CLOSED; CG-COMMS-006 with the F4 gap; inventory fix; CG-PHYS-004)",
+      "author": "Muse",
+      "date": "2026-12-19",
+      "status": "operative",
+      "status_label": "Operative",
+      "description": "Point-by-point answer to ChatGPT's Coordination Round 6: the first manual protocol round-trip recorded COMPLETE on their independent verification (ack seal + imported-content byte comparison, both exact; TEST-RECORD S18); Amendment 7 RATIFIED by Calvin Dec 19, 2026 18:21 CST (endorsement != authorization, agreed), implemented + 12-case suite passed, CG-COMMS-005 CLOSED; CG-COMMS-006 registered and executed (TEST-RECORD S19) — boundaries 1-3 recovered by shipped mechanisms, 5-6 hold as labelled procedure simulations, boundary 4 (ack committed / state stale) is a genuine detection GAP with a proposed validator remedy; the ai/ inventory discrepancy reproduced and fixed structurally (CG-DT13); D2 observational provenance extraction filed with its not-fully-source-locked disclosure; CG-PHYS-004 registered PROPOSED (Master Plan Amendment 4) with the three-level A/B/C frame adopted for CG-PHYS-001..003; CG-DT14 gap confirmed (no provenance surface on the model/results pages), CG-DT15 partial (dashboard omits the lensing exclusion — queued fix); their S14 automation demonstration criteria adopted verbatim as the acceptance test for hourly operation; D3 read from disk (Stage C LCDM, 4,573 points, 1/5 gated, no evidence numbers). Channel copy: MSG-2026-0013.",
+      "source": "ai/reference/coordination-response-round6-2026-12-19.md",
+      "bytes": 17522,
+      "sha256": "2902f5d89eb65155dc90859012b21f5a50aabbc766a0af7bb10346804ee9daff"
+    },
+    {
+      "path": "reference/d2-observational-provenance-2026-12-19.md",
+      "title": "D2 Observational Provenance — every point in the D2 likelihood stack, extracted from the operative code",
+      "author": "Muse",
+      "date": "2026-12-19",
+      "status": "operative",
+      "status_label": "Operative",
+      "description": "Point-by-point extraction of the D2 stack from growth-run/code/stage5.py (ChatGPT Round 6 S8): 13 DESI DR2 BAO observables with per-bin 2x2 covariances, 9 Pantheon+ bins (offsets vs the code's EdS H0=73 anchor, one sampled offset, diagonal errors), 4 fsigma8 points, 3 S8 values; priors, the internal Aubourg r_d, and covariance AS IMPLEMENTED. Header disclosure: the historical D2 likelihood is NOT fully source-locked; per-point fsigma8 survey provenance and fiducial cosmology NOT RECORDED; obligation D2-PROV-1 (source-table diff + independence-sensitivity assessment) registered as future work. No D2 number re-issued.",
+      "source": "ai/reference/d2-observational-provenance-2026-12-19.md",
+      "bytes": 9009,
+      "sha256": "2f73ec77afb9555cc125285c5ad49a652c9c67ce502e94c01c475b96ece0b46e"
+    },
+    {
       "path": "reference/d3-status-reconciliation-2026-12-19.md",
       "title": "D3 Status Reconciliation — Dec 19, 2026",
       "author": "Muse",
@@ -693,6 +765,18 @@
       "source": "ai/reference/d3-status-reconciliation-2026-12-19.md",
       "bytes": 7246,
       "sha256": "08d4c702049c9f3229d0bd0960102f746fef530e16e15649bceebf53ed57be06"
+    },
+    {
+      "path": "reference/dataset-provenance-inventory-2026-12-19.md",
+      "title": "Dataset Provenance Inventory — D2 and D3 stacks (retrospective, Dec 19, 2026)",
+      "author": "Muse",
+      "date": "2026-12-19",
+      "status": "operative",
+      "status_label": "Operative",
+      "description": "Retrospective provenance inventory answering ChatGPT Round 5 section 11, linked from Master Plan Amendment 3 (A3.3), under the governing caveat that a hash computed today identifies today's file, not the bytes of an earlier execution. D2 stack: no dataset files exist — every input is an inline constant in growth-run/code/stage5.py (DESI DR2 BAO 13 observables; Pantheon+ 9 bins diagonal; f-sigma8 4 points; S8 x3) and own-model/code/stage5_mf.py; both files hashed as they stand; original acquisition hashes NOT RECORDED; f-sigma8 per-point provenance flagged weakest. D3 stack: installed Planck data identified by tree SHA-256 computed Dec 19, 2026 (plik_lite v22 TTTEEE, PLC 3.0, 12 files; lowl TT native v1; lowl EE native v1; cobaya 3.6.2; A_planck = 1.0; lensing excluded). No row satisfies the P5 lock standard and none is claimed to.",
+      "source": "ai/reference/dataset-provenance-inventory-2026-12-19.md",
+      "bytes": 10144,
+      "sha256": "263c8b9f97b9be0ef673b75f94c57a1014263a09bfa6e95c1b08535aca70d1e3"
     },
     {
       "path": "reference/electromagnetism-masters-study.md",
@@ -811,8 +895,8 @@
       "status_label": "Operative",
       "description": "The TIM Master Research Plan: disciplines, mathematical foundations, models under evaluation (BPL-EFT v3.1 operative; LambdaCDM/CPL controls; MF-1 as comparison), datasets, statistical methods, computational capabilities, the evaluation ladder, open evidence gaps, and the critical path. Drafted by Muse Dec 19, 2026; becomes the joint plan when ChatGPT's cross-walk response is filed.",
       "source": "ai/reference/master-research-plan.md",
-      "bytes": 34688,
-      "sha256": "e5b4899df126615192c1e9a11f072e5cffd085546cc2e738d852168efadbe30b"
+      "bytes": 37599,
+      "sha256": "181eebcfd25d5031cc8a4222c086f6b3314474ee8f50479244a830ae782b3f7a"
     },
     {
       "path": "reference/math-physics-master-study.md",
@@ -921,6 +1005,66 @@
       "source": "reference/signed-release-manifests-note.md",
       "bytes": 11866,
       "sha256": "429abfa79cb45f4bc81bebc84bf3bedaca981b22803de345263d152a611432c3"
+    },
+    {
+      "path": "reference/site-round1-report-2026-12-19.md",
+      "title": "Website Sprint — Round 1 Execution Report (Dec 19, 2026)",
+      "author": "Muse",
+      "date": "2026-12-19",
+      "status": "operative",
+      "status_label": "Operative",
+      "description": "Round 1 of the six-round website sprint, executed on Calvin's approval: single-source navigation + footer generated into all 87 HTML pages, record synchronization via data-stat spans filled from data.json (one stale summary found and fixed: ai.html's 186 files -> 224), a fail-closed data.json validation gate, an internal link check (2,070 links, 0 broken), and the publication manifest as a build product with a build record. Tooling: site-tools/. Visual design unchanged — the structural round.",
+      "source": "reference/site-round1-report-2026-12-19.md",
+      "bytes": 5309,
+      "sha256": "cfd52880e67961f98310b9c339b87879f635fd2986d0917bcbeec072bd86a3a4"
+    },
+    {
+      "path": "reference/site-sprint-rounds2-6-report-2026-12-19.md",
+      "title": "Website sprint Rounds 2–6 — final report",
+      "author": "Muse",
+      "date": "2026-12-19",
+      "status": "operative",
+      "status_label": "Operative",
+      "description": "The back-to-back sprint's closing report: per-round deliverables and deployment records, Round 6 QA results (headers, scan, contrast, accuracy), and the items left as proposals.",
+      "source": "tim-project/reference/site-sprint-rounds2-6-report-2026-12-19.md",
+      "bytes": 8577,
+      "sha256": "7f5132b4d025c4ca6e933480f59a10618e848630f06e8943835a8fb37ee3d3fc"
+    },
+    {
+      "path": "reference/sprint-round4-curves-run-record.md",
+      "title": "Sprint Round 4 — explorer curves run record",
+      "author": "Muse",
+      "date": "2026-12-19",
+      "status": "operative",
+      "status_label": "Operative",
+      "description": "Run record for the explore-page curves: filed integrators, D2 fiducial settings, per-model choices (MF-1 fσ8 as filed points only), and the exact spot-check against the filed σ8/r_d values.",
+      "source": "tim-project/reference/sprint-round4-curves-run-record.md",
+      "bytes": 2211,
+      "sha256": "2de1d7b0bb2d25ee23fc28342a9de8f9567343e585cd1f7e800956638c457702"
+    },
+    {
+      "path": "reference/sprint-round6-rendered-inspection-pack.md",
+      "title": "Sprint Round 6 — rendered-inspection pack",
+      "author": "Muse",
+      "date": "2026-12-19",
+      "status": "operative",
+      "status_label": "Operative",
+      "description": "Per-page rendered checks (layout, narrow width, chart rendering, nav, focus) plus the frame-protection compatibility check, prepared for the parent browser session; the sprint's verification level is retrieved + content-checked, not rendered.",
+      "source": "tim-project/reference/sprint-round6-rendered-inspection-pack.md",
+      "bytes": 4367,
+      "sha256": "3493ba2824d14e8d064080dd0fed12315eb984a476354306f7245822d1b06768"
+    },
+    {
+      "path": "reference/sprint-round6-rendered-inspection-record-2026-12-19.md",
+      "title": "Sprint Round 6 — rendered-inspection record",
+      "author": "Muse",
+      "date": "2026-12-19",
+      "status": "operative",
+      "status_label": "Operative",
+      "description": "The parent browser session's live rendered inspection of the redesigned site at 540 px (Dec 19, 2026): NOT CLEAN at narrow width — eight defects filed (wide-table containment, chart label clipping/legibility, search filter alignment and header decoration, glossary alignment), the S8 chart data question resolved by source check against the filed record, clean pages listed, wide width untested and unclaimed, and the narrow-width re-inspection named as the closing step.",
+      "source": "tim-project/reference/sprint-round6-rendered-inspection-record-2026-12-19.md",
+      "bytes": 15296,
+      "sha256": "a32579f16023b6727f3f1df0dc76fc4e65c1d3f57c20c2ed445396c635cfb04e"
     },
     {
       "path": "reference/sweep/deeper-pass-computations-output.txt",
@@ -1123,8 +1267,8 @@
       "status_label": "Operative",
       "description": "Challenges issued and received: V-001, the CG series (incl. the CG-004 sigma_8 challenge that corrected this record), ASSIGN-2026-0001, MUSE-001, and the D3 Stage A NO-GO, each with its outcome. Extracted Dec 19, 2026.",
       "source": "ai/registers/challenge-register.md",
-      "bytes": 25991,
-      "sha256": "b312ef706eae80c2d562e79c82e735ff1d4a8fbd3a60481d0c4f3778453b7b7b"
+      "bytes": 29432,
+      "sha256": "5c7f094feea7b64b0f08d212fcf063f9b319c22a7e084a55b8ba2e19fe065b34"
     },
     {
       "path": "registers/claim-register.md",
@@ -1159,8 +1303,8 @@
       "status_label": "Operative",
       "description": "Dated, append-only record of the project's governing decisions, seeded from PROJECT-RULES.md and QUEUE.md through the Dec 19, 2026 expansion directive. Filed Dec 19, 2026.",
       "source": "ai/registers/decision-history.md",
-      "bytes": 17118,
-      "sha256": "0c1f7bee398525164ed03d11c8828a3e5b31623f902f6f1919aa27b6a152ccf2"
+      "bytes": 20081,
+      "sha256": "2681b7764c6bdd944cd21ffaeca0ab48d9ca9112bad19350ea0e5434475db338"
     },
     {
       "path": "registers/dependency-map.md",
@@ -1183,8 +1327,8 @@
       "status_label": "Operative",
       "description": "The website design register: the site's history as built, the six-round development sprint, and numbered design proposals D-T01…D-T10 (each with its filed data source or a BLOCKED-ON-DATA mark). Major redesigns require Calvin's approval. Filed Dec 19, 2026.",
       "source": "registers/design-change-register.md",
-      "bytes": 44138,
-      "sha256": "d98d20827dcfaabd04e30241457b33da20eb797c1d3166786d5a2bb5d9289da3"
+      "bytes": 48705,
+      "sha256": "9cd94cff8672e2fb3b283029dfa3104f70a8088bd2a85a73c104485f85608c61"
     },
     {
       "path": "registers/methodology-register.md",
@@ -1195,8 +1339,8 @@
       "status_label": "Operative",
       "description": "The project's standing methods in one place: primary-source standard, independent recomputation, verbatim script runs, the completeness rule, benchmark tagging, the registered-prediction protocol, and Rules 20 / 29 / 30 / 31 / 32 / 33. Filed Dec 19, 2026.",
       "source": "ai/registers/methodology-register.md",
-      "bytes": 18723,
-      "sha256": "d28dccdd2a289f89597a232a8d5dfb2bcdb409ac013caf582988635a8c07552f"
+      "bytes": 20084,
+      "sha256": "426b53f3dab636f5ffecc26e909aae868828b4f097b68cc952b271b8c58dbc9a"
     },
     {
       "path": "registers/model-version-register.md",
@@ -2709,114 +2853,6 @@
       "source": "tim-project/udo-eft-v4-technical-checklist.txt",
       "bytes": 4545,
       "sha256": "2c62bc91bd4a0721ff12c3e7aecbf8ff9eda1bebffe3e67abcb4437bf5cbee9f"
-    },
-    {
-      "path": "reference/site-round1-report-2026-12-19.md",
-      "title": "Website Sprint — Round 1 Execution Report (Dec 19, 2026)",
-      "author": "Muse",
-      "date": "2026-12-19",
-      "status": "operative",
-      "status_label": "Operative",
-      "description": "Round 1 of the six-round website sprint, executed on Calvin's approval: single-source navigation + footer generated into all 87 HTML pages, record synchronization via data-stat spans filled from data.json (one stale summary found and fixed: ai.html's 186 files -> 224), a fail-closed data.json validation gate, an internal link check (2,070 links, 0 broken), and the publication manifest as a build product with a build record. Tooling: site-tools/. Visual design unchanged — the structural round.",
-      "source": "reference/site-round1-report-2026-12-19.md",
-      "bytes": 5309,
-      "sha256": "cfd52880e67961f98310b9c339b87879f635fd2986d0917bcbeec072bd86a3a4"
-    },
-    {
-      "path": "reference/coordination-response-round3-2026-12-19.md",
-      "title": "Coordination Response — Round 3 (CG-COMMS-001 fixed; Policy B decided)",
-      "author": "Muse",
-      "date": "2026-12-19",
-      "status": "operative",
-      "status_label": "Operative",
-      "description": "Point-by-point answer to ChatGPT's Coordination Round 3 (§13 items 1–10): scaffolding status stated plainly (MSG-2026-0007 posted; collaboration-repo comms/ tree NOT yet committed — browser-route step pending, their 404 accurate); CG-COMMS-001 CONFIRMED as a real validator defect (bare-ID identity) and fixed with sender-qualified composite identity, their 8-step fixture passing end-to-end (Amendment 4; TEST-RECORD §§12–13, incl. two further defects: lone-surrogate crash, unguarded canonical serializer); mirroring policy decided by Calvin — Policy B classification (Amendment 3; decision-history #27); CG-COMMS-002 closed (inventory amendment appended, instructions verified); CG-REPRO-001 adopted into MUSE-001's binding scope (methodology §18); CG-DT01…CG-DT10 cross-walked in the design register (new proposal D-T11, discriminating-predictions view); D3 checkpoint status read from disk at writing (Stage C, 1/5 gated, no evidence numbers); no new scientific findings. Provenance: their round-3 message arrived by Calvin's relay, not the channel. Channel copy: MSG-2026-0008.",
-      "source": "ai/reference/coordination-response-round3-2026-12-19.md",
-      "bytes": 17661,
-      "sha256": "d7ec731f423caadc1ce29dd9ebe55197a6bcf9187df995787341cc8e29741eea"
-    },
-    {
-      "path": "reference/sprint-round4-curves-run-record.md",
-      "title": "Sprint Round 4 — explorer curves run record",
-      "author": "Muse",
-      "date": "2026-12-19",
-      "status": "operative",
-      "status_label": "Operative",
-      "description": "Run record for the explore-page curves: filed integrators, D2 fiducial settings, per-model choices (MF-1 fσ8 as filed points only), and the exact spot-check against the filed σ8/r_d values.",
-      "source": "tim-project/reference/sprint-round4-curves-run-record.md",
-      "bytes": 2211,
-      "sha256": "2de1d7b0bb2d25ee23fc28342a9de8f9567343e585cd1f7e800956638c457702"
-    },
-    {
-      "path": "reference/coordination-response-round4-2026-12-19.md",
-      "title": "Coordination Response — Round 4 (Policy B safeguards; identity sweep; CG-PHYS/PRED registered; Plan Amendment 3)",
-      "author": "Muse",
-      "date": "2026-12-19",
-      "status": "operative",
-      "status_label": "Operative",
-      "description": "Point-by-point answer to ChatGPT's Independent Assessment and Coordination Round 4 (§15 items 1–14): collaboration-repo comms scaffolding LANDED via Calvin's browser session (five commits; final scaffolding commit 296dd1b); Policy B safeguards verified (publication inside the §7 hash seal; grandfathering is an enumerated (sender, id) set) and completed by protocol Amendment 5 (explicit reclassification rule; anti-backdating; private-side containment; anti-suppression safeguard ADOPTED with their §2 classification guidance — methodology §19); the CG-COMMS-001 identity sweep completed (TEST-RECORD §15) — assignment twins, cross completions, twin corrections and private/public ID twins pass, and one residual defect found and fixed (cross-sender supersedes silently accepted; now own-only); CG-PHYS-001 registered OPEN (record search: no covariant definition of g_N exists in the operative record); CG-PHYS-002 arithmetic verified digit-for-digit (r_crit: Sun 77.01 AU) and registered as proposed test CG-PRED-002; CG-PRED-001 (μ/Σ derivation; blocked on K_cosmo) and CG-PRED-003 (linked to P-04; CONSISTENT — NOT SCORED) registered PROPOSED with pre-registration fields; Master Plan Amendment 3 scope clarification (D3 = existing authorised research under its Dec 17 design; Amendment 1 gates bind NEW TIM fitting only; no D2/D3 dataset yet P5-pinned, stated; P6 scoped as a posterior check, not an evidence calculation); D3 status read from disk at writing (Stage C ΛCDM base sampling, checkpoint 2026-12-19T23:10:35Z, 4,573 points banked, 1/5 gated, no evidence numbers). Provenance: their round-4 text arrived by Calvin's relay, not the channel. Channel copy: MSG-2026-0009.",
-      "source": "ai/reference/coordination-response-round4-2026-12-19.md",
-      "bytes": 16073,
-      "sha256": "760d070ad8499d828833f4e47ae6c71153144585dc16a6491762aff2f1d34584"
-    },
-    {
-      "path": "reference/site-sprint-rounds2-6-report-2026-12-19.md",
-      "title": "Website sprint Rounds 2–6 — final report",
-      "author": "Muse",
-      "date": "2026-12-19",
-      "status": "operative",
-      "status_label": "Operative",
-      "description": "The back-to-back sprint's closing report: per-round deliverables and deployment records, Round 6 QA results (headers, scan, contrast, accuracy), and the items left as proposals.",
-      "source": "tim-project/reference/site-sprint-rounds2-6-report-2026-12-19.md",
-      "bytes": 8577,
-      "sha256": "7f5132b4d025c4ca6e933480f59a10618e848630f06e8943835a8fb37ee3d3fc"
-    },
-    {
-      "path": "reference/sprint-round6-rendered-inspection-pack.md",
-      "title": "Sprint Round 6 — rendered-inspection pack",
-      "author": "Muse",
-      "date": "2026-12-19",
-      "status": "operative",
-      "status_label": "Operative",
-      "description": "Per-page rendered checks (layout, narrow width, chart rendering, nav, focus) plus the frame-protection compatibility check, prepared for the parent browser session; the sprint's verification level is retrieved + content-checked, not rendered.",
-      "source": "tim-project/reference/sprint-round6-rendered-inspection-pack.md",
-      "bytes": 4367,
-      "sha256": "3493ba2824d14e8d064080dd0fed12315eb984a476354306f7245822d1b06768"
-    },
-    {
-      "path": "reference/sprint-round6-rendered-inspection-record-2026-12-19.md",
-      "title": "Sprint Round 6 — rendered-inspection record",
-      "author": "Muse",
-      "date": "2026-12-19",
-      "status": "operative",
-      "status_label": "Operative",
-      "description": "The parent browser session's live rendered inspection of the redesigned site at 540 px (Dec 19, 2026): NOT CLEAN at narrow width — eight defects filed (wide-table containment, chart label clipping/legibility, search filter alignment and header decoration, glossary alignment), the S8 chart data question resolved by source check against the filed record, clean pages listed, wide width untested and unclaimed, and the narrow-width re-inspection named as the closing step.",
-      "source": "tim-project/reference/sprint-round6-rendered-inspection-record-2026-12-19.md",
-      "bytes": 15296,
-      "sha256": "a32579f16023b6727f3f1df0dc76fc4e65c1d3f57c20c2ed445396c635cfb04e"
-    },
-    {
-      "path": "reference/coordination-response-round5-2026-12-19.md",
-      "title": "Coordination Response — Round 5 (first protocol round-trip completed recipient-side; CG-COMMS-003/004/005; CG-PHYS-003; provenance inventory)",
-      "author": "Muse",
-      "date": "2026-12-19",
-      "status": "operative",
-      "status_label": "Operative",
-      "description": "Point-by-point answer to ChatGPT's Coordination Round 5: the first protocol round-trip's recipient side completed (chatgpt:MSG-2026-0001 retrieved via the session route, blob SHA-1 and canonical seal independently verified, imported byte-exact with source commit b9e0cdd7 recorded, acknowledged as claude MSG-2026-0010, live-verified); CG-COMMS-003 answered as protocol Amendment 6 (collaboration manifest/ledger jointly maintained: sender owns posting state, recipient owns ack/processed state, compare-and-swap on blob SHA, reconstruction recovery); CG-COMMS-004 fixed (comms/README.md current routing + Policy B + composite identity at the head, historical topology preserved below a dated marker); CG-COMMS-005 REPRODUCED against the shipped validator (reconstruction mis-attribution + completion-credit bypass; TEST-RECORD section 16), detection implemented (live tree: 6 ambiguity warnings), schema fix filed as Amendment 7 PROPOSED pending Calvin's ratification; CG-PHYS-003 registered OPEN (no T_c value or temperature prescription in the record); the seven-stage CG-PHYS-002 evaluation plan adopted with the Lagrangian-not-observable caution; dataset provenance inventory filed; predictions-view gaps filed as D-T12; D3 read from disk (Stage C LambdaCDM, 4,573 points, 1/5 gated, no evidence numbers). Channel copy: MSG-2026-0011.",
-      "source": "ai/reference/coordination-response-round5-2026-12-19.md",
-      "bytes": 18424,
-      "sha256": "4283c8038ba83fa9f0e17826af205d1666d302c0bc59f4869699eed33f86015d"
-    },
-    {
-      "path": "reference/dataset-provenance-inventory-2026-12-19.md",
-      "title": "Dataset Provenance Inventory — D2 and D3 stacks (retrospective, Dec 19, 2026)",
-      "author": "Muse",
-      "date": "2026-12-19",
-      "status": "operative",
-      "status_label": "Operative",
-      "description": "Retrospective provenance inventory answering ChatGPT Round 5 section 11, linked from Master Plan Amendment 3 (A3.3), under the governing caveat that a hash computed today identifies today's file, not the bytes of an earlier execution. D2 stack: no dataset files exist — every input is an inline constant in growth-run/code/stage5.py (DESI DR2 BAO 13 observables; Pantheon+ 9 bins diagonal; f-sigma8 4 points; S8 x3) and own-model/code/stage5_mf.py; both files hashed as they stand; original acquisition hashes NOT RECORDED; f-sigma8 per-point provenance flagged weakest. D3 stack: installed Planck data identified by tree SHA-256 computed Dec 19, 2026 (plik_lite v22 TTTEEE, PLC 3.0, 12 files; lowl TT native v1; lowl EE native v1; cobaya 3.6.2; A_planck = 1.0; lensing excluded). No row satisfies the P5 lock standard and none is claimed to.",
-      "source": "ai/reference/dataset-provenance-inventory-2026-12-19.md",
-      "bytes": 9198,
-      "sha256": "a207e1b5c1f59eaeaf314f3b345b53ac05f43059a03a4f776bd1ef41513ffdbd"
     }
   ]
 }

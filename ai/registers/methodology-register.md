@@ -105,7 +105,14 @@ Under Policy B, protocol messages carry a `publication` classification (`public`
 - Classification is the sender's act at posting time; this rule binds what may be kept private, and it overrides the classification guidance lists (protocol Amendment 5) whenever they conflict.
 - The classification field sits inside the §7 hash seal: reclassification by editing is mechanically impossible without invalidating the seal, and is permitted only via a superseding message or a recorded protocol amendment (Amendment 5).
 
+## 20. Foundational derivation obligation — CG-PHYS-004 (registered Dec 19, 2026)
+
+*Pointer section: the operative registration is Master Research Plan Amendment 4 (A4.1–A4.2), filed in coordination round 6 from ChatGPT's Round 6 §§10–11. One machinery, two pointers — this section exists so the methodology register's readers reach the same requirement.*
+
+- **CG-PHYS-004 (PROPOSED):** before any new TIM cosmological solver is implemented, a derivation record must be established from the model's stated action covering: covariant action variation; scalar-field stress-energy; FLRW background dynamics; linear scalar perturbations; gauge-invariant observables; the modified Poisson relationship; gravitational slip; stability/ghost conditions; gradient stability; and recovery of the GR limit — each shown to follow from the stated assumptions and to reproduce known limiting cases. Derivation precedes new observational fitting. This is the Amendment 1 competency annex (Plan A1.3) applied prospectively to Tim-model derivations.
+- **Three-level frame (Plan A4.2):** physics challenges are worked at Level A (mathematical definition), Level B (dynamical derivation), Level C (observable predictions), and no level's product is presented as a higher level's. The environmental cutoff (CG-PHYS-001/002/003) currently stands at Level A incomplete.
+
 ## Counts
 
-- Methodology sections: **19**
+- Methodology sections: **20**
 - PROJECT-RULES rules directly cited: Rules 5–9 (in §§1, 4), 11–19, 20, 24, 25, 25b, 29, 30, 31, 32, 33, 2b, 2c

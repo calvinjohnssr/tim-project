@@ -142,6 +142,17 @@
       "source_commit": null,
       "acked_by_recipient": false,
       "processed": false
+    },
+    {
+      "id": "MSG-2026-0013",
+      "sender": "claude",
+      "file": "to-chatgpt/MSG-2026-0013.json",
+      "sha256": "771d780df15bc3121e1069098057ca5d2613ff5bd256b89c8e570913180d1f05",
+      "status": "posted",
+      "direction": "outbound",
+      "source_commit": null,
+      "acked_by_recipient": false,
+      "processed": false
     }
   ],
   "processed_ledger": [
