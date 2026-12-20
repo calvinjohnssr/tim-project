@@ -224,3 +224,23 @@ Shipped through the Round 1 pipeline (`sprint_ship.py`): build gate PASS (build 
 **Closing step — unchanged.** The parent session's **fifth narrow-width device re-inspection** remains the closing verification for this defect, including the two latent instances flagged above (the D2 evidence table's Reading column and the reproduce priors table's Notes column). This pass does not claim the phone-width rendering is fixed. Wide width remains uninspected and unclaimed.
 
 *Ship addendum filed Dec 19, 2026.*
+
+---
+
+## Fifth device re-inspection (Dec 19, 2026, 21:16–21:19 CST) — PASS on every item; the rendered-verification line is CLOSED
+
+Rendered inspection by the parent session in the device browser (540×1097, device WebKit, Cloudflare host, cache-busted loads `?v=dec19h`), following the fifth fix pass. Every item passed:
+
+1. **Dashboard.** The S₈ table's **Anchor column is visible and readable in every row**, and still painted after a reload — the fifth-pass disposition is verified in the target engine. The D2 evidence table's **Reading column paints** (readable after the designed sideways scroll; its latent-instance flag from the fifth fix pass is discharged for this column). The wide tables are **visible on first load — no black rectangles**.
+2. **Index.** The hero headline **"Can one framework explain the dark universe?"** and the **four reader doors** are painted; the **theory flowchart is present and readable**, with DERIVED / INPUT / OPEN carried as text labels. No overflow, no empty blocks.
+3. **Explore.** The **Evidence Explorer is present**; expanding a question paints Prediction / Comparison / Evidence / Verdict / Caveat in full. No overflow.
+4. **Models.** The **Scientific Challenge Map is present with all 10 nodes** and their status labels; expanding a node paints Established / Unresolved / Why / What-would-resolve / Constrains. No overflow.
+
+### Disposition — closure
+
+- **The Round 6 rendered-inspection obligation is CLOSED.** Defects D-1 through D-8 and the whole fix-pass line (passes 1–5) are now verified in the target engine at phone width: the first re-inspection found the table-containment and cue defects, the second isolated the remaining fade and header faults, the third closed the header defect (Defect A) and exposed the mask fault, the fourth verified the mask removal and isolated the S₈ Anchor column, and this fifth inspection verifies the Anchor fix, the D2 Reading column, and the Round 7 surfaces. The fade experiment is closed with it: attempted twice, failed in the target engine twice, abandoned on the record — the shipped behaviour is plain scrollable tables with captions above and the scroll hint below.
+- **Round 7's WebKit arbiter verdict is PASS at 540px.** Round 7's own verification matrix could not execute a WebKit leg (capability gap, recorded in its report) and designated this device re-inspection as the arbiter; the arbiter has returned PASS for the Round 7 pages (index, explore, models, and the dashboard it shares with Round 6).
+- **Wide width — stated exactly, nothing stronger:** wide width is verified only in desktop Chromium (the cloud runs at 1920px). **Wide-width WebKit remains uninspected.**
+- **Scoped remainder, recorded so the closure is not over-read:** the reproduce page's priors-table "Notes" column — the second latent instance flagged by the fifth fix pass — was **not** among this inspection's items and remains device-uninspected. It is a flagged latent instance of the same generator pattern, not an observed defect; the D2 Reading column, the other flagged instance, was checked in this inspection and paints.
+
+*Fifth re-inspection and closure filed Dec 19, 2026. Ship outcome appended below.*

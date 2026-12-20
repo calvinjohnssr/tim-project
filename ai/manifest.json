@@ -1169,10 +1169,10 @@
    "date": "2026-12-19",
    "status": "operative",
    "status_label": "Operative",
-   "description": "The parent browser session's live rendered inspection of the redesigned site at 540 px (Dec 19, 2026): NOT CLEAN at narrow width — eight defects filed (wide-table containment, chart label clipping/legibility, search filter alignment and header decoration, glossary alignment), the S8 chart data question resolved by source check against the filed record, clean pages listed, wide width untested and unclaimed, and the narrow-width re-inspection named as the closing step.",
+   "description": "The parent browser session's live rendered inspections of the redesigned site at 540 px (Dec 19, 2026): first inspection NOT CLEAN at narrow width — eight defects filed (wide-table containment, chart label clipping/legibility, search filter alignment and header decoration, glossary alignment), the S8 chart data question resolved by source check against the filed record, clean pages listed, wide width untested and unclaimed — then the full fix-pass line (passes 1–5: table containment, cue redesign, header decoration removal, mask-fade removal, S8 Anchor-column fix) and the closing fifth device re-inspection (Dec 19, 2026), which PASSED on every item: the rendered-verification line is CLOSED at phone width; wide width is verified only in desktop Chromium and wide-width WebKit remains uninspected.",
    "source": "tim-project/reference/sprint-round6-rendered-inspection-record-2026-12-19.md",
-   "bytes": 39366,
-   "sha256": "a88df2533a54f99a64feb93a072a4bd95ec71dd7a6355e3e3093aba27ed049d7"
+   "bytes": 42585,
+   "sha256": "9610d9c7544f6310bada8d37552b557b5213355e32fcf3024ee5074b850549d1"
   },
   {
    "path": "reference/sweep/deeper-pass-computations-output.txt",
@@ -1435,8 +1435,8 @@
    "status_label": "Operative",
    "description": "The website design register: the site's history as built, the development sprint, numbered design proposals D-T01…D-T17, the CG-DT cross-walks (CG-DT01…CG-DT23), and the execution records for Rounds 1–7 including the Visual Story round. Major redesigns require Calvin's approval. Updated Dec 20, 2026 (Round 7).",
    "source": "registers/design-change-register.md",
-   "bytes": 70627,
-   "sha256": "a395f87db1e65ebd656f313da4b231986bed4579447c294214b9d06f40995f96"
+   "bytes": 73373,
+   "sha256": "7c40bbf519f23e2ae0714f99b225bd182ab86fca1d2fa2e19ce10cffb3971d8f"
   },
   {
    "path": "registers/methodology-register.md",
