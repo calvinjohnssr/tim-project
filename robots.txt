@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tim-project.pages.dev/sitemap.xml

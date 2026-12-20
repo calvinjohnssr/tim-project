@@ -89,6 +89,12 @@ Cross-walk C4 (counts reconciled — not a conflict) and C5 (solver-control σ�
 |---|---|---|---|---|
 | MF1-P25 | `omega_m_early_eff = (Om_b + rho_dust_d) * a_d**3 * h**2` — mixed-epoch sum; baryon term effectively deleted; model document §3.2 printed same defective formula | `(Om_b + rho_dust_d * a_d**3) * h**2` = ω_b + ω_dust·early_boost. Filed lnZ −40.042 ±0.152 (base) / −39.857 ±0.151 (stiff) were computed with inflated r_d | Corrected lnZ −39.873 ±0.151 / −39.771 ±0.151; defect was on net slightly hurting MF-1 (+0.169/+0.086); no verdict changes; posterior sound-speed quantiles from defective run withdrawn pending re-derivation | Yes — package 2 above |
 
+## G. Site-record corrections
+
+| ID | What was wrong | Correct value / finding | Impact | Delivered to Tim |
+|---|---|---|---|---|
+| S-1 | Dashboard generator (`site-tools/sprint_gen.py`, round-tally accumulator) read tally keys `holds`/`fails`; the record's data (`site/data.json`) uses `hold`/`dont`. The dashboard's Research stat therefore rendered **"0 hold up · 240 partly · 0 don't · 118 can't verify"** against 679 claims scored in round tallies — the hold-up and don't counts were structurally 0 regardless of the record. Found by the CG-DEV-003 frozen-package metric-definition pass (definitions B5/B7), Dec 20, 2026 | Keys corrected to the data's (`hold`/`dont`) Dec 20, 2026 and the dashboard regenerated. The 679-era figures the defective line should have shown were 178 hold up · 240 partly · 141 don't · 118 can't verify (+ 1 not run + 1 split). Because `data.json` has since gained the Dec 19–20 rounds (100 further tallied claims), the regenerated dashboard renders the current record: **779 claims scored (219 hold up · 262 partly · 159 don't · 137 can't verify; buckets + not-run/split reconcile to the 779 total)** | Presentation only: `data.json`'s per-version tallies were always correct (the build gate's tally-arithmetic check sums `hold`/`dont` and passed throughout); only the dashboard's aggregate line was wrong. No claim grade, verdict, or ledger entry changes | No — site-record correction; published on the site (dashboard) and entered here, Dec 20, 2026 |
+
 ## Counts
 
 - Our Bible corrections: C-01…C-14 = **14 entries** (C-12 is the umbrella for O-1…O-9; C-13 has 4 sub-items)
@@ -97,4 +103,5 @@ Cross-walk C4 (counts reconciled — not a conflict) and C5 (solver-control σ�
 - Cross-walk corrections: C1, C2, C3 = **3 entries**
 - P3 σ₈ correction: **1 entry**; medium.py/P-25 correction: **1 entry** (delivered as package 2)
 - Formal Rule 20 packages to Tim: **2**
-- **Total register rows/sections counted: 14 + 9 + 9 + 17 + 3 + 1 + 1 = 54, plus 2 package records**
+- Site-record corrections (§G): **1 entry** (S-1, dashboard tally keys, Dec 20, 2026)
+- **Total register rows/sections counted: 14 + 9 + 9 + 17 + 3 + 1 + 1 + 1 = 55, plus 2 package records**

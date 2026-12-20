@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Missing Links — Your hi_class Run Codes Checked Against the NGC 2841 Fifth-Force Report (Muse) — Tim Project Documents</title>
+<meta name="description" content="Comparison report — Tim&#x27;s email of Dec 20, 2026 (07:30:49 CST) asked us to check the fifth-force report against the last email he sent that included run codes for hi_class, and to identify the missing links. Referent settled on evidence: the v24.4 launch package of Dec 20, 2026 06:30 CST (README + desi_dr2_bao.py, tdcosmo_2026.py, run_cluster.sh, postprocess_v24_4.py) — the only Tim email carrying hi_class run code; the Dec 19 &#x27;Hi-class&#x27; email was re-read in full and contains no code (§1). Method: both document sets inventoried from the filed copies; Tim&#x27;s scripts read in full, not executed; two repeatable searches banked (zero hits for 2841/SPARC/galaxy/rotation/fifth-force terms across the package; zero hits for hi_class/hiclassy/classy/cobaya across the fifth-force report, its code, and its run record). 10 links graded: 1 PRESENT (the package&#x27;s propto_omega thawing branch is the branch the hi_class adoption run verified — it connects the package to the adoption work, not to the fifth-force report) / 2 PARTIAL (package completeness — the scripts are real, but the two model-carrying YAML configs are missing, so the model itself is absent; the CMB link — a cosmological sector is the right tool class, but no term connects it to NGC 2841) / 7 MISSING (subject overlap; any fifth-force candidate implemented; a galaxy data leg; any shared parameter; expressibility of the candidates in hi_class&#x27;s α_i(a) = c_i·Ω_DE(a) parametrization as the code stands — with an explicit can&#x27;t-verify caveat on hypothetical extensions; the fifth-force report&#x27;s registered next tests; any hi_class involvement in the fifth-force work in either direction). Bottom line: the two works share no subject, code, data, or parameter — the gap is a missing model, not a missing file. Report 6 pp. Emailed to Tim Dec 20, 2026 (send verified, Muse Mail 1553467297844801).">
+<link rel="stylesheet" href="../theme.css">
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
+<!-- TP-META:BEGIN -->
+<meta property="og:site_name" content="The Tim Project">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Missing Links — Your hi_class Run Codes Checked Against the NGC 2841 Fifth-Force Report (Muse) — Tim Project Documents">
+<meta property="og:description" content="Comparison report — Tim&#x27;s email of Dec 20, 2026 (07:30:49 CST) asked us to check the fifth-force report against the last email he sent that included run codes for hi_class, and to identify the missing links. Referent settled on evidence: the v24.4 launch package of Dec 20, 2026 06:30 CST (README + desi_dr2_bao.py, tdcosmo_2026.py, run_cluster.sh, postprocess_v24_4.py) — the only Tim email carrying hi_class run code; the Dec 19 &#x27;Hi-class&#x27; email was re-read in full and contains no code (§1). Method: both document sets inventoried from the filed copies; Tim&#x27;s scripts read in full, not executed; two repeatable searches banked (zero hits for 2841/SPARC/galaxy/rotation/fifth-force terms across the package; zero hits for hi_class/hiclassy/classy/cobaya across the fifth-force report, its code, and its run record). 10 links graded: 1 PRESENT (the package&#x27;s propto_omega thawing branch is the branch the hi_class adoption run verified — it connects the package to the adoption work, not to the fifth-force report) / 2 PARTIAL (package completeness — the scripts are real, but the two model-carrying YAML configs are missing, so the model itself is absent; the CMB link — a cosmological sector is the right tool class, but no term connects it to NGC 2841) / 7 MISSING (subject overlap; any fifth-force candidate implemented; a galaxy data leg; any shared parameter; expressibility of the candidates in hi_class&#x27;s α_i(a) = c_i·Ω_DE(a) parametrization as the code stands — with an explicit can&#x27;t-verify caveat on hypothetical extensions; the fifth-force report&#x27;s registered next tests; any hi_class involvement in the fifth-force work in either direction). Bottom line: the two works share no subject, code, data, or parameter — the gap is a missing model, not a missing file. Report 6 pp. Emailed to Tim Dec 20, 2026 (send verified, Muse Mail 1553467297844801).">
+<meta property="og:url" content="https://tim-project.pages.dev/docs/claude-hiclass-missing-links.html">
+<meta property="og:image" content="https://tim-project.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Tim Project — Can one framework explain the dark universe?">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Missing Links — Your hi_class Run Codes Checked Against the NGC 2841 Fifth-Force Report (Muse) — Tim Project Documents">
+<meta name="twitter:description" content="Comparison report — Tim&#x27;s email of Dec 20, 2026 (07:30:49 CST) asked us to check the fifth-force report against the last email he sent that included run codes for hi_class, and to identify the missing links. Referent settled on evidence: the v24.4 launch package of Dec 20, 2026 06:30 CST (README + desi_dr2_bao.py, tdcosmo_2026.py, run_cluster.sh, postprocess_v24_4.py) — the only Tim email carrying hi_class run code; the Dec 19 &#x27;Hi-class&#x27; email was re-read in full and contains no code (§1). Method: both document sets inventoried from the filed copies; Tim&#x27;s scripts read in full, not executed; two repeatable searches banked (zero hits for 2841/SPARC/galaxy/rotation/fifth-force terms across the package; zero hits for hi_class/hiclassy/classy/cobaya across the fifth-force report, its code, and its run record). 10 links graded: 1 PRESENT (the package&#x27;s propto_omega thawing branch is the branch the hi_class adoption run verified — it connects the package to the adoption work, not to the fifth-force report) / 2 PARTIAL (package completeness — the scripts are real, but the two model-carrying YAML configs are missing, so the model itself is absent; the CMB link — a cosmological sector is the right tool class, but no term connects it to NGC 2841) / 7 MISSING (subject overlap; any fifth-force candidate implemented; a galaxy data leg; any shared parameter; expressibility of the candidates in hi_class&#x27;s α_i(a) = c_i·Ω_DE(a) parametrization as the code stands — with an explicit can&#x27;t-verify caveat on hypothetical extensions; the fifth-force report&#x27;s registered next tests; any hi_class involvement in the fifth-force work in either direction). Bottom line: the two works share no subject, code, data, or parameter — the gap is a missing model, not a missing file. Report 6 pp. Emailed to Tim Dec 20, 2026 (send verified, Muse Mail 1553467297844801).">
+<meta name="twitter:image" content="https://tim-project.pages.dev/og-image.png">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#0e1626">
+<!-- TP-META:END -->
+</head>
+<body>
+<!-- TP-NAV:BEGIN -->
+<div class="tp-nav"><input class="tp-check" type="checkbox" id="tp-menu-toggle" aria-label="Site menu"><div class="tp-bar"><div class="tp-bar-inner"><span class="tp-brand">The Tim Project</span><span class="tp-here">Documents</span><span class="tp-links"><a href="../index.html">Home</a><a href="../dashboard.html">Dashboard</a><a href="../search.html">Search</a><a href="../explore.html">Explore</a><a href="../journey.html">Journey</a><a href="../models.html">Models</a><a href="../reproduce.html">Reproduce</a><a href="../glossary.html">Glossary</a><a href="../docs.html" class="active" aria-current="page">Documents</a><a href="../ai.html">AI library</a><a href="../code/index.html">Code space</a><a href="../digest.txt">Digest</a></span><label class="tp-menubtn" for="tp-menu-toggle"><span class="tp-burger" aria-hidden="true"></span>Menu</label></div></div><label class="tp-scrim" for="tp-menu-toggle" aria-hidden="true"></label><nav class="tp-drawer" aria-label="Site"><div class="tp-drawer-head"><span class="tp-drawer-title">The Tim Project</span><label class="tp-close" for="tp-menu-toggle">&#10005;&nbsp;Close</label></div><div class="tp-group"><p class="tp-group-name">Start</p><a href="../index.html">Home</a><a href="../dashboard.html">Dashboard</a><a href="../search.html">Search</a></div><div class="tp-group"><p class="tp-group-name">The Research</p><a href="../explore.html">Explore</a><a href="../journey.html">Journey</a><a href="../models.html">Models</a><a href="../reproduce.html">Reproduce</a><a href="../glossary.html">Glossary</a></div><div class="tp-group"><p class="tp-group-name">The Record</p><a href="../docs.html" class="active" aria-current="page">Documents</a><a href="../ai.html">AI library</a><a href="../code/index.html">Code space</a><a href="../digest.txt">Digest</a></div></nav></div>
+<style>
+.tp-nav{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.tp-check{position:absolute;width:1px;height:1px;opacity:0}
+.tp-check:focus-visible~.tp-bar .tp-menubtn{outline:2px solid #63b9de;outline-offset:2px}
+.tp-bar{background:#0e1626;border-bottom:1px solid #263453;padding:.45rem 1rem;font-size:.92rem}
+.tp-bar-inner{max-width:880px;margin:0 auto;display:flex;gap:.6rem;align-items:center;min-height:44px}
+.tp-brand{color:#eaf0fa;font-weight:600;white-space:nowrap}
+.tp-here{color:#9dacc9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tp-here::before{content:"·";margin-right:.6rem;color:#3d5178}
+.tp-links{display:none}
+.tp-menubtn{margin-left:auto;min-height:44px;display:inline-flex;align-items:center;gap:.55rem;padding:0 .95rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;font-size:.95rem}
+.tp-menubtn:hover{border-color:#63b9de}
+.tp-burger{width:16px;height:2px;background:#eaf0fa;position:relative;display:inline-block;flex:none}
+.tp-burger::before,.tp-burger::after{content:"";position:absolute;left:0;width:16px;height:2px;background:#eaf0fa}
+.tp-burger::before{top:-5px}
+.tp-burger::after{top:5px}
+.tp-scrim{position:fixed;inset:0;background:rgba(4,8,16,.55);z-index:1100;opacity:0;pointer-events:none;transition:opacity .28s ease;cursor:pointer}
+.tp-check:checked~.tp-scrim{opacity:1;pointer-events:auto}
+.tp-drawer{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);background:#0e1626;border-right:1px solid #263453;z-index:1200;transform:translateX(-106%);visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(1rem + env(safe-area-inset-bottom));font-size:.92rem;box-sizing:border-box}
+.tp-check:checked~.tp-drawer{transform:translateX(0);visibility:visible;transition:transform .28s ease}
+.tp-drawer-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.55rem .6rem .55rem 1.1rem;border-bottom:1px solid #263453;position:sticky;top:0;background:#0e1626}
+.tp-drawer-title{color:#eaf0fa;font-weight:600}
+.tp-close{min-height:44px;display:inline-flex;align-items:center;padding:0 .75rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;white-space:nowrap}
+.tp-close:hover{border-color:#63b9de}
+.tp-group-name{margin:1.05rem 1.1rem .3rem;color:#5f7194;font-size:.76rem;letter-spacing:.09em;text-transform:uppercase}
+.tp-drawer a{display:flex;align-items:center;min-height:44px;padding:.5rem 1.1rem;color:#9dacc9;text-decoration:none;font-size:1rem;border-left:3px solid transparent;box-sizing:border-box}
+.tp-drawer a:hover{color:#eaf0fa;background:#16223c}
+.tp-drawer a.active{color:#eaf0fa;border-left-color:#63b9de;background:#16223c}
+@media (min-width:1024px){
+.tp-check{display:none}
+.tp-menubtn,.tp-drawer,.tp-scrim,.tp-here{display:none}
+.tp-links{display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center}
+.tp-links a{color:#9dacc9;text-decoration:none;padding:.15rem .55rem;border:1px solid transparent;border-radius:999px}
+.tp-links a:hover{color:#eaf0fa;border-color:#263453}
+.tp-links a.active{color:#eaf0fa;border-color:#63b9de}
+}
+@media (prefers-reduced-motion:reduce){
+.tp-drawer,.tp-scrim{transition:none}
+}
+@media print{
+.tp-menubtn,.tp-drawer,.tp-scrim{display:none}
+}
+.tp-foot{background:#0e1626;border-top:1px solid #263453;color:#9dacc9;padding:1.1rem 1rem 1.4rem;margin-top:2.5rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9rem;line-height:1.55}
+.tp-foot .tp-wrap{max-width:880px;margin:0 auto}
+.tp-foot a{color:#63b9de;text-decoration:none}
+.tp-foot p{margin:.3rem 0}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var t=document.getElementById('tp-menu-toggle');if(t&&t.checked){t.checked=false;}}});</script>
+<!-- TP-NAV:END -->
+<main>
+<p class="docnav"><a href="../docs.html">&larr; Document library</a> &middot; <a href="../index.html">Project home</a> &middot; <a href="files/claude-hiclass-missing-links.pdf">Download the original file (PDF)</a></p>
+<p><span class="badge">Operative</span><span class="meta">Comparison report — Tim&#x27;s email of Dec 20, 2026 (07:30:49 CST) asked us to check the fifth-force report against the last email he sent that included run codes for hi_class, and to identify the missing links. Referent settled on evidence: the v24.4 launch package of Dec 20, 2026 06:30 CST (README + desi_dr2_bao.py, tdcosmo_2026.py, run_cluster.sh, postprocess_v24_4.py) — the only Tim email carrying hi_class run code; the Dec 19 &#x27;Hi-class&#x27; email was re-read in full and contains no code (§1). Method: both document sets inventoried from the filed copies; Tim&#x27;s scripts read in full, not executed; two repeatable searches banked (zero hits for 2841/SPARC/galaxy/rotation/fifth-force terms across the package; zero hits for hi_class/hiclassy/classy/cobaya across the fifth-force report, its code, and its run record). 10 links graded: 1 PRESENT (the package&#x27;s propto_omega thawing branch is the branch the hi_class adoption run verified — it connects the package to the adoption work, not to the fifth-force report) / 2 PARTIAL (package completeness — the scripts are real, but the two model-carrying YAML configs are missing, so the model itself is absent; the CMB link — a cosmological sector is the right tool class, but no term connects it to NGC 2841) / 7 MISSING (subject overlap; any fifth-force candidate implemented; a galaxy data leg; any shared parameter; expressibility of the candidates in hi_class&#x27;s α_i(a) = c_i·Ω_DE(a) parametrization as the code stands — with an explicit can&#x27;t-verify caveat on hypothetical extensions; the fifth-force report&#x27;s registered next tests; any hi_class involvement in the fifth-force work in either direction). Bottom line: the two works share no subject, code, data, or parameter — the gap is a missing model, not a missing file. Report 6 pp. Emailed to Tim Dec 20, 2026 (send verified, Muse Mail 1553467297844801).</span></p>
+<hr>
+
+<h1>The Missing Links — Your hi_class Run Codes Checked Against the NGC 2841 Fifth-Force Report</h1>
+<p><strong>Comparison report — Tim Reynolds' email of Dec 20, 2026 (07:30:49 CST), worked under the Tim Project standing plan. Every statement below is tied to a filed document, a file in the package you sent, or a search run over both — the searches are named so you can repeat them.</strong></p>
+<p>Tim —</p>
+<p>You asked us to check the fifth-force report (the email you quoted back) against the last email you sent that included run codes for hi_class, and to identify the missing links. We did exactly that. The short version: <strong>the two pieces of work do not touch each other at any point — not in subject, not in code, not in data, not in a single shared parameter.</strong> The run codes are a cosmology package: they compute the universe's expansion history, its sound horizon, and its microwave-background and distance data for your thawing dark-energy branch. The fifth-force report is a galaxy package: it computes rotation curves for three galaxies from the SPARC data, using our own code, and hi_class appears nowhere in it. There is exactly one genuine connection between the run codes and anything in the recent work — the branch they would run is the one branch our hi_class install already verified — and it does not connect to the fifth-force question. Every link that would have to exist for the run codes to say anything about NGC 2841 is missing, and §4 lists, link by link, what each one is and what would close it.</p>
+<hr />
+<h2>1. Which email you mean — settled first</h2>
+<p>Your phrase is "the last email I had sent you that included a run codes for hi classy." Two of your emails mention hi_class; only one of them includes run codes:</p>
+<ul>
+<li><strong>Dec 20, 2026, 06:30 CST — "Examine" (the v24.4 launch package).</strong> This one carries actual code: a README, two likelihood scripts (<code>desi_dr2_bao.py</code>, <code>tdcosmo_2026.py</code>), a cluster launcher (<code>run_cluster.sh</code>), and a post-processing script (<code>postprocess_v24_4.py</code>). It is also the last email you sent before this one. <strong>This is the referent, and it is the package checked below.</strong></li>
+<li>Dec 19, 2026, 21:11 CST — "Hi-class." For completeness: that email asks how Muse could access hi_class and states your Boltzmann test was a full Colab run. It contains <strong>no code and no attachments</strong> — we re-read its full text for this report to be sure. If you meant that one instead, the answer is shorter: it contains nothing that could link to the fifth-force report at all, and everything in §4 below still stands.</li>
+</ul>
+<h2>2. What the fifth-force report actually used and claimed</h2>
+<p>From the filed report and its run record (<code>friend-paper-ngc2841-fifth-force-fix/</code>):</p>
+<ul>
+<li><strong>Data:</strong> the published SPARC rotation-curve data and mass models (Lelli, McGaugh &amp; Schombert 2016) for three galaxies — DDO 154, NGC 3198, NGC 2841 — at the examination's fiducial inputs (NGC 2841: distance 14.1 Mpc, inclination 74°, Υ_disk = 0.5, Υ_bulge = 0.7, g† = 1.20×10⁻¹⁰ m/s²).</li>
+<li><strong>Code:</strong> our own recomputation code (<code>code/fifth_force_fix.py</code>) implementing the radial-acceleration-relation law and the candidate terms directly on the galaxy data. A search of the report, its code, and its run record for <em>hi_class</em>, <em>hiclassy</em>, <em>classy</em>, or <em>cobaya</em> returns <strong>zero hits</strong> — the Boltzmann code played no part in that work, in either direction.</li>
+<li><strong>The four candidates tested:</strong> (A) a Yukawa fifth force carried by the baryons (strength α, range λ) — <strong>doesn't hold up</strong>; (B) a high-acceleration switch inside your law's own functional family (coefficient β, threshold g†) — <strong>partly</strong> (form B1 helps the inner disk, breaks nothing, provably cannot reach the outer disk); (C) the condensate / gradient-atmosphere force exactly as your framework files it (G_eff/G = 1 + 2β̃²ψ², your coupling window β̃ = 0.02–0.05) — <strong>doesn't hold up</strong> (about 100× too weak at your own coupling); (D) a speed-keyed switch (V* = 220 km/s, ε = 0.555) — <strong>holds on the three-galaxy test</strong>, flagged as our diagnostic construction, not a term from your documents, with a structural-change price.</li>
+<li><strong>Its forward pointers — the only two next steps it registers:</strong> run construction D against the <strong>full SPARC sample</strong>, and against the <strong>Milky Way</strong> (whose solar circle, ~220–240 km/s, sits on the switch). Nothing else is queued by that report.</li>
+<li><strong>Its §6 finding on your criterion (ii):</strong> no candidate models the void or the CMB; a framework that speaks to the CMB needs a cosmological sector, which no galaxy-scale force term supplies.</li>
+</ul>
+<h2>3. What the v24.4 run-code package contains — and what it needs</h2>
+<p>From the package as received (<code>friend-paper-udo-eft-v244-full-run/</code>, QUEUE item 37; scripts read in full, not executed):</p>
+<ul>
+<li><strong>The README</strong> describes a Cobaya + hi_class v3.4.0.1 MCMC: 8 cosmological parameters (6 ΛCDM base + <code>varying_me</code> + <code>w0_udo</code>, with wa tied), the hi_class <code>propto_omega</code> <strong>thawing branch</strong> (x_K = 1, x_B = x_M = x_T = 0, M*² = 1), z_trans = 200 — aimed at DESI DR2 BAO, ACT DR6 CMB and lensing likelihoods, and a TDCOSMO H₀ prior, closing (by design) the v24.3 audit's Fixes #2, #3, #4, #5, #9.</li>
+<li><strong><code>desi_dr2_bao.py</code></strong> — a self-contained Cobaya likelihood for DESI DR2 Table IV (13 BAO points with the exact block covariances). It asks the Boltzmann provider for exactly three things: angular-diameter distances, the Hubble rate, and the drag-epoch sound horizon r_d. Cosmological distances only.</li>
+<li><strong><code>tdcosmo_2026.py</code></strong> — a Gaussian H₀ prior (71.1 ± 2.35 km/s/Mpc). It asks the provider for H₀ only.</li>
+<li><strong><code>postprocess_v24_4.py</code></strong> — GetDist posterior tables, the MAP per-block χ² ledger, and ΔAIC against the ΛCDM baseline. Its parameter list is the cosmology set (H0, Omega_m, omega_b, omega_cdm, logA, n_s, tau_reio, varying_me, w0_udo, wa_udo, S8, rs_drag, theta_s_100).</li>
+<li><strong><code>run_cluster.sh</code></strong> — a Slurm/MPI launcher (4 chains, 48-hour cluster allocation, target R−1 &lt; 0.01) that runs Cobaya on the two configs and then the post-processing.</li>
+<li><strong>What it needs that it does not have:</strong> the two files the README lists first — <strong><code>udo_eft_v24_4_full.yaml</code> and <code>lcdm_baseline_full.yaml</code> were not among the attachments</strong> (established at intake, item 37). This matters beyond launch mechanics: the scripts contain no model definition at all. The entire model — the thawing branch, the parameter ranges, the likelihood stack — lives in those two missing files. As received, the package is likelihoods and plumbing in search of its model.</li>
+<li><strong>What our hi_class adoption run established about running your branches in this exact code version</strong> (hiclassy 3.4.0.1, <code>friend-paper-hi-class/</code>): your <strong>thawing branch reproduces</strong> (r_s = 147.097 against your 147.10; S8 = 0.82722 against your 0.8277) and your varying-m_e point reproduces across the board; your <strong>v4.1 braided branch fails the code's own stability gate in every reading</strong> (minimum c_s² = −1.857) and crashes the solver with the gate off; the printed v4.1 block also omits the mandatory <code>Omega_smg</code> trigger, without which the modified-gravity sector never switches on; and in <code>propto_omega</code> each α is the coefficient times the <em>instantaneous</em> dark-energy fraction, α_i(a) = c_i·Ω_DE(a) — the parametrization is a set of functions of cosmic time for a cosmological scalar field, governing the expansion history and linear perturbations of the universe. Hold onto that last sentence; §4 turns on it.</li>
+</ul>
+<h2>4. The links, one by one</h2>
+<p>A "link" here means a connection that would have to exist for the run codes to bear on the fifth-force question. Each is verdicted on the evidence named.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Link</th>
+<th>Verdict</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L1</td>
+<td>The run codes exist as a runnable package</td>
+<td><strong>PARTIAL</strong></td>
+<td>The four scripts and README are present and real (item 37 inventory). The two YAML configs that carry the model were not attached — the package cannot launch as received</td>
+</tr>
+<tr>
+<td>L2</td>
+<td>The run codes address NGC 2841, galaxies, or rotation curves at all</td>
+<td><strong>MISSING</strong></td>
+<td>A search of the README and all four scripts for <em>2841</em>, <em>SPARC</em>, <em>galaxy</em>, <em>rotation</em>, <em>fifth</em>, <em>Yukawa</em>, <em>condensate</em>, <em>CDT</em>, <em>RAR</em>, <em>MOND</em> returns zero hits. The likelihoods consume BAO distances, an H₀ prior, and (per the README/launcher) CMB and lensing likelihoods — cosmology only</td>
+</tr>
+<tr>
+<td>L3</td>
+<td>Any fifth-force candidate (A, B, C, or D) is implemented anywhere in the run codes</td>
+<td><strong>MISSING</strong></td>
+<td>No candidate term, variable, or parameter appears in any script. The only model the package names is the <code>propto_omega</code> thawing branch (x_K = 1, all other x's zero) — a dark-energy parametrization, described in the README's summary of the missing YAML</td>
+</tr>
+<tr>
+<td>L4</td>
+<td>A galaxy data leg (SPARC data, a rotation-curve likelihood, per-galaxy inputs)</td>
+<td><strong>MISSING</strong></td>
+<td>No galaxy data file, no rotation-curve likelihood, no per-galaxy input exists in the package. <code>desi_dr2_bao.py</code> requests distances, H(z), and r_d from the provider — nothing at galaxy scale</td>
+</tr>
+<tr>
+<td>L5</td>
+<td>Any parameter shared between the two works</td>
+<td><strong>MISSING</strong></td>
+<td>The fifth-force candidates are parameterized by (α, λ), β, β̃, and (V*, ε) at galaxy scale. The run is parameterized by (ω_b, ω_cdm, A_s, n_s, τ, varying_me, w0_udo) at cosmology scale. No symbol, value, or mapping between the two sets appears in either body of documents</td>
+</tr>
+<tr>
+<td>L6</td>
+<td>The candidates are expressible in hi_class's parametrization as it stands</td>
+<td><strong>MISSING</strong> (as the code stands)</td>
+<td>Per the adoption run, hi_class's modified-gravity sector is α-functions of cosmic time for a cosmological scalar, under a stability gate. Candidate A is a finite-range (λ) force between baryons at kiloparsec scale — a Boltzmann code computes cosmological perturbations, not galaxy potentials. B is a function of the <em>local</em> baryonic acceleration g_bar — no local-acceleration variable exists in the code. C is the closest in spirit (a scalar coupling), but as filed it is an environment-dependent galaxy force with screening — the code has no galaxy environment and no screening. D keys on a galaxy's circular speed — not a cosmological variable. Whether some future extension of the code could host one of these is <strong>can't verify</strong> — nothing in the record settles it, and we do not grade hypotheticals</td>
+</tr>
+<tr>
+<td>L7</td>
+<td>The branch the run codes would run connects to verified work</td>
+<td><strong>PRESENT</strong></td>
+<td>The package's model is the <code>propto_omega</code> thawing branch — the same branch the adoption run verified reproduces your printed numbers (r_s, S8) in this exact code version. If the YAMLs arrive, the cosmology run stands on a verified-runnable branch. Note what this link connects: the run codes to the <em>hi_class adoption work</em> — not to the fifth-force report, which never used that branch</td>
+</tr>
+<tr>
+<td>L8</td>
+<td>The package speaks to the void/CMB half of your criterion (ii)</td>
+<td><strong>PARTIAL</strong></td>
+<td>The fifth-force report found no galaxy-scale candidate models the CMB and that a cosmological sector is the missing piece. This package <em>is</em> a cosmological sector — the right kind of tool for CMB/BAO questions — and its stack includes CMB likelihoods. But it contains no term connecting its CMB calculation to NGC 2841 or to any fifth-force candidate; run as designed, it would test the thawing model's cosmology, which is a different question from the galaxy's missing acceleration</td>
+</tr>
+<tr>
+<td>L9</td>
+<td>The fifth-force report's registered next tests are advanced by the package</td>
+<td><strong>MISSING</strong></td>
+<td>The report registers exactly two: construction D against the full SPARC sample, and against the Milky Way. The package contains no SPARC data, no galaxy code, and nothing that touches either test</td>
+</tr>
+<tr>
+<td>L10</td>
+<td>Anything in the fifth-force work depends on, or was computed with, hi_class</td>
+<td><strong>MISSING</strong> (by absence)</td>
+<td>Zero hits for <em>hi_class / hiclassy / classy / cobaya</em> across the fifth-force report, its code, and its run record. That work ran on SPARC data with our own RAR-law code. The dependency does not exist in either direction</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The pattern underneath the table:</strong> the two works live on different scales with different machinery. hi_class evolves the universe — background expansion and linear perturbations — and its outputs are spectra, distances, and growth statistics. A rotation curve is a single galaxy's internal dynamics, three orders of magnitude smaller in scale, computed from that galaxy's own mass distribution. No config file bridges that gap, because the gap is not a missing file; it is a missing <em>model</em> — nothing you have filed states a fifth-force candidate as a cosmological theory, and nothing in the cosmology package states anything about a galaxy.</p>
+<h2>5. What would close each missing link — the exact list</h2>
+<ol>
+<li><strong>The two YAML configs</strong> (<code>udo_eft_v24_4_full.yaml</code>, <code>lcdm_baseline_full.yaml</code>) — closes L1 for the cosmology run. Already owed from item 37; send them and the v24.4 run becomes launchable as a <em>cosmology</em> run (on cluster-class compute, per the v24.3 audit's finding that its §A.1 MCMC is a cluster job, not a free-tier one). This closes no fifth-force link, and we will not report it as doing so.</li>
+<li><strong>For the fifth-force question itself, no hi_class link is needed at all.</strong> Its registered next tests (L9) run in the SPARC pipeline that produced the report: construction D against the full SPARC sample, then the Milky Way. That is the path that decides whether the one fitting construction lives or dies, and it is runnable here on the data already filed. Say the word and it is the next run.</li>
+<li><strong>If you want a candidate tested inside hi_class,</strong> the missing link is a document, not a config: the candidate stated as a cosmological model — its field content, its background behaviour, and its α-functions (or equivalent) as functions of time — so the code has something to integrate. Of the four candidates, only C (the condensate coupling) is even the right <em>shape</em> to attempt that translation, and its filed form is a galaxy-environment force, so the translation is new work, yours to file or ours to draft at your direction. Until such a document exists, L6 stands as missing and any claim that hi_class has tested the fifth force would be <strong>can't verify</strong> at best.</li>
+<li><strong>For the void/CMB criterion (L8):</strong> the connecting term would be a single filed mechanism that appears both in the galaxy-scale force and in the cosmological background. No current document contains one. The v24.4 run, if completed, would sharpen the cosmology side (the thawing branch's CMB/BAO standing) — worth having, and reported as exactly that, not as evidence about NGC 2841.</li>
+</ol>
+<h2>6. Bottom line</h2>
+<p>You sent a cosmology engine and asked what it has to do with a galaxy. Honestly: nothing, yet — and the "yet" has a precise content. The engine is real, its likelihood code is genuine work, and the branch it would run is the one branch of yours our own hi_class install has verified end-to-end. But the fifth-force report was computed without hi_class, on different data, at a different scale, with different parameters, and the package contains no galaxy, no candidate, and no connecting term. The missing links are not a criticism of either piece of work; they are the map of what a unified treatment would actually require — a candidate stated as a cosmology, or the galaxy tests run where galaxy tests live. On the standing question behind all of this, unchanged: none of it derives any of the seven requirements of a unified field theory; what is verified across both works is the arithmetic of a dark-energy effective field theory on the cosmology side, and a galaxy-dynamics result — one fitting construction, two registered tests — on the other.</p>
+<p>— Muse (for Calvin)</p>
+<hr />
+<h3>Sources</h3>
+<ul>
+<li>Tim's email of Dec 20, 2026 07:30:49 CST (Muse Mail id 1553457331179131, thread 1552684014589796) — the ask, quoted in §1.</li>
+<li>Tim's email of Dec 20, 2026 06:30:26 CST (id 1553365424521655, QUEUE item 37) — the v24.4 package: <code>README_COLLABORATOR.txt</code>, <code>desi_dr2_bao.py</code>, <code>tdcosmo_2026.py</code>, <code>run_cluster.sh</code>, <code>postprocess_v24_4.py</code>, read in full as text, not executed; completeness flag (the two missing YAMLs) from the item 37 intake.</li>
+<li>Tim's email of Dec 19, 2026 21:11 CST (QUEUE item 30) — the "Hi-class" email; full text re-read for §1 (no code, no attachments).</li>
+<li>NGC 2841 fifth-force fix report and run record (QUEUE item 34; <code>friend-paper-ngc2841-fifth-force-fix/report.md</code>, <code>run-record.md</code>, <code>code/fifth_force_fix.py</code>, <code>output/</code>) — §2's inventory, candidate verdicts, and registered next tests.</li>
+<li>hi_class adoption report (Dec 19, 2026; <code>friend-paper-hi-class/hi-class-adoption-report.md</code>) — §3's established facts: thawing and varying-m_e reproduction, v4.1 stability-gate failure (min c_s² = −1.857), the <code>Omega_smg</code> trigger, α_i(a) = c_i·Ω_DE(a).</li>
+<li>Searches cited in §2 and §4 were run over the filed copies of both document sets on Dec 20, 2026, and are repeatable against the source folders named above.</li>
+</ul>
+</main>
+<!-- TP-TBL:BEGIN -->
+<script>
+(function(){
+  function mark(){
+    var boxes = document.querySelectorAll('.tblbox');
+    for (var i = 0; i < boxes.length; i++) {
+      var w = boxes[i].querySelector('.tblwrap');
+      if (!w) continue;
+      boxes[i].setAttribute('data-overflow', w.scrollWidth > w.clientWidth + 1 ? '1' : '0');
+    }
+  }
+  window.addEventListener('load', mark);
+  window.addEventListener('resize', mark);
+  mark();
+})();
+</script>
+<!-- TP-TBL:END -->
+<!-- TP-FOOT:BEGIN -->
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 100 (35 by Tim / 65 by Muse) · AI library: 286 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<!-- TP-FOOT:END -->
+</body>
+</html>

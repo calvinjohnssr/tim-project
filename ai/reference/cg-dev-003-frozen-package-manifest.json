@@ -1,0 +1,95 @@
+{
+  "package": "CG-DEV-003 frozen source package",
+  "challenge": "CG-DEV-003",
+  "purpose": "Frozen inputs for the two independent dashboard-metric implementations (A: Muse, B: ChatGPT). Preparation only: no metric calculation, no expected values.",
+  "frozen_at": "2026-12-20 07:33:28 CST",
+  "source_revision": {
+    "repo": "calvinjohnssr/tim-project",
+    "head": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+    "head_source": "Read at freeze time through the same GitHub API ref endpoint (GET /repos/calvinjohnssr/tim-project/git/ref/heads/main) that site-tools/../custom.github/bin/gh.py uses; gh.py verify confirms the repo and default branch main. The helper prints no HEAD of its own.",
+    "local_tree": "The operative tree at ~/workspace/tim-project is not a git checkout (no .git); publication is via the API helper. Local file state is fixed by the SHA-256 list below, not by a local commit."
+  },
+  "hash_convention": "SHA-256 over raw bytes. MANIFEST.md and manifest.json are excluded from the hash list (a manifest cannot carry its own hash); every other package file is listed.",
+  "files": [
+    {
+      "path": "metric-definitions.md",
+      "bytes": 12542,
+      "sha256": "98183e55298fa694441e0c74d67994a688eff6fbd1f8d733bd4c5a84de6ac443"
+    },
+    {
+      "path": "negative-fixtures.md",
+      "bytes": 8942,
+      "sha256": "6f44fdbeaebe50d530788a3d3d6bbffe84d28010b375da4c7522f7072df558dd"
+    },
+    {
+      "path": "registers/approvals-register.md",
+      "bytes": 11739,
+      "sha256": "04343f68c4d84411e847db5e5390701d49fb279330a0e39d5e7d924a31368919"
+    },
+    {
+      "path": "registers/challenge-register.md",
+      "bytes": 50519,
+      "sha256": "7597ab6efa04ada05d9dc552c646e982c3e95a994ef67915ec0d3efc8578b0b2"
+    },
+    {
+      "path": "registers/claim-register.md",
+      "bytes": 22648,
+      "sha256": "320f2879da1f6ac17bfdea15758fc3f2a23cc6a5410fa2f7725c9eca47fd63c8"
+    },
+    {
+      "path": "registers/corrections-register.md",
+      "bytes": 19061,
+      "sha256": "3f1817eade11e2afe07bcbd1a501968e41fff9d4efcdac2c2a720382ac62396c"
+    },
+    {
+      "path": "registers/decision-history.md",
+      "bytes": 30781,
+      "sha256": "aaedceac2a488e61ab67beec7babb3a972b7a902bda84963ed562d7d9b462b13"
+    },
+    {
+      "path": "registers/dependency-map.md",
+      "bytes": 8657,
+      "sha256": "09b72c0df9438e454fc1b12702f4333f58002b81d4550463fe303936eb7444b1"
+    },
+    {
+      "path": "registers/design-change-register.md",
+      "bytes": 79800,
+      "sha256": "9d3493d5476d9d5c311357b6c80f4322db36a1603920c5f67af26e311924e646"
+    },
+    {
+      "path": "registers/methodology-register.md",
+      "bytes": 21925,
+      "sha256": "14532e8560cae81a02717f9a079e14c70e3c6da1c446f85361d95bfc7af1b12b"
+    },
+    {
+      "path": "registers/model-version-register.md",
+      "bytes": 13506,
+      "sha256": "65cc2b762cfc994baca46c781231d1d1eef082fb085a832079617c09145db09e"
+    },
+    {
+      "path": "registers/prediction-register.md",
+      "bytes": 20620,
+      "sha256": "a31fa277e6443b662d9775d6b0d60afb40c06571b9ee69a3d95b6ffcb2b100e2"
+    },
+    {
+      "path": "registers/status-glossary.md",
+      "bytes": 12548,
+      "sha256": "4f14cf314ca2decf12dfa0b5187022683f57e5c9373d9423a6d1a1f11aeb5b3d"
+    },
+    {
+      "path": "site/data.json",
+      "bytes": 239571,
+      "sha256": "7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175"
+    },
+    {
+      "path": "site-tools/build.py",
+      "bytes": 16203,
+      "sha256": "a6c91ebb8051b678e20a548a41a19147a66ab73bb0f9898fcb9dd5d1c9bda96e"
+    },
+    {
+      "path": "site-tools/sprint_gen.py",
+      "bytes": 83943,
+      "sha256": "bd270713c5ad96ddda2ff6e4e509e501b9445c0cc751662e1d6cdae483853277"
+    }
+  ]
+}

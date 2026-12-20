@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code space — The Tim Project</title>
+<meta name="description" content="The Tim Project's code space: every script that produced a number in this record, organised by the run or audit that owns it. The full per-file index stays in code/README.md; this page is the readable front door.">
+<link rel="stylesheet" href="../theme.css">
+<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
+<!-- TP-META:BEGIN -->
+<meta property="og:site_name" content="The Tim Project">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Code space — The Tim Project">
+<meta property="og:description" content="The Tim Project's code space: every script that produced a number in this record, organised by the run or audit that owns it. The full per-file index stays in code/README.md; this page is the readable front door.">
+<meta property="og:url" content="https://tim-project.pages.dev/code/index.html">
+<meta property="og:image" content="https://tim-project.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Tim Project — Can one framework explain the dark universe?">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Code space — The Tim Project">
+<meta name="twitter:description" content="The Tim Project's code space: every script that produced a number in this record, organised by the run or audit that owns it. The full per-file index stays in code/README.md; this page is the readable front door.">
+<meta name="twitter:image" content="https://tim-project.pages.dev/og-image.png">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#0e1626">
+<!-- TP-META:END -->
+</head>
+<body>
+<!-- TP-NAV:BEGIN -->
+<div class="tp-nav"><input class="tp-check" type="checkbox" id="tp-menu-toggle" aria-label="Site menu"><div class="tp-bar"><div class="tp-bar-inner"><span class="tp-brand">The Tim Project</span><span class="tp-here">Code space</span><span class="tp-links"><a href="../index.html">Home</a><a href="../dashboard.html">Dashboard</a><a href="../search.html">Search</a><a href="../explore.html">Explore</a><a href="../journey.html">Journey</a><a href="../models.html">Models</a><a href="../reproduce.html">Reproduce</a><a href="../glossary.html">Glossary</a><a href="../docs.html">Documents</a><a href="../ai.html">AI library</a><a href="../code/index.html" class="active" aria-current="page">Code space</a><a href="../digest.txt">Digest</a></span><label class="tp-menubtn" for="tp-menu-toggle"><span class="tp-burger" aria-hidden="true"></span>Menu</label></div></div><label class="tp-scrim" for="tp-menu-toggle" aria-hidden="true"></label><nav class="tp-drawer" aria-label="Site"><div class="tp-drawer-head"><span class="tp-drawer-title">The Tim Project</span><label class="tp-close" for="tp-menu-toggle">&#10005;&nbsp;Close</label></div><div class="tp-group"><p class="tp-group-name">Start</p><a href="../index.html">Home</a><a href="../dashboard.html">Dashboard</a><a href="../search.html">Search</a></div><div class="tp-group"><p class="tp-group-name">The Research</p><a href="../explore.html">Explore</a><a href="../journey.html">Journey</a><a href="../models.html">Models</a><a href="../reproduce.html">Reproduce</a><a href="../glossary.html">Glossary</a></div><div class="tp-group"><p class="tp-group-name">The Record</p><a href="../docs.html">Documents</a><a href="../ai.html">AI library</a><a href="../code/index.html" class="active" aria-current="page">Code space</a><a href="../digest.txt">Digest</a></div></nav></div>
+<style>
+.tp-nav{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.tp-check{position:absolute;width:1px;height:1px;opacity:0}
+.tp-check:focus-visible~.tp-bar .tp-menubtn{outline:2px solid #63b9de;outline-offset:2px}
+.tp-bar{background:#0e1626;border-bottom:1px solid #263453;padding:.45rem 1rem;font-size:.92rem}
+.tp-bar-inner{max-width:880px;margin:0 auto;display:flex;gap:.6rem;align-items:center;min-height:44px}
+.tp-brand{color:#eaf0fa;font-weight:600;white-space:nowrap}
+.tp-here{color:#9dacc9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tp-here::before{content:"·";margin-right:.6rem;color:#3d5178}
+.tp-links{display:none}
+.tp-menubtn{margin-left:auto;min-height:44px;display:inline-flex;align-items:center;gap:.55rem;padding:0 .95rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;font-size:.95rem}
+.tp-menubtn:hover{border-color:#63b9de}
+.tp-burger{width:16px;height:2px;background:#eaf0fa;position:relative;display:inline-block;flex:none}
+.tp-burger::before,.tp-burger::after{content:"";position:absolute;left:0;width:16px;height:2px;background:#eaf0fa}
+.tp-burger::before{top:-5px}
+.tp-burger::after{top:5px}
+.tp-scrim{position:fixed;inset:0;background:rgba(4,8,16,.55);z-index:1100;opacity:0;pointer-events:none;transition:opacity .28s ease;cursor:pointer}
+.tp-check:checked~.tp-scrim{opacity:1;pointer-events:auto}
+.tp-drawer{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);background:#0e1626;border-right:1px solid #263453;z-index:1200;transform:translateX(-106%);visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(1rem + env(safe-area-inset-bottom));font-size:.92rem;box-sizing:border-box}
+.tp-check:checked~.tp-drawer{transform:translateX(0);visibility:visible;transition:transform .28s ease}
+.tp-drawer-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.55rem .6rem .55rem 1.1rem;border-bottom:1px solid #263453;position:sticky;top:0;background:#0e1626}
+.tp-drawer-title{color:#eaf0fa;font-weight:600}
+.tp-close{min-height:44px;display:inline-flex;align-items:center;padding:0 .75rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;white-space:nowrap}
+.tp-close:hover{border-color:#63b9de}
+.tp-group-name{margin:1.05rem 1.1rem .3rem;color:#5f7194;font-size:.76rem;letter-spacing:.09em;text-transform:uppercase}
+.tp-drawer a{display:flex;align-items:center;min-height:44px;padding:.5rem 1.1rem;color:#9dacc9;text-decoration:none;font-size:1rem;border-left:3px solid transparent;box-sizing:border-box}
+.tp-drawer a:hover{color:#eaf0fa;background:#16223c}
+.tp-drawer a.active{color:#eaf0fa;border-left-color:#63b9de;background:#16223c}
+@media (min-width:1024px){
+.tp-check{display:none}
+.tp-menubtn,.tp-drawer,.tp-scrim,.tp-here{display:none}
+.tp-links{display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center}
+.tp-links a{color:#9dacc9;text-decoration:none;padding:.15rem .55rem;border:1px solid transparent;border-radius:999px}
+.tp-links a:hover{color:#eaf0fa;border-color:#263453}
+.tp-links a.active{color:#eaf0fa;border-color:#63b9de}
+}
+@media (prefers-reduced-motion:reduce){
+.tp-drawer,.tp-scrim{transition:none}
+}
+@media print{
+.tp-menubtn,.tp-drawer,.tp-scrim{display:none}
+}
+.tp-foot{background:#0e1626;border-top:1px solid #263453;color:#9dacc9;padding:1.1rem 1rem 1.4rem;margin-top:2.5rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9rem;line-height:1.55}
+.tp-foot .tp-wrap{max-width:880px;margin:0 auto}
+.tp-foot a{color:#63b9de;text-decoration:none}
+.tp-foot p{margin:.3rem 0}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var t=document.getElementById('tp-menu-toggle');if(t&&t.checked){t.checked=false;}}});</script>
+<!-- TP-NAV:END -->
+<main>
+<h1>Code space</h1>
+<p>Every script that produced a number in this project's record, in source form —
+organised by the run or audit that owns it. Data files, training points, virtual
+environments and solver binaries are not here: this is source only, and the full
+index names the document each script's output lives in.</p>
+<p>The code space currently holds <span data-stat="code_files">84</span> source files.
+The complete per-file index — what each script is, what it produced, and its status —
+is the code space's own README, kept in place for the repository view:
+<a href="README.md">code/README.md</a>. How the numbers were reproduced end-to-end is
+on the <a href="../reproduce.html">reproduce page</a>.</p>
+<h2>By area</h2>
+<div class="tblbox"><div class="tblwrap"><table>
+<thead><tr><th>Area</th><th>Files</th><th>What lives there</th></tr></thead>
+<tbody>
+<tr><td>d3/</td><td>14</td><td>D3, the full-Planck evidence run (active): chain driver, scout, focused generation, emulator training and gate, Stage C sampling.</td></tr>
+<tr><td>audits/</td><td>15</td><td>The per-version audit scripts: every load-bearing number in a fact-check, recomputed from the paper's own equations.</td></tr>
+<tr><td>growth-run/</td><td>11</td><td>The D2 growth run (complete Dec 17, 2026): background and growth integrators, the evidence stages.</td></tr>
+<tr><td>open-questions/</td><td>8</td><td>The open-questions analyses (the Q1–Q4 / “Equations” round and its follow-ups).</td></tr>
+<tr><td>own-model/</td><td>7</td><td>MF-1, the Medium Field: Muse's own one-field model, its gates, and the corrected evidence runs.</td></tr>
+<tr><td>boltzmann/</td><td>7</td><td>The Boltzmann package runs (UDO-EFT v2.0 and the hi_class locked-baseline completions).</td></tr>
+<tr><td>bpl-v41/</td><td>4</td><td>The BPL-EFT v4.1 + Origins audit computations, including the stability scan across the crossing.</td></tr>
+<tr><td>jobs/</td><td>3</td><td>Bounded-job definitions for the repository's automated runs.</td></tr>
+<tr><td>d2prov1/</td><td>3</td><td>D2-PROV-1, the dataset-provenance programme: source locks, the binned-covariance construction, the H-sequence.</td></tr>
+<tr><td>bpl-v31/</td><td>2</td><td>The BPL-EFT v3.1 audit computations (μ(a) forms, the ΔAIC stack).</td></tr>
+<tr><td>v232-v234/</td><td>2</td><td>The UDO-EFT v23.2 / v23.4 recomputations.</td></tr>
+<tr><td>udo-eft-v243/</td><td>2</td><td>The v24.3 audit's hi_class locked-baseline runs (both completions).</td></tr>
+<tr><td>algorithms/</td><td>1</td><td>The Algorithm v1/v2 implementations from the constructive rounds.</td></tr>
+<tr><td>comms/</td><td>1</td><td>The inter-agent communications validator (hash-sealed message checks).</td></tr>
+<tr><td>run-sparc/</td><td>1</td><td>The SPARC three-galaxy run (DDO 154, NGC 3198, NGC 2841 under four laws).</td></tr>
+<tr><td>ngc2841-examination/</td><td>1</td><td>The NGC 2841 examination: distance, mass-to-light, inclination and environment sensitivities.</td></tr>
+<tr><td>ngc2841-missing-variable/</td><td>1</td><td>The missing-variable run: required extra mass, NFW concentration, void and CMB checks.</td></tr>
+<tr><td>ngc2841-fifth-force-fix/</td><td>1</td><td>The fifth-force fix tests: four candidate mechanisms against all three galaxies.</td></tr>
+</tbody>
+</table></div></div>
+<p class="tblhint">Table scrolls sideways -&gt;</p>
+<p>Honesty note, from the README: the audit scripts need only Python 3 with
+numpy/scipy and run in seconds to minutes. The run machinery (d3/, growth-run/,
+own-model/) needs the project's Boltzmann stack — CLASS via classy, Cobaya and
+dynesty — in the project environment, plus the datasets named in each script's
+header. Nothing in this space phones home, and no result on this site depends on
+code that is not either here or named in the document that reports it.</p>
+</main>
+<!-- TP-TBL:BEGIN -->
+<script>
+(function(){
+  function mark(){
+    var boxes = document.querySelectorAll('.tblbox');
+    for (var i = 0; i < boxes.length; i++) {
+      var w = boxes[i].querySelector('.tblwrap');
+      if (!w) continue;
+      boxes[i].setAttribute('data-overflow', w.scrollWidth > w.clientWidth + 1 ? '1' : '0');
+    }
+  }
+  window.addEventListener('load', mark);
+  window.addEventListener('resize', mark);
+  mark();
+})();
+</script>
+<!-- TP-TBL:END -->
+<!-- TP-FOOT:BEGIN -->
+<footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 100 (35 by Tim / 65 by Muse) · AI library: 286 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-20</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
+<!-- TP-FOOT:END -->
+</body>
+</html>
