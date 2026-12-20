@@ -63,6 +63,8 @@ A combined B + D posture is the strongest free option set: attestations for prov
 
 **Adoption of any option in this note — including the combined posture, any single option, or none — is Calvin's decision.** This note implements nothing.
 
+**Addendum — Dec 19, 2026 (dated, supersedes the status line above for Option B only):** Calvin approved adoption ("Start all", ~19:13 CST). Option B is ADOPTED and live for `publication-manifest.json`: workflow `.github/workflows/attest-manifest.yml` in `calvinjohnssr/tim-project`; first attested release at commit `9806c93d0a966a81f786c3ca622f023ff7e98b51` (manifest SHA-256 `2497b55367ba9a69f5acfe276c35cf549bd4e8f152be792e660ded051cb8e8f6`, run `50565288049`, bundle verified via the attestations API). Full record: `reference/attested-release-manifests.md`. Options A, C, D remain unadopted; the rest of this note stands as written.
+
 ---
 
 *Compiled 2026-12-19 from the Tim Project record (site/ai/manifest.json, site/.last-update.json, reference/comms-protocol.md) and the public documentation of the named free systems (Sigstore/cosign, GitHub artifact attestations).*

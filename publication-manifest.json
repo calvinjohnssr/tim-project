@@ -1,6 +1,6 @@
 {
  "kind": "tim-project publication manifest",
- "generated": "2026-12-20T01:56:49Z",
+ "generated": "2026-12-20T02:02:26Z",
  "scope": "SHA-256 of every file in the published site tree (the tim-project repository content), except this manifest itself and .last-update.json (the deploy bookkeeping file, whose hash would be stale the moment it is written).",
  "integrity_note": "Hashing is not authentication: this manifest proves cross-host consistency and detects changes; it is not a signed root of trust. See ai/reference/signed-release-manifests-note.md.",
  "cloudflare_bundle_exclusions": [
@@ -16,7 +16,7 @@
   "_headers": "6bbc4b08195c9816103df78b68915fe593507873d15549cca0380a0c071c6efe",
   "ai.html": "52bcdcd4bd7578f63d9f50c1e0f54421b32c60aa3a47d3b5acf7a769dc81ba05",
   "curves.json": "854498e448ea6cea238ea9b717752a5de38bc0c39ebfff950c8d41b3bdb9603c",
-  "dashboard.html": "545ed054555013349b86d5ca493dde2dbd2689d43482c7ab077982a27b6e140e",
+  "dashboard.html": "9f6ed044f455a1ff2ba69950258a21ef3caf67cee91738778ffb17b90a383857",
   "data.json": "79063be154cdba4ce301b9e0b17f857c247533c4f5c1e9356db33b66421eb285",
   "digest.txt": "96353a461ac9ed7caeb79c181a23773732ecfc5e3fc164a9886ca48c4172acdf",
   "docs.html": "d88e5966b58eea50df996e17ab77f0c71dcff6b2927b607500d06f0d7e7cab7d",
@@ -24,7 +24,7 @@
   "glossary.html": "4b8a656db02361b03ff959b891e72daaaa2661e6021c58c60749f03f65b1ddfc",
   "index.html": "1fde39a38e758559fe2fef7901d7f1a23cb3470c54ba7b6914114a06faca4b6b",
   "journey.html": "5cb373dd3999fe50edf9389ddf36e4c06a943f6ac72222e6cedd04d45f47e612",
-  "models.html": "c6fefa41b5e80b8730b98d4c41c93d78a7d3de9d96e0ed5a7476fd40ddf9b997",
+  "models.html": "bd685b6074fdcc873715bc67f8cbf8c0f6d6df05f0ba611498b7f238325780cd",
   "recent.json": "3f0201f611fdab479d008cc32c4a9c96a78f0a7ca1ef77a0382e963b85a02532",
   "reproduce.html": "e5a410827508aba0bacf218d1200ea5c8409a2972ea78518cd001a65581b0258",
   "search-index.json": "7bd6331f9ff1446b62c712e99c94aac1372d74ca439d729837055b5cb003ec0d",
@@ -572,8 +572,8 @@
  },
  "build": {
   "tool": "site-tools/build.py (Round 1 pipeline, Dec 19, 2026)",
-  "built_at": "2026-12-20T01:56:49Z",
+  "built_at": "2026-12-20T02:02:26Z",
   "data_json_sha256": "79063be154cdba4ce301b9e0b17f857c247533c4f5c1e9356db33b66421eb285",
-  "inventory_sha256": "03df17288872ec31ba16e94d7aac6f59087a2814952aa13228f40a1694e97c0d"
+  "inventory_sha256": "8897a9a764ab157c42b6a9524299171ad76cbc38eb220bde52b0b82d3e54a123"
  }
 }
