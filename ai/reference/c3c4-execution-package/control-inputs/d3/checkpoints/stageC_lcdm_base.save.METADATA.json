@@ -1,0 +1,17 @@
+{
+ "fixture_kind": "checkpoint-metadata-fixture",
+ "artifact": "d3/checkpoints/stageC_lcdm_base.save",
+ "what_this_is": "Existence + size + mtime metadata for the Stage C checkpoint as observed at the C3/C4 hardening ship's control generation (acceptance record: checkpoint 536,674,664 bytes, ~16:28 UTC, Dec 20, 2026). The reducer consumes ONLY existence, size and mtime of this file (site-tools/d3_status.py::_checkpoint).",
+ "frozen_size_bytes": 536674664,
+ "frozen_mtime_epoch": 1797784080.0,
+ "frozen_mtime_ns": 1797784080000000000,
+ "mtime_pinning": "Deterministic: 2026-12-20T16:28:00Z exactly (timezone-aware, UTC). The acceptance record fixes the size exactly and the mtime to the minute; the nanosecond-exact original mtime is not recoverable from the record, so the fixture pins the minute-exact value. The reducer renders mtime at minute precision, and mtime_epoch reproduces as exactly 1797784080.0.",
+ "materialization": "run_package.py creates a SPARSE file of exactly frozen_size_bytes (logical size 536,674,664 bytes; physical allocation ~0 bytes — a sparse extent, not real data) and sets its mtime with os.utime(ns=(frozen_mtime_ns, frozen_mtime_ns)), so the reducer observes exactly the frozen metadata.",
+ "negative_statements": [
+  "This fixture is NOT a real chain checkpoint.",
+  "This fixture is NOT a verified Cobaya save file.",
+  "This fixture is NOT byte-identical to the checkpoint it describes.",
+  "This fixture is NOT evidence of sampling convergence.",
+  "This fixture is NOT evidence that any computation took place."
+ ]
+}

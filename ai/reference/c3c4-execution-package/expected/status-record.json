@@ -1,0 +1,141 @@
+{
+ "aggregate": {
+  "gated_count": 1,
+  "gated_labels": [
+   "ΛCDM"
+  ],
+  "total_models": 5
+ },
+ "consistency_violations": [],
+ "diagnostics": [],
+ "fwm_fork_gates": {
+  "artifact": "d3/results/fwm_gates.json",
+  "disposition": "PASS",
+  "route_open": true,
+  "text": "Fork-extension gates PASSED: ε→0 recovery rel. RMS 1.03×10⁻⁴; fiducial σ₈ 0.8229 (fork) vs 0.8192 (D2 integrator), +0.45%"
+ },
+ "inputs": {
+  "d3/results/emu_lcdm.json": "a3ccd2c0d07d245d911f9e248c8b897561dfc3a13faaf001e18bcda999a5a967",
+  "d3/results/fwm_gates.json": "c26666835e5a6a0435e74cfb4b4b0eb5800a21f9e571308bad225d282ed0c9cd"
+ },
+ "kind": "d3-status-record",
+ "models": {
+  "cpl": {
+   "activity": "NOT RUN",
+   "checkpoint": {
+    "artifact": "d3/checkpoints/stageC_cpl_base.save",
+    "cell": null,
+    "present": false
+   },
+   "consistency_violation": null,
+   "evidence": {
+    "artifact": "d3/results/stageD_cpl.json",
+    "cell": "None yet",
+    "state": "none",
+    "ungated": false
+   },
+   "gate_artifact": "d3/results/emu_cpl.json",
+   "gate_disposition": "NOT RUN",
+   "label_name": "CPL",
+   "stage_label": "Stage B — not yet gated"
+  },
+  "fwe": {
+   "activity": "NOT RUN",
+   "checkpoint": {
+    "artifact": "d3/checkpoints/stageC_fwe_base.save",
+    "cell": null,
+    "present": false
+   },
+   "consistency_violation": null,
+   "evidence": {
+    "artifact": "d3/results/stageD_fwe.json",
+    "cell": "None yet",
+    "state": "none",
+    "ungated": false
+   },
+   "gate_artifact": "d3/results/emu_fwe.json",
+   "gate_disposition": "NOT RUN",
+   "label_name": "FW-E",
+   "stage_label": "Stage B — not yet gated"
+  },
+  "fwm": {
+   "activity": "NOT RUN",
+   "checkpoint": {
+    "artifact": "d3/checkpoints/stageC_fwm_base.save",
+    "cell": null,
+    "present": false
+   },
+   "consistency_violation": null,
+   "evidence": {
+    "artifact": "d3/results/stageD_fwm.json",
+    "cell": "None yet",
+    "state": "none",
+    "ungated": false
+   },
+   "gate_artifact": "d3/results/emu_fwm.json",
+   "gate_disposition": "NOT RUN",
+   "label_name": "FW-M",
+   "stage_label": "Stage B — not yet gated (route OPEN)"
+  },
+  "lcdm": {
+   "activity": "RUNNING",
+   "checkpoint": {
+    "artifact": "d3/checkpoints/stageC_lcdm_base.save",
+    "cell": "stageC_lcdm_base.save — 536,674,664 bytes, last written 2026-12-20 16:28 UTC (read from disk at page generation)",
+    "mtime_epoch": 1797784080.0,
+    "mtime_utc": "2026-12-20 16:28 UTC",
+    "present": true,
+    "size": 536674664
+   },
+   "consistency_violation": null,
+   "evidence": {
+    "artifact": "d3/results/stageD_lcdm.json",
+    "cell": "None yet — no Stage C result filed",
+    "state": "checkpoint_only",
+    "ungated": false
+   },
+   "gate_artifact": "d3/results/emu_lcdm.json",
+   "gate_disposition": "PASS",
+   "label_name": "ΛCDM",
+   "stage_label": "Stage C — base sampling RUNNING"
+  },
+  "mf1": {
+   "activity": "NOT RUN",
+   "checkpoint": {
+    "artifact": "d3/checkpoints/stageC_mf1_base.save",
+    "cell": null,
+    "present": false
+   },
+   "consistency_violation": null,
+   "evidence": {
+    "artifact": "d3/results/stageD_mf1.json",
+    "cell": "None yet",
+    "state": "none",
+    "ungated": false
+   },
+   "gate_artifact": "d3/results/emu_mf1.json",
+   "gate_disposition": "NOT RUN",
+   "label_name": "MF-1",
+   "stage_label": "Stage B — not yet gated"
+  }
+ },
+ "narrative_check": {
+  "agrees": true,
+  "d3_status": {
+   "stage": "Stage C — ΛCDM base running (Alt A + B adopted Dec 17, 2026, 18:10 CST; ΛCDM emulator gate passed Dec 18, 2026, 14:33 CST)",
+   "state": "RUNNING"
+  }
+ },
+ "programme": {
+  "evidence_numbers_exist": false,
+  "evidence_sentence": "no D3 evidence numbers exist yet",
+  "headline": "D3 full-Planck evidence RUNNING — Stage C, ΛCDM base; 1 of 5 models gated; ",
+  "running_key": "lcdm",
+  "running_label": "ΛCDM",
+  "stage_display": "Stage C — ΛCDM base running",
+  "stage_name": "Stage C",
+  "state": "RUNNING"
+ },
+ "publication_blockers": [],
+ "version": 1
+}

@@ -1,0 +1,138 @@
+{
+ "package": "C3/C4 independent execution package",
+ "challenge": "CG-C3C4-01",
+ "frozen_at": "2026-12-20",
+ "source_revision": {
+  "production_sources": "C3/C4 hardening ship, GitHub 6a68dd2134ac071661a9d6ce85ba3a2d7c7500bf (Cloudflare 0d7b4d04-a4b5-4add-a40c-c8c07b886664)",
+  "note": "The operative tree is not a git checkout; file identity is fixed by the SHA-256 list below, not by a local commit."
+ },
+ "hash_convention": "SHA-256 over raw bytes, computed at freeze time. MANIFEST.md and manifest.json are EXCLUDED from this inventory: the manifest carries no self-referential hash of itself. Any overall archive hash is produced outside the package and kept outside this inventory.",
+ "files": {
+  "ADVERSARIAL-REVIEW.md": {
+   "sha256": "c8be875801d4171e473db0e19d89c4214c33394aadadcaaec1e971ece1fb60f1",
+   "bytes": 25316,
+   "class": "execution-support",
+   "role": "section 7/8 adversarial self-review"
+  },
+  "README.md": {
+   "sha256": "48879272df8c11d638d2168868ff719a3449af379ba43a94941ae6c9c0eb5bd3",
+   "bytes": 11828,
+   "class": "execution-support",
+   "role": "package documentation"
+  },
+  "census-accounting-note.md": {
+   "sha256": "d0749455e66fdee706fd78cdf8fee51187694db5a238948cf3e6161ba31d6260",
+   "bytes": 1761,
+   "class": "execution-support",
+   "role": "CG-DESIGN-NEW-03 accounting clarification"
+  },
+  "control-inputs/d3/checkpoints/stageC_lcdm_base.save.METADATA.json": {
+   "sha256": "31a4f9421cfccfc007f814ebdbc95910afa27febbf5b361fe3067349d82f0dfe",
+   "bytes": 1559,
+   "class": "metadata-substitute",
+   "role": "checkpoint metadata fixture — existence/size/mtime ONLY; not the checkpoint"
+  },
+  "control-inputs/d3/results/emu_lcdm.json": {
+   "sha256": "a3ccd2c0d07d245d911f9e248c8b897561dfc3a13faaf001e18bcda999a5a967",
+   "bytes": 670,
+   "class": "historical-evidence",
+   "role": "frozen control artefact (byte copy)"
+  },
+  "control-inputs/d3/results/fwm_gates.json": {
+   "sha256": "c26666835e5a6a0435e74cfb4b4b0eb5800a21f9e571308bad225d282ed0c9cd",
+   "bytes": 438,
+   "class": "historical-evidence",
+   "role": "frozen control artefact (byte copy)"
+  },
+  "control-inputs/dashboard.html": {
+   "sha256": "f4269ae05db9a93593c1cddc80883b5f91a11a19b677f7019099e7f77cf737fa",
+   "bytes": 34975,
+   "class": "historical-evidence",
+   "role": "frozen live render the control scenario string-counts"
+  },
+  "control-inputs/narrative-d3_status.json": {
+   "sha256": "3540cae7777a311cee58fa63d23c8ce07cae335548d9976996de3792fcd98eb8",
+   "bytes": 5379,
+   "class": "historical-evidence",
+   "role": "exact narrative cross-check input (d3_status object)"
+  },
+  "control-inputs/site-data.json": {
+   "sha256": "b64ab3c7cf77d058a7509ee4044dc2d403c42dfa59851aeba134e5a436055af2",
+   "bytes": 249683,
+   "class": "historical-evidence",
+   "role": "frozen control input (byte copy of site/data.json)"
+  },
+  "expected/results.json": {
+   "sha256": "7ccb2ce71a2272e2ff34ff84926a91997ecf1c362fe81a252ba0d365ca64dd04",
+   "bytes": 7770,
+   "class": "historical-evidence",
+   "role": "historical 18 scenario records (11 PASS / 7 DEVIATION)"
+  },
+  "expected/results_v2.json": {
+   "sha256": "9746c01adea0e3a5973fbf1e11b23d7919589ecafeaffcf25a1cabce742abe42",
+   "bytes": 16905,
+   "class": "historical-evidence",
+   "role": "repaired 48 scenario records (48 PASS)"
+  },
+  "expected/status-record.json": {
+   "sha256": "f943308d08b3706a12b0fbbd4d694a09d8699ef23c89330f9e75bd22aca19016",
+   "bytes": 3983,
+   "class": "historical-evidence",
+   "role": "canonical status record generated from the frozen control inputs"
+  },
+  "harness/original/derivation.py": {
+   "sha256": "f4a424348ae51d89905acb612617b1060af59bce24fc7957dbc07cff2cc1f068",
+   "bytes": 3804,
+   "class": "historical-evidence",
+   "role": "verbatim pre-repair derivation copy, byte-preserved"
+  },
+  "harness/original/extract_derivation.py": {
+   "sha256": "67a6a499e51fd77cb83aea983a82dba9e2b6983d61ad111b78e70d60d51d2246",
+   "bytes": 3601,
+   "class": "historical-evidence",
+   "role": "provenance: extractor that produced derivation.py"
+  },
+  "harness/original/run_tests.py": {
+   "sha256": "566873fc2ddb061fffa78436df93615cc7d5b44abba7a3fae2d8ea9e511164a3",
+   "bytes": 16886,
+   "class": "historical-evidence",
+   "role": "original behavioural harness, byte-preserved"
+  },
+  "harness/repaired/derivation_v2.py": {
+   "sha256": "a08ff91a99751976971e096a5921dd8ba7f310a204188fd4f599b94c604eeaed",
+   "bytes": 2282,
+   "class": "historical-evidence",
+   "role": "repaired adapter, byte-preserved as published"
+  },
+  "harness/repaired/run_tests_v2.py": {
+   "sha256": "e5bbe2b1a384a6e36496b65fc365b17bccf062bd146fd23234e5243a494b6a21",
+   "bytes": 29829,
+   "class": "historical-evidence",
+   "role": "repaired suite harness, byte-preserved as published"
+  },
+  "production/build.py": {
+   "sha256": "a65304fa281c77bd53071106946a6cc7c3e5b7b9e65a9b01a960e3b48966c387",
+   "bytes": 23949,
+   "class": "production-source",
+   "role": "exact repaired build (Gate 0)"
+  },
+  "production/d3_status.py": {
+   "sha256": "bbfbd780363a15d774244acc5ed7cc0a397f74ff0d5689f7912a91e965719cf2",
+   "bytes": 26705,
+   "class": "production-source",
+   "role": "exact production reducer (S-4/S-5/S-6)"
+  },
+  "production/sprint_gen.py": {
+   "sha256": "62d1e76b3a067e67d5dc4a17f3b64f4aa0284450fd638c4fcb810deddb994c3e",
+   "bytes": 92406,
+   "class": "production-source",
+   "role": "exact repaired site generator"
+  },
+  "run_package.py": {
+   "sha256": "260bf91e72540b1cef510162b73711fdff9adf55b483f3332925e18649d48c50",
+   "bytes": 19377,
+   "class": "execution-support",
+   "role": "portable runner"
+  }
+ }
+}

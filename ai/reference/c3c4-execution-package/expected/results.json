@@ -1,0 +1,146 @@
+[
+ {
+  "id": "S0",
+  "scenario": "Control — real inputs reproduce the live render",
+  "expected": "labels RUNNING/not-gated x3/not-gated(route OPEN); count 1; c4 'RUNNING — Stage C, ΛCDM base; 1 of 5 models gated'",
+  "observed": "exc=None; labels={'lcdm': 'Stage C — base sampling RUNNING', 'cpl': 'Stage B — not yet gated', 'fwe': 'Stage B — not yet gated', 'fwm': 'Stage B — not yet gated (route OPEN)', 'mf1': 'Stage B — not yet gated'}; count=1; c4='D3 full-Planck evidence RUNNING — Stage C, ΛCDM base; 1 of 5 models gated; '; live-page occurrence counts={'Stage C — base sampling RUNNING': 1, 'Stage B — not yet gated': 4, '(route OPEN)': 1, '1 of 5 models gated': 1, 'D3 full-Planck evidence RUNNING — Stage C, ΛCDM base': 1}",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S1",
+  "scenario": "One valid gate-pass artifact",
+  "expected": "'1 of 5 models gated'; CPL label gated-idle",
+  "observed": "exc=None; count=1; cpl='Stage C — gated, sampling not yet running'",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S2",
+  "scenario": "Second gate-pass artifact (different model)",
+  "expected": "'2 of 5 models gated'",
+  "observed": "exc=None; count=2; c4='D3 full-Planck evidence RUNNING — Stage C, — base; 2 of 5 models gated; '",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S3a",
+  "scenario": "Artifact reports failure (only artifact)",
+  "expected": "gated count 0; CPL label not gated",
+  "observed": "exc=None; count=0; cpl='Stage B — not yet gated'",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S3b",
+  "scenario": "Failure artifact alongside a passing one",
+  "expected": "gated count stays 1 (FW-E only); failure adds nothing",
+  "observed": "exc=None; count=1; gated=['FW-E']",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S4a",
+  "scenario": "Malformed artifact — invalid JSON",
+  "expected": "validation failure or explicit blocked state",
+  "observed": "derive() raised JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+  "verdict": "DEVIATION",
+  "note": "Unhandled exception propagates out of the derivation (in production it aborts round2() page generation entirely). It is a failure, but not a validation failure or blocked state: no guard, no fallback, no rendered blocked marker."
+ },
+ {
+  "id": "S4b",
+  "scenario": "Malformed artifact — valid JSON, 'gate' key missing",
+  "expected": "not counted as gated; no crash",
+  "observed": "exc=None; count=1; cpl='Stage B — not yet gated'",
+  "verdict": "PASS",
+  "note": "emu_passed() uses .get('gate', {}).get('passed'), so a missing gate block degrades gracefully to not-gated."
+ },
+ {
+  "id": "S4c",
+  "scenario": "Malformed artifact — JSON array instead of object",
+  "expected": "validation failure or explicit blocked state",
+  "observed": "derive() raised AttributeError: 'list' object has no attribute 'get'",
+  "verdict": "DEVIATION",
+  "note": "Same unguarded-crash behaviour as S4a (.get on a list)."
+ },
+ {
+  "id": "S4d",
+  "scenario": "Malformed artifact — passed as string 'false'",
+  "expected": "not counted as gated (the artifact reports failure)",
+  "observed": "exc=None; count=2; gated=['CPL', 'FW-E']",
+  "verdict": "DEVIATION",
+  "note": "bool('false') is True in Python, so a string-typed passed field is silently counted as a gate PASS. Silent miscount, no error of any kind."
+ },
+ {
+  "id": "S4e",
+  "scenario": "fwm_gates.json absent entirely",
+  "expected": "validation failure or explicit blocked state",
+  "observed": "derive() raised FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/site-staging/c3c4-tests/trees/s4e/d3/results/fwm_gates.json'",
+  "verdict": "DEVIATION",
+  "note": "The derivation reads fwm_gates.json unconditionally (twice); absence crashes the whole derivation, not just the FW-M row."
+ },
+ {
+  "id": "S4f",
+  "scenario": "fwm_gates.json present but missing gate_i/gate_ii",
+  "expected": "validation failure or explicit blocked state",
+  "observed": "derive() raised KeyError: 'gate_i'",
+  "verdict": "DEVIATION",
+  "note": "KeyError on _fg['gate_i'] propagates unguarded."
+ },
+ {
+  "id": "S4g",
+  "scenario": "d3_status missing the 'stage' key",
+  "expected": "validation failure or explicit blocked state",
+  "observed": "derive() raised KeyError: 'stage'",
+  "verdict": "DEVIATION",
+  "note": "KeyError propagates from the c4 composition; the per-model labels/count were computed but are lost with the exception."
+ },
+ {
+  "id": "S5a",
+  "scenario": "Duplicate evidence for one model (gate-pass + checkpoint)",
+  "expected": "model counted once; label RUNNING",
+  "observed": "exc=None; gated=['CPL']; cpl='Stage C — base sampling RUNNING'",
+  "verdict": "PASS",
+  "note": "gated_lbls is a comprehension over the fixed 5-model list, so each model can contribute at most one entry by construction."
+ },
+ {
+  "id": "S5b",
+  "scenario": "Duplicate artifact files under other names",
+  "expected": "count unchanged (1); only emu_<key>.json is ever read",
+  "observed": "exc=None; count=1",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S6",
+  "scenario": "Gate superseded/invalidated by a newer artifact",
+  "expected": "operative (current) artifact governs: count 1 -> 0, label reverts",
+  "observed": "before: count=1; after overwrite with passed=false: count=0, cpl='Stage B — not yet gated'",
+  "verdict": "PASS",
+  "note": "Mechanism: the derivation keeps no history -- the current emu_<key>.json IS the disposition. Caveat: if the superseding artifact were malformed, S4a applies (crash, no fallback to the historical pass)."
+ },
+ {
+  "id": "S7",
+  "scenario": "Checkpoint exists without completed evidence",
+  "expected": "no completed-evidence claim is rendered",
+  "observed": "exc=None; cpl label='Stage C — base sampling RUNNING'; gated count=0; the derivation returns no evidence output at all, and the production 'Evidence available' cells + the 'no D3 evidence numbers exist yet' line are hard-coded literals in sprint_gen.py (verified present verbatim: True)",
+  "verdict": "PASS",
+  "note": "Behaviour is correct today but by CONSTANT, not derivation: if a Stage C result were filed, the page would still render 'None yet' until sprint_gen.py is edited. Secondary observation: checkpoint existence outranks the gate in stage_label, so this tree renders CPL as 'Stage C — base sampling RUNNING' while the count says '0 of 5 models gated'."
+ },
+ {
+  "id": "S8a",
+  "scenario": "Stale narrative in d3_status.detail vs current artifacts",
+  "expected": "current artifacts govern; detail has no effect on the render",
+  "observed": "exc=None; outputs identical to artifact-only baseline: True",
+  "verdict": "PASS",
+  "note": "The derivation block never reads d3_status['detail'] (verified in the extracted copy: only ['state'] and ['stage'] are accessed)."
+ },
+ {
+  "id": "S8b",
+  "scenario": "Stale d3_status.state/stage vs current artifacts",
+  "expected": "the current authoritative state governs the rendered status",
+  "observed": "exc=None; labels lcdm='Stage C — base sampling RUNNING', count=1, but c4='D3 full-Planck evidence STAGE B — Stage B, ΛCDM base; 1 of 5 models gated; '",
+  "verdict": "DEVIATION",
+  "note": "Split behaviour: per-model labels and the gated count are artifact-derived and govern correctly, but the C4 headline's state/stage tokens are copied verbatim from the narrative fields d3_status['state']/['stage'] -- with stale fields the headline contradicts the table on the same page ('STAGE B — Stage B ... 1 of 5 models gated' over a Stage C RUNNING row). No live misrender today: the real d3_status agrees with the artifacts (S0). The risk is a stale data.json edit silently desyncing the headline from the derived rows."
+ }
+]

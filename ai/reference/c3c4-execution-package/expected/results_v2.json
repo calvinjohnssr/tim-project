@@ -1,0 +1,434 @@
+[
+ {
+  "id": "S0",
+  "scenario": "Control — real inputs reproduce the live render",
+  "expected": "identical labels/count/C4/evidence to the historical control; no blockers, no violations, narrative agrees",
+  "observed": "exc=None; count=1; c4='D3 full-Planck evidence RUNNING — Stage C, ΛCDM base; 1 of 5 models gated; '; live counts={'Stage C — base sampling RUNNING': 1, 'Stage B — not yet gated': 4, '(route OPEN)': 1, '1 of 5 models gated': 1, 'D3 full-Planck evidence RUNNING — Stage C, ΛCDM base': 1}",
+  "historical": "PASS: exc=None; labels={'lcdm': 'Stage C — base sampling RUNNING', 'cpl': 'Stage B — not yet gated', 'fwe': 'Stage B — not yet gated', 'fwm': 'Stage B — not yet gated (route OPEN)', 'mf1': 'Stage B — not yet gated'}; count=1; c4='D3 full-Planck evidence RUNNING — Stage C, ΛCDM base; 1 of 5 models gated; '; live-page occurrence counts={'Stage C — base sampling RUNNING': 1, 'Stage B — not yet gated': 4, '(route OPEN)': 1, '1 of 5 models gated': 1, 'D3 full-Planck evidence RUNNING — Stage C, ΛCDM base': 1}",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S0-X",
+  "scenario": "Cross-representation consistency (count/state/stage agree across representations)",
+  "expected": "consistent",
+  "observed": "count=1, pass-models=1, state=RUNNING, display='Stage C — ΛCDM base running'",
+  "historical": "",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S1",
+  "scenario": "One valid gate-pass artefact",
+  "expected": "'1 of 5 models gated'; CPL gated-idle; no violation",
+  "observed": "exc=None; count=1; cpl='Stage C — gated, sampling not yet running'",
+  "historical": "PASS: exc=None; count=1; cpl='Stage C — gated, sampling not yet running'",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S2",
+  "scenario": "Second gate-pass artefact (different model)",
+  "expected": "'2 of 5 models gated'",
+  "observed": "exc=None; count=2; c4='D3 full-Planck evidence NOT RUNNING — Stage C, — base; 2 of 5 models gated; '",
+  "historical": "PASS: exc=None; count=2; c4='D3 full-Planck evidence RUNNING — Stage C, — base; 2 of 5 models gated; '",
+  "verdict": "PASS",
+  "note": "Derived programme state for a gated-but-not-sampling tree is 'NOT RUNNING' (historical code copied the narrative RUNNING into the headline — the F-3 repair removes exactly that)."
+ },
+ {
+  "id": "S3a",
+  "scenario": "Artefact reports failure (only artefact)",
+  "expected": "count 0; disposition FAIL (a valid failure is not a blocker)",
+  "observed": "exc=None; count=0; cpl=FAIL",
+  "historical": "PASS: exc=None; count=0; cpl='Stage B — not yet gated'",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S3b",
+  "scenario": "Failure artefact alongside a passing one",
+  "expected": "count 1 (FW-E only)",
+  "observed": "exc=None; count=1; gated=['FW-E']",
+  "historical": "PASS: exc=None; count=1; gated=['FW-E']",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S4a",
+  "scenario": "Malformed artefact — invalid JSON",
+  "expected": "no exception; CPL INVALID + named publication blocker; FW-E still PASS and counted (per-model isolation)",
+  "observed": "exc=None; cpl=INVALID; count=1; blockers=1",
+  "historical": "DEVIATION: derive() raised JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S4a-X",
+  "scenario": "Cross-representation consistency (count/state/stage agree across representations)",
+  "expected": "consistent",
+  "observed": "count=1, pass-models=1, state=BLOCKED, display='Stage C — gated, sampling not yet running'",
+  "historical": "",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S4b",
+  "scenario": "Malformed artefact — valid JSON, 'gate' key missing",
+  "expected": "CPL BLOCKED (explicit disposition), not counted, blocker named",
+  "observed": "exc=None; cpl=BLOCKED; count=1",
+  "historical": "PASS: exc=None; count=1; cpl='Stage B — not yet gated'",
+  "verdict": "PASS",
+  "note": "Historical code degraded silently to not-gated; the repair makes the incomplete artefact an explicit BLOCKED disposition (spec §2 disposition set) — behaviour change is the repair."
+ },
+ {
+  "id": "S4c",
+  "scenario": "Malformed artefact — JSON array instead of object",
+  "expected": "no exception; CPL INVALID + blocker; FW-E counted",
+  "observed": "exc=None; cpl=INVALID; count=1",
+  "historical": "DEVIATION: derive() raised AttributeError: 'list' object has no attribute 'get'",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S4d",
+  "scenario": "Malformed artefact — passed as string 'false'",
+  "expected": "CPL INVALID under the S-5 contract; NOT counted; count 1 (FW-E only); blocker named",
+  "observed": "exc=None; cpl=INVALID; count=1; gated=['FW-E']",
+  "historical": "DEVIATION: exc=None; count=2; gated=['CPL', 'FW-E']",
+  "verdict": "PASS",
+  "note": "The F-2/S-5 silent miscount (historical count was 2) is now an explicit INVALID + blocker."
+ },
+ {
+  "id": "S4e",
+  "scenario": "fwm_gates.json absent entirely",
+  "expected": "no exception; FW-M fork gates BLOCKED with named blocker; other rows derive normally",
+  "observed": "exc=None; fwm text='Fork-extension gates BLOCKED — mandatory artefact fwm_gates.'...",
+  "historical": "DEVIATION: derive() raised FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/site-staging/c3c4-tests/trees/s4e/d3/results/fwm_gates.json'",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S4f",
+  "scenario": "fwm_gates.json present but missing gate_i/gate_ii",
+  "expected": "no exception; BLOCKED + named blocker",
+  "observed": "exc=None; blockers=1",
+  "historical": "DEVIATION: derive() raised KeyError: 'gate_i'",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S4g",
+  "scenario": "d3_status missing the 'stage' key",
+  "expected": "no exception; headline fully derived from artefacts; narrative-incomplete diagnostic recorded",
+  "observed": "exc=None; c4='D3 full-Planck evidence NOT RUNNING — Stage C, — base; 1 of 5 models gated; '",
+  "historical": "DEVIATION: derive() raised KeyError: 'stage'",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S5a",
+  "scenario": "Duplicate evidence for one model (gate-pass + checkpoint)",
+  "expected": "counted once; label RUNNING; no consistency violation",
+  "observed": "exc=None; gated=['CPL']; cpl='Stage C — base sampling RUNNING'",
+  "historical": "PASS: exc=None; gated=['CPL']; cpl='Stage C — base sampling RUNNING'",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S5b",
+  "scenario": "Duplicate artefact files under other names",
+  "expected": "count unchanged (1); only emu_<key>.json is read",
+  "observed": "exc=None; count=1",
+  "historical": "PASS: exc=None; count=1",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S6",
+  "scenario": "Gate superseded/invalidated by a newer artefact",
+  "expected": "operative artefact governs: count 1 -> 0, label reverts",
+  "observed": "before=1; after=0",
+  "historical": "PASS: before: count=1; after overwrite with passed=false: count=0, cpl='Stage B — not yet gated'",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S7",
+  "scenario": "Checkpoint exists without a gate pass and without evidence",
+  "expected": "label = COMPUTATION DETECTED — REQUIRED GATE NOT VERIFIED; consistency violation raised; evidence state checkpoint_only, no evidence claim",
+  "observed": "exc=None; cpl='COMPUTATION DETECTED — REQUIRED GATE NOT VERIFIED'; violations=1",
+  "historical": "PASS: exc=None; cpl label='Stage C — base sampling RUNNING'; gated count=0; the derivation returns no evidence output at all, and the production 'Evidence available' cells + the 'no D3 evidence numbers exist yet' line are hard-coded literals in sprint_gen.py (verified present verbatim: True)",
+  "verdict": "PASS",
+  "note": "Historical code rendered this tree 'Stage C — base sampling RUNNING' beside '0 of 5 models gated' (the S7 secondary observation); the repair separates the dimensions, per spec §5."
+ },
+ {
+  "id": "S8a",
+  "scenario": "Stale narrative in d3_status.detail vs current artefacts",
+  "expected": "rendered outputs identical to the artefact-only baseline",
+  "observed": "exc=None; identical=True",
+  "historical": "PASS: exc=None; outputs identical to artifact-only baseline: True",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "S8b",
+  "scenario": "Stale d3_status.state/stage vs current artefacts",
+  "expected": "rendered outputs identical to the derived baseline (derived record governs); narrative-mismatch diagnostic recorded",
+  "observed": "exc=None; identical=True; c4='D3 full-Planck evidence RUNNING — Stage C, ΛCDM base; 1 of 5 models gated; '",
+  "historical": "DEVIATION: exc=None; labels lcdm='Stage C — base sampling RUNNING', count=1, but c4='D3 full-Planck evidence STAGE B — Stage B, ΛCDM base; 1 of 5 models gated; '",
+  "verdict": "PASS",
+  "note": "The F-3/S-6 defect (headline copied the stale narrative) is repaired: the headline is derived, and the disagreement is a recorded diagnostic instead of a rendered contradiction."
+ },
+ {
+  "id": "B01",
+  "scenario": "S-5 contract: passed=True",
+  "expected": "disposition PASS",
+  "observed": "disposition PASS; diagnostics=[]",
+  "historical": "",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "B02",
+  "scenario": "S-5 contract: passed=False",
+  "expected": "disposition FAIL",
+  "observed": "disposition FAIL; diagnostics=[]",
+  "historical": "",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "B03",
+  "scenario": "S-5 contract: passed='true'",
+  "expected": "disposition INVALID",
+  "observed": "disposition INVALID; diagnostics=['gate-passed-type']",
+  "historical": "",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "B04",
+  "scenario": "S-5 contract: passed='false'",
+  "expected": "disposition INVALID",
+  "observed": "disposition INVALID; diagnostics=['gate-passed-type']",
+  "historical": "",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "B05",
+  "scenario": "S-5 contract: passed='False'",
+  "expected": "disposition INVALID",
+  "observed": "disposition INVALID; diagnostics=['gate-passed-type']",
+  "historical": "",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "B06",
+  "scenario": "S-5 contract: passed='0'",
+  "expected": "disposition INVALID",
+  "observed": "disposition INVALID; diagnostics=['gate-passed-type']",
+  "historical": "",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "B07",
+  "scenario": "S-5 contract: passed=1",
+  "expected": "disposition INVALID",
+  "observed": "disposition INVALID; diagnostics=['gate-passed-type']",
+  "historical": "",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "B08",
+  "scenario": "S-5 contract: passed=0",
+  "expected": "disposition INVALID",
+  "observed": "disposition INVALID; diagnostics=['gate-passed-type']",
+  "historical": "",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "B09",
+  "scenario": "S-5 contract: passed=None",
+  "expected": "disposition INVALID",
+  "observed": "disposition INVALID; diagnostics=['gate-passed-type']",
+  "historical": "",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "B10",
+  "scenario": "S-5 contract: passed=[]",
+  "expected": "disposition INVALID",
+  "observed": "disposition INVALID; diagnostics=['gate-passed-type']",
+  "historical": "",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "B11",
+  "scenario": "S-5 contract: passed={}",
+  "expected": "disposition INVALID",
+  "observed": "disposition INVALID; diagnostics=['gate-passed-type']",
+  "historical": "",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "B12",
+  "scenario": "S-5 contract: passed='<missing>'",
+  "expected": "disposition INVALID",
+  "observed": "disposition INVALID; diagnostics=['gate-passed-type']",
+  "historical": "",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "X1",
+  "scenario": "Schema: non-finite candidate value (NaN)",
+  "expected": "INVALID + blocker (numerical finiteness check)",
+  "observed": "exc=None; cpl=INVALID",
+  "historical": "",
+  "verdict": "PASS",
+  "note": "Expanded family: artefact schema."
+ },
+ {
+  "id": "X2",
+  "scenario": "Schema: model-identity mismatch (artefact declares fwe)",
+  "expected": "INVALID with model-identity diagnostic",
+  "observed": "exc=None; cpl=INVALID",
+  "historical": "",
+  "verdict": "PASS",
+  "note": "Expanded family: artefact schema."
+ },
+ {
+  "id": "X3",
+  "scenario": "Schema: mandatory lcdm artefact absent",
+  "expected": "ΛCDM NOT RUN + publication blocker; build gate returns not-ok",
+  "observed": "exc=None; blockers=1; gate_ok=False",
+  "historical": "",
+  "verdict": "PASS",
+  "note": "Expanded family: artefact schema + publication behaviour."
+ },
+ {
+  "id": "X4",
+  "scenario": "Schema: unknown extra fields tolerated",
+  "expected": "PASS; forward-compatible validation",
+  "observed": "exc=None; cpl=PASS",
+  "historical": "",
+  "verdict": "PASS",
+  "note": "Expanded family: artefact schema."
+ },
+ {
+  "id": "C3",
+  "scenario": "Consistency: evidence artefact without a preceding gate",
+  "expected": "state completed_valid BUT flagged ungated: violation raised, cell carries the flag, programme does not claim evidence numbers",
+  "observed": "exc=None; ev=completed_valid; cell='Filed: ln Z -40.1 (Stage D result artefact, validated) — filed without a verified preceding gate (see D3 status record)'",
+  "historical": "",
+  "verdict": "PASS",
+  "note": "Expanded family: state consistency."
+ },
+ {
+  "id": "C5",
+  "scenario": "Consistency: gated model with a valid evidence artefact",
+  "expected": "completed_valid, no violation, programme evidence flag set",
+  "observed": "exc=None; ev=completed_valid",
+  "historical": "",
+  "verdict": "PASS",
+  "note": "Expanded family: state consistency (positive control for the seven-state evidence derivation)."
+ },
+ {
+  "id": "C6-provisional",
+  "scenario": "Consistency: evidence status 'provisional'",
+  "expected": "state provisional; not counted as filed evidence numbers",
+  "observed": "exc=None; ev=provisional",
+  "historical": "",
+  "verdict": "PASS",
+  "note": "Expanded family: seven-state evidence table."
+ },
+ {
+  "id": "C6-withdrawn",
+  "scenario": "Consistency: evidence status 'withdrawn'",
+  "expected": "state withdrawn; not counted as filed evidence numbers",
+  "observed": "exc=None; ev=withdrawn",
+  "historical": "",
+  "verdict": "PASS",
+  "note": "Expanded family: seven-state evidence table."
+ },
+ {
+  "id": "C6-superseded",
+  "scenario": "Consistency: evidence status 'superseded'",
+  "expected": "state superseded; not counted as filed evidence numbers",
+  "observed": "exc=None; ev=superseded",
+  "historical": "",
+  "verdict": "PASS",
+  "note": "Expanded family: seven-state evidence table."
+ },
+ {
+  "id": "C7",
+  "scenario": "Consistency: malformed evidence artefact",
+  "expected": "state malformed + publication blocker",
+  "observed": "exc=None; ev=malformed",
+  "historical": "",
+  "verdict": "PASS",
+  "note": "Expanded family: state consistency + publication behaviour."
+ },
+ {
+  "id": "A1",
+  "scenario": "Aggregation: all five models pass",
+  "expected": "count 5; headline '5 of 5 models gated'",
+  "observed": "exc=None; count=5",
+  "historical": "",
+  "verdict": "PASS",
+  "note": "Expanded family: aggregation."
+ },
+ {
+  "id": "A1-X",
+  "scenario": "Cross-representation consistency (count/state/stage agree across representations)",
+  "expected": "consistent",
+  "observed": "count=5, pass-models=5, state=NOT RUNNING, display='Stage C — gated, sampling not yet running'",
+  "historical": "",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "id": "A2",
+  "scenario": "Aggregation: mixture of PASS + FAIL + INVALID",
+  "expected": "count counts PASS only (1); FAIL stays a failure; INVALID isolated with its blocker; valid rows unaffected",
+  "observed": "exc=None; count=1; dispositions={'lcdm': 'FAIL', 'cpl': 'PASS', 'fwe': 'FAIL', 'fwm': 'NOT RUN', 'mf1': 'INVALID'}",
+  "historical": "",
+  "verdict": "PASS",
+  "note": "Expanded family: aggregation + isolation."
+ },
+ {
+  "id": "A3",
+  "scenario": "Aggregation: unknown-model artefact present",
+  "expected": "ignored — only the five registered model artefacts are read",
+  "observed": "exc=None; count=1",
+  "historical": "",
+  "verdict": "PASS",
+  "note": "Expanded family: aggregation."
+ },
+ {
+  "id": "A4",
+  "scenario": "Aggregation: passing model becomes invalid",
+  "expected": "count drops 1 -> 0; INVALID + blocker; NO fallback to the historical pass",
+  "observed": "before=1; after=0",
+  "historical": "",
+  "verdict": "PASS",
+  "note": "Expanded family: aggregation (supersession by a malformed artefact degrades explicitly, never silently)."
+ },
+ {
+  "id": "P2",
+  "scenario": "Publication: control tree passes the build gate",
+  "expected": "gate ok, zero blockers",
+  "observed": "gate_ok=True; blockers=0",
+  "historical": "",
+  "verdict": "PASS",
+  "note": "Expanded family: publication behaviour (the live build Gate 0 exercises the same function)."
+ }
+]
