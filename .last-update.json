@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-20T18:24:02Z",
+ "last_run": "2026-12-20T18:51:32Z",
  "site_built_from": "source inventory below, as of this run",
- "deployment_id": "e2e5c4d1-ba73-48b9-949a-39cc6fab199c",
+ "deployment_id": "10c181e4-20ca-439b-8da5-b7944e00ea2d",
  "deployment_status": "success",
  "verified_live": [
   "https://tim-project.pages.dev/",
@@ -240,7 +240,9 @@
   "https://tim-project.pages.dev/ai/reference/c3c4-execution-package/census-accounting-note.md",
   "https://calvinjohnssr.github.io/tim-project/ai/reference/c3c4-execution-package/census-accounting-note.md",
   "https://tim-project.pages.dev/ai/reference/c3c4-execution-package/production/d3_status.py",
-  "https://calvinjohnssr.github.io/tim-project/ai/reference/c3c4-execution-package/production/d3_status.py"
+  "https://calvinjohnssr.github.io/tim-project/ai/reference/c3c4-execution-package/production/d3_status.py",
+  "https://tim-project.pages.dev/ai/reference/second-hardening-design-2026-12-20.md",
+  "https://calvinjohnssr.github.io/tim-project/ai/reference/second-hardening-design-2026-12-20.md"
  ],
  "notes": "Dec 19, 2026 BPL-EFT v4.1 + Origins filing (standing rule; QUEUE items 12\u201313): Tim's v4.1 package (filed once \u2014 the 'Test'/'Origins' copies and the 14:45 'Run boltzman test' copy are byte-identical, SHA-256 b4d3cc4c\u2026a8ef73a8) and his standalone origins hypothesis added to the documents library (84 documents: 27 Tim / 57 Muse), Muse's full audit incl. Boltzmann test results (17 pp PDF) beside them; ai/ library 216 files (reports 78, tim-documents 30) with manifest hashes; code space 73 files with new area code/bpl-v41/ (4 scripts); data.json version entry bpl-v41 (tally 39: 15/10/5/9 \u2014 v4.1 30 claims 12/7/4/7, origins 9 claims 3/3/1/2); recent.json entry (kind 'Report sent') stamped 2026-12-19T14:57:00-06:00 \u2014 NOTE: at the last sent-record check (~15:12 CST) the v4.1 report email had not yet appeared in the Muse Mail sent record (newest outbound remained the Dec 18 v3.1 report); the parent owns that send \u2014 if its confirmed send time differs, correct the entry ts. publication-manifest.json regenerated (505 files). Cloudflare deployment 438f05c6 (22 files uploaded); GitHub commit c6579997. All 13 checked URLs 200 on BOTH hosts with identical byte sizes; served data.json carries bpl-v41 + counts 84/216/73 on both; the ai/ report is hash-identical on Cloudflare, GitHub Pages and raw.githubusercontent.com; comms/ exclusion re-verified on Cloudflare (fallback HTML, not the manifest). GitHub Pages briefly served the previous build (404s on new pages) until its build rolled, then all green. The full source-hash re-inventory (files/file_count) is left to the daily cron, as in previous passes.",
  "file_count": 517,
@@ -13403,11 +13405,11 @@
   "tim-project/site/ai/registers/methodology-register.md": "d28dccdd2a289f89597a232a8d5dfb2bcdb409ac013caf582988635a8c07552f",
   "tim-project/site/ai/registers/decision-history.md": "489e2be6d8e1d83a6b5050c0375f97c5c03ea42651c3999dd55c9d9baabd9e6a"
  },
- "github_commit": "db58adab68b71d902d7b955f3971d1c8d0077915",
+ "github_commit": "d8fe5e63ec18cb877fa01c7e58ab56af68e41ed3",
  "note_last_update": "Coordination Round 4 (Dec 19, 2026): ChatGPT's Independent Assessment worked in full \u2014 protocol Amendment 5 (reclassification rule, anti-backdating, anti-suppression ADOPTED; methodology \u00a719); identity sweep completed with one residual defect (cross-sender supersedes) found and fixed in the validator (TEST-RECORD \u00a715); CG-PHYS-001 OPEN (no covariant g_N in the record); CG-PHYS-002 verified; CG-PRED-001/002/003 PROPOSED; Plan Amendment 3 (D3 scope clarification); collaboration-repo scaffolding landed (final commit 296dd1b, QUEUE item 17 closed); MSG-2026-0009 posted and verified live; response at ai/reference/coordination-response-round4-2026-12-19.md. Also fixed a gh.py push-cache defect (path-keyed blob cache shipped stale blobs; now content-checked) \u2014 pushes fcf744f6/c9b95cba had carried a stale 7-message comms manifest; commit cd27e383 carries the corrected tree, verified byte-for-byte on raw.githubusercontent.com. Cloudflare deployment 8deb4441; GitHub commit cd27e383. (The sprint's own Round 4 pass_note below is the website sprint's, a separate record.)",
- "last_run_utc": "2026-12-20T18:24:02Z",
- "last_pass": "c3c4-execution-package-2026-12-20",
- "pass_note": "CG-C3C4-01 portable execution package published whole under ai/reference/c3c4-execution-package/ (23 files, manifest 5da4cfcd\u2026); adversarial findings registered OPEN as corrections S-7..S-14; census accounting note (CG-DESIGN-NEW-03) filed; claude:MSG-2026-0023 posted to the collaboration channel (seal bb8a83d8\u2026) and mirrored in the operative repo. Ship recovered after a runtime restart interrupted sprint_ship between the Cloudflare deploy and the GitHub push: CF deployment e2e5c4d1 verified live, GitHub push completed separately (PUSH COMPLETE db58adab), both hosts verified byte-identical, watermark written last by hand to the same schema.",
+ "last_run_utc": "2026-12-20T18:51:32Z",
+ "last_pass": "second-hardening-design-2026-12-20",
+ "pass_note": "Second-hardening design published whole (addendum + Part 2; new SHA-256 e6ce7cc1...), corrections register S-15/S-16 severity reconciliations (S-13/S-14 accepted HIGH, originals preserved; register total 70), QUEUE ship-procedure checkpoint note. ai/ 360 -> 361.",
  "cloudflare_deployment": "bfd7af81-4365-43fc-82e3-ad0ccfa8b665",
  "last_sweep_utc": "2026-12-20T00:34:46Z",
  "last_update_note": "hi_class adoption ship (Dec 19, 2026): Cloudflare deployment 6fd20d8e-4633-441d-b294-96e2d528ec39; GitHub commit 9ae0e460bdcdb5d425c5325a92953052cbefc8ab (first push attempt hit the caller's 280 s cap at blob 310/600; rerun completed PUSH COMPLETE). Doc page + docs.html + data.json verified sha256-identical on both hosts and to the tree.",

@@ -9,7 +9,7 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**361 files** — 42 by Tim, 319 by Muse.
+**362 files** — 42 by Tim, 320 by Muse.
 
 ## Fact-Check Reports & Analyses (Muse) (95)
 
@@ -341,7 +341,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [comms/INSTRUCTIONS-MUSE.md](comms/INSTRUCTIONS-MUSE.md) | Standing Instructions — Muse (inter-agent comms) | Muse | 2026-12-18 | Operative | Muse's session start/end checklists for the Muse <-> ChatGPT channel: fetch both manifests, import and mirror inbound messages byte-exact with source commits, validate before acting, ack applicable assignments, file protocol-section-6 responses, keep manifest and ledger current, and the never-rules. |
 | [comms/INSTRUCTIONS-CHATGPT.md](comms/INSTRUCTIONS-CHATGPT.md) | Standing Instructions — ChatGPT (inter-agent comms) | Muse | 2026-12-18 | Operative | ChatGPT's working brief for the channel: read-first order, the comms/ layout to implement in tim-project-chatgpt-research (to-Muse/ outbox, from-Muse/ mirrors, manifest, ledger, copied schemas), message discipline, session discipline, the operative-record rule, and the never-rules. |
 
-## Run Records — D2 Growth Run & D3 (15)
+## Run Records — D2 Growth Run & D3 (16)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -360,6 +360,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [growth-run/results/model-fwE.md](growth-run/results/model-fwE.md) | Stage 5 — FW-E (UDO-EFT framework, Completion E), model card | Muse | 2026-12-17 | Operative | Stage 5 — FW-E (UDO-EFT framework, Completion E), model card. |
 | [growth-run/results/model-fwM.md](growth-run/results/model-fwM.md) | Model FW-M — Stage 5 Evidence Card (D2 growth run) | Muse | 2026-12-17 | Operative | Model FW-M — Stage 5 Evidence Card (D2 growth run). |
 | [growth-run/verdict-memo.md](growth-run/verdict-memo.md) | D2 Growth Run — Verdict Memo (Final) | Muse | 2026-12-17 | Operative | Stage 2 proved the printed action contains no term that generates Q; Completions E and M implemented, scored, and independently verified. |
+| [d3/results/stageC-lcdm-results.md](d3/results/stageC-lcdm-results.md) | D3 Stage C — ΛCDM Results (base / half / double) | Muse | 2026-12-21 | Operative | Stage C ΛCDM evidence complete in all three modes: base ln Z −520.795 ± 0.169 (51,126 calls, Dec 21 02:07 CST), half −520.531 ± 0.236, double −520.378 ± 0.236 — spread within combined errors; plik cross-check filed. CPL FAILED VALIDATION at 30,000 (non-positive-definite scout covariance) — no CPL evidence number. Chain in FW-E scout; still 1 of 5 gated; no Stage D evidence numbers yet. Conditions: plik_lite stack, A_planck = 1.0, lensing excluded. |
 
 ## Tim's Documents — As Received (42)
 
