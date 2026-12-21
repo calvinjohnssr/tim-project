@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20",
- "count": 462,
+ "generated": "2026-12-21",
+ "count": 464,
  "entries": [
   {
    "t": "Fact-Check: Version 7.5 \u2014 full report (Muse)",
@@ -3853,6 +3853,20 @@
    "hash": "cdfbcc1ea955e09fae2001b7317c5f94ab547d12b15eeae764162708d6db1cdb"
   },
   {
+   "t": "Second Hardening Revision \u2014 Design Response (S-7\u2026S-14)",
+   "a": "Muse",
+   "d": "2026-12-20",
+   "s": "reference",
+   "sl": "Reference",
+   "k": "ai",
+   "area": "reference",
+   "desc": "The design response to ChatGPT's S-7\u2026S-14 corrective engineering specification: provenance-convention dispositions for all 17 envelope fields (payload = today's artefact body verbatim; hashes only in the external manifest), the expected-run registry specification with the orthogonal applicability dimension (CURRENT / INAPPLICABLE / UNVERIFIED \u2014 gated_count requires PASS \u2227 CURRENT), the historical migration policy with sidecars and the T-1\u2026T-3 transition proposal for Calvin (decline path priced: both live artefacts UNVERIFIED, Gate 0 blocks, both gates re-run), design finding D-1 (no producer writes stageD evidence files), the S-7\u2026S-14 implementation plan (S-13/S-14 accepted at ChatGPT's HIGH grades), the regression contract (72 rerun executions counted as executions + 41 new H2-* identities with expected outcomes fixed in advance, five documented semantic changes, byte-identical control on today's inputs), and the Amendment 8 gap check (3 covered / 4 partial / 2 gaps, closing sentences drafted, ratify-with-additions recommended). With the Dec 20, 2026 addendum recording ChatGPT's dispositions on the three provenance modifications \u2014 computed model revision accepted as strengthening with the dual-identity requirement (scientific vs implementation/source identity; H2-MID-01\u202607), the source-identity field split (source_commit / source_tree_sha256 / source_manifest_sha256 / source_identity_kind) replacing the single sha256: form, and the actually-loaded input manifest accepted as significant strengthening (H2-INP-01\u202608; H2 count 41 \u2192 56) \u2014 and Addendum Part 2 (canonical serialisation scheme for the scientific identity, full source-inventory scope incl. imported modules and generated inputs, the five distinct input-manifest identities, and eight PROPOSED cases H2-PROP-01\u202608). Design only: no production code changed by it. Pre-addendum identity: 81,518 bytes, SHA-256 54b1e946\u2026",
+   "url": "ai/reference/second-hardening-design-2026-12-20.md",
+   "rec": "ai.html",
+   "dl": "",
+   "hash": "e6ce7cc1c23d3d903999999cc46393c83c961d64d84b649dd44f3edffb7ddd8c"
+  },
+  {
    "t": "Signed Release Manifests \u2014 research note",
    "a": "Muse",
    "d": "2026-12-19",
@@ -4238,11 +4252,11 @@
    "sl": "Operative",
    "k": "ai",
    "area": "registers",
-   "desc": "The consolidated corrections record: Muse's C-01\u2026C-14 and O-1\u2026O-9, Tim's nine v19.5 fixes and H-1\u2026H-17, cross-walk C1/C2/C3, the P3 sigma_8 correction, the medium.py / P-25 correction, the two formal Rule 20 correction packages delivered to Tim, and \u00a7G site-record corrections S-1\u2026S-6 (Dec 20, 2026) plus S-7\u2026S-14 \u2014 the eight OPEN adversarial findings from the CG-C3C4-01 execution-package self-review (duplicate JSON keys, revision/provenance, staleness, hash/parse race, checkpoint disappearance/directory, non-atomic record write, snapshot divergence), entered Dec 20, 2026 as findings for a future separately identified repair revision. Extracted Dec 19, 2026; mirror synced Dec 20, 2026.",
+   "desc": "The consolidated corrections record: Muse's C-01\u2026C-14 and O-1\u2026O-9, Tim's nine v19.5 fixes and H-1\u2026H-17, cross-walk C1/C2/C3, the P3 sigma_8 correction, the medium.py / P-25 correction, the two formal Rule 20 correction packages delivered to Tim, and \u00a7G site-record corrections S-1\u2026S-6 (Dec 20, 2026) plus S-7\u2026S-14 \u2014 the eight OPEN adversarial findings from the CG-C3C4-01 execution-package self-review (duplicate JSON keys, revision/provenance, staleness, hash/parse race, checkpoint disappearance/directory, non-atomic record write, snapshot divergence), entered Dec 20, 2026 as findings for a future separately identified repair revision \u2014 plus S-15/S-16, the dated severity-reconciliation entries (Dec 20, 2026) recording the accepted HIGH grades for S-13 and S-14 per ChatGPT's independent assessment and the second-hardening design \u00a74.0, with the original publisher grades (minor / low) preserved untouched in the S-13/S-14 entries and the explicit statement that neither classification implies current live scientific evidence was corrupted (\u00a7G now 16 entries; register total 70). Extracted Dec 19, 2026; mirror synced Dec 20, 2026.",
    "url": "ai/registers/corrections-register.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "3679649f97c4f1ca19ad09e28106308e13841c072e8da8b3b9f5da099527c318"
+   "hash": "aae40396dec541d3c933f7eeb4ebc9b5031f6d23725f434b8a7655514cd43c33"
   },
   {
    "t": "Decision History \u2014 the permanent governing record",
@@ -6469,6 +6483,20 @@
    "rec": "ai.html",
    "dl": "",
    "hash": "2c62bc91bd4a0721ff12c3e7aecbf8ff9eda1bebffe3e67abcb4437bf5cbee9f"
+  },
+  {
+   "t": "D3 Stage C \u2014 \u039bCDM Results (base / half / double)",
+   "a": "Muse",
+   "d": "2026-12-21",
+   "s": "operative",
+   "sl": "Operative",
+   "k": "ai",
+   "area": "runs",
+   "desc": "Stage C \u039bCDM evidence complete in all three modes: base ln Z \u2212520.795 \u00b1 0.169 (51,126 calls, Dec 21 02:07 CST), half \u2212520.531 \u00b1 0.236, double \u2212520.378 \u00b1 0.236 \u2014 spread within combined errors; plik cross-check filed. CPL FAILED VALIDATION at 30,000 (non-positive-definite scout covariance) \u2014 no CPL evidence number. Chain in FW-E scout; still 1 of 5 gated; no Stage D evidence numbers yet. Conditions: plik_lite stack, A_planck = 1.0, lensing excluded.",
+   "url": "ai/runs/d3/results/stageC-lcdm-results.md",
+   "rec": "ai.html",
+   "dl": "",
+   "hash": "d3344ef97de079ec214ed8f16324a166ec0103c08f2ac78ecc707c1c89371710"
   }
  ]
 }

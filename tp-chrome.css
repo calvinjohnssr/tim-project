@@ -1,0 +1,49 @@
+/* The Tim Project — shared chrome (nav + footer) styles.
+   Written to site/tp-chrome.css by site-tools/build.py at build time;
+   linked from every decorated page's TP-META block. Externalised from
+   the nav block's former inline <style> on Dec 21, 2026. */
+.tp-nav{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.tp-check{position:absolute;width:1px;height:1px;opacity:0}
+.tp-check:focus-visible~.tp-bar .tp-menubtn{outline:2px solid #63b9de;outline-offset:2px}
+.tp-bar{background:#0e1626;border-bottom:1px solid #263453;padding:.45rem 1rem;font-size:.92rem}
+.tp-bar-inner{max-width:880px;margin:0 auto;display:flex;gap:.6rem;align-items:center;min-height:44px}
+.tp-brand{color:#eaf0fa;font-weight:600;white-space:nowrap}
+.tp-here{color:#9dacc9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tp-here::before{content:"·";margin-right:.6rem;color:#3d5178}
+.tp-links{display:none}
+.tp-menubtn{margin-left:auto;min-height:44px;display:inline-flex;align-items:center;gap:.55rem;padding:0 .95rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;font-size:.95rem}
+.tp-menubtn:hover{border-color:#63b9de}
+.tp-burger{width:16px;height:2px;background:#eaf0fa;position:relative;display:inline-block;flex:none}
+.tp-burger::before,.tp-burger::after{content:"";position:absolute;left:0;width:16px;height:2px;background:#eaf0fa}
+.tp-burger::before{top:-5px}
+.tp-burger::after{top:5px}
+.tp-scrim{position:fixed;inset:0;background:rgba(4,8,16,.55);z-index:1100;opacity:0;pointer-events:none;transition:opacity .28s ease;cursor:pointer}
+.tp-check:checked~.tp-scrim{opacity:1;pointer-events:auto}
+.tp-drawer{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);background:#0e1626;border-right:1px solid #263453;z-index:1200;transform:translateX(-106%);visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(1rem + env(safe-area-inset-bottom));font-size:.92rem;box-sizing:border-box}
+.tp-check:checked~.tp-drawer{transform:translateX(0);visibility:visible;transition:transform .28s ease}
+.tp-drawer-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.55rem .6rem .55rem 1.1rem;border-bottom:1px solid #263453;position:sticky;top:0;background:#0e1626}
+.tp-drawer-title{color:#eaf0fa;font-weight:600}
+.tp-close{min-height:44px;display:inline-flex;align-items:center;padding:0 .75rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;white-space:nowrap}
+.tp-close:hover{border-color:#63b9de}
+.tp-group-name{margin:1.05rem 1.1rem .3rem;color:#5f7194;font-size:.76rem;letter-spacing:.09em;text-transform:uppercase}
+.tp-drawer a{display:flex;align-items:center;min-height:44px;padding:.5rem 1.1rem;color:#9dacc9;text-decoration:none;font-size:1rem;border-left:3px solid transparent;box-sizing:border-box}
+.tp-drawer a:hover{color:#eaf0fa;background:#16223c}
+.tp-drawer a.active{color:#eaf0fa;border-left-color:#63b9de;background:#16223c}
+@media (min-width:1024px){
+.tp-check{display:none}
+.tp-menubtn,.tp-drawer,.tp-scrim,.tp-here{display:none}
+.tp-links{display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center}
+.tp-links a{color:#9dacc9;text-decoration:none;padding:.15rem .55rem;border:1px solid transparent;border-radius:999px}
+.tp-links a:hover{color:#eaf0fa;border-color:#263453}
+.tp-links a.active{color:#eaf0fa;border-color:#63b9de}
+}
+@media (prefers-reduced-motion:reduce){
+.tp-drawer,.tp-scrim{transition:none}
+}
+@media print{
+.tp-menubtn,.tp-drawer,.tp-scrim{display:none}
+}
+.tp-foot{background:#0e1626;border-top:1px solid #263453;color:#9dacc9;padding:1.1rem 1rem 1.4rem;margin-top:2.5rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9rem;line-height:1.55}
+.tp-foot .tp-wrap{max-width:880px;margin:0 auto}
+.tp-foot a{color:#63b9de;text-decoration:none}
+.tp-foot p{margin:.3rem 0}

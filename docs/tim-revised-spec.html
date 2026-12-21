@@ -6,7 +6,7 @@
 <title>UDO-EFT V4 — Revised Specification (Tim&#x27;s document, as received) — Tim Project Documents</title>
 <meta name="description" content="TRUNCATED as received: ends mid-§2.4, no END marker, at least six dangling cross-references. Tim was asked to send the complete file if one exists.">
 <link rel="stylesheet" href="../theme.css">
-<!-- TP-TBL-HEAD --><script>document.documentElement.classList.add('js')</script>
+<!-- TP-TBL-HEAD -->
 <!-- TP-META:BEGIN -->
 <meta property="og:site_name" content="The Tim Project">
 <meta property="og:type" content="article">
@@ -25,59 +25,14 @@
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta name="theme-color" content="#0e1626">
+<link rel="canonical" href="https://tim-project.pages.dev/docs/tim-revised-spec.html">
+<link rel="stylesheet" href="../tp-chrome.css">
+<script src="../tp.js" defer></script>
 <!-- TP-META:END -->
 </head>
 <body>
 <!-- TP-NAV:BEGIN -->
 <div class="tp-nav"><input class="tp-check" type="checkbox" id="tp-menu-toggle" aria-label="Site menu"><div class="tp-bar"><div class="tp-bar-inner"><span class="tp-brand">The Tim Project</span><span class="tp-here">Documents</span><span class="tp-links"><a href="../index.html">Home</a><a href="../dashboard.html">Dashboard</a><a href="../search.html">Search</a><a href="../explore.html">Explore</a><a href="../sparc-explorer.html">SPARC explorer</a><a href="../journey.html">Journey</a><a href="../models.html">Models</a><a href="../reproduce.html">Reproduce</a><a href="../glossary.html">Glossary</a><a href="../docs.html" class="active" aria-current="page">Documents</a><a href="../ai.html">AI library</a><a href="../code/index.html">Code space</a><a href="../digest.txt">Digest</a></span><label class="tp-menubtn" for="tp-menu-toggle"><span class="tp-burger" aria-hidden="true"></span>Menu</label></div></div><label class="tp-scrim" for="tp-menu-toggle" aria-hidden="true"></label><nav class="tp-drawer" aria-label="Site"><div class="tp-drawer-head"><span class="tp-drawer-title">The Tim Project</span><label class="tp-close" for="tp-menu-toggle">&#10005;&nbsp;Close</label></div><div class="tp-group"><p class="tp-group-name">Start</p><a href="../index.html">Home</a><a href="../dashboard.html">Dashboard</a><a href="../search.html">Search</a></div><div class="tp-group"><p class="tp-group-name">The Research</p><a href="../explore.html">Explore</a><a href="../sparc-explorer.html">SPARC explorer</a><a href="../journey.html">Journey</a><a href="../models.html">Models</a><a href="../reproduce.html">Reproduce</a><a href="../glossary.html">Glossary</a></div><div class="tp-group"><p class="tp-group-name">The Record</p><a href="../docs.html" class="active" aria-current="page">Documents</a><a href="../ai.html">AI library</a><a href="../code/index.html">Code space</a><a href="../digest.txt">Digest</a></div></nav></div>
-<style>
-.tp-nav{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
-.tp-check{position:absolute;width:1px;height:1px;opacity:0}
-.tp-check:focus-visible~.tp-bar .tp-menubtn{outline:2px solid #63b9de;outline-offset:2px}
-.tp-bar{background:#0e1626;border-bottom:1px solid #263453;padding:.45rem 1rem;font-size:.92rem}
-.tp-bar-inner{max-width:880px;margin:0 auto;display:flex;gap:.6rem;align-items:center;min-height:44px}
-.tp-brand{color:#eaf0fa;font-weight:600;white-space:nowrap}
-.tp-here{color:#9dacc9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tp-here::before{content:"·";margin-right:.6rem;color:#3d5178}
-.tp-links{display:none}
-.tp-menubtn{margin-left:auto;min-height:44px;display:inline-flex;align-items:center;gap:.55rem;padding:0 .95rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;font-size:.95rem}
-.tp-menubtn:hover{border-color:#63b9de}
-.tp-burger{width:16px;height:2px;background:#eaf0fa;position:relative;display:inline-block;flex:none}
-.tp-burger::before,.tp-burger::after{content:"";position:absolute;left:0;width:16px;height:2px;background:#eaf0fa}
-.tp-burger::before{top:-5px}
-.tp-burger::after{top:5px}
-.tp-scrim{position:fixed;inset:0;background:rgba(4,8,16,.55);z-index:1100;opacity:0;pointer-events:none;transition:opacity .28s ease;cursor:pointer}
-.tp-check:checked~.tp-scrim{opacity:1;pointer-events:auto}
-.tp-drawer{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);background:#0e1626;border-right:1px solid #263453;z-index:1200;transform:translateX(-106%);visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(1rem + env(safe-area-inset-bottom));font-size:.92rem;box-sizing:border-box}
-.tp-check:checked~.tp-drawer{transform:translateX(0);visibility:visible;transition:transform .28s ease}
-.tp-drawer-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.55rem .6rem .55rem 1.1rem;border-bottom:1px solid #263453;position:sticky;top:0;background:#0e1626}
-.tp-drawer-title{color:#eaf0fa;font-weight:600}
-.tp-close{min-height:44px;display:inline-flex;align-items:center;padding:0 .75rem;color:#eaf0fa;border:1px solid #263453;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;white-space:nowrap}
-.tp-close:hover{border-color:#63b9de}
-.tp-group-name{margin:1.05rem 1.1rem .3rem;color:#5f7194;font-size:.76rem;letter-spacing:.09em;text-transform:uppercase}
-.tp-drawer a{display:flex;align-items:center;min-height:44px;padding:.5rem 1.1rem;color:#9dacc9;text-decoration:none;font-size:1rem;border-left:3px solid transparent;box-sizing:border-box}
-.tp-drawer a:hover{color:#eaf0fa;background:#16223c}
-.tp-drawer a.active{color:#eaf0fa;border-left-color:#63b9de;background:#16223c}
-@media (min-width:1024px){
-.tp-check{display:none}
-.tp-menubtn,.tp-drawer,.tp-scrim,.tp-here{display:none}
-.tp-links{display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center}
-.tp-links a{color:#9dacc9;text-decoration:none;padding:.15rem .55rem;border:1px solid transparent;border-radius:999px}
-.tp-links a:hover{color:#eaf0fa;border-color:#263453}
-.tp-links a.active{color:#eaf0fa;border-color:#63b9de}
-}
-@media (prefers-reduced-motion:reduce){
-.tp-drawer,.tp-scrim{transition:none}
-}
-@media print{
-.tp-menubtn,.tp-drawer,.tp-scrim{display:none}
-}
-.tp-foot{background:#0e1626;border-top:1px solid #263453;color:#9dacc9;padding:1.1rem 1rem 1.4rem;margin-top:2.5rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9rem;line-height:1.55}
-.tp-foot .tp-wrap{max-width:880px;margin:0 auto}
-.tp-foot a{color:#63b9de;text-decoration:none}
-.tp-foot p{margin:.3rem 0}
-</style>
-<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var t=document.getElementById('tp-menu-toggle');if(t&&t.checked){t.checked=false;}}});</script>
 <!-- TP-NAV:END -->
 <header class="site"><h1>UDO-EFT V4 — Revised Specification (Tim&#x27;s document, as received)</h1>
 <p>Tim's document · 2026-12-16</p></header>
@@ -477,21 +432,6 @@ D2):
 <footer class="tp-foot"><div class="tp-wrap"><p><strong style="color:#eaf0fa">The Tim Project</strong> — public reference. Every version checked. Every number recomputed. Every correction on the record — including ours.</p><p>Documents: 102 (36 by Tim / 66 by Muse) · AI library: 362 files · Code space: 84 source files · D3: RUNNING — Stage C — ΛCDM base running · Record generated 2026-12-21</p><p><a href="../index.html">Home</a> · <a href="../dashboard.html">Dashboard</a> · <a href="../search.html">Search</a> · <a href="../explore.html">Explore</a> · <a href="../sparc-explorer.html">SPARC explorer</a> · <a href="../journey.html">Journey</a> · <a href="../models.html">Models</a> · <a href="../reproduce.html">Reproduce</a> · <a href="../glossary.html">Glossary</a> · <a href="../docs.html">Documents</a> · <a href="../ai.html">AI library</a> · <a href="../code/index.html">Code space</a> · <a href="../digest.txt">Digest</a></p><p>Numbers are copied from the filed project record; where the record carries two tallies, the operative one is shown and the reconciliation noted. Chrome generated by site-tools/build.py from data.json, the single source of truth.</p></div></footer>
 <!-- TP-FOOT:END -->
 <!-- TP-TBL:BEGIN -->
-<script>
-(function(){
-  function mark(){
-    var boxes = document.querySelectorAll('.tblbox');
-    for (var i = 0; i < boxes.length; i++) {
-      var w = boxes[i].querySelector('.tblwrap');
-      if (!w) continue;
-      boxes[i].setAttribute('data-overflow', w.scrollWidth > w.clientWidth + 1 ? '1' : '0');
-    }
-  }
-  window.addEventListener('load', mark);
-  window.addEventListener('resize', mark);
-  mark();
-})();
-</script>
 <!-- TP-TBL:END -->
 </body>
 </html>
