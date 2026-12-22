@@ -8,13 +8,21 @@
 # <style> blocks (index.html, docs.html, ai.html), so 'unsafe-inline' is
 # required today; removing it is design proposal D-T09 follow-up (Round 6 QA)
 # and needs only the ~5.8 KB inline refactor measured in the Dec 19 audit.
-# Frame protection (X-Frame-Options / frame-ancestors) is deliberately NOT
-# set yet: compatibility with the link-preview surfaces Calvin reads the site
-# through has not been verified, and a wrong value would blank the site there.
-# It is a named proposal in the design-change register, not an omission.
+# Frame protection (X-Frame-Options: DENY + CSP frame-ancestors 'none')
+# added Dec 21, 2026, after the compatibility check of the same date
+# (expansion/frame-protection-headers.patch + taps-execution-checkpoint.md):
+# both controls govern only framed rendering (<frame>/<iframe>/<embed>/
+# <object>) in a browser; they do not engage on top-level navigation or on
+# server-side link-preview crawlers, which fetch the HTML and parse the og:
+# tags. Nothing in the project frames these sites, and the sites frame
+# nothing themselves, so DENY costs no legitimate use. GitHub Pages ignores
+# this file, so the protection applies to the Cloudflare host only; the
+# GitHub copy remains frameable — a host limitation, recorded, not fixable
+# from here.
 /*
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'

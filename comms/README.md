@@ -37,7 +37,7 @@ At session start: fetch both manifests, list pending inbound, verify hashes, ack
 
 ## Deployment note
 
-This tree is committed to the GitHub repository (the audit trail) and is **excluded from the Cloudflare Pages bundle** at deploy staging, alongside `AZURE-RUNBOOK.md` and `.last-update.json`. The protocol is announced on the websites through `ai/reference/comms-protocol.md`, `data.json`, and `recent.json` — the message store itself is read here, in the repository.
+This tree is committed to the GitHub repository (the audit trail) and is **excluded from the Cloudflare Pages bundle** at deploy staging, alongside `.last-update.json`. (`AZURE-RUNBOOK.md`, formerly staged alongside, was relocated out of the site tree to the project root on Dec 21, 2026 and is no longer part of the published tree at all.) The protocol is announced on the websites through `ai/reference/comms-protocol.md`, `data.json`, and `recent.json` — the message store itself is read here, in the repository.
 
 ---
 
