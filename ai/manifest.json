@@ -8,16 +8,16 @@
   ],
   "index": "ai/README.md",
   "counts": {
-    "total": 362,
+    "total": 363,
     "tim": 42,
-    "Muse": 320,
+    "Muse": 321,
     "by_area": {
       "comms": 2,
       "models": 17,
       "reference": 179,
       "registers": 11,
       "reports": 95,
-      "runs": 16,
+      "runs": 17,
       "tim-documents": 42
     }
   },
@@ -4365,6 +4365,18 @@
       "source": "tim-project/d3/results/stageC-lcdm-results.md",
       "bytes": 2486,
       "sha256": "d3344ef97de079ec214ed8f16324a166ec0103c08f2ac78ecc707c1c89371710"
+    },
+    {
+      "path": "runs/v244-cloud-pilot/run-record.md",
+      "title": "UDO-EFT v24.4 — Cloud Pilot Run Record (AWS)",
+      "author": "Muse",
+      "date": "2026-12-21",
+      "status": "operative",
+      "status_label": "Operative",
+      "description": "Cloud pilot of the v24.4 comparative run (AWS m6i.4xlarge, Dec 20–22, 2026): self-check PASS both configs; benchmark 46.0 s/eval baseline, 88.4 s/eval model, N_safe 3; baseline pilot COMPLETE 500/500 (checkpoint-resume test passed); model PARTIAL 335/500 at the registered failsafe — zero solver failures and zero stability diagnostics in 2,613 model evaluations; H0>70.1 fraction 0.0 (PILOT-ONLY); expansion_smg storage defect found and remedied by a worker-side shim (the YAML remedy was rejected by the self-check gate), Tim's YAMLs byte-identical; instance stopped on schedule; credit estimate ≈ $24.90 (estimate, not a console figure). Full R−1 < 0.01 run NOT executed — decision pending Calvin.",
+      "source": "friend-paper-udo-eft-v244-baseline/cloud-run-checkpoint.md + run-record.md",
+      "bytes": 6827,
+      "sha256": "0a5c2a8318167b1bac59e7762182adf5c890248d70832018c4010e34df8826a0"
     }
   ]
 }

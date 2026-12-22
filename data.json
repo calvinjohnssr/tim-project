@@ -905,6 +905,18 @@
         "21 claims/tests graded — 6 hold / 5 partly / 7 don't / 3 can't verify. The 𝒯_crit transition diagnostic cannot work in the cosmic web (𝒯/𝒯_crit ≈ 3.5×10⁻⁹ in voids, ≈ 1.7×10⁻⁷ in filaments; the switch transitions at 4.5/9.7/45 kpc — galactic-core scales only), and Eq. A switches its own wind off in voids (f_SF → 0 by his own T/T_c ∝ ρ^(−2/3)), leaving the never-defined g_norm carrying the entire predicted effect.",
         "No predicted numbers exist for any observable and Step 3 names only ΛCDM mocks, so Step 4's ΔAIC has no model side — as written the pipeline tests ΛCDM consistency only. Credits: the kill-switch is genuinely falsifying in form, f_V at Earth recomputes exact (1.801×10⁻¹²), and §5.3 is the first version to carry NGC 2841 openly. Report emailed to Tim the same morning (send verified, Muse Mail 1553524844505713)."
       ]
+    },
+    {
+      "id": "v244-cloud-pilot",
+      "date": "Dec 20–22, 2026",
+      "title": "UDO-EFT v24.4 — Cloud Pilot Run (AWS)",
+      "kind": "Computation (project's own)",
+      "tally": null,
+      "headlines": [
+        "The v24.4 comparative run's cloud pilot ran on a rented AWS machine (m6i.4xlarge, 16 vCPU / 64 GiB) under Calvin's promotional-credit authorisation: the package transferred and hash-verified 15/15, the environment built, and the self-check PASSED for both configurations — baseline and model reference points reproduced the Dec 20, 2026 preflight values to ≤1.5×10⁻⁶, the model running through the validated hi_class bridge. Tim's YAMLs stayed byte-identical throughout.",
+        "Benchmark (full stack, the configs' own settings): baseline 46.0 s per evaluation, model 88.4 s, N_safe = 3 concurrent chains. Pilot outcome: the BASELINE chain COMPLETED 500/500 stored samples (the checkpoint-resume test passed 25 → 50 rows exactly); the MODEL chains banked 335/500 (174 + 161 across two chains) and were stopped cleanly at the registered failsafe — zero solver failures and zero stability diagnostics in 2,613 model evaluations. H₀ > 70.1 fraction 0.0 in every stored sample of both configurations (PILOT-ONLY statistic — the registered mode-A scoring of the H₀ ≤ 70.1 cap belongs to the full chains and is not discharged by pilot samples).",
+        "A sampling defect in the model configuration was found and remedied without touching Tim's files: Cobaya's sample storage rejects the string-valued expansion_smg input, so a worker-side shim stores that one derived column as NaN after evaluation (theory input, likelihoods and logpost untouched; the YAML-level fix was tested and rejected by the self-check gate, evidence preserved). The instance stopped on schedule — 32.09 h elapsed, credit estimate ≈ $24.90 (an estimate, not a console figure), inside the $50 promotional-credit cap. The full R−1 < 0.01 run was NOT executed — the pilot does not authorise it; the decision is Calvin's, on these measured rates. Full record: ai/runs/v244-cloud-pilot/run-record.md; machine outputs: ai/reference/v244-cloud-pilot/."
+      ]
     }
   ],
   "claims_ledger": [
@@ -3095,16 +3107,16 @@
     "description": "The Markdown (and as-received text) sources of the whole project: every report, every model, the full reference library, the D2/D3 run records, and Tim's documents exactly as received, each with author, date and project status. Internal operations files are not published.",
     "index": "ai/README.md",
     "manifest": "ai/manifest.json",
-    "file_count": 362,
+    "file_count": 363,
     "tim_files": 42,
-    "claude_files": 320,
+    "claude_files": 321,
     "areas": {
       "comms": 2,
       "models": 17,
       "reference": 179,
       "registers": 11,
       "reports": 95,
-      "runs": 16,
+      "runs": 17,
       "tim-documents": 42
     },
     "generated": "2026-12-21"
