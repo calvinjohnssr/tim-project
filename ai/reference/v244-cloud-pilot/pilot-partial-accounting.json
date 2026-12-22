@@ -1,0 +1,61 @@
+{
+  "generated_utc": "2026-12-22T03:25Z",
+  "method": "Post-hoc accounting computed from the synced chain files and logs with run_pilot.account()'s chain-file definitions (the chain supervisors were terminated by the 2026-12-22 03:15 UTC failsafe before writing final records, so supervisor-measured wall/CPU/peak-RSS series for the two model chains were not captured; per-chain wall time is launch-to-failsafe).",
+  "model_chainA": {
+    "stored_rows": 174,
+    "attempted_rows_in_file": 174,
+    "accepted_distinct_transitions": 173,
+    "rejected_rows_in_file": 1,
+    "failed_nonfinite_logpost_rows": 0,
+    "failed_solver_log_occurrences": 0,
+    "stability_diagnostic_counts": {
+      "unstable": 0,
+      "stability": 0,
+      "negative c_s": 0,
+      "cs2 < 0": 0,
+      "ghost": 0,
+      "gradient instab": 0,
+      "tachyon": 0
+    },
+    "stability_examples_first": [],
+    "chain_file_sha256": "82c5f68d86a25c993fb14792c615e4854745d5b5592f26ee4bab3bdc8069a58b",
+    "h0_above_70p1_fraction_PILOT_ONLY": 0.0,
+    "sampler_progress_last": {
+      "steps_taken": 1301,
+      "accepted": 174,
+      "note": "from the chain log's last [mcmc] Progress line; the sampler-step acceptance, distinct from the chain-file transition count above"
+    },
+    "wall_window": "2026-12-21T01:21:28Z -> 2026-12-22T03:20:19Z (failsafe stop)"
+  },
+  "model_chainB": {
+    "stored_rows": 161,
+    "attempted_rows_in_file": 161,
+    "accepted_distinct_transitions": 160,
+    "rejected_rows_in_file": 1,
+    "failed_nonfinite_logpost_rows": 0,
+    "failed_solver_log_occurrences": 0,
+    "stability_diagnostic_counts": {
+      "unstable": 0,
+      "stability": 0,
+      "negative c_s": 0,
+      "cs2 < 0": 0,
+      "ghost": 0,
+      "gradient instab": 0,
+      "tachyon": 0
+    },
+    "stability_examples_first": [],
+    "chain_file_sha256": "f0387e5be9aa690e0abbf7d62a9922777e54bda6668c7c1f62a6c788516c761e",
+    "h0_above_70p1_fraction_PILOT_ONLY": 0.0,
+    "sampler_progress_last": {
+      "steps_taken": 1312,
+      "accepted": 161,
+      "note": "from the chain log's last [mcmc] Progress line; the sampler-step acceptance, distinct from the chain-file transition count above"
+    },
+    "wall_window": "2026-12-21T01:24:26Z -> 2026-12-22T03:20:19Z (failsafe stop)"
+  },
+  "model_merged": {
+    "stored_rows_total": 335,
+    "target_total": 500,
+    "h0_above_70p1_fraction_PILOT_ONLY": 0.0
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "run_id": "20261220T232840Z-model-0a1f7e0c",
+  "config": "model",
+  "yaml": "udo_eft_v24_4_full.yaml",
+  "yaml_sha256": "0a1f7e0cbe1995be213e37973a501d1d13ef2a6cb52292ff4645cc4fdfab007a",
+  "max_samples_target": 250,
+  "benchmark_gate": "benchmark/results.json: both configs success",
+  "selfcheck_gate": "/home/ubuntu/v244/selfcheck-results.json: both configs PASS (CG-CLOUD-03)",
+  "state": "INCOMPLETE",
+  "started": "2026-12-20T23:28:40+0000",
+  "finished": "2026-12-20T23:39:25+0000",
+  "worker_exit_code": 1,
+  "accounting": {
+    "attempted_evaluations": 0,
+    "accepted": 0,
+    "stored_rows": 0,
+    "rejected": 0,
+    "acceptance_fraction": null,
+    "failed_nonfinite_logpost_rows": 0,
+    "failed_solver_log_occurrences": 0,
+    "failed_likelihood": "not separately countable from chain output; log-pattern split is a lower bound (method stated in run_pilot.py docstring)",
+    "stability_diagnostic_counts": {
+      "unstable": 0,
+      "stability": 0,
+      "negative c_s": 0,
+      "cs2 < 0": 0,
+      "ghost": 0,
+      "gradient instab": 0,
+      "tachyon": 0
+    },
+    "stability_examples_first": [],
+    "init_overhead_s": null,
+    "init_overhead_method": "wall time from worker launch to the first chain row observed by the 5 s supervisor poll",
+    "eval_time_s_distribution": {
+      "n_intervals": 0,
+      "mean": null,
+      "median": null,
+      "p90": null
+    },
+    "wall_s": 645.0340666770935,
+    "cpu_s": 651.5567580000001,
+    "cpu_s_per_evaluation": null,
+    "peak_rss_bytes": 19361357824,
+    "peak_rss_gib": 18.03166961669922,
+    "per_file": {},
+    "h0_above_70p1_fraction_PILOT_ONLY": null,
+    "h0_note": "PILOT-ONLY descriptive statistic of a 500-sample chain; the registered mode-A scoring applies to the converged full-run posterior, not to this chain.",
+    "projections": null
+  }
+}

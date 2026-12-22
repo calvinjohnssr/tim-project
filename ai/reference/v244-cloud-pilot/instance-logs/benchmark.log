@@ -1,0 +1,7 @@
+[benchmark] Phase C/D/E: single-worker full-stack reference evaluations
+[benchmark] baseline ...
+[benchmark] baseline: exit 0, wall 46.0s, peak RSS 17.91 GiB
+[benchmark] model ...
+[benchmark] model: exit 0, wall 88.4s, peak RSS 17.99 GiB
+[benchmark] Phase F/G: two-worker scaling probe
+[benchmark] wrote /home/ubuntu/cloud-package/benchmark/results.json and results.md

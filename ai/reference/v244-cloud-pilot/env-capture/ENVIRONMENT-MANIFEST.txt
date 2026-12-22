@@ -1,0 +1,34 @@
+# v24.4 cloud-venue RESOLVED environment manifest (CG-CLOUD-02)
+# captured: 2026-12-20T20:47:39Z
+# host: Linux 7.0.0-1021-aws x86_64, RAM ~62 GB, CPUs: 16
+# python: Python 3.12.3
+#
+# This directory is the resolved-environment record for the run
+# that follows: pip freeze for both venvs (the transitive
+# dependency set pip ACTUALLY resolved — the build pins only the
+# headline versions), OS packages, compiler versions, numpy
+# configuration, CPU model/topology (lscpu.txt), the
+# ACT-DR6-CMBonly source commit, a SHA-256 inventory of the
+# downloaded Cobaya dataset tree, dataset provenance, and the
+# cobaya-install logs. The build console log (build_env.sh
+# stdout/stderr) should be saved alongside this directory by the
+# operator (runbook: ./build_env.sh 2>&1 | tee build.log).
+#
+# files:
+#   ./ENVIRONMENT-MANIFEST.txt
+#   ./act-dr6-cmbonly-source.txt
+#   ./compilers.txt
+#   ./dataset-inventory.sha256
+#   ./datasets.txt
+#   ./install-logs/install-act_dr6_cmbonly.ACTDR6CMBonly.log
+#   ./install-logs/install-act_dr6_cmbonly.PlanckActCut.log
+#   ./install-logs/install-act_dr6_lenslike.ACTDR6LensLike.log
+#   ./install-logs/install-planck_2018_lowl.EE_sroll2.log
+#   ./install-logs/install-planck_2018_lowl.TT.log
+#   ./install-logs/install-sn.pantheonplus.log
+#   ./lscpu.txt
+#   ./numpy-config-venv-cobaya.txt
+#   ./numpy-config-venv-hiclass.txt
+#   ./os-packages.txt
+#   ./pip-freeze-venv-cobaya.txt
+#   ./pip-freeze-venv-hiclass.txt

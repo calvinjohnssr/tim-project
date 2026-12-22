@@ -1,0 +1,22 @@
+[install] Installing external packages at '/home/ubuntu/v244/cobaya_packages'
+
+================================================================================
+act_dr6_cmbonly.PlanckActCut
+================================================================================
+
+[install] Checking if dependencies have already been installed...
+[install] Check found no existing installation
+[install] (If you expected this to be already installed, re-run `cobaya-install` with --debug to get more verbose output.)
+[install] Installing...
+[act_dr6_cmbonly.PlanckActCut] Downloading CobayaSampler/planck_native_data data...
+  0%|          | 0.00/1.47M [00:00<?, ?iB/s]100%|██████████| 1.47M/1.47M [00:00<00:00, 95.6MiB/s]
+[act_dr6_cmbonly.PlanckActCut] Downloaded filename plik_lite_2018_AL.zip
+[act_dr6_cmbonly.PlanckActCut] plik_lite_2018_AL.zip from planck_native_data v1 downloaded and decompressed correctly.
+[install] Successfully installed! Let's check it...
+[install] Installation check successful.
+
+================================================================================
+* Summary * 
+================================================================================
+
+[install] All requested components' dependencies correctly installed at /home/ubuntu/v244/cobaya_packages

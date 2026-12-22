@@ -1,0 +1,186 @@
+[monitor] start 2026-12-20T21:42:21Z
+[monitor] 2026-12-20T21:42:24Z :: [pilot] baseline: run 20261220T212631Z-baseline-4a56ef9c [pilot] checkpoint-resume test (25 -> resume -> 50)... PILOT_ALIVE 
+[monitor] 2026-12-20T21:52:26Z :: [pilot] baseline: run 20261220T212631Z-baseline-4a56ef9c [pilot] checkpoint-resume test (25 -> resume -> 50)... PILOT_ALIVE 
+[monitor] 2026-12-20T22:02:29Z :: [pilot] baseline: run 20261220T212631Z-baseline-4a56ef9c [pilot] checkpoint-resume test (25 -> resume -> 50)... PILOT_ALIVE 
+[monitor] 2026-12-20T22:12:40Z :: [pilot] baseline: run 20261220T212631Z-baseline-4a56ef9c [pilot] checkpoint-resume test (25 -> resume -> 50)... PILOT_ALIVE 
+[monitor] 2026-12-20T22:22:43Z :: [pilot] baseline: run 20261220T212631Z-baseline-4a56ef9c [pilot] checkpoint-resume test (25 -> resume -> 50)... PILOT_ALIVE 
+[monitor2] start 2026-12-20T23:27:50Z
+[monitor2] 2026-12-20T23:27:52Z est=$3.46 :: ALIVE 42SSH_FAIL 
+[monitor2] 2026-12-20T23:37:56Z est=$3.58 :: ALIVE 36SSH_FAIL 
+[monitor2] 2026-12-20T23:47:59Z est=$3.71 :: ALIVE 59SSH_FAIL 
+[monitor2] 2026-12-20T23:58:01Z est=$3.84 :: ALIVE 59SSH_FAIL 
+[monitor2] 2026-12-21T00:08:03Z est=$3.97 :: ALIVE 58SSH_FAIL 
+[monitor2] 2026-12-21T00:18:05Z est=$4.10 :: ALIVE 59pilotchain.1.txt=7 SSH_FAIL 
+[monitor2] start 2026-12-21T01:24:47Z
+[monitor2] 2026-12-21T01:24:50Z est=$4.95 :: ALIVE 41pilotchain.1.txt=29 SSH_FAIL 
+[monitor2] 2026-12-21T01:34:52Z est=$5.08 :: ALIVE 41pilotchain.1.txt=31 chainA.1.txt=1 SSH_FAIL 
+[monitor2] 2026-12-21T01:44:54Z est=$5.21 :: ALIVE 56pilotchain.1.txt=34 chainA.1.txt=3 chainB.1.txt=1 
+[monitor2] 2026-12-21T01:54:57Z est=$5.34 :: ALIVE 44pilotchain.1.txt=36 chainA.1.txt=4 chainB.1.txt=3 
+[monitor2] 2026-12-21T02:04:58Z est=$5.46 :: ALIVE 55pilotchain.1.txt=38 chainA.1.txt=4 chainB.1.txt=5 
+[monitor2] 2026-12-21T02:15:00Z est=$5.60 :: ALIVE 39pilotchain.1.txt=42 chainA.1.txt=4 chainB.1.txt=7 
+[monitor2] start 2026-12-21T02:23:48Z
+[monitor2] 2026-12-21T02:23:49Z est=$5.71 :: ALIVE 55pilotchain.1.txt=44 chainA.1.txt=4 chainB.1.txt=8 
+[monitor2] 2026-12-21T02:33:51Z est=$5.84 :: ALIVE 55pilotchain.1.txt=47 chainA.1.txt=5 chainB.1.txt=9 
+[monitor2] 2026-12-21T02:43:53Z est=$5.96 :: ALIVE 51pilotchain.1.txt=48 chainA.1.txt=5 chainB.1.txt=11 
+[monitor2] 2026-12-21T02:53:55Z est=$6.09 :: ALIVE 56pilotchain.1.txt=48 chainA.1.txt=7 chainB.1.txt=13 
+[monitor2] 2026-12-21T03:03:57Z est=$6.23 :: ALIVE 43pilotchain.1.txt=51 chainA.1.txt=7 chainB.1.txt=15 
+[monitor2] 2026-12-21T03:13:59Z est=$6.35 :: ALIVE 43pilotchain.1.txt=55 chainA.1.txt=12 chainB.1.txt=17 
+[monitor2] start 2026-12-21T03:15:19Z
+[monitor2] 2026-12-21T03:15:22Z est=$6.37 :: ALIVE 27pilotchain.1.txt=55 chainA.1.txt=12 chainB.1.txt=17 
+[monitor2] 2026-12-21T03:25:25Z est=$6.49 :: ALIVE 51pilotchain.1.txt=55 chainA.1.txt=13 chainB.1.txt=19 
+[monitor2] 2026-12-21T03:35:26Z est=$6.62 :: ALIVE 55pilotchain.1.txt=62 chainA.1.txt=14 chainB.1.txt=20 
+[monitor2] 2026-12-21T03:45:30Z est=$6.75 :: ALIVE 31pilotchain.1.txt=63 chainA.1.txt=16 chainB.1.txt=22 
+[monitor2] 2026-12-21T03:55:33Z est=$6.89 :: ALIVE 52pilotchain.1.txt=66 chainA.1.txt=19 chainB.1.txt=23 
+[monitor2] 2026-12-21T04:05:36Z est=$7.01 :: ALIVE 55pilotchain.1.txt=70 chainA.1.txt=20 chainB.1.txt=26 
+[monitor2] 2026-12-21T04:15:39Z est=$7.14 :: ALIVE 39pilotchain.1.txt=72 chainA.1.txt=21 chainB.1.txt=27 
+[monitor2] 2026-12-21T04:25:42Z est=$7.27 :: ALIVE 50pilotchain.1.txt=73 chainA.1.txt=21 chainB.1.txt=29 
+[monitor2] start 2026-12-21T05:27:57Z
+[monitor2] 2026-12-21T05:27:59Z est=$8.07 :: ALIVE 23pilotchain.1.txt=94 chainA.1.txt=26 chainB.1.txt=33 
+[monitor2] 2026-12-21T05:38:03Z est=$8.19 :: ALIVE 38pilotchain.1.txt=96 chainA.1.txt=28 chainB.1.txt=33 
+[monitor2] 2026-12-21T05:48:06Z est=$8.32 :: ALIVE 55pilotchain.1.txt=102 chainA.1.txt=30 chainB.1.txt=36 
+[monitor2] 2026-12-21T05:58:07Z est=$8.45 :: ALIVE 47pilotchain.1.txt=109 chainA.1.txt=31 chainB.1.txt=37 
+[monitor2] 2026-12-21T06:08:08Z est=$8.58 :: ALIVE 55pilotchain.1.txt=110 chainA.1.txt=31 chainB.1.txt=38 
+[monitor2] start 2026-12-21T06:15:33Z
+[monitor2] 2026-12-21T06:15:35Z est=$8.67 :: ALIVE 39pilotchain.1.txt=111 chainA.1.txt=31 chainB.1.txt=39 
+[monitor2] 2026-12-21T06:25:38Z est=$8.81 :: ALIVE 39pilotchain.1.txt=113 chainA.1.txt=32 chainB.1.txt=41 
+[monitor2] 2026-12-21T06:35:41Z est=$8.94 :: ALIVE 39pilotchain.1.txt=115 chainA.1.txt=33 chainB.1.txt=42 
+[monitor2] 2026-12-21T06:45:44Z est=$9.06 :: ALIVE 52pilotchain.1.txt=118 chainA.1.txt=35 chainB.1.txt=43 
+[monitor2] 2026-12-21T06:55:47Z est=$9.19 :: ALIVE 40pilotchain.1.txt=121 chainA.1.txt=36 chainB.1.txt=44 
+[monitor2] 2026-12-21T07:05:50Z est=$9.32 :: ALIVE 50pilotchain.1.txt=124 chainA.1.txt=38 chainB.1.txt=45 
+[monitor2] 2026-12-21T07:15:53Z est=$9.45 :: ALIVE 51pilotchain.1.txt=124 chainA.1.txt=38 chainB.1.txt=46 
+[monitor2] 2026-12-21T07:25:55Z est=$9.57 :: ALIVE 39pilotchain.1.txt=126 chainA.1.txt=39 chainB.1.txt=46 
+[monitor2] 2026-12-21T07:35:58Z est=$9.70 :: ALIVE 39pilotchain.1.txt=128 chainA.1.txt=40 chainB.1.txt=47 
+[monitor2] 2026-12-21T07:46:01Z est=$9.83 :: ALIVE 42pilotchain.1.txt=130 chainA.1.txt=41 chainB.1.txt=48 
+[monitor2] 2026-12-21T07:56:04Z est=$9.96 :: ALIVE 46pilotchain.1.txt=133 chainA.1.txt=42 chainB.1.txt=49 
+[monitor2] 2026-12-21T08:06:06Z est=$10.09 :: ALIVE 39pilotchain.1.txt=135 chainA.1.txt=43 chainB.1.txt=50 
+[monitor2] start 2026-12-21T08:15:33Z
+[monitor2] 2026-12-21T08:15:34Z est=$10.21 :: ALIVE 39pilotchain.1.txt=137 chainA.1.txt=44 chainB.1.txt=51 
+[monitor2] 2026-12-21T08:25:36Z est=$10.34 :: ALIVE 6pilotchain.1.txt=138 chainA.1.txt=48 chainB.1.txt=51 
+[monitor2] 2026-12-21T08:35:40Z est=$10.46 :: ALIVE 39pilotchain.1.txt=142 chainA.1.txt=48 chainB.1.txt=52 
+[monitor2] 2026-12-21T08:45:43Z est=$10.59 :: ALIVE 48pilotchain.1.txt=148 chainA.1.txt=50 chainB.1.txt=53 
+[monitor2] 2026-12-21T08:55:47Z est=$10.73 :: ALIVE 41pilotchain.1.txt=151 chainA.1.txt=51 chainB.1.txt=53 
+[monitor2] 2026-12-21T09:05:49Z est=$10.86 :: ALIVE 51pilotchain.1.txt=155 chainA.1.txt=51 chainB.1.txt=53 
+[monitor2] 2026-12-21T09:15:52Z est=$10.98 :: ALIVE 39pilotchain.1.txt=157 chainA.1.txt=53 chainB.1.txt=54 
+[monitor2] 2026-12-21T09:25:55Z est=$11.11 :: ALIVE 39pilotchain.1.txt=159 chainA.1.txt=53 chainB.1.txt=56 
+[monitor2] 2026-12-21T09:35:58Z est=$11.24 :: ALIVE 55pilotchain.1.txt=163 chainA.1.txt=56 chainB.1.txt=57 
+[monitor2] 2026-12-21T09:46:00Z est=$11.37 :: ALIVE 34pilotchain.1.txt=165 chainA.1.txt=56 chainB.1.txt=58 
+[monitor2] 2026-12-21T09:56:02Z est=$11.49 :: ALIVE 39pilotchain.1.txt=166 chainA.1.txt=57 chainB.1.txt=59 
+[monitor2] 2026-12-21T10:06:04Z est=$11.62 :: ALIVE 23pilotchain.1.txt=167 chainA.1.txt=57 chainB.1.txt=60 
+[monitor2] 2026-12-21T10:16:07Z est=$11.75 :: ALIVE 52pilotchain.1.txt=168 chainA.1.txt=59 chainB.1.txt=61 
+[monitor2] start 2026-12-21T10:16:56Z
+[monitor2] 2026-12-21T10:16:57Z est=$11.76 :: ALIVE 23pilotchain.1.txt=168 chainA.1.txt=59 chainB.1.txt=61 
+[monitor2] 2026-12-21T10:26:59Z est=$11.89 :: ALIVE 45pilotchain.1.txt=171 chainA.1.txt=59 chainB.1.txt=62 
+[monitor2] 2026-12-21T10:37:00Z est=$12.02 :: ALIVE 41pilotchain.1.txt=174 chainA.1.txt=61 chainB.1.txt=63 
+[monitor2] 2026-12-21T10:47:04Z est=$12.15 :: ALIVE 35pilotchain.1.txt=178 chainA.1.txt=61 chainB.1.txt=64 
+[monitor2] 2026-12-21T10:57:07Z est=$12.28 :: ALIVE 55pilotchain.1.txt=179 chainA.1.txt=62 chainB.1.txt=66 
+[monitor2] 2026-12-21T11:07:09Z est=$12.41 :: ALIVE 52pilotchain.1.txt=179 chainA.1.txt=63 chainB.1.txt=67 
+[monitor2] 2026-12-21T11:17:11Z est=$12.54 :: ALIVE 55pilotchain.1.txt=179 chainA.1.txt=63 chainB.1.txt=68 
+[monitor2] 2026-12-21T11:27:14Z est=$12.66 :: ALIVE 52pilotchain.1.txt=181 chainA.1.txt=63 chainB.1.txt=69 
+[monitor2] 2026-12-21T11:37:17Z est=$12.79 :: ALIVE 40pilotchain.1.txt=185 chainA.1.txt=63 chainB.1.txt=69 
+[monitor2] 2026-12-21T11:47:19Z est=$12.92 :: ALIVE 41pilotchain.1.txt=187 chainA.1.txt=65 chainB.1.txt=69 
+[monitor2] 2026-12-21T11:57:21Z est=$13.05 :: ALIVE 53pilotchain.1.txt=190 chainA.1.txt=66 chainB.1.txt=72 
+[monitor2] 2026-12-21T12:07:23Z est=$13.18 :: ALIVE 22pilotchain.1.txt=192 chainA.1.txt=69 chainB.1.txt=72 
+[monitor2] start 2026-12-21T12:16:52Z
+[monitor2] 2026-12-21T12:16:54Z est=$13.30 :: ALIVE 41pilotchain.1.txt=196 chainA.1.txt=72 chainB.1.txt=74 
+[monitor2] 2026-12-21T12:26:55Z est=$13.43 :: ALIVE 39pilotchain.1.txt=202 chainA.1.txt=72 chainB.1.txt=74 
+[monitor2] 2026-12-21T12:36:56Z est=$13.56 :: ALIVE 40pilotchain.1.txt=202 chainA.1.txt=72 chainB.1.txt=76 
+[monitor2] 2026-12-21T12:46:58Z est=$13.68 :: ALIVE 26pilotchain.1.txt=206 chainA.1.txt=73 chainB.1.txt=77 
+[monitor2] 2026-12-21T12:57:01Z est=$13.81 :: ALIVE 27pilotchain.1.txt=209 chainA.1.txt=74 chainB.1.txt=79 
+[monitor2] 2026-12-21T13:07:05Z est=$13.94 :: ALIVE 26pilotchain.1.txt=213 chainA.1.txt=75 chainB.1.txt=81 
+[monitor2] 2026-12-21T13:17:07Z est=$14.07 :: ALIVE 7pilotchain.1.txt=214 chainA.1.txt=77 chainB.1.txt=81 
+[monitor2] 2026-12-21T13:27:11Z est=$14.20 :: ALIVE 16pilotchain.1.txt=216 chainA.1.txt=79 chainB.1.txt=81 
+[monitor2] 2026-12-21T13:37:13Z est=$14.33 :: ALIVE 33pilotchain.1.txt=218 chainA.1.txt=79 chainB.1.txt=82 
+[monitor2] 2026-12-21T13:47:15Z est=$14.46 :: ALIVE 21pilotchain.1.txt=220 chainA.1.txt=80 chainB.1.txt=84 
+[monitor2] 2026-12-21T13:57:17Z est=$14.59 :: ALIVE 16pilotchain.1.txt=225 chainA.1.txt=81 chainB.1.txt=84 
+[monitor2] 2026-12-21T14:07:21Z est=$14.71 :: ALIVE 52pilotchain.1.txt=231 chainA.1.txt=81 chainB.1.txt=85 
+[monitor2] 2026-12-21T14:17:23Z est=$14.84 :: ALIVE 39pilotchain.1.txt=233 chainA.1.txt=82 chainB.1.txt=86 
+[monitor2] start 2026-12-21T14:26:12Z
+[monitor2] 2026-12-21T14:26:13Z est=$14.96 :: ALIVE 46pilotchain.1.txt=236 chainA.1.txt=82 chainB.1.txt=87 
+[monitor2] 2026-12-21T14:36:15Z est=$15.09 :: ALIVE 55pilotchain.1.txt=244 chainA.1.txt=84 chainB.1.txt=87 
+[monitor2] 2026-12-21T14:46:18Z est=$15.21 :: ALIVE 39pilotchain.1.txt=256 chainA.1.txt=85 chainB.1.txt=87 
+[monitor2] 2026-12-21T14:56:20Z est=$15.34 :: ALIVE 49pilotchain.1.txt=265 chainA.1.txt=88 chainB.1.txt=88 
+[monitor2] 2026-12-21T15:06:23Z est=$15.47 :: ALIVE 43pilotchain.1.txt=272 chainA.1.txt=89 chainB.1.txt=88 
+[monitor2] 2026-12-21T15:16:26Z est=$15.59 :: ALIVE 32pilotchain.1.txt=281 chainA.1.txt=89 chainB.1.txt=89 
+[monitor2] 2026-12-21T15:26:28Z est=$15.73 :: ALIVE 55pilotchain.1.txt=286 chainA.1.txt=90 chainB.1.txt=91 
+[monitor2] 2026-12-21T15:36:31Z est=$15.86 :: ALIVE 32pilotchain.1.txt=297 chainA.1.txt=93 chainB.1.txt=93 
+[monitor2] 2026-12-21T15:46:34Z est=$15.99 :: ALIVE 49pilotchain.1.txt=307 chainA.1.txt=94 chainB.1.txt=95 
+[monitor2] 2026-12-21T15:56:36Z est=$16.11 :: ALIVE 39pilotchain.1.txt=312 chainA.1.txt=95 chainB.1.txt=96 
+[monitor2] 2026-12-21T16:06:39Z est=$16.24 :: ALIVE 39pilotchain.1.txt=320 chainA.1.txt=97 chainB.1.txt=98 
+[monitor2] 2026-12-21T16:16:42Z est=$16.37 :: ALIVE 51pilotchain.1.txt=330 chainA.1.txt=97 chainB.1.txt=99 
+[monitor2] start 2026-12-21T16:24:12Z
+[monitor2] 2026-12-21T16:24:13Z est=$16.46 :: ALIVE 23pilotchain.1.txt=336 chainA.1.txt=98 chainB.1.txt=100 
+[monitor2] 2026-12-21T16:34:15Z est=$16.59 :: ALIVE 54pilotchain.1.txt=345 chainA.1.txt=100 chainB.1.txt=100 
+[monitor2] 2026-12-21T16:44:16Z est=$16.72 :: ALIVE 55pilotchain.1.txt=353 chainA.1.txt=102 chainB.1.txt=102 
+[monitor2] 2026-12-21T16:54:19Z est=$16.85 :: ALIVE 43pilotchain.1.txt=365 chainA.1.txt=103 chainB.1.txt=103 
+[monitor2] 2026-12-21T17:04:22Z est=$16.98 :: ALIVE 55pilotchain.1.txt=374 chainA.1.txt=104 chainB.1.txt=103 
+[monitor2] 2026-12-21T17:14:25Z est=$17.11 :: ALIVE 38pilotchain.1.txt=386 chainA.1.txt=105 chainB.1.txt=103 
+[monitor2] 2026-12-21T17:24:28Z est=$17.24 :: ALIVE 50pilotchain.1.txt=395 chainA.1.txt=107 chainB.1.txt=103 
+[monitor2] 2026-12-21T17:34:31Z est=$17.37 :: ALIVE 11pilotchain.1.txt=403 chainA.1.txt=107 chainB.1.txt=104 
+[monitor2] 2026-12-21T17:44:35Z est=$17.49 :: ALIVE 55pilotchain.1.txt=413 chainA.1.txt=108 chainB.1.txt=107 
+[monitor2] 2026-12-21T17:54:38Z est=$17.62 :: ALIVE 39pilotchain.1.txt=417 chainA.1.txt=110 chainB.1.txt=108 
+[monitor2] 2026-12-21T18:04:41Z est=$17.75 :: ALIVE 39pilotchain.1.txt=423 chainA.1.txt=111 chainB.1.txt=108 
+[monitor2] 2026-12-21T18:14:43Z est=$17.88 :: ALIVE 55pilotchain.1.txt=432 chainA.1.txt=113 chainB.1.txt=110 
+[monitor2] 2026-12-21T18:24:46Z est=$18.01 :: ALIVE 55pilotchain.1.txt=437 chainA.1.txt=113 chainB.1.txt=112 
+[monitor2] 2026-12-21T18:34:48Z est=$18.14 :: ALIVE 39pilotchain.1.txt=445 chainA.1.txt=113 chainB.1.txt=114 
+[monitor2] start 2026-12-21T18:44:24Z
+[monitor2] 2026-12-21T18:44:25Z est=$18.26 :: ALIVE 40pilotchain.1.txt=451 chainA.1.txt=114 chainB.1.txt=114 
+[monitor2] 2026-12-21T18:54:27Z est=$18.39 :: ALIVE 55pilotchain.1.txt=461 chainA.1.txt=114 chainB.1.txt=115 
+[monitor2] 2026-12-21T19:04:30Z est=$18.52 :: ALIVE 56pilotchain.1.txt=474 chainA.1.txt=115 chainB.1.txt=116 
+[monitor2] 2026-12-21T19:14:32Z est=$18.64 :: ALIVE 47pilotchain.1.txt=481 chainA.1.txt=116 chainB.1.txt=118 
+[monitor2] 2026-12-21T19:24:34Z est=$18.77 :: ALIVE 55pilotchain.1.txt=491 chainA.1.txt=117 chainB.1.txt=120 
+[monitor2] 2026-12-21T19:34:37Z est=$18.90 :: ALIVE 39pilotchain.1.txt=498 chainA.1.txt=120 chainB.1.txt=120 
+[monitor2] 2026-12-21T19:44:40Z est=$19.03 :: ALIVE 38pilotchain.1.txt=500 chainA.1.txt=121 chainB.1.txt=120 
+[monitor2] 2026-12-21T19:54:42Z est=$19.16 :: ALIVE 52pilotchain.1.txt=500 chainA.1.txt=122 chainB.1.txt=122 
+[monitor2] 2026-12-21T20:04:45Z est=$19.29 :: ALIVE 46pilotchain.1.txt=500 chainA.1.txt=123 chainB.1.txt=124 
+[monitor2] 2026-12-21T20:14:48Z est=$19.42 :: ALIVE 41pilotchain.1.txt=500 chainA.1.txt=123 chainB.1.txt=125 
+[monitor2] start 2026-12-21T20:23:39Z
+[monitor2] 2026-12-21T20:23:40Z est=$19.53 :: ALIVE 54pilotchain.1.txt=500 chainA.1.txt=124 chainB.1.txt=126 
+[monitor2] 2026-12-21T20:33:42Z est=$19.66 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=127 chainB.1.txt=127 
+[monitor2] 2026-12-21T20:43:44Z est=$19.79 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=127 chainB.1.txt=129 
+[monitor2] 2026-12-21T20:53:47Z est=$19.92 :: ALIVE 56pilotchain.1.txt=500 chainA.1.txt=128 chainB.1.txt=129 
+[monitor2] 2026-12-21T21:03:49Z est=$20.04 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=129 chainB.1.txt=129 
+[monitor2] 2026-12-21T21:13:52Z est=$20.17 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=130 chainB.1.txt=129 
+[monitor2] 2026-12-21T21:23:54Z est=$20.30 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=130 chainB.1.txt=132 
+[monitor2] 2026-12-21T21:33:57Z est=$20.43 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=132 chainB.1.txt=134 
+[monitor2] 2026-12-21T21:44:00Z est=$20.56 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=134 chainB.1.txt=135 
+[monitor2] 2026-12-21T21:54:03Z est=$20.69 :: ALIVE 54pilotchain.1.txt=500 chainA.1.txt=135 chainB.1.txt=137 
+[monitor2] 2026-12-21T22:04:05Z est=$20.82 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=135 chainB.1.txt=140 
+[monitor2] 2026-12-21T22:14:08Z est=$20.95 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=138 chainB.1.txt=140 
+[monitor2] 2026-12-21T22:24:11Z est=$21.07 :: ALIVE 50pilotchain.1.txt=500 chainA.1.txt=141 chainB.1.txt=141 
+[monitor2] 2026-12-21T22:34:13Z est=$21.20 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=143 chainB.1.txt=143 
+[monitor2] 2026-12-21T22:44:16Z est=$21.33 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=145 chainB.1.txt=143 
+[monitor2] 2026-12-21T22:54:20Z est=$21.46 :: ALIVE 41pilotchain.1.txt=500 chainA.1.txt=146 chainB.1.txt=143 
+[monitor2] 2026-12-21T23:04:23Z est=$21.59 :: ALIVE 31pilotchain.1.txt=500 chainA.1.txt=148 chainB.1.txt=143 
+[monitor2] 2026-12-21T23:14:25Z est=$21.72 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=148 chainB.1.txt=145 
+[monitor2] start 2026-12-21T23:17:44Z
+[monitor2] 2026-12-21T23:17:46Z est=$21.76 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=149 chainB.1.txt=145 
+[monitor2] 2026-12-21T23:27:47Z est=$21.88 :: ALIVE 41pilotchain.1.txt=500 chainA.1.txt=151 chainB.1.txt=146 
+[monitor2] 2026-12-21T23:37:49Z est=$22.02 :: ALIVE 40pilotchain.1.txt=500 chainA.1.txt=154 chainB.1.txt=147 
+[monitor2] 2026-12-21T23:47:51Z est=$22.15 :: ALIVE 41pilotchain.1.txt=500 chainA.1.txt=154 chainB.1.txt=148 
+[monitor2] 2026-12-21T23:57:54Z est=$22.28 :: ALIVE 27pilotchain.1.txt=500 chainA.1.txt=155 chainB.1.txt=149 
+[monitor2] 2026-12-22T00:07:57Z est=$22.40 :: ALIVE 41pilotchain.1.txt=500 chainA.1.txt=155 chainB.1.txt=149 
+[monitor2] 2026-12-22T00:18:00Z est=$22.53 :: ALIVE 41pilotchain.1.txt=500 chainA.1.txt=157 chainB.1.txt=149 
+[monitor2] 2026-12-22T00:28:03Z est=$22.66 :: ALIVE 40pilotchain.1.txt=500 chainA.1.txt=158 chainB.1.txt=151 
+[monitor2] 2026-12-22T00:38:05Z est=$22.79 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=160 chainB.1.txt=152 
+[monitor2] 2026-12-22T00:48:07Z est=$22.91 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=161 chainB.1.txt=153 
+[monitor2] 2026-12-22T00:58:09Z est=$23.04 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=163 chainB.1.txt=153 
+[monitor2] start 2026-12-22T00:59:58Z
+[monitor2] 2026-12-22T01:00:00Z est=$23.07 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=163 chainB.1.txt=153 
+[monitor2] 2026-12-22T01:10:02Z est=$23.20 :: ALIVE 48pilotchain.1.txt=500 chainA.1.txt=163 chainB.1.txt=153 
+[monitor2] 2026-12-22T01:20:04Z est=$23.33 :: ALIVE 43pilotchain.1.txt=500 chainA.1.txt=164 chainB.1.txt=154 
+[monitor2] 2026-12-22T01:30:07Z est=$23.45 :: ALIVE 41pilotchain.1.txt=500 chainA.1.txt=164 chainB.1.txt=154 
+[monitor2] 2026-12-22T01:40:10Z est=$23.58 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=165 chainB.1.txt=155 
+[monitor2] 2026-12-22T01:50:13Z est=$23.71 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=165 chainB.1.txt=155 
+[monitor2] 2026-12-22T02:00:16Z est=$23.84 :: ALIVE 41pilotchain.1.txt=500 chainA.1.txt=166 chainB.1.txt=156 
+[monitor2] 2026-12-22T02:10:19Z est=$23.97 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=166 chainB.1.txt=157 
+[monitor2] 2026-12-22T02:20:20Z est=$24.10 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=167 chainB.1.txt=157 
+[monitor2] 2026-12-22T02:30:22Z est=$24.23 :: ALIVE 41pilotchain.1.txt=500 chainA.1.txt=168 chainB.1.txt=159 
+[monitor2] 2026-12-22T02:40:24Z est=$24.35 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=168 chainB.1.txt=159 
+[monitor2] 2026-12-22T02:50:28Z est=$24.48 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=170 chainB.1.txt=159 
+[monitor2] start 2026-12-22T03:00:13Z
+[monitor2] 2026-12-22T03:00:15Z est=$24.60 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=172 chainB.1.txt=159 
+[monitor2] 2026-12-22T03:10:17Z est=$24.73 :: ALIVE 57pilotchain.1.txt=500 chainA.1.txt=174 chainB.1.txt=160 
+[monitor2] 2026-12-22T03:20:19Z est=$24.86 :: ALIVE 60pilotchain.1.txt=500 chainA.1.txt=174 chainB.1.txt=161 
+[monitor2] STOP SEQUENCE (deadline 2026-12-22 03:15 UTC) 2026-12-22T03:20:19Z
+[monitor2] sync_all done 2026-12-22T03:22:41Z
+[monitor2] shutdown issued 2026-12-22T03:22:43Z

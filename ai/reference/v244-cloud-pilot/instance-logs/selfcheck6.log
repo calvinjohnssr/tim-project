@@ -1,0 +1,6 @@
+[selfcheck] evaluating baseline reference point (full stack)...
+[selfcheck] baseline: PASS (46.3s wall, 46.9s CPU, peak RSS 17.91 GiB, available before 60.7 GiB)
+[selfcheck] evaluating model reference point (full stack)...
+[selfcheck] model: PASS (89.3s wall, 90.5s CPU, peak RSS 17.99 GiB, available before 60.7 GiB)
+[selfcheck] wrote /home/ubuntu/cloud-package/selfcheck-results.json
+[selfcheck] PASS — both reference points reproduce the preflight values.

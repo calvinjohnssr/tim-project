@@ -1,0 +1,73 @@
+
+=== Preflight checks ===
+OS OK: Linux 7.0.0-1021-aws x86_64, Python 3.12.3, ~62 GB RAM, 45 GB free disk
+
+=== Installing Tim's package + bridge shim (manifest-verified) ===
+README.md: OK
+benchmark.py: OK
+bridge/classy.py: OK
+build_env.sh: OK
+pkg/README_COLLABORATOR.txt: OK
+pkg/desi_dr2_bao.py: OK
+pkg/lcdm_baseline_full.yaml: OK
+pkg/postprocess_v24_4.py: OK
+pkg/run_cluster.sh: OK
+pkg/tdcosmo_2026.py: OK
+pkg/udo_eft_v24_4_full.yaml: OK
+provider-memo.md: OK
+run_pilot.py: OK
+run_pilot.sh: OK
+selfcheck.py: OK
+bridge/classy.py: OK
+pkg/README_COLLABORATOR.txt: OK
+pkg/desi_dr2_bao.py: OK
+pkg/lcdm_baseline_full.yaml: OK
+pkg/postprocess_v24_4.py: OK
+pkg/run_cluster.sh: OK
+pkg/tdcosmo_2026.py: OK
+pkg/udo_eft_v24_4_full.yaml: OK
+manifest OK for all installed copies
+
+=== Creating venv-cobaya (Cobaya 3.6.2 + stock classy 3.4.5.0) ===
+venv-cobaya versions OK: 3.6.2 v3.4.5 2.5.5 1.18.1 1.7.7 6.0.5
+
+=== Creating venv-hiclass (hiclassy 3.4.0.1) ===
+venv-hiclass OK: 3.4.0.1
+hiclassy site-packages: /home/ubuntu/v244/venv-hiclass/lib/python3.12/site-packages
+
+=== Installing ACT likelihood packages into bridge/deps (pip --target) ===
+WARNING: Target directory /home/ubuntu/v244/bridge/deps/numpy-2.5.5.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory /home/ubuntu/v244/bridge/deps/scipy.libs already exists. Specify --upgrade to force replacement.
+WARNING: Target directory /home/ubuntu/v244/bridge/deps/packaging already exists. Specify --upgrade to force replacement.
+WARNING: Target directory /home/ubuntu/v244/bridge/deps/numpy.libs already exists. Specify --upgrade to force replacement.
+WARNING: Target directory /home/ubuntu/v244/bridge/deps/numpy already exists. Specify --upgrade to force replacement.
+WARNING: Target directory /home/ubuntu/v244/bridge/deps/scipy-1.18.1.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory /home/ubuntu/v244/bridge/deps/packaging-26.4.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory /home/ubuntu/v244/bridge/deps/scipy already exists. Specify --upgrade to force replacement.
+WARNING: Target directory /home/ubuntu/v244/bridge/deps/bin already exists. Specify --upgrade to force replacement.
+deps OK: act_dr6_lenslike 1.2.1 | ACT-DR6-CMBonly 1.0.0 | sacc 2.4
+
+=== Fetching likelihood data with cobaya-install (retries: network lesson B-2) ===
+cobaya-install planck_2018_lowl.TT (attempt 1)
+cobaya-install planck_2018_lowl.EE_sroll2 (attempt 1)
+cobaya-install act_dr6_cmbonly.PlanckActCut (attempt 1)
+cobaya-install act_dr6_cmbonly.ACTDR6CMBonly (attempt 1)
+cobaya-install act_dr6_lenslike.ACTDR6LensLike (attempt 1)
+cobaya-install sn.pantheonplus (attempt 1)
+all likelihood data installed under /home/ubuntu/v244/cobaya_packages
+
+=== Recording environment manifest ===
+wrote /home/ubuntu/v244/env-manifest.txt
+
+=== Capturing resolved environment (env-capture/, CG-CLOUD-02) ===
+wrote /home/ubuntu/v244/env-capture/ENVIRONMENT-MANIFEST.txt (+ capture files)
+
+=== Self-check: reference points through Cobaya (FULL stack) ===
+[selfcheck] evaluating baseline reference point (full stack)...
+[selfcheck] baseline: EVAL_FAILURE (1.0s wall, 0.9s CPU, peak RSS 0.14 GiB, available before 60.6 GiB)
+[selfcheck] evaluating model reference point (full stack)...
+[selfcheck] model: EVAL_FAILURE (1.0s wall, 0.9s CPU, peak RSS 0.14 GiB, available before 60.6 GiB)
+[selfcheck] wrote /home/ubuntu/v244/selfcheck-results.json
+[selfcheck] EVALUATION FAILURE — see stderr tails in the results file.
+
+!!! BUILD FAILED: SELF-CHECK FAILED — the built environment does NOT reproduce the validated reference points (or cannot complete a full-stack evaluation on this machine). Do NOT run the benchmark or pilot. See selfcheck output above.

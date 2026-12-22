@@ -1,0 +1,128 @@
+{
+  "run_id": "20261220T212631Z-baseline-4a56ef9c",
+  "config": "baseline",
+  "yaml": "lcdm_baseline_full.yaml",
+  "yaml_sha256": "4a56ef9c725f5d8fd3f8a5f573c7efb9b77f6ded2d22edf14bce33b04a38af17",
+  "max_samples_target": 500,
+  "benchmark_gate": "benchmark/results.json: both configs success",
+  "selfcheck_gate": "/home/ubuntu/v244/selfcheck-results.json: both configs PASS (CG-CLOUD-03)",
+  "state": "COMPLETE",
+  "started": "2026-12-20T21:26:31+0000",
+  "resume_test": {
+    "attempted": true,
+    "passed": true,
+    "count_semantics": "max_samples on resume is the TOTAL stored target: rows_final_stored INCLUDES the initial segment's rows (25 -> resume -> ~50 total, not 50 new)",
+    "yaml_sha256": "4a56ef9c725f5d8fd3f8a5f573c7efb9b77f6ded2d22edf14bce33b04a38af17",
+    "config_identity_both_legs": "4a56ef9c725f5d8fd3f8a5f573c7efb9b77f6ded2d22edf14bce33b04a38af17",
+    "rows_initial_stored": 25,
+    "rows_final_stored": 50,
+    "rows_new_in_resume_leg": 25,
+    "rows_after_first_leg": 25,
+    "rows_after_resume": 50,
+    "prefix_preservation": {
+      "testchain.1.txt": true
+    },
+    "prefix_preservation_ok": true,
+    "integrity_sha256": {
+      "after_leg1": {
+        "testchain.1.txt": "1a714a8b8d3f9633f800b6d041eb36bdec13ef22dcc4df0c3627bdf8ca1eb9dc"
+      },
+      "after_leg2": {
+        "testchain.1.txt": "bdfbff1b81033e0389ad233ea4b84427bfaaadc3d27e6f8dab40d822aa72e0c8"
+      }
+    },
+    "statistical_consistency": {
+      "criterion": "statistical consistency of the post-resume segment with the pre-resume segment \u2014 NOT bitwise determinism (Cobaya resume does not restore RNG/proposal state bit-for-bit; see module docstring)",
+      "segment1_minuslogpost": {
+        "n": 25,
+        "mean": 1141.534064,
+        "stderr": 6.2867576592837295
+      },
+      "new_segment_minuslogpost": {
+        "n": 25,
+        "mean": 1116.4372680000001,
+        "stderr": 0.9205773883949087
+      },
+      "standardised_mean_difference": 3.949887129538666,
+      "gating": "reported only at these sample sizes; the integrity checks (prefix, counts, finiteness, exit codes) gate"
+    },
+    "validation_first": {
+      "files": 1,
+      "rows": 25,
+      "problems": [],
+      "ok": true
+    },
+    "validation_resumed": {
+      "files": 1,
+      "rows": 50,
+      "problems": [],
+      "ok": true
+    },
+    "exit_codes": [
+      0,
+      0
+    ]
+  },
+  "finished": "2026-12-21T19:35:57+0000",
+  "worker_exit_code": 0,
+  "accounting": {
+    "attempted_evaluations": 500,
+    "accepted": 499,
+    "stored_rows": 500,
+    "rejected": 1,
+    "acceptance_fraction": 0.998,
+    "failed_nonfinite_logpost_rows": 0,
+    "failed_solver_log_occurrences": 0,
+    "failed_likelihood": "not separately countable from chain output; log-pattern split is a lower bound (method stated in run_pilot.py docstring)",
+    "stability_diagnostic_counts": {
+      "unstable": 0,
+      "stability": 0,
+      "negative c_s": 0,
+      "cs2 < 0": 0,
+      "ghost": 0,
+      "gradient instab": 0,
+      "tachyon": 0
+    },
+    "stability_examples_first": [],
+    "init_overhead_s": 375.01864671707153,
+    "init_overhead_method": "wall time from worker launch to the first chain row observed by the 5 s supervisor poll",
+    "eval_time_s_distribution": {
+      "n_intervals": 499,
+      "mean": 4.129656003806778,
+      "median": 5.000868082046509,
+      "p90": 5.002440929412842
+    },
+    "wall_s": 70384.92149829865,
+    "cpu_s": 71920.15786200001,
+    "cpu_s_per_evaluation": 143.84031572400002,
+    "peak_rss_bytes": 19245236224,
+    "peak_rss_gib": 17.92352294921875,
+    "per_file": {
+      "pilotchain.1.txt": {
+        "rows": 500,
+        "accepted": 499,
+        "sha256": "93dad57d281716f40ea7d2dd52bf70a2b137b72f82c1f92315eb33db905e1b74"
+      }
+    },
+    "h0_above_70p1_fraction_PILOT_ONLY": 0.0,
+    "h0_note": "PILOT-ONLY descriptive statistic of a 500-sample chain; the registered mode-A scoring applies to the converged full-run posterior, not to this chain.",
+    "projections": {
+      "basis": "evaluations-to-convergence 5e4-5e5 (preflight section-9 planning assumption) x measured full-resolution per-evaluation CPU time",
+      "label": "EXTRAPOLATION \u2014 CPU-hours and wall-clock kept separate",
+      "scenarios": {
+        "5e4": {
+          "cpu_hours": 1997.7821628333336,
+          "wall_hours_1_worker": 1997.7821628333336,
+          "wall_hours_4_workers_at_80pct_eff": 624.3069258854167,
+          "wall_hours_16_workers_at_70pct_eff": 178.37340739583337
+        },
+        "5e5": {
+          "cpu_hours": 19977.821628333335,
+          "wall_hours_1_worker": 19977.821628333335,
+          "wall_hours_4_workers_at_80pct_eff": 6243.069258854167,
+          "wall_hours_16_workers_at_70pct_eff": 1783.7340739583335
+        }
+      }
+    }
+  }
+}

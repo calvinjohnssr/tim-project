@@ -1,0 +1,22 @@
+[install] Installing external packages at '/home/ubuntu/v244/cobaya_packages'
+
+================================================================================
+sn.pantheonplus
+================================================================================
+
+[install] Checking if dependencies have already been installed...
+[install] Check found no existing installation
+[install] (If you expected this to be already installed, re-run `cobaya-install` with --debug to get more verbose output.)
+[install] Installing...
+[sn.pantheonplus] Downloading CobayaSampler/sn_data data...
+0.00iB [00:00, ?iB/s]2.20MiB [00:00, 22.9MiB/s]6.02MiB [00:00, 15.5MiB/s]7.69MiB [00:00, 11.8MiB/s]8.95MiB [00:00, 10.1MiB/s]10.0MiB [00:00, 9.04MiB/s]10.9MiB [00:01, 8.49MiB/s]11.7MiB [00:01, 8.27MiB/s]12.5MiB [00:01, 7.96MiB/s]13.2MiB [00:01, 7.66MiB/s]14.0MiB [00:01, 7.36MiB/s]14.7MiB [00:01, 7.15MiB/s]15.4MiB [00:01, 6.84MiB/s]16.0MiB [00:01, 6.65MiB/s]16.8MiB [00:02, 6.71MiB/s]17.5MiB [00:02, 6.69MiB/s]18.3MiB [00:02, 6.76MiB/s]19.0MiB [00:02, 6.76MiB/s]19.8MiB [00:02, 6.77MiB/s]20.5MiB [00:02, 6.82MiB/s]21.2MiB [00:02, 6.75MiB/s]22.0MiB [00:02, 6.05MiB/s]23.0MiB [00:03, 6.54MiB/s]23.8MiB [00:03, 6.72MiB/s]24.5MiB [00:03, 6.97MiB/s]25.3MiB [00:03, 7.00MiB/s]26.0MiB [00:03, 6.77MiB/s]26.6MiB [00:03, 6.73MiB/s]27.3MiB [00:03, 6.47MiB/s]28.0MiB [00:03, 6.71MiB/s]28.8MiB [00:03, 6.90MiB/s]29.5MiB [00:04, 6.28MiB/s]30.3MiB [00:04, 6.60MiB/s]31.0MiB [00:04, 6.85MiB/s]31.8MiB [00:04, 7.09MiB/s]32.5MiB [00:04, 7.08MiB/s]33.2MiB [00:04, 6.60MiB/s]34.0MiB [00:04, 6.91MiB/s]34.8MiB [00:04, 7.04MiB/s]35.8MiB [00:04, 7.86MiB/s]36.5MiB [00:05, 7.37MiB/s]37.3MiB [00:05, 6.85MiB/s]38.0MiB [00:05, 7.04MiB/s]38.8MiB [00:05, 7.17MiB/s]39.5MiB [00:05, 7.13MiB/s]40.3MiB [00:05, 7.34MiB/s]41.0MiB [00:05, 6.96MiB/s]41.7MiB [00:05, 6.79MiB/s]42.4MiB [00:05, 6.62MiB/s]43.0MiB [00:06, 6.51MiB/s]43.8MiB [00:06, 6.75MiB/s]44.5MiB [00:06, 6.10MiB/s]45.3MiB [00:06, 5.97MiB/s]46.0MiB [00:06, 5.94MiB/s]46.8MiB [00:06, 6.10MiB/s]47.5MiB [00:06, 6.01MiB/s]48.1MiB [00:07, 4.78MiB/s]48.8MiB [00:07, 5.14MiB/s]49.5MiB [00:07, 5.49MiB/s]50.3MiB [00:07, 6.02MiB/s]51.0MiB [00:07, 6.21MiB/s]51.8MiB [00:07, 6.42MiB/s]52.5MiB [00:07, 6.55MiB/s]53.3MiB [00:07, 6.60MiB/s]54.0MiB [00:07, 6.71MiB/s]54.8MiB [00:08, 6.71MiB/s]55.5MiB [00:08, 6.78MiB/s]56.2MiB [00:08, 6.86MiB/s]57.0MiB [00:08, 6.84MiB/s]57.9MiB [00:08, 7.50MiB/s]57.9MiB [00:08, 7.12MiB/s]
+[sn.pantheonplus] Downloaded filename sn_data-1.8.tar.gz
+[sn.pantheonplus] sn_data v1.8 downloaded and decompressed correctly.
+[install] Successfully installed! Let's check it...
+[install] Installation check successful.
+
+================================================================================
+* Summary * 
+================================================================================
+
+[install] All requested components' dependencies correctly installed at /home/ubuntu/v244/cobaya_packages

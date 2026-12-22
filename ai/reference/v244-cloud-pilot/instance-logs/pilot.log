@@ -1,0 +1,7 @@
+Benchmark gate: PASS (both reference evaluations succeeded).
+=== pilot: baseline (500 samples target) ===
+[pilot] baseline: run 20261220T212631Z-baseline-4a56ef9c
+[pilot] checkpoint-resume test (25 -> resume -> 50)...
+[pilot] resume test passed (25 -> 50 rows)
+[pilot] baseline: attempted 500, accepted 499, acceptance 0.998, peak RSS 17.92 GiB, CPU/eval 143.84031572400002 s
+[pilot] wrote /home/ubuntu/cloud-package/work/pilot/baseline/pilot-report.json and /home/ubuntu/cloud-package/work/pilot/baseline/run-record.json (state COMPLETE)

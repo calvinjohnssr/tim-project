@@ -1,0 +1,6 @@
+[selfcheck] evaluating baseline reference point (full stack)...
+[selfcheck] baseline: PASS (45.8s wall, 46.3s CPU, peak RSS 17.91 GiB, available before 58.8 GiB)
+[selfcheck] evaluating model reference point (full stack)...
+[selfcheck] model: DRIFT (10.0s wall, 9.8s CPU, peak RSS 1.76 GiB, available before 46.6 GiB)
+[selfcheck] wrote /home/ubuntu/cloud-package/patched-check/selfcheck-results.json
+[selfcheck] DRIFT — a reference point moved beyond tolerance. Do NOT proceed; investigate before any run.

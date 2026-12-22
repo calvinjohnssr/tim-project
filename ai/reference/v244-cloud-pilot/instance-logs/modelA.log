@@ -1,0 +1,3 @@
+[pilot] model: run 20261220T232840Z-model-0a1f7e0c
+[pilot] model: attempted 0, accepted 0, acceptance None, peak RSS 18.03 GiB, CPU/eval None s
+[pilot] wrote /home/ubuntu/cloud-package/work/pilot/model/pilot-report.json and /home/ubuntu/cloud-package/work/pilot/model/run-record.json (state INCOMPLETE)

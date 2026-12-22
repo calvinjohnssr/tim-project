@@ -1,0 +1,394 @@
+theory:
+  classy:
+    path: null
+    speed: 0.2
+    stop_at_error: false
+    extra_args:
+      Omega_Lambda: 0.0
+      Omega_fld: 0.0
+      Omega_smg: -1.0
+      expansion_model: wowa
+      gravity_model: propto_omega
+      parameters_smg: 1.0, 0.0, 0.0, 0.0, 1.0
+      varying_fundamental_constants: instantaneous
+      varying_transition_redshift: 200.0
+      varying_alpha: 1.0
+      N_ur: 2.0328
+      N_ncdm: 1
+      m_ncdm: 0.06
+      T_ncdm: 0.71611
+      non linear: hmcode
+      hmcode_version: 2020
+      lensing: 'yes'
+      accurate_lensing: 1
+      l_max_scalars: 4500
+    ignore_obsolete: false
+    renames:
+      As: A_s
+      ns: n_s
+      nrun: alpha_s
+      nrunrun: beta_s
+      nt: n_t
+      ntrun: alpha_t
+      rdrag: rs_drag
+      omegak: Omega_k
+      omegal: Omega_Lambda
+      w: w0_fld
+      wa: wa_fld
+      omegabh2: omega_b
+      omegab: Omega_b
+      omegach2: omega_cdm
+      omegac: Omega_cdm
+      omegam: Omega_m
+      omegan: Omega_nu
+      tau: tau_reio
+      zrei: z_reio
+      deltazrei: reionization_width
+      helium_redshift: helium_fullreio_redshift
+      helium_delta_redshift: helium_fullreio_width
+      yhe: YHe
+      yheused: YHe
+    version: 3.4.0.1
+    input_params:
+    - A_s
+    - n_s
+    - H0
+    - omega_b
+    - omega_cdm
+    - tau_reio
+    - varying_me
+    - expansion_smg
+    output_params:
+    - Omega_m
+    - sigma8
+    - rs_drag
+    - theta_s_100
+likelihood:
+  planck_2018_lowl.TT:
+    lmin: 2
+    lmax: 29
+    type: CMB
+    aliases:
+    - lowT
+    speed: -1
+    stop_at_error: false
+    version: null
+    input_params:
+    - A_planck
+    output_params: []
+  planck_2018_lowl.EE_sroll2:
+    type: CMB
+    aliases:
+    - lowE
+    speed: -1
+    stop_at_error: false
+    version: null
+    input_params:
+    - A_planck
+    output_params: []
+  act_dr6_cmbonly.PlanckActCut:
+    path: null
+    dataset_file: plik_lite_v22.dataset
+    dataset_params:
+      use_cl: tt te ee
+      lmin_cuts: 0 0 0
+      lmax_cuts: 1000 600 600
+    aliases:
+    - plikHM_TTTEEE
+    speed: 200
+    type: CMB
+    stop_at_error: false
+    version: null
+    input_params:
+    - A_planck
+    output_params: []
+  act_dr6_cmbonly.ACTDR6CMBonly:
+    url: https://lambda.gsfc.nasa.gov/data/act/pspipe/sacc_files/
+    input_file: dr6_data_cmbonly.fits
+    data_folder: ACTDR6CMBonly
+    version: v1.0
+    ell_cuts:
+      TT:
+      - 600
+      - 6500
+      TE:
+      - 600
+      - 6500
+      EE:
+      - 600
+      - 6500
+    lmax_theory: 9000
+    type: []
+    speed: -1
+    stop_at_error: false
+    input_params:
+    - A_act
+    - P_act
+    output_params: []
+  act_dr6_lenslike.ACTDR6LensLike:
+    lmax: 4000
+    mock: false
+    nsims_act: 792.0
+    nsims_planck: 400.0
+    no_like_corrections: false
+    no_actlike_cmb_corrections: false
+    lens_only: false
+    trim_lmax: 2998
+    variant: actplanck_baseline
+    apply_hartlap: true
+    limber: false
+    nz: 100
+    kmax: 10
+    zmax: null
+    scale_cov: null
+    varying_cmb_alens: false
+    version: null
+    act_cmb_rescale: false
+    act_calib: false
+    type: []
+    speed: -1
+    stop_at_error: true
+    input_params: []
+    output_params: []
+  desi_dr2_bao.DESIDR2BAO:
+    type: []
+    speed: -1
+    stop_at_error: false
+    version: null
+    input_params: []
+    output_params: []
+  sn.pantheonplus:
+    path: null
+    dataset_file: PantheonPlus/config.dataset
+    dataset_params: null
+    aliases:
+    - PantheonPlus
+    use_abs_mag: false
+    speed: 100
+    type: SN
+    stop_at_error: false
+    version: null
+    input_params: []
+    output_params: []
+  tdcosmo_2026.TDCOSMO2026:
+    H0_mean: 71.1
+    H0_sigma: 2.35
+    type: []
+    speed: -1
+    stop_at_error: false
+    version: null
+    input_params:
+    - H0
+    output_params: []
+params:
+  logA:
+    prior:
+      min: 2.6
+      max: 3.5
+    ref:
+      dist: norm
+      loc: 3.044
+      scale: 0.014
+    proposal: 0.008
+    latex: \ln(10^{10} A_s)
+    drop: true
+  A_s:
+    value: 'lambda logA: 1e-10*np.exp(logA)'
+    latex: A_s
+    derived: true
+    renames:
+    - As
+  n_s:
+    prior:
+      min: 0.9
+      max: 1.05
+    ref:
+      dist: norm
+      loc: 0.965
+      scale: 0.004
+    proposal: 0.002
+    latex: n_s
+    renames:
+    - ns
+  H0:
+    prior:
+      min: 62.0
+      max: 76.0
+    ref:
+      dist: norm
+      loc: 69.16
+      scale: 0.5
+    proposal: 0.3
+    latex: H_0
+  omega_b:
+    prior:
+      min: 0.019
+      max: 0.025
+    ref:
+      dist: norm
+      loc: 0.02256
+      scale: 0.00015
+    proposal: 8.0e-05
+    latex: \Omega_b h^2
+    renames:
+    - omegabh2
+  omega_cdm:
+    prior:
+      min: 0.1
+      max: 0.14
+    ref:
+      dist: norm
+      loc: 0.1225
+      scale: 0.0015
+    proposal: 0.0008
+    latex: \Omega_c h^2
+    renames:
+    - omegach2
+  tau_reio:
+    prior:
+      min: 0.01
+      max: 0.15
+    ref:
+      dist: norm
+      loc: 0.056
+      scale: 0.006
+    proposal: 0.004
+    latex: \tau_{\rm reio}
+    renames:
+    - tau
+  varying_me:
+    prior:
+      min: 1.0
+      max: 1.02
+    ref:
+      dist: norm
+      loc: 1.013
+      scale: 0.003
+    proposal: 0.002
+    latex: m_e / m_{e,0}
+  w0_udo:
+    prior:
+      min: -1.0
+      max: -0.75
+    ref:
+      dist: norm
+      loc: -0.94
+      scale: 0.02
+    proposal: 0.015
+    latex: w_0
+    drop: true
+  wa_udo:
+    derived: 'lambda w0_udo: -0.90 * (1.0 + w0_udo)'
+    latex: w_a
+  expansion_smg:
+    value: 'lambda w0_udo: f''0.70, {w0_udo:.6f}, {-0.90*(1.0 + w0_udo):.6f}'''
+    derived: true
+  Omega_m:
+    latex: \Omega_m
+    derived: true
+    renames:
+    - omegam
+  sigma8:
+    latex: \sigma_8
+    derived: true
+  S8:
+    derived: 'lambda sigma8, Omega_m: sigma8 * (Omega_m / 0.3)**0.5'
+    latex: S_8
+  rs_drag:
+    derived: true
+    latex: r_d
+    renames:
+    - rdrag
+  theta_s_100:
+    derived: true
+    latex: 100\theta_s
+  A_planck:
+    prior:
+      dist: norm
+      loc: 1
+      scale: 0.0025
+    ref:
+      dist: norm
+      loc: 1
+      scale: 0.002
+    proposal: 0.0005
+    latex: y_\mathrm{cal}
+    renames: calPlanck
+  A_act:
+    prior:
+      min: 0.5
+      max: 1.5
+    ref:
+      dist: norm
+      loc: 1.0
+      scale: 0.1
+    proposal: 0.003
+    latex: A_{\rm ACT}
+  P_act:
+    prior:
+      min: 0.9
+      max: 1.1
+    ref:
+      dist: norm
+      loc: 1.0
+      scale: 0.1
+    proposal: 0.03
+    latex: p_{\rm ACT}
+  chi2__CMB:
+    latex: \chi^2_\mathrm{CMB}
+    derived: true
+  chi2__SN:
+    latex: \chi^2_\mathrm{SN}
+    derived: true
+sampler:
+  mcmc:
+    sampler_type: mcmc
+    supports_periodic_params: true
+    burn_in: 0
+    max_tries: 10000
+    covmat: auto
+    covmat_params: null
+    proposal_scale: 1.9
+    output_every: 60s
+    learn_every: 40d
+    temperature: 1
+    learn_proposal: true
+    learn_proposal_Rminus1_max: 2.0
+    learn_proposal_Rminus1_max_early: 30.0
+    learn_proposal_Rminus1_min: 0.0
+    max_samples: 250
+    Rminus1_stop: 0.01
+    Rminus1_cl_stop: 0.05
+    Rminus1_cl_level: 0.95
+    Rminus1_single_split: 4
+    measure_speeds: true
+    oversample_power: 0.4
+    oversample_thin: true
+    drag: true
+    blocking:
+    - - 1
+      - - H0
+    - - 1
+      - - logA
+        - n_s
+        - omega_b
+        - omega_cdm
+        - tau_reio
+        - varying_me
+        - w0_udo
+    - - 45
+      - - A_planck
+    - - 45
+      - - A_act
+        - P_act
+    callback_function: null
+    callback_every: null
+    seed: null
+    check_every: null
+    oversample: null
+    drag_limits: null
+    fallback_covmat_scale: 4
+    version: 3.6.2
+output: chainA
+packages_path: /home/ubuntu/v244/cobaya_packages
+version: 3.6.2

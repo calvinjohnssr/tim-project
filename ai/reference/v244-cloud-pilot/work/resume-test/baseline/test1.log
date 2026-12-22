@@ -1,0 +1,84 @@
+[output] Output to be read-from/written-into folder '/home/ubuntu/cloud-package/work/resume-test/baseline', with prefix 'testchain'
+[classy] `classy` module loaded successfully from /home/ubuntu/v244/venv-cobaya/lib/python3.12/site-packages/classy
+/home/ubuntu/v244/bridge/deps/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+Warning: The FITS format without the 'sacc_ordering' column is deprecated
+Assuming data rows are in the correct order as it was before version 1.0.
+Loading ACT DR6 lensing likelihood v1.2...
+[mcmc] Getting initial point... (this may take a few seconds)
+[mcmc] Initial point: logA:3.033299, n_s:0.9624078, H0:67.84542, omega_b:0.02242643, omega_cdm:0.1208381, tau_reio:0.0619606, A_planck:1.00175, A_act:0.9873727, P_act:1.036858
+[model] Measuring speeds... (this may take a few seconds)
+[model] Setting measured speeds (per sec): {planck_2018_lowl.TT: 776.0, planck_2018_lowl.EE_sroll2: 4110.0, act_dr6_cmbonly.PlanckActCut: 669.0, act_dr6_cmbonly.ACTDR6CMBonly: 501.0, act_dr6_lenslike.ACTDR6LensLike: 11.4, desi_dr2_bao.DESIDR2BAO: 4220.0, sn.pantheonplus: 720.0, tdcosmo_2026.TDCOSMO2026: 130000.0, classy: 0.0278}
+[mcmc] Dragging with number of interpolating steps:
+[mcmc] *  1 : [['H0'], ['logA', 'n_s', 'omega_b', 'omega_cdm', 'tau_reio']]
+[mcmc] * 16 : [['A_planck'], ['A_act', 'P_act']]
+[autoselect_covmat] No cached covmat database present, not usable or not up-to-date. Will be re-created and cached.
+[autoselect_covmat] *WARNING* No covariance matrices found at []
+[mcmc] Could not automatically find a good covmat. Will generate from parameter info (proposal and prior).
+[mcmc] Covariance matrix not present. We will start learning the covariance of the proposal earlier: R-1 = 30 (would be 2 if all params loaded).
+[mcmc] Sampling!
+[mcmc] Progress @ 2026-12-20 21:30:18 : 1 steps taken, and 0 accepted.
+[mcmc] Progress @ 2026-12-20 21:31:30 : 3 steps taken, and 0 accepted.
+[mcmc] Progress @ 2026-12-20 21:32:42 : 5 steps taken, and 1 accepted.
+[mcmc] Progress @ 2026-12-20 21:33:54 : 7 steps taken, and 2 accepted.
+[mcmc] Progress @ 2026-12-20 21:35:07 : 9 steps taken, and 2 accepted.
+[mcmc] Progress @ 2026-12-20 21:36:19 : 11 steps taken, and 3 accepted.
+[mcmc] Progress @ 2026-12-20 21:37:31 : 13 steps taken, and 4 accepted.
+[mcmc] Progress @ 2026-12-20 21:38:44 : 15 steps taken, and 5 accepted.
+[mcmc] Progress @ 2026-12-20 21:39:56 : 17 steps taken, and 5 accepted.
+[mcmc] Progress @ 2026-12-20 21:41:08 : 19 steps taken, and 6 accepted.
+[mcmc] Progress @ 2026-12-20 21:42:20 : 21 steps taken, and 6 accepted.
+[mcmc] Progress @ 2026-12-20 21:43:32 : 23 steps taken, and 6 accepted.
+[mcmc] Progress @ 2026-12-20 21:44:45 : 25 steps taken, and 7 accepted.
+[mcmc] Progress @ 2026-12-20 21:45:57 : 27 steps taken, and 7 accepted.
+[mcmc] Progress @ 2026-12-20 21:47:09 : 29 steps taken, and 7 accepted.
+[mcmc] Progress @ 2026-12-20 21:48:21 : 31 steps taken, and 7 accepted.
+[mcmc] Progress @ 2026-12-20 21:49:33 : 33 steps taken, and 8 accepted.
+[mcmc] Progress @ 2026-12-20 21:50:45 : 35 steps taken, and 8 accepted.
+[mcmc] Progress @ 2026-12-20 21:51:57 : 37 steps taken, and 8 accepted.
+[mcmc] Progress @ 2026-12-20 21:53:09 : 39 steps taken, and 9 accepted.
+[mcmc] Progress @ 2026-12-20 21:54:20 : 41 steps taken, and 10 accepted.
+[mcmc] Progress @ 2026-12-20 21:55:32 : 43 steps taken, and 11 accepted.
+[mcmc] Progress @ 2026-12-20 21:56:44 : 45 steps taken, and 11 accepted.
+[mcmc] Progress @ 2026-12-20 21:57:56 : 47 steps taken, and 12 accepted.
+[mcmc] Progress @ 2026-12-20 21:59:08 : 49 steps taken, and 12 accepted.
+[mcmc] Progress @ 2026-12-20 22:00:20 : 51 steps taken, and 12 accepted.
+[mcmc] Progress @ 2026-12-20 22:01:32 : 53 steps taken, and 12 accepted.
+[mcmc] Progress @ 2026-12-20 22:02:43 : 55 steps taken, and 13 accepted.
+[mcmc] Progress @ 2026-12-20 22:03:56 : 57 steps taken, and 13 accepted.
+[mcmc] Progress @ 2026-12-20 22:05:08 : 59 steps taken, and 15 accepted.
+[mcmc] Progress @ 2026-12-20 22:06:20 : 61 steps taken, and 15 accepted.
+[mcmc] Progress @ 2026-12-20 22:07:31 : 63 steps taken, and 15 accepted.
+[mcmc] Progress @ 2026-12-20 22:08:43 : 65 steps taken, and 15 accepted.
+[mcmc] Progress @ 2026-12-20 22:09:54 : 67 steps taken, and 15 accepted.
+[mcmc] Progress @ 2026-12-20 22:11:06 : 69 steps taken, and 15 accepted.
+[mcmc] Progress @ 2026-12-20 22:12:17 : 71 steps taken, and 15 accepted.
+[mcmc] Progress @ 2026-12-20 22:13:29 : 73 steps taken, and 15 accepted.
+[mcmc] Progress @ 2026-12-20 22:14:41 : 75 steps taken, and 16 accepted.
+[mcmc] Progress @ 2026-12-20 22:15:52 : 77 steps taken, and 16 accepted.
+[mcmc] Progress @ 2026-12-20 22:17:04 : 79 steps taken, and 16 accepted.
+[mcmc] Progress @ 2026-12-20 22:18:15 : 81 steps taken, and 16 accepted.
+[mcmc] Progress @ 2026-12-20 22:19:27 : 83 steps taken, and 17 accepted.
+[mcmc] Progress @ 2026-12-20 22:20:38 : 85 steps taken, and 17 accepted.
+[mcmc] Progress @ 2026-12-20 22:21:50 : 87 steps taken, and 17 accepted.
+[mcmc] Progress @ 2026-12-20 22:23:02 : 89 steps taken, and 17 accepted.
+[mcmc] Progress @ 2026-12-20 22:24:14 : 91 steps taken, and 17 accepted.
+[mcmc] Progress @ 2026-12-20 22:25:25 : 93 steps taken, and 18 accepted.
+[mcmc] Progress @ 2026-12-20 22:26:37 : 95 steps taken, and 18 accepted.
+[mcmc] Progress @ 2026-12-20 22:27:48 : 97 steps taken, and 18 accepted.
+[mcmc] Progress @ 2026-12-20 22:29:00 : 99 steps taken, and 19 accepted.
+[mcmc] Progress @ 2026-12-20 22:30:12 : 101 steps taken, and 19 accepted.
+[mcmc] Progress @ 2026-12-20 22:31:23 : 103 steps taken, and 19 accepted.
+[mcmc] Progress @ 2026-12-20 22:32:35 : 105 steps taken, and 19 accepted.
+[mcmc] Progress @ 2026-12-20 22:33:47 : 107 steps taken, and 19 accepted.
+[mcmc] Progress @ 2026-12-20 22:34:59 : 109 steps taken, and 19 accepted.
+[mcmc] Progress @ 2026-12-20 22:36:10 : 111 steps taken, and 20 accepted.
+[mcmc] Progress @ 2026-12-20 22:37:22 : 113 steps taken, and 20 accepted.
+[mcmc] Progress @ 2026-12-20 22:38:34 : 115 steps taken, and 21 accepted.
+[mcmc] Progress @ 2026-12-20 22:39:46 : 117 steps taken, and 22 accepted.
+[mcmc] Progress @ 2026-12-20 22:40:58 : 119 steps taken, and 22 accepted.
+[mcmc] Progress @ 2026-12-20 22:42:10 : 121 steps taken, and 23 accepted.
+[mcmc] Progress @ 2026-12-20 22:43:21 : 123 steps taken, and 24 accepted.
+[mcmc] Reached maximum number of accepted steps allowed (25). Stopping.
+[mcmc] Sampling complete after 25 accepted steps.
+PILOT_DONE {"output": "/home/ubuntu/cloud-package/work/resume-test/baseline/testchain"}

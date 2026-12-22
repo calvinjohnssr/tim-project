@@ -1,0 +1,15 @@
+{
+  "run_id": "20261221T012128Z-model-chainA-0a1f7e0c",
+  "config": "model",
+  "chain_identity": "model/chainA",
+  "launched_by": "chain_b_launch.py via run_pilot.run_sampler (run-design amendment 2026-12-20: 3 concurrent chains; per-config total target ~500 stored across that config's chains)",
+  "yaml": "udo_eft_v24_4_full.yaml",
+  "yaml_sha256": "0a1f7e0cbe1995be213e37973a501d1d13ef2a6cb52292ff4645cc4fdfab007a",
+  "storage_shim": "worker storage shim: Model.logposterior wrapped so the stored derived value of the string-valued hi_class input expansion_smg is NaN; theory input delivery, logpost, logpriors, loglikes and all other derived values untouched (Cobaya 3.6.2 SampleCollection._cache_add rejects non-float derived values; derived:false in the YAML breaks input delivery \u2014 patched self-check DRIFT, minuslogpost -inf).",
+  "max_samples_target": 250,
+  "output_prefix": "/home/ubuntu/cloud-package/work/pilot/model/chainA",
+  "benchmark_gate": "benchmark/results.json: both configs success",
+  "selfcheck_gate": "selfcheck-results.json: both configs PASS (CG-CLOUD-03)",
+  "state": "RUNNING",
+  "started": "2026-12-21T01:21:28+0000"
+}

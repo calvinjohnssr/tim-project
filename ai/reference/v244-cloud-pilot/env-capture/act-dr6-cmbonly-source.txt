@@ -1,0 +1,5 @@
+package: ACT-DR6-CMBonly
+source url: https://github.com/ACTCollaboration/DR6-ACT-lite.git
+vcs: git
+commit_id: 627aeafb88ae5ad1aa66b406bea2d65cfa66a27d
+requested revision: 627aeafb88ae5ad1aa66b406bea2d65cfa66a27d

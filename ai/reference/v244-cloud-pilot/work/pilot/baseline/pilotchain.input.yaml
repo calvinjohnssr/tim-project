@@ -1,0 +1,116 @@
+theory:
+  classy:
+    extra_args:
+      N_ur: 2.0328
+      N_ncdm: 1
+      m_ncdm: 0.06
+      T_ncdm: 0.71611
+      non linear: hmcode
+      hmcode_version: 2020
+      lensing: 'yes'
+      accurate_lensing: 1
+      l_max_scalars: 4500
+likelihood:
+  planck_2018_lowl.TT: null
+  planck_2018_lowl.EE_sroll2: null
+  act_dr6_cmbonly.PlanckActCut: null
+  act_dr6_cmbonly.ACTDR6CMBonly: null
+  act_dr6_lenslike.ACTDR6LensLike:
+    lens_only: false
+    stop_at_error: true
+    lmax: 4000
+    variant: actplanck_baseline
+  desi_dr2_bao.DESIDR2BAO: null
+  sn.pantheonplus: null
+  tdcosmo_2026.TDCOSMO2026: null
+params:
+  logA:
+    prior:
+      min: 2.6
+      max: 3.5
+    ref:
+      dist: norm
+      loc: 3.044
+      scale: 0.014
+    proposal: 0.008
+    latex: \ln(10^{10} A_s)
+    drop: true
+  A_s:
+    value: 'lambda logA: 1e-10*np.exp(logA)'
+    latex: A_s
+  n_s:
+    prior:
+      min: 0.9
+      max: 1.05
+    ref:
+      dist: norm
+      loc: 0.965
+      scale: 0.004
+    proposal: 0.002
+    latex: n_s
+  H0:
+    prior:
+      min: 62.0
+      max: 76.0
+    ref:
+      dist: norm
+      loc: 68.0
+      scale: 0.4
+    proposal: 0.25
+    latex: H_0
+  omega_b:
+    prior:
+      min: 0.019
+      max: 0.025
+    ref:
+      dist: norm
+      loc: 0.0224
+      scale: 0.00015
+    proposal: 8.0e-05
+    latex: \Omega_b h^2
+  omega_cdm:
+    prior:
+      min: 0.1
+      max: 0.14
+    ref:
+      dist: norm
+      loc: 0.1195
+      scale: 0.0012
+    proposal: 0.0007
+    latex: \Omega_c h^2
+  tau_reio:
+    prior:
+      min: 0.01
+      max: 0.15
+    ref:
+      dist: norm
+      loc: 0.056
+      scale: 0.006
+    proposal: 0.004
+    latex: \tau_{\rm reio}
+  Omega_m:
+    latex: \Omega_m
+  sigma8:
+    latex: \sigma_8
+  S8:
+    derived: 'lambda sigma8, Omega_m: sigma8 * (Omega_m / 0.3)**0.5'
+    latex: S_8
+  rs_drag:
+    derived: true
+    latex: r_d
+  theta_s_100:
+    derived: true
+    latex: 100\theta_s
+sampler:
+  mcmc:
+    drag: true
+    oversample_power: 0.4
+    proposal_scale: 1.9
+    covmat: auto
+    Rminus1_stop: 0.01
+    Rminus1_cl_stop: 0.05
+    max_tries: 10000
+    burn_in: 0
+    max_samples: 500
+output: pilotchain
+packages_path: /home/ubuntu/v244/cobaya_packages

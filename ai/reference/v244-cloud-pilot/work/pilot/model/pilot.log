@@ -1,0 +1,53 @@
+[output] Output to be read-from/written-into folder '/home/ubuntu/cloud-package/work/pilot/model', with prefix 'pilotchain'
+[classy] `classy` module loaded successfully from /home/ubuntu/cloud-package/bridge
+/home/ubuntu/v244/bridge/deps/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+Warning: The FITS format without the 'sacc_ordering' column is deprecated
+Assuming data rows are in the correct order as it was before version 1.0.
+Loading ACT DR6 lensing likelihood v1.2...
+[mcmc] Getting initial point... (this may take a few seconds)
+[mcmc] Initial point: logA:3.059663, n_s:0.9623892, H0:69.12165, omega_b:0.02268668, omega_cdm:0.1215731, tau_reio:0.05634609, varying_me:1.011891, w0_udo:-0.9411266, A_planck:1.003712, A_act:1.047302, P_act:0.9206685
+[model] Measuring speeds... (this may take a few seconds)
+[model] Setting measured speeds (per sec): {planck_2018_lowl.TT: 1350.0, planck_2018_lowl.EE_sroll2: 3910.0, act_dr6_cmbonly.PlanckActCut: 655.0, act_dr6_cmbonly.ACTDR6CMBonly: 510.0, act_dr6_lenslike.ACTDR6LensLike: 11.4, desi_dr2_bao.DESIDR2BAO: 4140.0, sn.pantheonplus: 719.0, tdcosmo_2026.TDCOSMO2026: 143000.0, classy: 0.0125}
+[mcmc] Dragging with number of interpolating steps:
+[mcmc] *  1 : [['H0'], ['logA', 'n_s', 'omega_b', 'omega_cdm', 'tau_reio', 'varying_me', 'w0_udo']]
+[mcmc] * 17 : [['A_planck'], ['A_act', 'P_act']]
+[autoselect_covmat] *WARNING* No covariance matrices found at []
+[mcmc] Could not automatically find a good covmat. Will generate from parameter info (proposal and prior).
+[mcmc] Covariance matrix not present. We will start learning the covariance of the proposal earlier: R-1 = 30 (would be 2 if all params loaded).
+[mcmc] Sampling!
+[mcmc] Progress @ 2026-12-20 23:36:46 : 1 steps taken, and 0 accepted.
+[mcmc] Progress @ 2026-12-20 23:38:04 : 2 steps taken, and 0 accepted.
+[samplecollection] *ERROR* Was expecting float for derived parameter 'expansion_smg', but got '0.70, -0.946762, -0.047914' (type <class 'type'>) instead. If you have defined this parameter manually (e.g. with a 'lambda') either make sure that it returns a number (or nan), or set 'derived: False' for this parameter, so that its value is not stored in the sample.
+[exception handler] ---------------------------------------
+
+Traceback (most recent call last):
+  File "/home/ubuntu/v244/venv-cobaya/lib/python3.12/site-packages/cobaya/collection.py", line 546, in _cache_add_row
+    self._cache[pos, self._icol[name]] = value
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: '0.70, -0.946762, -0.047914'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 14, in <module>
+  File "/home/ubuntu/v244/venv-cobaya/lib/python3.12/site-packages/cobaya/run.py", line 182, in run
+    sampler.run()
+  File "/home/ubuntu/v244/venv-cobaya/lib/python3.12/site-packages/cobaya/samplers/mcmc/mcmc.py", line 471, in run
+    self.get_new_sample()
+  File "/home/ubuntu/v244/venv-cobaya/lib/python3.12/site-packages/cobaya/samplers/mcmc/mcmc.py", line 666, in get_new_sample_dragging
+    self.process_accept_or_reject(accept, current_end_point, current_end)
+  File "/home/ubuntu/v244/venv-cobaya/lib/python3.12/site-packages/cobaya/samplers/mcmc/mcmc.py", line 692, in process_accept_or_reject
+    if self.current_point.add_to_collection(self.collection):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/v244/venv-cobaya/lib/python3.12/site-packages/cobaya/collection.py", line 1382, in add_to_collection
+    collection.add(self.values, logpost=self.results, weight=weight)
+  File "/home/ubuntu/v244/venv-cobaya/lib/python3.12/site-packages/cobaya/collection.py", line 427, in add
+    self._cache_add(values, logposterior=logposterior, weight=weight)
+  File "/home/ubuntu/v244/venv-cobaya/lib/python3.12/site-packages/cobaya/collection.py", line 514, in _cache_add
+    self._cache_add_row(
+  File "/home/ubuntu/v244/venv-cobaya/lib/python3.12/site-packages/cobaya/collection.py", line 548, in _cache_add_row
+    raise LoggedError(
+cobaya.log.LoggedError: Was expecting float for derived parameter 'expansion_smg', but got '0.70, -0.946762, -0.047914' (type <class 'type'>) instead. If you have defined this parameter manually (e.g. with a 'lambda') either make sure that it returns a number (or nan), or set 'derived: False' for this parameter, so that its value is not stored in the sample.
+-------------------------------------------------------------
+
