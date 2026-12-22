@@ -1,0 +1,10 @@
+{
+ "kind": "deployment-receipt",
+ "describes": "the last verified deployment of this site \u2014 never the ship that carries this file",
+ "cloudflare_deployment_id": "d105a77e-b6b8-449b-a759-849b839e9e8b",
+ "github_commit": "d521f7b8e0ac39e660c79b5049356cfe200ad6b6",
+ "publication_manifest_sha256": "9edc1724ff8caacf87e360824f825e942ab5e018ed3dacc8e44269e58a16f5c1",
+ "deployment_verified_utc": "2026-12-22T01:28:55Z",
+ "last_pass": "second-hardening-ship-2026-12-21",
+ "note": "Identities are those verified live on both hosts at the completion of the named pass. This file is regenerated from the local ship watermark at the start of the following ship; the in-flight ship's own identities are unknowable at build time and are never claimed here."
+}
