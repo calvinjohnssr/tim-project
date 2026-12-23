@@ -1,0 +1,202 @@
+{
+  "generated": "2026-12-22T13:59:47+0000",
+  "results": {
+    "baseline": {
+      "config": "baseline",
+      "wall_s": 45.52457666397095,
+      "cpu_s": 46.115311,
+      "exit_code": 0,
+      "memory": {
+        "method": "available memory from /proc/meminfo before and after the evaluation; peak RSS = VmHWM of the worker process polled by the parent every 0.25 s from /proc/<pid>/status, plus the worker's self-reported VmHWM at exit (same dual measurement as benchmark.py)",
+        "units": "bytes (GiB = 2^30 bytes shown alongside)",
+        "mem_available_bytes_before": 65143803904,
+        "mem_available_bytes_after": 64634191872,
+        "mem_available_gib_before": 60.66989517211914,
+        "mem_total_bytes": 66325983232,
+        "peak_rss_bytes_parent_observed": 19232403456,
+        "peak_rss_gib_parent_observed": 17.911571502685547,
+        "peak_rss_bytes_worker_self_report": 19231723520
+      },
+      "stderr_tail": "/home/ubuntu/v244/bridge/deps/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792\n  warnings.warn(f\"Hartlap correction to cinv: {hartlap_correction}\")\n",
+      "diagnostics": "/home/ubuntu/v244/bridge/deps/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792\n  warnings.warn(f\"Hartlap correction to cinv: {hartlap_correction}\")\n",
+      "payload": {
+        "config": "baseline",
+        "minuslogpost": -1128.9370533009328,
+        "loglikes": {
+          "planck_2018_lowl.TT": -11.73462639311748,
+          "planck_2018_lowl.EE_sroll2": -194.98256393311814,
+          "act_dr6_cmbonly.PlanckActCut": -117.99061259694653,
+          "act_dr6_cmbonly.ACTDR6CMBonly": -97.73571538324255,
+          "act_dr6_lenslike.ACTDR6LensLike": -11.001905998551024,
+          "desi_dr2_bao.DESIDR2BAO": -8.669738193276054,
+          "sn.pantheonplus": -702.2981854330426,
+          "tdcosmo_2026.TDCOSMO2026": -0.8700769578994987
+        },
+        "derived": {
+          "A_s": 2.0989031673191437e-09,
+          "Omega_m": 0.3082701901015229,
+          "sigma8": 0.8101590152725625,
+          "S8": 0.8212500459322852,
+          "rs_drag": 147.19623546719268,
+          "theta_s_100": 1.0431525923578888,
+          "chi2__CMB": 649.4156058463643,
+          "chi2__SN": 1404.5963708660852
+        },
+        "vmhwm_kb_final": 18780980
+      },
+      "stability_flags_in_stderr": [],
+      "checks": [
+        {
+          "quantity": "Omega_m",
+          "expected": 0.30827,
+          "got": 0.3082701901015229,
+          "rel_diff": 6.16672147507742e-07,
+          "status": "OK"
+        },
+        {
+          "quantity": "sigma8",
+          "expected": 0.810159,
+          "got": 0.8101590152725625,
+          "rel_diff": 1.8851315047988452e-08,
+          "status": "OK"
+        },
+        {
+          "quantity": "S8",
+          "expected": 0.82125,
+          "got": 0.8212500459322852,
+          "rel_diff": 5.592972322381557e-08,
+          "status": "OK"
+        },
+        {
+          "quantity": "r_drag",
+          "expected": 147.1962,
+          "got": 147.19623546719268,
+          "rel_diff": 2.4095182263083e-07,
+          "status": "OK"
+        },
+        {
+          "quantity": "theta_s_100",
+          "expected": 1.043153,
+          "got": 1.0431525923578888,
+          "rel_diff": 3.907788322303713e-07,
+          "status": "OK"
+        },
+        {
+          "quantity": "desi_bao_logp",
+          "expected": -8.6697,
+          "got": -8.669738193276054,
+          "abs_diff": 3.819327605292244e-05,
+          "status": "OK"
+        },
+        {
+          "quantity": "tdcosmo_logp",
+          "expected": -0.87008,
+          "got": -0.8700769578994987,
+          "abs_diff": 3.0421005012826186e-06,
+          "status": "OK"
+        }
+      ],
+      "status": "PASS",
+      "bad_checks": []
+    },
+    "model": {
+      "config": "model",
+      "wall_s": 88.2919294834137,
+      "cpu_s": 89.473614,
+      "exit_code": 0,
+      "memory": {
+        "method": "available memory from /proc/meminfo before and after the evaluation; peak RSS = VmHWM of the worker process polled by the parent every 0.25 s from /proc/<pid>/status, plus the worker's self-reported VmHWM at exit (same dual measurement as benchmark.py)",
+        "units": "bytes (GiB = 2^30 bytes shown alongside)",
+        "mem_available_bytes_before": 64634191872,
+        "mem_available_bytes_after": 65130442752,
+        "mem_available_gib_before": 60.195281982421875,
+        "mem_total_bytes": 66325983232,
+        "peak_rss_bytes_parent_observed": 19319963648,
+        "peak_rss_gib_parent_observed": 17.993118286132812,
+        "peak_rss_bytes_worker_self_report": 19318681600
+      },
+      "stderr_tail": "/home/ubuntu/v244/bridge/deps/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792\n  warnings.warn(f\"Hartlap correction to cinv: {hartlap_correction}\")\n",
+      "diagnostics": "/home/ubuntu/v244/bridge/deps/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792\n  warnings.warn(f\"Hartlap correction to cinv: {hartlap_correction}\")\n",
+      "payload": {
+        "config": "model",
+        "minuslogpost": -1177.0396874999483,
+        "loglikes": {
+          "planck_2018_lowl.TT": -11.774086373553018,
+          "planck_2018_lowl.EE_sroll2": -194.97680937452606,
+          "act_dr6_cmbonly.PlanckActCut": -137.55952803100826,
+          "act_dr6_cmbonly.ACTDR6CMBonly": -135.28117883950728,
+          "act_dr6_lenslike.ACTDR6LensLike": -11.848922594199843,
+          "desi_dr2_bao.DESIDR2BAO": -5.555724415379421,
+          "sn.pantheonplus": -701.3473753553295,
+          "tdcosmo_2026.TDCOSMO2026": -0.3407514712539602
+        },
+        "derived": {
+          "A_s": 2.0989031673191437e-09,
+          "wa_udo": -0.05400000000000005,
+          "Omega_m": 0.3046224526235511,
+          "sigma8": 0.8165529580467997,
+          "S8": 0.8228197061416079,
+          "rs_drag": 145.07662755991558,
+          "theta_s_100": 1.0443882742870483,
+          "chi2__CMB": 688.6208475581747,
+          "chi2__SN": 1402.694750710659
+        },
+        "vmhwm_kb_final": 18865900
+      },
+      "stability_flags_in_stderr": [],
+      "checks": [
+        {
+          "quantity": "Omega_m",
+          "expected": 0.304622,
+          "got": 0.3046224526235511,
+          "rel_diff": 1.4858531264444954e-06,
+          "status": "OK"
+        },
+        {
+          "quantity": "sigma8",
+          "expected": 0.816553,
+          "got": 0.8165529580467997,
+          "rel_diff": 5.137841664550332e-08,
+          "status": "OK"
+        },
+        {
+          "quantity": "S8",
+          "expected": 0.82282,
+          "got": 0.8228197061416079,
+          "rel_diff": 3.571356943975531e-07,
+          "status": "OK"
+        },
+        {
+          "quantity": "r_drag",
+          "expected": 145.0766,
+          "got": 145.07662755991558,
+          "rel_diff": 1.8996802768805687e-07,
+          "status": "OK"
+        },
+        {
+          "quantity": "theta_s_100",
+          "expected": 1.044388,
+          "got": 1.0443882742870483,
+          "rel_diff": 2.6262945206697965e-07,
+          "status": "OK"
+        },
+        {
+          "quantity": "desi_bao_logp",
+          "expected": -5.5557,
+          "got": -5.555724415379421,
+          "abs_diff": 2.4415379421327543e-05,
+          "status": "OK"
+        },
+        {
+          "quantity": "tdcosmo_logp",
+          "expected": -0.34075,
+          "got": -0.3407514712539602,
+          "abs_diff": 1.4712539602168562e-06,
+          "status": "OK"
+        }
+      ],
+      "status": "PASS",
+      "bad_checks": []
+    }
+  }
+}

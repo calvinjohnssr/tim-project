@@ -1,10 +1,13 @@
 # UDO-EFT v24.4 — Cloud Pilot Run Record (AWS)
 
 - Author: Muse (project run record, from the artefacts on disk)
-- Date: 2026-12-21
+- Date: 2026-12-21 (updated 2026-12-23: continuation completion)
 - Status: Operative — the cloud pilot programme is COMPLETE: the baseline pilot chain
-  finished (500/500 stored); the model pilot chains banked a clean partial (335/500)
-  and were stopped at the registered failsafe. The full R−1 < 0.01 comparative run was
+  finished (500/500 stored) on the first instance; the model pilot chains banked a
+  clean partial (335/500) at the first instance's registered failsafe, were resumed
+  on a second instance under Calvin's order, and completed 250/250 each on
+  Dec 23, 2026 — model total 500/500 (continuation section at the end of this
+  record). The full R−1 < 0.01 comparative run was
   NOT executed — the pilot does not authorise it; that decision is Calvin's, on the
   measured rates recorded here. Configurations: Tim's `udo_eft_v24_4_full.yaml`
   (SHA-256 0a1f7e0c…) and `lcdm_baseline_full.yaml` (SHA-256 4a56ef9c…), byte-identical
@@ -58,6 +61,11 @@ one baseline chain (target 500 stored) and two model chains (250 + 250).
 | Model chainB | 161 / 250 | 1,312 | 12.3% | 0 | 0 | 0 |
 | **Model total** | **335 / 500 — PARTIAL** | 2,613 | — | 0 | 0 | 0 |
 
+> **Superseded by the continuation run (Dec 22–23, 2026; final section of this
+> record):** both model chains resumed on a second instance and completed
+> 250/250 each — model total **500 / 500 — COMPLETE**, with the same clean
+> tallies (0 nonfinite rows, 0 solver failures, 0 stability diagnostics).
+
 - Baseline: run 20261220T212631Z-baseline-4a56ef9c; the §29 checkpoint-resume test
   PASSED (25 → 50 rows exactly); 499 distinct accepted transitions; peak RSS
   17.92 GiB.
@@ -108,3 +116,51 @@ Tim's YAMLs remained byte-identical throughout.
   the pilot. At the measured rates the full run remains a multi-week single-venue
   proposition (preflight extrapolation 550–2,800 CPU-h per configuration). The
   full-run decision returns to Calvin with these numbers.
+
+## Continuation run — model chains completed (Dec 22–23, 2026)
+
+The clean partial banked on the first instance was completed under Calvin's
+order. The two model chains resumed from their Cobaya checkpoints on a second
+instance of the same class — **tim-project-pilot-2** (i-04ecae9eddf0cce1b,
+m6i.4xlarge, us-east-2) — launched Dec 22, 2026. Calvin's order for this leg:
+the machine stayed up overnight (the original Dec 23 07:30 UTC stop-failsafe
+was disarmed on the instance and never triggered), and shutdown followed
+completion plus the verified sync home.
+
+| Config | Stored | Run | Finished (UTC) |
+|---|---|---|---|
+| Model chainA | **250 / 250 — COMPLETE** (174 banked + 76 new) | 20261222T140008Z-model-chainA-resume-0a1f7e0c | 2026-12-23 02:35:52 |
+| Model chainB | **250 / 250 — COMPLETE** (161 banked + 89 new) | 20261222T140028Z-model-chainB-resume-0a1f7e0c | 2026-12-23 03:50:28 |
+| **Model total** | **500 / 500 — COMPLETE** | | |
+| Baseline (first instance, untouched) | **500 / 500 — COMPLETE** | 20261220T212631Z-baseline-4a56ef9c | |
+
+- **Tallies across both full 250-row chains: 0 nonfinite logpost rows,
+  0 solver failures, 0 stability diagnostics** — the first leg's clean sheet
+  held across all 500 model samples.
+- **H₀ > 70.1 fraction (PILOT-ONLY): 0.0** in chainA and in chainB — the pilot
+  statistic as defined in the run package; the registered mode-A scoring of
+  the H₀ ≤ 70.1 cap belongs to the full chains and is not discharged by pilot
+  samples.
+- Tim's model YAML remained byte-identical throughout (SHA-256
+  0a1f7e0cbe1995be213e37973a501d1d13ef2a6cb52292ff4645cc4fdfab007a); the only
+  remedy remained the worker-side storage shim (stored `expansion_smg` = NaN
+  after evaluation), which Tim approved on Dec 22, 2026.
+- **Sync home, verified:** all outputs were synced to
+  `friend-paper-udo-eft-v244-baseline/cloud-results/continuation-20261222-model-complete/`
+  with a fresh SHA256SUMS verified **22/22 OK**; the synced chain files hash to
+  the values in the on-instance reports — chainA.1.txt
+  `b060386f0f7e1ce005536c7247a94001833e9c5dd2591692d4064a512ddd1177`,
+  chainB.1.txt `4ae2cf318602a3cfd6cbd24295015a5567affbab11bddd9c0f44d0b9f34546e6`.
+  Machine outputs are mirrored on this site under
+  `ai/reference/v244-cloud-pilot/continuation-20261222-model-complete/`.
+- **Instance closed out:** after the verified sync the instance shut down
+  (2026-12-23 03:54:38 UTC) and was then terminated in the AWS console
+  (2026-12-23 03:59 UTC); its root volume was deleted with it. Promotional
+  credits only throughout — no personal money at any point in the programme.
+- **What this does and does not establish:** the pilot is now complete at its
+  registered pilot size — the venue, environment, gates, accounting and
+  sampling stability are established end-to-end for both configurations.
+  It still establishes **no comparative verdict**: 500 stored pilot samples
+  are not converged R−1 < 0.01 chains, and no Δχ²_min, ΔAIC or ΔlnZ figure is
+  claimed from the pilot. The full-run decision returns to Calvin with the
+  measured rates recorded above.

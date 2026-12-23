@@ -1,0 +1,86 @@
+{
+  "run_id": "20261222T140028Z-model-chainB-resume-0a1f7e0c",
+  "config": "model",
+  "chain_identity": "model/chainB",
+  "launched_by": "chain_resume_launch.py via run_pilot.run_sampler resume=True (continuation run 2026-12-22 on instance i-04ecae9eddf0cce1b; pilot chains were stopped as clean partials by the 2026-12-22 03:15 UTC failsafe at 174/161 stored)",
+  "continues_run_id": "20261221T012426Z-model-chainB-0a1f7e0c",
+  "banked_rows_at_resume": 161,
+  "pre_resume_validation": {
+    "files": 1,
+    "rows": 161,
+    "problems": [],
+    "ok": true
+  },
+  "yaml": "udo_eft_v24_4_full.yaml",
+  "yaml_sha256": "0a1f7e0cbe1995be213e37973a501d1d13ef2a6cb52292ff4645cc4fdfab007a",
+  "storage_shim": "worker storage shim: Model.logposterior wrapped so the stored derived value of the string-valued hi_class input expansion_smg is NaN; theory input delivery, logpost, logpriors, loglikes and all other derived values untouched (Cobaya 3.6.2 SampleCollection._cache_add rejects non-float derived values; derived:false in the YAML breaks input delivery \u2014 patched self-check DRIFT, minuslogpost -inf).",
+  "max_samples_target": 250,
+  "max_samples_semantics": "TOTAL stored target including banked rows (section-19 count semantics)",
+  "output_prefix": "/home/ubuntu/cloud-package/work/pilot/model/chainB",
+  "benchmark_gate": "pilot benchmark/results.json (Dec 20, 2026): both configs success \u2014 same venue class",
+  "selfcheck_gate": "selfcheck-results.json (continuation build, Dec 22, 2026): model config PASS required before launch",
+  "state": "COMPLETE",
+  "started": "2026-12-22T14:00:28+0000",
+  "finished": "2026-12-23T03:50:28+0000",
+  "worker_exit_code": 0,
+  "accounting": {
+    "attempted_evaluations": 250,
+    "accepted": 249,
+    "stored_rows": 250,
+    "rejected": 1,
+    "acceptance_fraction": 0.996,
+    "failed_nonfinite_logpost_rows": 0,
+    "failed_solver_log_occurrences": 0,
+    "failed_likelihood": "not separately countable from chain output; log-pattern split is a lower bound (method stated in run_pilot.py docstring)",
+    "stability_diagnostic_counts": {
+      "unstable": 0,
+      "stability": 0,
+      "negative c_s": 0,
+      "cs2 < 0": 0,
+      "ghost": 0,
+      "gradient instab": 0,
+      "tachyon": 0
+    },
+    "stability_examples_first": [],
+    "init_overhead_s": 0.0012323856353759766,
+    "init_overhead_method": "wall time from worker launch to the first chain row observed by the 5 s supervisor poll",
+    "eval_time_s_distribution": {
+      "n_intervals": 88,
+      "mean": 5.001512538303029,
+      "median": 5.001469612121582,
+      "p90": 5.001948118209839
+    },
+    "wall_s": 49800.288398742676,
+    "cpu_s": 50685.129483,
+    "cpu_s_per_evaluation": 202.740517932,
+    "peak_rss_bytes": 19374157824,
+    "peak_rss_gib": 18.043590545654297,
+    "per_file": {
+      "chainB.1.txt": {
+        "rows": 250,
+        "accepted": 249,
+        "sha256": "4ae2cf318602a3cfd6cbd24295015a5567affbab11bddd9c0f44d0b9f34546e6"
+      }
+    },
+    "h0_above_70p1_fraction_PILOT_ONLY": 0.0,
+    "h0_note": "PILOT-ONLY descriptive statistic of a 500-sample chain; the registered mode-A scoring applies to the converged full-run posterior, not to this chain.",
+    "projections": {
+      "basis": "evaluations-to-convergence 5e4-5e5 (preflight section-9 planning assumption) x measured full-resolution per-evaluation CPU time",
+      "label": "EXTRAPOLATION \u2014 CPU-hours and wall-clock kept separate",
+      "scenarios": {
+        "5e4": {
+          "cpu_hours": 2815.840526833333,
+          "wall_hours_1_worker": 2815.840526833333,
+          "wall_hours_4_workers_at_80pct_eff": 879.9501646354165,
+          "wall_hours_16_workers_at_70pct_eff": 251.41433275297618
+        },
+        "5e5": {
+          "cpu_hours": 28158.405268333332,
+          "wall_hours_1_worker": 28158.405268333332,
+          "wall_hours_4_workers_at_80pct_eff": 8799.501646354165,
+          "wall_hours_16_workers_at_70pct_eff": 2514.143327529762
+        }
+      }
+    }
+  }
+}

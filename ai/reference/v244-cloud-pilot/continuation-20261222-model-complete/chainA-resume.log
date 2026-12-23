@@ -1,0 +1,4 @@
+[resume] model/chainA: 174 banked rows validated (1 file(s)); resuming to TOTAL target 250
+[resume] model/chainA: run 20261222T140008Z-model-chainA-resume-0a1f7e0c
+[resume] attempted 250, accepted 249, stored 250, peak RSS 18.05 GiB
+[resume] wrote /home/ubuntu/cloud-package/work/pilot/model/chainA-report.json (state COMPLETE)
