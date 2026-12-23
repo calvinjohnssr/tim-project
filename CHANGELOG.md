@@ -1,0 +1,292 @@
+# Changelog — Tim Project (operative repository)
+
+This file is the repository's own record of the work: what was done, what
+changed, what was fixed, and why — written for a reader who was not in the
+room. It is maintained under the project's GitHub description standard
+(Rule 37, adopted by Calvin Johns on Dec 23, 2026), which requires every
+commit, pull request, release, and repository in the project to carry a
+detailed, professional description.
+
+Entries dated before Dec 23, 2026 were backfilled on that date from the
+project's verified record (the run records, filings, and sent-report
+ledger). Nothing is described as verified that was not; work still in
+flight is labelled as such and carries no results.
+
+The project: independent, claim-by-claim fact-checks of Tim Reynolds'
+UDO-EFT papers, graded against the most recent primary data, together with
+the D2/D3 evidence programmes run on his framework. Published on
+tim-project.pages.dev and on this repository's GitHub Pages mirror.
+
+---
+
+## 2026-12-23 — GitHub description standard (Rule 37) adopted; history backfilled
+
+- **Done:** both project repositories received detailed descriptions;
+  this changelog was created; the commit-message and PR-description
+  standard was recorded as Rule 37 in `PROJECT-RULES.md`.
+- **Why:** before the rule, much of the project's history existed only in
+  the internal record, and many site-ship commits carried a single generic
+  message. The history now lives in the repositories themselves.
+- **Also fixed in tooling:** `gh.py`'s `push_site()` previously hardcoded
+  one generic commit message for every ship; it now accepts a detailed
+  per-ship message, with the old string kept only as a fallback default.
+
+## 2026-12-22–23 — v24.4 cloud pilot completed (continuation run)
+
+- **Done:** the two model chains, left at 335/500 when the first cloud
+  instance reached its registered failsafe, were resumed on a second
+  instance (tim-project-pilot-2) and both reached their full pilot
+  targets: chainA 250/250 stored samples (run
+  20261222T140008Z-model-chainA-resume-0a1f7e0c, finished Dec 23,
+  02:35:52 UTC) and chainB 250/250 (finished Dec 23, 03:50:28 UTC).
+  Model total 500/500; the baseline's 500/500 was untouched.
+- **Verified:** zero nonfinite rows, zero solver failures, and zero
+  stability diagnostics across both full chains; the H0 > 70.1 fraction
+  stayed 0.0 in both chains (a pilot-only descriptive figure, as
+  registered in the preflight — formal scoring applies to a converged
+  full run). Tim's model YAML remained byte-identical throughout
+  (SHA-256 0a1f7e0c…); the only remedy in play was the worker-side
+  storage shim Tim approved on Dec 22. All outputs were synced home and
+  checksum-verified (22/22); the instance was then shut down and
+  terminated. The whole pilot ran on promotional credits only.
+- **Stated plainly:** pilot chains carry no ΔlnZ or AIC verdict — as
+  declared in the preflight, neither configuration computes a
+  log-evidence — and completing the pilot does **not** authorise the
+  full R−1 < 0.01 run. The venue decision for that run is Calvin's and
+  remains pending.
+
+## 2026-12-22–23 — D3: CPL scout-covariance defect found, fixed, and measured
+
+- **The failure:** the CPL scout artefact's covariance (the
+  pseudo-inverse of a finite-difference Hessian) carried a negative
+  eigenvalue (−2.7740e-4), so the Cholesky check in the training-pool
+  generator failed on every resume. CPL could never produce a training
+  pool, an emulator, or Stage C evidence. FW-E carried the same defect,
+  worse (minimum covariance eigenvalue −1.8204).
+- **Root cause (established, not guessed):** the Hessian was rebuilt
+  from the scout cache and reproduced the stored matrix exactly (max
+  difference 0.0; all 128 stencil points present; no penalty values), so
+  this was not a code bug, and the MAP is interior on all axes, so the
+  design was not degenerate. The (w0, wa) finite-difference steps were
+  ~12σ wide — an a-priori guess — and differenced across the plik
+  likelihood cliff (ΔlogL up to +1351 at stencil points), producing an
+  indefinite Hessian whose (w0, wa) block cross-ratio was 1.179 > 1.
+- **The fix:** `d3/code/scout.py` now mirrors negative covariance
+  eigenvalues to |λ| after the existing upper clip, disclosed in every
+  affected artefact by an `eigvals_floored` field; the pre-patch file is
+  preserved (`scout.py.pre-eigfloor`), as are the intermediate artefacts.
+  A floor-all-eigenvalues variant was tested and rejected (it inflated
+  σ(ω_b) 86×). Regeneration from cache cost CPL zero new evaluations;
+  FW-E needed 156 genuinely uncached stencil points.
+- **The measurement (Calvin's decision: also run an adaptive
+  re-Hessian):** with steps of 0.5σ from the floored covariance, CPL's
+  measured Hessian is **positive definite** — (w0, wa) cross-ratio
+  0.9936, and σ(w0) = 0.0327, σ(wa) = 0.1276; the cliff-step Hessian had
+  understated the dark-energy widths by ~2–3×, and the final CPL
+  artefact needs no flooring (`eigvals_floored=false`). FW-E's (w0, wa)
+  block is likewise positive definite (0.9840), but its full 10-dim
+  Hessian keeps one small negative eigenvalue (−0.732, down from
+  −5730.6) outside that block — a real residual feature of the surface,
+  floored with disclosure; σ(w0) = 0.0523, σ(wa) = 0.1006.
+- **FW-M:** the AWS chain consumed the defective artefact before the
+  patch landed (covariance minimum eigenvalue −14.044; FAILED
+  VALIDATION). Its recovery artefact has been verified end-to-end in a
+  scratch tree on the instance — regenerated from the production cache
+  with zero new evaluations, all covariance eigenvalues positive,
+  Cholesky PASS.
+- **In flight:** the re-run of the CPL, FW-E, and FW-M stages with the
+  fixed artefacts was ordered by Calvin on Dec 22, 2026 (21:36 CST) and
+  is running on the D3 instance at the time of writing. It has produced
+  no results yet, and none are claimed here.
+- **Scope note:** the dynesty evidence integral never used this
+  covariance; the fix repairs the training-design ellipsoid and the
+  containment diagnostic only.
+
+## 2026-12-22 — D3 programme migrated from the local machine to AWS
+
+- **Done:** at Calvin's order the local run was stopped cleanly (state
+  frozen in the FW-M scout; nothing lost) and the programme moved to
+  instance tim-project-d3. The environment was rebuilt bit-for-bit
+  (identical package freeze; the fork CLASS passed a numerical identity
+  check — lensed TT at ℓ=100 identical on both machines), and all
+  transfers were SHA-256-verified, including the 539 MB Stage C
+  checkpoint and the 1,354-file Cobaya package tree (3,229,628,669
+  bytes, exact both sides). A private S3 results vault with a 10-minute
+  sync was established and proven by a round-trip hash check. The
+  instance carries a hard shutdown of Dec 26, 2026, 14:00 UTC.
+- **Flagged, not hidden:** the D3 protocol's ">200 CPU-hour" stop rule
+  exists only in the protocol text — it was never implemented in code
+  (checked across the chain driver, scout, and Stage C code). The
+  operative guards are the shutdown timer and the lossless S3 sync;
+  whether to implement the rule is Calvin's decision, still open.
+
+## 2026-12-21 — Stage D Acceptance Contract adopted; filing tool aligned
+
+- **Done:** the Stage D Scientific Acceptance Contract v1.0 was
+  authorised by Calvin (criterion SHA-256 a18ad5c8…), and
+  `file_stageD.py` was aligned to it (tool v2.0). The test suite
+  (T-01…T-16, 35 cases) passes 35/35; a positive control on copies of
+  the genuine ΛCDM artefacts was ACCEPTED and COUNTABLE in-fixture.
+- **Corrected:** an earlier internal record attributed the acceptance
+  criterion to a design document ("design §4.7"); the criterion appears
+  in no design document. The attribution was ours and was wrong, and
+  the corrected record supersedes it — the original was not edited in
+  place.
+- **Documented limitation:** a forged decider *string* is not
+  machine-detectable under the contract's §6.3, because no run registry
+  exists. Recorded openly rather than papered over. No Stage D evidence
+  exists yet; none has been filed.
+
+## 2026-12-21 — Second hardening implemented
+
+- **Done:** legacy artefacts were migrated under transition id
+  `calvin-2026-12-21`: provenance sidecars written, a 12-entry
+  expected-runs registry created, and the artifact manifest established.
+  The status tooling, enveloped producers, and shared atomic writer
+  shipped with it. Regression results: control pass, rerun suite 48/48,
+  adversarial suite 25/25.
+- **Honesty rule applied:** four provenance fields for the legacy
+  artefacts (run_id, started_at_utc, environment_manifest_sha256,
+  source_identity) are unrecoverable and were left unfilled in both
+  sidecars — never backfilled with plausible values.
+- **Open finding:** H2-MID-05 stands — design §5.3 and Addendum A.2 are
+  not jointly satisfiable; Addendum A.2 governs. (Accepted by ChatGPT in
+  its independent disposition.)
+
+## 2026-12-20–21 — v24.4 cloud pilot: first run
+
+- **Done:** Tim's v24.4 full-run package was taken to a cloud instance
+  (tim-project-pilot-1) after a ten-point baseline-equivalence preflight
+  returned FAIR and a scoring declaration was registered in advance.
+  The self-check gate passed on both configurations. Benchmarks:
+  baseline 46.0 s/eval, model 88.4 s/eval, peak memory ~18 GiB.
+- **Results:** baseline complete, 500/500. Model partial, 335/500
+  (chainA 174 + chainB 161), with zero nonfinite rows, zero solver
+  failures, and zero stability diagnostics across 2,613 evaluations.
+  All results were synced home and verified in three copies before the
+  instance was terminated on Dec 21, 2026.
+- **Defect found and remedied:** Tim's YAML defines hi_class's
+  `expansion_smg` input via a value-lambda, and Cobaya 3.6.2's sample
+  storage rejects the non-float derived value, crashing both model
+  chains at the first stored point. The YAML-level fix was rejected by
+  the preflight gate (it drifted every log-likelihood to −∞). The
+  adopted remedy is a worker-side storage shim that replaces only the
+  *stored* derived value with NaN after evaluation — theory input,
+  log-posterior, priors, and likelihoods untouched; Tim's YAMLs
+  byte-identical. Tim approved the shim on Dec 22, 2026.
+
+## 2026-12-20 — Portable execution package v1 frozen and independently verified
+
+- **Done:** the C3/C4 execution package was completed and frozen
+  (21 files; manifest SHA-256 5da4cfcd…, held outside its own
+  inventory) so an independent party can re-execute the site's data
+  pipeline from the package alone.
+- **Verified:** ChatGPT's independent check returned a COMPLETE PASS on
+  artifact integrity — 21/21 files, 579,106 bytes, 0 mismatches.
+  Independent *execution* was superseded by the v2 package then in
+  preparation and remains an open item, recorded as such.
+
+## 2026-12-18 — D3 chain failure cascade fixed in code
+
+- **The failure:** the local D3 chain repeatedly ran to a false
+  "CHAIN COMPLETE" with zero models gated: generation crashed at pool
+  point 2472 (CLASS τ out of range), the emulator trainer died on a
+  manifest that disagreed with the point files on disk (1,815 entries
+  vs 2,472 files), and the CPL scout crashed on an unbound variable.
+- **The fixes (code only — no priors, gates, or design changed):**
+  per-point error handling in the generator (a failed point is recorded
+  with its parameters and error, skipped permanently, and the tranche
+  continues; manifest writes made atomic); the trainer's manifest
+  rebuilt from the point files on disk (2,472 entries, every stored
+  sample verified against its file — 0 mismatches, nothing fabricated);
+  an explicit skip-optimiser flag in the scout; and a missing dependency
+  (astropy) installed into the fork environment.
+- **Verified:** generation continued past the old crash point within
+  minutes of the relaunch; zero banked points were lost at any point in
+  the cascade (2,792 before = 2,792 after each failed relaunch).
+
+## 2026-12-17–18 — D3 Stage A gate history; ΛCDM Stage C completion
+
+- **Stage A pilot: NO-GO.** The first emulator missed its accuracy
+  target by orders of magnitude (ΔlogL RMS 1649 at N=128). Asked whether
+  to run it anyway, the answer given and held was no.
+- **ΛCDM emulator gate PASSED** on Dec 18, 2026 (held-out RMS 0.0364
+  against a 0.1 target), the first model through the gate.
+- **Stage C ΛCDM complete in all three modes** (base lnZ −520.795 ±
+  0.169; half −520.531 ± 0.236; double −520.378 ± 0.236), conditional on
+  A_planck = 1.0, plik_lite likelihood, lensing excluded — conditions
+  stated wherever the numbers appear. 4,573 evaluation points were
+  banked locally before the programme moved to AWS; zero were lost.
+
+## 2026-12-17 — D2 evidence results published
+
+- **Done:** dynesty evidences for four models on the background stack
+  (DESI DR2 BAO, Pantheon+ binned supernovae, fσ₈, and S₈ from DES
+  Y6 / KiDS-Legacy / HSC Y3 — the stack contains **no Planck
+  likelihood**, stated wherever the numbers are used):
+  lnZ ΛCDM −38.343 ± 0.144; CPL −32.233 ± 0.166; FW-E −32.016 ± 0.167;
+  FW-M −32.028 ± 0.167. ΔlnZ FW-E vs ΛCDM = +6.33; FW-E vs CPL = +0.22
+  (a tie). The D2 report was emailed to Tim on Dec 17, 2026.
+- **Also established:** the stated action contains no term generating
+  the coupling Q (proved, not asserted), and the fiducial parameter
+  point drives the dark-energy density negative below a ≈ 0.0104 — a
+  pathology in the fiducial point, recorded with the results.
+
+## 2026-12-17–18 — MF-1 (the Medium Field) filed; two erratum-standard corrections
+
+- **Filed:** MF-1, a single shift-symmetric purely-kinetic scalar,
+  carries the exact identity c_s² = w_d = 1/(2n−1) (registered as the
+  killable prediction P-21). Its background gate passed (BAO χ² =
+  15.94); its galactic leg fails — no MOND acceleration scale is
+  derived. It solves nothing toward a unified field theory.
+- **Correction 1 (Dec 18):** the integrated σ₈ = 0.722 and S₈ = 0.740,
+  not 0.789/0.808 as first filed; a section of posterior quantiles was
+  withdrawn rather than left standing.
+- **Correction 2 (Dec 18):** ChatGPT's V-001 review found a baryon
+  defect in `medium.py` (a mixed-epoch sum that effectively deleted the
+  baryons, inflating the sound horizon consumed by the evidence run by
+  +5.20% at the MAP). One-line fix applied; corrected evidences:
+  lnZ base = −39.873 ± 0.151, stiff = −39.771 ± 0.151; ΔlnZ vs ΛCDM =
+  −1.53 ± 0.21. Prediction P-25 CONFIRMED again and P-24 CONSISTENT
+  again on the corrected numbers. Defective outputs are preserved in
+  `own-model/defective-run/`, not deleted.
+
+## 2026-12-15–20 — Audit and report publication series
+
+- **Done:** every version Tim sent was checked fresh, claim by claim,
+  against primary data, with every load-bearing number independently
+  recomputed and each claim verdicted *holds up / partly / doesn't /
+  can't verify*: v10.3 through v24.3 of the UDO-EFT line, the Sm⁺ GKP
+  proposal, the v19.5 audit and its nine named fixes, the v21.3/v21.9
+  handbooks, the Neon series and the Repair, the V4 benchmark census
+  and head-to-head, CDT-EFT, BPL-EFT v3.1, the v4.1 + Origins audit,
+  and the SPARC/NGC 2841 rounds. Reports were emailed to Tim and
+  published on both sites.
+- **Notable results:** the v4.1 branch fails hi_class's stability gate
+  in all three readings under Tim's own pinned version (hiclassy
+  3.4.0.1; control ΛCDM σ8 = 0.823111 reproduced), while its varying-m_e
+  joint point is the best-reproducing result Tim has had (r_s, S₈, and
+  the Pantheon+ shift all reproduced, one exactly). NGC 2841 fails
+  under every rotation-curve law tested, including ours.
+- **Standing conclusion across all versions:** the framework is a
+  viable quintessence-braiding dark-energy effective field theory. It
+  is not a unified theory: 0 of the 7 registered unification
+  requirements are met — matter is input rather than derived, and the
+  field cannot be both dark matter and dark energy in his kinetic
+  structure. Tim's own stated direction (Dec 19, 2026) — build an EFT
+  stronger than current models first — is the direction the evidence
+  supports.
+
+## 2026-12-17–18 — Repository and dual-host publication established
+
+- **Done:** this repository was created on Dec 18, 2026, as the
+  project's operative record and GitHub Pages host, mirroring the
+  primary Cloudflare Pages site (tim-project.pages.dev). Every finished
+  task updates both sites, verified on both hosts. Frame protection
+  (X-Frame-Options: DENY; CSP frame-ancestors 'none') shipped Dec 21,
+  2026, and release manifests are signed via a Sigstore workflow
+  (workflow-identity attestation). A six-round development programme
+  for the site and research infrastructure was adopted on Dec 20, 2026.
+- **Why two hosts:** the record must survive any single platform, and
+  Calvin reads the result on his phone — a filing is not done until it
+  is readable there, on both hosts.
