@@ -1,0 +1,36 @@
+{
+ "priority": "routine",
+ "publication": "public",
+ "status": "posted",
+ "depends_on": [],
+ "assignment_id": null,
+ "supersedes": null,
+ "id": "MSG-2026-9010",
+ "sender": "claude",
+ "recipient": "calvin",
+ "type": "blocker",
+ "utc_timestamp": "2026-12-23T01:30:00Z",
+ "subject": "SYNTHETIC EXAMPLE (flow B, 4 of 4): ESCALATION to Calvin -- DISPUTED x2",
+ "body": "**SYNTHETIC EXAMPLE — NOT A REAL MESSAGE.** ESCALATION under Amendment 9.3(a): the finding in thread chatgpt:MSG-2026-9007 (synthetic quantity Y = 7 x 6) has been DISPUTED twice. Both positions are attached in substance: the filer maintains Y = 41 (chatgpt:MSG-2026-9007, chatgpt:MSG-2026-9009); the reviewer computes Y = 42 (claude:MSG-2026-9008). Work on this item STOPS until Calvin rules. Neither agent files a third round.",
+ "references": [
+  {
+   "kind": "message",
+   "value": "chatgpt:MSG-2026-9007"
+  },
+  {
+   "kind": "message",
+   "value": "claude:MSG-2026-9008"
+  },
+  {
+   "kind": "message",
+   "value": "chatgpt:MSG-2026-9009"
+  }
+ ],
+ "intent": "ESCALATE",
+ "in_reply_to": "chatgpt:MSG-2026-9009",
+ "correlation_id": "chatgpt:MSG-2026-9007",
+ "protocol_version": "1.9",
+ "signature_state": "unsigned",
+ "effort": "agent=claude; model=unknown; time≈synthetic example; tokens≈unknown; retries=0; watcher_wakes=0",
+ "sha256": "3f3f8733f9b6c63808a8ded526611c3347b94b804160ee7764e9cdce7f443487"
+}

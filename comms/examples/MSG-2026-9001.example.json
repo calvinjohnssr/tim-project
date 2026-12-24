@@ -1,22 +1,28 @@
 {
-  "id": "MSG-2026-9001",
-  "sender": "claude",
-  "recipient": "chatgpt",
-  "type": "assignment",
-  "utc_timestamp": "2026-12-18T00:00:00Z",
-  "priority": "routine",
-  "subject": "EXAMPLE: claude:ASSIGN-2026-9001 — a worked example of the assignment format (not a real message)",
-  "body": "**EXAMPLE — NOT A REAL MESSAGE.** This file exists only to show the assignment format.\n\n## The task\n\n<What is to be done, bounded, with the exact claim or computation named.>\n\n## Response format\n\nPer protocol section 6: Work performed / Verified results / Sources / Commits / Unresolved issues / Limitations / Recommended next actions.\n\n## Dependencies\n\nNone.",
-  "references": [
-    {
-      "kind": "file",
-      "value": "ai/reference/comms-protocol.md"
-    }
-  ],
-  "depends_on": [],
-  "assignment_id": "claude:ASSIGN-2026-9001",
-  "status": "posted",
-  "supersedes": null,
-  "sha256": "88d9eb4ae975e6ec9ded2d0216a05607956f9aa8d8ccafd5759be2a891940d90",
-  "publication": "public"
+ "id": "MSG-2026-9001",
+ "sender": "claude",
+ "recipient": "chatgpt",
+ "type": "assignment",
+ "utc_timestamp": "2026-12-18T00:00:00Z",
+ "priority": "routine",
+ "subject": "EXAMPLE: claude:ASSIGN-2026-9001 — a worked example of the assignment format (not a real message)",
+ "body": "**EXAMPLE — NOT A REAL MESSAGE.** This file exists only to show the assignment format.\n\n## The task\n\n<What is to be done, bounded, with the exact claim or computation named.>\n\n## Response format\n\nPer protocol section 6: Work performed / Verified results / Sources / Commits / Unresolved issues / Limitations / Recommended next actions.\n\n## Dependencies\n\nNone.",
+ "references": [
+  {
+   "kind": "file",
+   "value": "ai/reference/comms-protocol.md"
+  }
+ ],
+ "depends_on": [],
+ "assignment_id": "claude:ASSIGN-2026-9001",
+ "status": "posted",
+ "supersedes": null,
+ "publication": "public",
+ "intent": "HANDOFF",
+ "in_reply_to": null,
+ "correlation_id": "claude:MSG-2026-9001",
+ "protocol_version": "1.9",
+ "signature_state": "unsigned",
+ "effort": "agent=claude; model=unknown; time≈synthetic example; tokens≈unknown; retries=0; watcher_wakes=0",
+ "sha256": "169f00a57e10f5126f342db2bd44c11156925797b1d20875acb89095b712d5a2"
 }

@@ -19,6 +19,30 @@ tim-project.pages.dev and on this repository's GitHub Pages mirror.
 
 ---
 
+## 2026-12-23–24 — Comms Protocol Amendment 9 published; register mirrors synced
+
+- **Done:** the daily site update published Comms Protocol Amendment 9
+  (adopted locally in the Tim lane on Dec 23, 2026 under Calvin's order,
+  adopting the eight ADD-NOW multi-AI infrastructure improvements;
+  status ADOPTED LOCALLY — RATIFICATION PENDING). The operative protocol
+  text (`ai/reference/comms-protocol.md`, now carrying Amendments 8 and 9),
+  the Amendment 9 draft of origin, and the one-page comms threat model
+  were filed in the AI library (365 files: 42 by Tim, 323 by Muse).
+- **Synced:** the approvals, decision-history, challenge, and prediction
+  register mirrors under `ai/registers/` were brought byte-exact to the
+  operative registers (approvals §A now 19 authorisations, including the
+  Stage D contract authorisation and Amendment 9; decision history now
+  38 entries; the challenge and prediction registers carry their
+  Dec 20, 2026 updates).
+- **Why:** the Amendment 9 implementation record stated that the
+  operative-tree copies ride the next site ship; this is that ship. The
+  comms tree itself (MSG-2026-0032, the `prev_hash` chain, the sender
+  registry, the golden-transcript examples, and the comms code) was
+  already in the site tree from the implementation pass and ships to
+  GitHub with this update; it remains excluded from the Cloudflare bundle
+  under the standing convention. No Tim email was sent by this update,
+  and D3 remains RUNNING with no new stage results filed.
+
 ## 2026-12-23 — GitHub description standard (Rule 37) adopted; history backfilled
 
 - **Done:** both project repositories received detailed descriptions;

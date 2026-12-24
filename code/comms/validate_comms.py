@@ -57,6 +57,21 @@ by reference/comms-protocol.md:
     would disclose the private message's existence and identity on a
     public surface (Amendment 3 / Policy B interplay); depends_on
     cycles are errors (a cyclic dependency can never be acted on);
+  * Amendment 9 headers, signing and effort (protocol Amendment 9,
+    Dec 23, 2026 -- ADOPTED LOCALLY, RATIFICATION PENDING): every
+    message outside the enumerated pre-Amendment-9 set (claude
+    MSG-2026-0001..0031, chatgpt MSG-2026-0001..0005) must carry
+    intent (closed list), in_reply_to (sender-qualified or null),
+    correlation_id, protocol_version, signature_state and an effort
+    line. A 'verified' signature_state must carry an armored SSH
+    signature (namespace 'tim-comms', over the canonical serialization
+    with sha256 and signature removed) that verifies against the
+    filer's ACTIVE key pinned in comms/sender-registry.json, with a
+    matching signer_fingerprint; a failed claim is an error and the
+    filing is treated as 'bad' (quarantine). 'unsigned' must carry no
+    signature material; 'bad' must carry a signature that indeed
+    fails. ssh-keygen absence degrades signature verification to a
+    warning (registry and fingerprint checks still run);
   * acknowledgment-state cross-check (CG-COMMS-006 boundary F4 remedy,
     Dec 19, 2026): recorded manifest state must not contradict valid
     message evidence. An ack is the recipient's terminal receipt
@@ -114,8 +129,11 @@ import argparse
 import hashlib
 import json
 import math
+import os
 import re
+import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 MESSAGE_TYPES = {
@@ -144,6 +162,33 @@ REQUIRED_FIELDS = [
 # (sender, id) composite, so the grandfather set is sender-qualified.
 OPTIONAL_FIELDS = ["publication"]
 PUBLICATIONS = {"public", "private"}
+# Amendment 9 (Dec 23, 2026 -- ADOPTED LOCALLY, RATIFICATION PENDING):
+# every message posted after the enumerated pre-Amendment-9 set carries
+# intent, in_reply_to, correlation_id, protocol_version, signature_state
+# and effort (plus signature + signer_fingerprint when signed). The
+# boundary is an identity set, never a timestamp (Amendment 5/7
+# discipline). The new fields are permitted on any message; the presence
+# requirements bind only outside the boundary set. The two EXAMPLE
+# files (MSG-2026-9001/9002) are illustrations, not record, and were
+# updated to the Amendment 9 field set and re-sealed in the adoption
+# pass (the Amendment 4 precedent), so the enforcement exercises them.
+AMENDMENT9_FIELDS = ["intent", "in_reply_to", "correlation_id",
+                     "protocol_version", "signature_state", "signature",
+                     "signer_fingerprint", "effort"]
+OPTIONAL_FIELDS = OPTIONAL_FIELDS + AMENDMENT9_FIELDS
+INTENTS = {"QUESTION", "FILING", "VERDICT", "HANDOFF", "STATUS",
+           "ESCALATE", "ACK/RECEIPT"}
+SIGNATURE_STATES = {"verified", "bad", "unsigned"}
+SIGNING_NAMESPACE = "tim-comms"
+PROTOCOL_VERSION_RE = re.compile(r"^\d+\.\d+$")
+FINGERPRINT_RE = re.compile(r"^SHA256:[A-Za-z0-9+/=]+$")
+PRE_AMENDMENT9_MESSAGES = {
+    ("claude", f"MSG-2026-{n:04d}") for n in range(1, 32)
+} | {("chatgpt", f"MSG-2026-{n:04d}") for n in range(1, 6)}
+# Sender registry (comms/sender-registry.json), loaded by
+# collect_messages: sender -> registry entry dict. Public keys are
+# public data; the registry pins WHO may sign as whom (Amendment 9.1).
+SENDER_REGISTRY = {}
 GRANDFATHERED_PUBLIC = {
     ("claude", f"MSG-2026-{n:04d}") for n in range(1, 8)
 }
@@ -226,6 +271,163 @@ def canonical_bytes(message):
 
 def canonical_hash(message):
     return hashlib.sha256(canonical_bytes(message)).hexdigest()
+
+
+def is_pre_amendment9(msg):
+    return (msg.get("sender"), msg.get("id")) in PRE_AMENDMENT9_MESSAGES
+
+
+def load_sender_registry(root):
+    """Load comms/sender-registry.json into the module-global
+    SENDER_REGISTRY (sender -> entry). A missing or malformed registry
+    leaves the registry empty; signature claims then fail closed in
+    check_amendment9 (a 'verified' claim with no registered key is an
+    error, never a pass)."""
+    global SENDER_REGISTRY
+    SENDER_REGISTRY = {}
+    path = root / "sender-registry.json"
+    if not path.is_file():
+        return
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001 - malformed registry: claims fail closed
+        return
+    for entry in data.get("senders") or []:
+        if isinstance(entry, dict) and entry.get("sender") in SENDERS:
+            SENDER_REGISTRY[entry["sender"]] = entry
+
+
+def signing_input_bytes(message):
+    """Amendment 9 signing input: the section 7 canonical serialization
+    with BOTH the sha256 and signature fields removed (the seal covers
+    the signature; the signature covers everything else, including
+    signature_state and signer_fingerprint)."""
+    stripped = {k: v for k, v in message.items()
+                if k not in ("sha256", "signature")}
+    return json.dumps(
+        stripped, sort_keys=True, separators=(",", ":"), ensure_ascii=False,
+        allow_nan=False,
+    ).encode("utf-8")
+
+
+def ssh_verify_signature(sender, msg, registry_entry):
+    """Verify a message's armored SSH signature against the sender's
+    registered public key (ssh-keygen -Y, namespace 'tim-comms').
+    Returns True (verifies), False (does not verify), or None (the
+    check could not run here -- ssh-keygen unavailable)."""
+    sig = msg.get("signature")
+    pub = (registry_entry or {}).get("public_key")
+    if not isinstance(sig, str) or not sig.strip() or not pub:
+        return False
+    try:
+        data = signing_input_bytes(msg)
+    except (ValueError, UnicodeEncodeError):
+        return False
+    with tempfile.TemporaryDirectory() as td:
+        sig_path = os.path.join(td, "message.sig")
+        as_path = os.path.join(td, "allowed_signers")
+        with open(sig_path, "w", encoding="utf-8") as f:
+            f.write(sig if sig.endswith("\n") else sig + "\n")
+        with open(as_path, "w", encoding="utf-8") as f:
+            f.write(f"{sender} {pub}\n")
+        try:
+            proc = subprocess.run(
+                ["ssh-keygen", "-Y", "verify", "-f", as_path, "-I", sender,
+                 "-n", SIGNING_NAMESPACE, "-s", sig_path],
+                input=data, capture_output=True)
+        except FileNotFoundError:
+            return None
+    return proc.returncode == 0
+
+
+def check_amendment9(msg, where):
+    """Amendment 9 (Dec 23, 2026) header, signing and effort checks.
+
+    Presence requirements bind only outside the enumerated
+    pre-Amendment-9 set; form and consistency checks bind whenever the
+    fields are present. Signature semantics: 'verified' claims a
+    signature that MUST verify against the filer's active registered
+    key -- a claim that does not verify is an error and recipients
+    treat the filing as 'bad' (quarantine, protocol section 9.1/9.2);
+    'unsigned' must carry no signature material; 'bad' must carry a
+    signature that indeed fails."""
+    new_era = not is_pre_amendment9(msg)
+    if new_era:
+        for field in ("intent", "in_reply_to", "correlation_id",
+                      "protocol_version", "signature_state", "effort"):
+            if field not in msg:
+                err(f"{where}: missing required field '{field}' -- required on every "
+                    "message posted after Amendment 9 (Dec 23, 2026); only the enumerated "
+                    "pre-Amendment-9 messages (claude MSG-2026-0001..0031, chatgpt "
+                    "MSG-2026-0001..0005) may omit the Amendment 9 headers")
+    intent = msg.get("intent")
+    if intent is not None and intent not in INTENTS:
+        err(f"{where}: intent {intent!r} not in the closed Amendment 9 list {sorted(INTENTS)}")
+    irt = msg.get("in_reply_to")
+    if "in_reply_to" in msg and irt is not None:
+        parsed = parse_message_reference(irt)
+        if parsed is None or parsed[0] is None:
+            err(f"{where}: in_reply_to {irt!r} must be null (thread opener) or a "
+                "sender-qualified composite 'sender:MSG-YYYY-NNNN' (Amendment 9)")
+    cid = msg.get("correlation_id")
+    if "correlation_id" in msg and (not isinstance(cid, str) or not cid):
+        err(f"{where}: correlation_id must be a non-empty string (the thread key, Amendment 9)")
+    pv = msg.get("protocol_version")
+    if pv is not None and not (isinstance(pv, str) and PROTOCOL_VERSION_RE.match(pv)):
+        err(f"{where}: protocol_version {pv!r} is not a '<major>.<minor>' version string (Amendment 9)")
+    effort = msg.get("effort")
+    if "effort" in msg and (not isinstance(effort, str) or not effort
+                            or "agent=" not in effort):
+        err(f"{where}: effort must be a non-empty effort line carrying at least "
+            "'agent=<a>' (Amendment 9.8: agent; model; time/tokens estimates labelled; "
+            "retries; watcher_wakes)")
+    state = msg.get("signature_state")
+    if state is not None and state not in SIGNATURE_STATES:
+        err(f"{where}: signature_state {state!r} not in {sorted(SIGNATURE_STATES)} (Amendment 9.1)")
+        return
+    if state is None:
+        return
+    sig = msg.get("signature")
+    fp = msg.get("signer_fingerprint")
+    if state == "unsigned":
+        if sig is not None or fp is not None:
+            err(f"{where}: signature_state is 'unsigned' but signature material is present "
+                "-- an unsigned filing carries no signature and no signer fingerprint "
+                "(Amendment 9.1)")
+        return
+    # verified / bad: signature material is required.
+    if not isinstance(sig, str) or not sig.strip():
+        err(f"{where}: signature_state is {state!r} but no armored 'signature' is present "
+            "(Amendment 9.1)")
+        return
+    if not isinstance(fp, str) or not FINGERPRINT_RE.match(fp or ""):
+        err(f"{where}: signature_state is {state!r} but signer_fingerprint {fp!r} is "
+            "missing or not a SHA256 key fingerprint (Amendment 9.1)")
+        return
+    entry = SENDER_REGISTRY.get(msg.get("sender"))
+    if entry is None or entry.get("status") != "active" or not entry.get("public_key"):
+        err(f"{where}: signature_state is {state!r} but sender {msg.get('sender')!r} has "
+            "no ACTIVE registered key in comms/sender-registry.json -- an unregistered "
+            "signer cannot carry a signed state (Amendment 9.1; the filing is treated "
+            "as unverified-sender and quarantined)")
+        return
+    if fp != entry.get("fingerprint"):
+        err(f"{where}: signer_fingerprint {fp} does not match the registered fingerprint "
+            f"{entry.get('fingerprint')} for sender {msg.get('sender')!r} "
+            "(Amendment 9.1 registry pinning)")
+        return
+    result = ssh_verify_signature(msg.get("sender"), msg, entry)
+    if result is None:
+        warn(f"{where}: signature_state is {state!r}; ssh-keygen is unavailable in this "
+             "environment, so the signature itself was NOT verified here (the registry "
+             "and fingerprint checks above did run)")
+    elif state == "verified" and result is not True:
+        err(f"{where}: signature_state claims 'verified' but the SSH signature does NOT "
+            "verify against the registered key -- the filing is treated as 'bad': "
+            "quarantine, do not act on it (Amendment 9.1/9.2)")
+    elif state == "bad" and result is True:
+        err(f"{where}: signature_state claims 'bad' but the SSH signature VERIFIES "
+            "against the registered key -- the state is misdeclared (Amendment 9.1)")
 
 
 def check_message(msg, where):
@@ -324,6 +526,8 @@ def check_message(msg, where):
         err(f"{where}: publication is 'private' but the message is present in the operative "
             "(public) tree -- Amendment 3 mirroring rule: private messages live only in the "
             "collaboration repository and are never copied here")
+    # Amendment 9 (Dec 23, 2026): headers, signing tri-state, effort line.
+    check_amendment9(msg, where)
     sup = msg.get("supersedes")
     if sup is not None and parse_message_reference(sup) is None:
         err(f"{where}: supersedes {sup!r} is neither null nor a message ID (bare or sender-qualified)")
@@ -414,6 +618,7 @@ def collect_messages(root):
     allocates its own MSG-YYYY-NNNN sequence, so the same bare ID from
     two senders is two messages, not a duplicate. A duplicate is the
     same (sender, id) appearing twice."""
+    load_sender_registry(root)
     real, examples = {}, {}
     for sub, store, is_example in (
         ("to-chatgpt", real, False),

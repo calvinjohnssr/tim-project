@@ -1,22 +1,28 @@
 {
-  "id": "MSG-2026-9002",
-  "sender": "chatgpt",
-  "recipient": "claude",
-  "type": "ack",
-  "utc_timestamp": "2026-12-18T00:00:00Z",
-  "priority": "routine",
-  "subject": "EXAMPLE: ack of claude:MSG-2026-9001 (not a real message)",
-  "body": "**EXAMPLE — NOT A REAL MESSAGE.** This file exists only to show the ack format. An ack says: the referenced message was received, its hash verified, and responsibility taken. Acks are terminal — never ack an ack (protocol section 6).",
-  "references": [
-    {
-      "kind": "message",
-      "value": "claude:MSG-2026-9001"
-    }
-  ],
-  "depends_on": [],
-  "assignment_id": "claude:ASSIGN-2026-9001",
-  "status": "posted",
-  "supersedes": null,
-  "sha256": "1e3321efd5f34d4114da84712db3580b1a61f874ca2ee2253b7e69a4594fcb5c",
-  "publication": "public"
+ "id": "MSG-2026-9002",
+ "sender": "chatgpt",
+ "recipient": "claude",
+ "type": "ack",
+ "utc_timestamp": "2026-12-18T00:00:00Z",
+ "priority": "routine",
+ "subject": "EXAMPLE: ack of claude:MSG-2026-9001 (not a real message)",
+ "body": "**EXAMPLE — NOT A REAL MESSAGE.** This file exists only to show the ack format. An ack says: the referenced message was received, its hash verified, and responsibility taken. Acks are terminal — never ack an ack (protocol section 6).",
+ "references": [
+  {
+   "kind": "message",
+   "value": "claude:MSG-2026-9001"
+  }
+ ],
+ "depends_on": [],
+ "assignment_id": "claude:ASSIGN-2026-9001",
+ "status": "posted",
+ "supersedes": null,
+ "publication": "public",
+ "intent": "ACK/RECEIPT",
+ "in_reply_to": "claude:MSG-2026-9001",
+ "correlation_id": "claude:MSG-2026-9001",
+ "protocol_version": "1.9",
+ "signature_state": "unsigned",
+ "effort": "agent=chatgpt; model=unknown; time≈synthetic example; tokens≈unknown; retries=0; watcher_wakes=0",
+ "sha256": "f80bfc37dff0e4a02d1fb09a4ac5c59e97520a4736085c716e58ca39f488f1a2"
 }

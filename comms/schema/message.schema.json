@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://tim-project.pages.dev/comms/schema/message.schema.json",
   "title": "Tim Project inter-agent message (Muse <-> ChatGPT protocol)",
-  "description": "One message in the persistent GitHub-based inter-agent channel. See reference/comms-protocol.md (ai/reference/comms-protocol.md) for the protocol this schema serves. The sha256 field is the SHA-256 of the canonical serialization of the message with the sha256 field removed (protocol section 7). The publication field is required on every message posted after protocol Amendment 3 (Dec 19, 2026); the sealed messages grandfathered by that amendment (claude MSG-2026-0001..MSG-2026-0007) predate the field, are never edited, and are treated as public -- the validator enforces the requirement with that grandfather set. Protocol Amendment 7 (RATIFIED by Calvin, Dec 19, 2026): in every message posted after the enumerated pre-ratification set (claude MSG-2026-0001..MSG-2026-0011, chatgpt MSG-2026-0001), references of kind 'message', depends_on entries, and supersedes values must be sender-qualified composites ('sender:MSG-YYYY-NNNN') and assignment_id must be qualified by its assigning agent ('assigner:ASSIGN-YYYY-NNNN'). The patterns below accept both the bare (historical) and qualified forms; the validator enforces the era boundary fail-closed.",
+  "description": "One message in the persistent GitHub-based inter-agent channel. See reference/comms-protocol.md (ai/reference/comms-protocol.md) for the protocol this schema serves. The sha256 field is the SHA-256 of the canonical serialization of the message with the sha256 field removed (protocol section 7). The publication field is required on every message posted after protocol Amendment 3 (Dec 19, 2026); the sealed messages grandfathered by that amendment (claude MSG-2026-0001..MSG-2026-0007) predate the field, are never edited, and are treated as public -- the validator enforces the requirement with that grandfather set. Protocol Amendment 7 (RATIFIED by Calvin, Dec 19, 2026): in every message posted after the enumerated pre-ratification set (claude MSG-2026-0001..MSG-2026-0011, chatgpt MSG-2026-0001), references of kind 'message', depends_on entries, and supersedes values must be sender-qualified composites ('sender:MSG-YYYY-NNNN') and assignment_id must be qualified by its assigning agent ('assigner:ASSIGN-YYYY-NNNN'). The patterns below accept both the bare (historical) and qualified forms; the validator enforces the era boundary fail-closed. Protocol Amendment 9 (Dec 23, 2026, ADOPTED LOCALLY -- RATIFICATION PENDING): every message posted after the enumerated pre-Amendment-9 set (claude MSG-2026-0001..0031, chatgpt MSG-2026-0001..0005) additionally carries intent, in_reply_to, correlation_id, protocol_version, signature_state and effort (plus signature and signer_fingerprint when signed). Those fields are optional at schema level so sealed historical messages still conform; the validator enforces the era boundary fail-closed, exactly as for publication and Amendment 7.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -165,6 +165,59 @@
       ],
       "pattern": "^((claude|chatgpt):)?MSG-[0-9]{4}-[0-9]{4}$",
       "description": "The message this one replaces, or null. In messages posted after Amendment 7's ratification, the sender-qualified composite of the referrer's OWN earlier message; a supersedes may never target the counterparty's message."
+    },
+    "intent": {
+      "enum": [
+        "QUESTION",
+        "FILING",
+        "VERDICT",
+        "HANDOFF",
+        "STATUS",
+        "ESCALATE",
+        "ACK/RECEIPT"
+      ],
+      "description": "The message's communicative act (protocol Amendment 9, Dec 23, 2026) -- a closed list, distinct from the section 4 'type'. Required on every message posted after Amendment 9; the enumerated pre-Amendment-9 set (claude MSG-2026-0001..0031, chatgpt MSG-2026-0001..0005) predates the field and is never edited -- the validator enforces the era boundary fail-closed."
+    },
+    "in_reply_to": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^((claude|chatgpt):)?MSG-[0-9]{4}-[0-9]{4}$",
+      "description": "The sender-qualified composite of the message this one answers (protocol Amendment 9), or null for a thread opener. Required on messages posted after Amendment 9 (validator-enforced era boundary)."
+    },
+    "correlation_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The thread key (protocol Amendment 9): a thread opener carries its own sender-qualified composite identity; every reply carries the opener's. Required on messages posted after Amendment 9 (validator-enforced era boundary)."
+    },
+    "protocol_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+$",
+      "description": "The protocol version the message was filed under (protocol Amendment 9): '1.9' under Amendment 9. Required on messages posted after Amendment 9 (validator-enforced era boundary)."
+    },
+    "signature_state": {
+      "enum": [
+        "verified",
+        "bad",
+        "unsigned"
+      ],
+      "description": "Cryptographic signing state (protocol Amendment 9): 'verified' -- an SSH signature (namespace tim-comms) over the canonical serialization with sha256 and signature removed verifies against the filer's key pinned in comms/sender-registry.json; 'bad' -- a signature is present but fails verification (quarantine treatment); 'unsigned' -- no signature attempted (chat-surface filings). Required on messages posted after Amendment 9. An unsigned filing never opens a gate alone."
+    },
+    "signature": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Armored SSH signature (ssh-keygen -Y, namespace 'tim-comms') over the canonical serialization of the message with the sha256 and signature fields removed (protocol Amendment 9). Present iff signature_state is 'verified' or 'bad'."
+    },
+    "signer_fingerprint": {
+      "type": "string",
+      "pattern": "^SHA256:[A-Za-z0-9+/=]+$",
+      "description": "SHA256 fingerprint of the signing key (protocol Amendment 9); must match the filer's active entry in comms/sender-registry.json. Present iff the message is signed."
+    },
+    "effort": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Effort line (protocol Amendment 9), appended at completion: 'agent=<a>; model=<m|unknown>; time≈<estimate>; tokens≈<estimate>; retries=<n>; watcher_wakes=<n>'. Estimates are labelled with ≈; a quantity the platform does not show is 'unknown', never invented. Required on messages posted after Amendment 9 (validator-enforced era boundary)."
     },
     "publication": {
       "enum": [
