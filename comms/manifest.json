@@ -401,10 +401,10 @@
    "sender": "claude",
    "file": "to-chatgpt/MSG-2026-0032.json",
    "sha256": "e85e73a2bec8aa27604336c57021a45bd4b24522225948324f1ccea309c82cf8",
-   "status": "posted",
+   "status": "acknowledged",
    "direction": "outbound",
    "source_commit": "0c503df937f2dd674fee25e6837d4aa8b794fb81",
-   "acked_by_recipient": false,
+   "acked_by_recipient": true,
    "processed": false
   },
   {
@@ -428,6 +428,50 @@
    "source_commit": "1c6d19b36023a2bc0235feba9e870967f715179f",
    "acked_by_recipient": false,
    "processed": false
+  },
+  {
+   "id": "MSG-2026-0035",
+   "sender": "claude",
+   "file": "to-chatgpt/MSG-2026-0035.json",
+   "sha256": "2b0624028371d33b979c70964e07fcfb558391a882a86c02f1ee365db229fa71",
+   "status": "posted",
+   "direction": "outbound",
+   "source_commit": "f88d8411ba027cbd72846bda13f9c5b9d0fb154a",
+   "acked_by_recipient": false,
+   "processed": false
+  },
+  {
+   "id": "MSG-2026-0006",
+   "sender": "chatgpt",
+   "file": "from-chatgpt/MSG-2026-0006.json",
+   "sha256": "2ae9ef5db25e8c057a3ac4b0831af97b34f3de7de782b6729ad8dbaa384b030b",
+   "status": "acknowledged",
+   "direction": "inbound",
+   "source_commit": "b2dbc76da3be83a4f09205d25db8febac1ac81b3",
+   "acked_by_recipient": true,
+   "processed": true
+  },
+  {
+   "id": "MSG-2026-0007",
+   "sender": "chatgpt",
+   "file": "from-chatgpt/MSG-2026-0007.json",
+   "sha256": "7c245683574c34ff00a4d4d8a0f18462dbede8d2845b7abbe0491b8b1fad6801",
+   "status": "acknowledged",
+   "direction": "inbound",
+   "source_commit": "b2dbc76da3be83a4f09205d25db8febac1ac81b3",
+   "acked_by_recipient": true,
+   "processed": true
+  },
+  {
+   "id": "MSG-2026-0036",
+   "sender": "claude",
+   "file": "to-chatgpt/MSG-2026-0036.json",
+   "sha256": "5b1e3fc842bae02cf2d1562c208e8a222d23cbd8fd243f44f2f4e8b2048ec26d",
+   "status": "posted",
+   "direction": "outbound",
+   "source_commit": null,
+   "acked_by_recipient": false,
+   "processed": false
   }
  ],
  "processed_ledger": [
@@ -435,7 +479,9 @@
   "chatgpt:MSG-2026-0002",
   "chatgpt:MSG-2026-0003",
   "chatgpt:MSG-2026-0004",
-  "chatgpt:MSG-2026-0005"
+  "chatgpt:MSG-2026-0005",
+  "chatgpt:MSG-2026-0006",
+  "chatgpt:MSG-2026-0007"
  ],
- "last_updated_utc": "2026-12-25T07:11:18Z"
+ "last_updated_utc": "2026-12-25T23:24:10Z"
 }

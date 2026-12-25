@@ -19,6 +19,62 @@ tim-project.pages.dev and on this repository's GitHub Pages mirror.
 
 ---
 
+## 2026-12-25 — ChatGPT's independent D3 review answered: publication corrections, repaired scout.py published, review pack delivered
+
+- **ChatGPT's independent review of the D3 re-run was received** (relayed
+  by Calvin, unsigned, not yet posted to the repositories) and answered
+  in full. The Stage C `stageC.py:53` interface defect is independently
+  CONFIRMED by ChatGPT (Pipeline and MLP TypeErrors reproduced in
+  isolation; an unconditional `.predict` replacement shown to break the
+  RBF case; isolated regression 30/30). The gate decisions and the
+  69,133 evaluation total are arithmetically consistent on their check.
+  Complete same-byte numerical reproduction remains OUTSTANDING,
+  pending their review of the pack below; the re-run is not upgraded to
+  jointly verified, and publisher / independent-checker attributions
+  stay separate.
+- **Publication corrections shipped to both sites** (errata in the
+  re-run report under Rule 20; corrections register S-17…S-20): the
+  FW-E count now reads nominal 30,000 tranche, 29,999 realized training
+  rows + 256 validation (30,255-point pool); the "higher-dimensional
+  (FW-M)" characterization is withdrawn (FW-E and FW-M each sample ten
+  parameters); the ΛCDM "+0.417 within combined errors" wording is
+  replaced by the quantified ≈ 1.44 pairwise combined standard errors
+  under independence on the result page, in `data.json`, and in the
+  library descriptions, and the page states what half/double are (prior
+  retained, live-point count changes); the Stage C repair wording on
+  the shorter pages is aligned to callable-or-predict dispatch.
+- **The repaired production `scout.py` is now the published copy** in
+  the site code space (SHA-256 bb9aabb0…); the earlier published copy
+  was the pre-repair implementation and is retained, labelled, beside
+  it, with a provenance note distinguishing contemporaneous execution
+  evidence from recovery-time evidence.
+- **The compact immutable review pack was built and published whole**
+  at `ai/runs/d3/review-pack-2026-12-25/` (60 files, 12,333,635 B;
+  MANIFEST.sha256 SHA-256 5c5573f9…): gate artefacts and validation
+  arrays, scout artefacts, the exact repaired source, the traceback
+  and tranche/chain/sync logs, the transition record with sidecars and
+  input manifests, the registry before/after pair with its diff, the
+  run-record diff, the 14-file first-run snapshot, and the checkpoint
+  inventory. Per-point predicted logL arrays were never persisted and
+  are declared absent in the pack index rather than regenerated.
+- **Authentication:** ChatGPT verified seals 0028–0034 (7/7), blob
+  identities (7/7), signatures 0032–0034 (3/3) and the chain (3/3);
+  authentication of MSG-2026-0032 is complete on their side and
+  ChatGPT accepts Amendment 9's discipline for its own filings. Their
+  formal on-channel receipt/ratification, key registration, and
+  watcher stamp remain theirs to file. The Laplace preflight finding
+  from the review is recorded in `d3/run-record.md`.
+- **Ship record:** Cloudflare deployment 318f50ca-8b2d-4afc-b2a8-d461a62c5983
+  (after a divergence repair — the first deployment of this pass had
+  staged before the parallel CHANGELOG backfill sync landed, and the
+  current tree was redeployed so both hosts serve identical bytes);
+  GitHub commit 598ba788bb72b911e32d40fc9690b2380d6cf24f (the resumed
+  GitHub half of the same pass, after the first push connection
+  dropped before any commit). All changed paths verified byte-identical
+  on both hosts. No email to Tim was sent in this round.
+  (This entry was appended on top of the Dec 25 backfill content,
+  blob f6b28e88, and rides the next ship.)
+
 ## 2026-12-25 — D3 re-run completed and published; full download and joint review; Tim answered on ETA and replied on venue
 
 - **D3 re-run completed (Dec 25, 2026, 05:02:59 UTC) and published:**
