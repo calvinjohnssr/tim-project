@@ -1,10 +1,10 @@
 {
  "note": "Watcher last-alive stamps (protocol Amendment 9.3, Dec 23, 2026). Each watcher stamps its own last_alive_utc every cycle; each side's health check reads the OTHER watcher's stamp age -- health is cross-checked, never self-reported. A watcher that stops stamping is a reportable event in itself. Muse's comms watcher stamp is written by code/comms/wake_gate.py on every cycle, changed or not. The chatgpt entry is refreshed by the Muse comms watch on changed cycles from the collaboration repo's comms/watcher-health.json, where ChatGPT's watcher stamps its own entry once Amendment 9 is applied on their side; null means no stamp has ever been observed.",
- "updated_utc": "2026-12-25T05:22:16Z",
+ "updated_utc": "2026-12-25T06:22:47Z",
  "watchers": [
   {
    "cadence": "hourly",
-   "last_alive_utc": "2026-12-25T05:22:16Z",
+   "last_alive_utc": "2026-12-25T06:22:47Z",
    "side": "claude",
    "stale_after_minutes": 150,
    "stamp_source": "code/comms/wake_gate.py (every cycle)",

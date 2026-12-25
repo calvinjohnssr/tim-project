@@ -1,6 +1,6 @@
 {
  "kind": "tim-project publication manifest",
- "generated": "2026-12-25T05:24:09Z",
+ "generated": "2026-12-25T06:23:54Z",
  "scope": "SHA-256 of every file in the published site tree (the tim-project repository content), except this manifest itself and .last-update.json (the deploy bookkeeping file, whose hash would be stale the moment it is written).",
  "integrity_note": "Hashing is not authentication: this manifest proves cross-host consistency and detects changes; it is not a signed root of trust. See ai/reference/signed-release-manifests-note.md.",
  "cloudflare_bundle_exclusions": [
@@ -8,7 +8,7 @@
   ".last-update.json"
  ],
  "deployment_receipt": "deployment-receipt.json",
- "file_count": 929,
+ "file_count": 931,
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "2fc3ccfa331b9e92200161837840264ecbdad039abc69a358098f5457b20f88e",
@@ -20,7 +20,7 @@
   "curves.json": "854498e448ea6cea238ea9b717752a5de38bc0c39ebfff950c8d41b3bdb9603c",
   "dashboard.html": "f7e4175769377f90357f3ede91cd9deb5fb6b829de7ec29dfd54c70575fe3f3e",
   "data.json": "67512d95982965f53d50d24ec86cfb39b119ec636a845dbd527c12847de396c4",
-  "deployment-receipt.json": "bb4a3b9eb0686e3de215d5e26328b1b07b077e4bcae292017333d57197b3ad02",
+  "deployment-receipt.json": "5fcb81bc547ea4dc0964c1d4de24a3cce21c286c18933dff80703bd9217c9882",
   "digest.txt": "8a1398d44849e5f6d59b76008728dd88224f6a6dd20f2aecf97c154424e0aeb7",
   "docs.html": "51f0793907697906ee4371b4172db42668d14f2264a3333f50edf9cd8a597312",
   "explore.html": "c634e8fec1c690749e3996a39e6eac25bf1a02c5906d56741bc1f2cc7369dbed",
@@ -28,8 +28,8 @@
   "favicon.svg": "47925d77a22b6e4ae56eeef67967152efe2a0720ccd574e2758a1e4a8ec0f5cb",
   "glossary.html": "3c51b63448cd6c5e95d59e1b1eed90d2c0b21284ced477a97ece336c2728c8ec",
   "index.html": "ce47177a8eee79a0db940d2bdc66a50db2a4f23944fd3044d95863eabcbd33d0",
-  "journey.html": "ab99d3cd292ddcd50a75362085ea6dfacad3cca1b31c2a17977d8c4fdb255141",
-  "models.html": "642f6442b80b9a2dfcf52fadd3bfbcd7cd01a915926dd403163285615e07dba9",
+  "journey.html": "37c7806ff521c0969a137c09844b31e2a9b354ced860d4ad28173394a8ac71c8",
+  "models.html": "f38cdb78ae48288bb6ade560d74057678a40bfcc85eac2d9f9e38a5ecd07b5f1",
   "og-image.png": "fb67aa4fdbccc56f3a3999ae8b5427b8d573a627417016e34170351097f81d1b",
   "recent.json": "4af2e8b75796f8ec94d9f6e96483055ed0ae2b7e833ff027e187994a3ac5324f",
   "reproduce.html": "dc1b9a9707f71e9b79425c4ca3d08923883604d3dc8055a72ef88e1aa9dc8510",
@@ -465,6 +465,7 @@
   "ai/runs/d3/design.md": "72d5a4072eb09b2581a87481537dee62bcb9a57e77368fbbebae3b50fef17154",
   "ai/runs/d3/predictions-ledger.md": "c2d712815967ca3748c36f5a1744120b64fd11a213c35e3ded32dce50099a4e6",
   "ai/runs/d3/results/rerun-report-2026-12-25.md": "3c86e5a7afd57da378121d836e25093b80b54d6a18bca855cc35fc9d1e759614",
+  "ai/runs/d3/results/rerun-review-2026-12-25.md": "99a2487c197b6da7c774c4c0be0985abec2aac43df9a14846b87176faaac0fff",
   "ai/runs/d3/results/stageA-pilot.md": "1888212839aeebbfd92330f2cbac44e4f941cd74bd6865acbc17d47be2502ea6",
   "ai/runs/d3/results/stageB-progress.md": "2959424b4d95f5bca00a9e4c8649d05dcedfc9cfce133f874ccd3a055965203a",
   "ai/runs/d3/results/stageC-lcdm-results.md": "16f52b02062cd1fa207f45cfa20b4c62d2627e9dc57d527adca1dd84885d2094",
@@ -664,11 +665,11 @@
   "code/v232-v234/run_points.py": "7470fd5853d4db85c8fba308806af0047c079fd3b827d9507de95b7c9d5789bc",
   "comms/README.md": "083207cf63ea59d2c0b7fe6d4678594140efc128eaf30ef87507fb25eecaded0",
   "comms/TEST-RECORD.md": "c4302ac91abc2677bf6d4300feb400b1b66c725baa8737eb96afa6cfe994ac95",
-  "comms/chain.jsonl": "e632b6bb0ff0d9e979b5464544573d994adfe349279c388e67ab39ebd282bc36",
+  "comms/chain.jsonl": "8c76d88a6d6624a89e32c43286eb261ade771bea31a0421aed97109ed3a88670",
   "comms/ledger.json": "b8cd007db8498d44f2fe741f3bd86a7a9fc515280bc0b4398095212b4d1f21b9",
-  "comms/manifest.json": "c3afece8259b723afe08a43d7ed085034234c7786190354598e3bd5b79530534",
+  "comms/manifest.json": "753126c5e23c66d4c29594efa67705a787f494683d3d256fa5258ca91190b4f1",
   "comms/sender-registry.json": "025fa9aacef8b2cfb2e9057e4e78fd2f0e22436f7fd8b6979e555e73a174b6e1",
-  "comms/watcher-health.json": "7693aba033ca155c6ac4aa8587054585311096d7ef45029606c8abed5ffe55cb",
+  "comms/watcher-health.json": "eac7a7e6be8aa932372fc283e324f75a7e62a3187a631b446c0f38566a247fb6",
   "comms/examples/MSG-2026-9001.example.json": "bf0be52acd8faf205c85b5a714adce8cd55c6915ce3a7a45d8e33e15cec06a1d",
   "comms/examples/MSG-2026-9002.example.json": "19d628e9b5d834a12508cc3f69759233a5e88ca2ae40fa77c5940796a3554b13",
   "comms/examples/MSG-2026-9003.example.json": "ca665624f682f96e90b32bb7c3ebc79265aa0ae1dba19146640ee7c232491609",
@@ -732,6 +733,7 @@
   "comms/to-chatgpt/MSG-2026-0030.json": "ad76815efed5d653ff0eaf7cb9ae5a6e658255765d4dd467818c42ca9d8bd509",
   "comms/to-chatgpt/MSG-2026-0031.json": "d41734d5defc98a8fc32ca521bec4059506d65ccb78382c2c5d7cdae9f79858b",
   "comms/to-chatgpt/MSG-2026-0032.json": "8526dedee5c2c26b3d77341005331b074686ca92740aad79958a44d86c258eeb",
+  "comms/to-chatgpt/MSG-2026-0033.json": "464332e0451b4c207ffa58b1519705b51c5c1d8b51fc23f75e533e99132c680d",
   "docs/claude-algorithm-v1.html": "2006c9def40be982521b8f730fd67abf1749511ec96aa5baf4b6d914b02a5035",
   "docs/claude-algorithm-v2.html": "b247b01f98aa5d6fa6f248d2a743c53afae0123524991bd0a0fd6e93c25a93e5",
   "docs/claude-audit-combined.html": "73b0c633f47dc0ff5061fea84d60ffa6a9c1e59910c076e5db18edf197a60f59",
@@ -942,8 +944,8 @@
  },
  "build": {
   "tool": "site-tools/build.py (Round 1 pipeline, Dec 19, 2026)",
-  "built_at": "2026-12-25T05:24:09Z",
+  "built_at": "2026-12-25T06:23:54Z",
   "data_json_sha256": "67512d95982965f53d50d24ec86cfb39b119ec636a845dbd527c12847de396c4",
-  "inventory_sha256": "9a3fa45e0cf57ae515c3149c15a6740299f6a68a6f689347a2fefc385171602d"
+  "inventory_sha256": "6b6469f0f1a778e1c7928f740ef5d45a1409674831398abdc02e449e02d8c599"
  }
 }
