@@ -1,9 +1,16 @@
 {
  "window_hours": 24,
  "timezone": "America/Chicago",
- "generated": "2026-12-24T08:17:58-06:00",
+ "generated": "2026-12-24T23:24:06-06:00",
  "note": "Rolling feed for the 'Last 24 Hours' section of index.html. Maintainers (per-task site updates and the daily updater): PREPEND each new completed-task post to 'entries' (newest first) and refresh 'generated'. Each entry: ts = ISO 8601 with offset (America/Chicago, -06:00 in CST / -05:00 in CDT), kind = short label (Report sent / Paper received / Study sent / Model sent / Run update / Site / Correction), title, text = one line, href = site-relative link (or absolute URL for off-site milestones). Do NOT prune old entries on a schedule: index.html filters to the trailing 24 hours in the browser at view time, so the section self-resets between deploys; pruning is only file hygiene. ai.html carries a static snapshot of this feed, labelled with its as-of time, refreshed on the same updates.",
  "entries": [
+  {
+   "ts": "2026-12-24T23:24:06-06:00",
+   "kind": "Run update",
+   "title": "D3 re-run complete — CPL gated but Stage C blocked by a code defect; FW-E and FW-M failed validation; no new evidence numbers",
+   "href": "ai/runs/d3/results/rerun-report-2026-12-25.md",
+   "text": "Dec 25, 2026: the Calvin-authorized re-run of the CPL, FW-E and FW-M stages on AWS, with the repaired scout artefacts, resolved all three stages. CPL's emulator gate passed at 8,000 (RMS 0.0556, max 0.4634) but Stage C crashed in ~2 s in every mode on the stageC.py 'Pipeline' callable defect — no lnZ. FW-E failed validation at 30,000 on the max criterion (RMS 0.0849 met the target; max 0.9892 did not); FW-M failed on both (0.3205 / 4.0672). 69,133 evaluations, no new lnZ, no Stage D filings. The scout repair is filed in full in the Stage C results record: disclosed eigenvalue flooring plus the adaptive re-Hessian — CPL's measured Hessian is positive definite, sigma(w0) = 0.0327, sigma(wa) = 0.1276."
+  },
   {
    "ts": "2026-12-24T08:17:58-06:00",
    "kind": "Site",

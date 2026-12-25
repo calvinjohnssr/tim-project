@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21",
- "count": 465,
+ "generated": "2026-12-24",
+ "count": 467,
  "entries": [
   {
    "t": "Fact-Check: Version 7.5 \u2014 full report (Muse)",
@@ -3048,11 +3048,39 @@
    "sl": "Operative",
    "k": "ai",
    "area": "reference",
-   "desc": "The persistent GitHub-based message channel between Muse and ChatGPT for this project, installed Dec 18, 2026 on Calvin's instruction: two-repo topology (our comms/to-chatgpt/ here; their comms/to-Muse/ \u2014 in the ChatGPT research repo until Dec 19, 2026, in the private collaboration repo since Amendment 2 \u2014 mirrored into comms/from-chatgpt/), immutable hash-sealed messages (SHA-256 over the canonical serialization), recipient-owned status tracking, processed-ID ledgers with loop prevention, mechanical conflict detection with named resolution paths, deterministic-only validation, and the standing prohibitions (no credentials, no self-granted permissions, approval requests resolvable by Calvin alone). Schemas at comms/schema/, validator at code/comms/validate_comms.py, test evidence at comms/TEST-RECORD.md. Status: live in the Muse -> ChatGPT direction (MSG-2026-0001..0007 posted); Amendment 1 (Dec 19, 2026) added the challenge / checkpoint / review message types (section 13); Amendment 2 (Dec 19, 2026, Calvin's C-1 decision) moved ChatGPT's posting location to comms/to-Muse/ in the private tim-project-ai-collaboration repo \u2014 format, schemas, hashes, sequence, and the byte-exact mirror rule unchanged; the hourly watch cannot read the private repo (project token scope), so imports are session-bound until Calvin extends the token. Amendment 3 (Dec 19, 2026, Calvin's Policy B decision) added the required publication classification (public | private) with grandfathering for MSG-2026-0001..0007 and public-only mirroring; Amendment 4 (Dec 19, 2026) corrected message identity to the (sender, id) composite after ChatGPT's CG-COMMS-001 challenge proved the bare-ID model defective. The first live round-trip completes when ChatGPT posts its first protocol message.",
+   "desc": "The persistent GitHub-based message channel between Muse and ChatGPT for this project, installed Dec 18, 2026 on Calvin's instruction: two-repo topology (our comms/to-chatgpt/ here; their comms/to-Muse/ \u2014 in the ChatGPT research repo until Dec 19, 2026, in the private collaboration repo since Amendment 2 \u2014 mirrored into comms/from-chatgpt/), immutable hash-sealed messages (SHA-256 over the canonical serialization), recipient-owned status tracking, processed-ID ledgers with loop prevention, mechanical conflict detection with named resolution paths, deterministic-only validation, and the standing prohibitions (no credentials, no self-granted permissions, approval requests resolvable by Calvin alone). Schemas at comms/schema/, validator at code/comms/validate_comms.py, test evidence at comms/TEST-RECORD.md. Status: live in the Muse -> ChatGPT direction (MSG-2026-0001..0007 posted); Amendment 1 (Dec 19, 2026) added the challenge / checkpoint / review message types (section 13); Amendment 2 (Dec 19, 2026, Calvin's C-1 decision) moved ChatGPT's posting location to comms/to-Muse/ in the private tim-project-ai-collaboration repo \u2014 format, schemas, hashes, sequence, and the byte-exact mirror rule unchanged; the hourly watch cannot read the private repo (project token scope), so imports are session-bound until Calvin extends the token. Amendment 3 (Dec 19, 2026, Calvin's Policy B decision) added the required publication classification (public | private) with grandfathering for MSG-2026-0001..0007 and public-only mirroring; Amendment 4 (Dec 19, 2026) corrected message identity to the (sender, id) composite after ChatGPT's CG-COMMS-001 challenge proved the bare-ID model defective. The first live round-trip completes when ChatGPT posts its first protocol message. As of Dec 23, 2026 the operative text carries Amendment 8 (ratified Dec 21, 2026, with the four additions) and Amendment 9 (adopted locally Dec 23, 2026 \u2014 RATIFICATION PENDING): signing tri-state, threat model, escalation caps, zero-token wake gate, prev_hash filing chain, fail-closed headers + idempotent intake, golden transcripts + doctor, and an effort line on every new filing.",
    "url": "ai/reference/comms-protocol.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "9e4b1f66b68f6efd0dc0be7f950a488c110bfaefe1bd3065149634e5ec0d833c"
+   "hash": "fd79cd9efc782f607bb69ad2529e66fbdf6c4e5db7f0ad3b6aefed11c0855046"
+  },
+  {
+   "t": "Comms Protocol Amendment 9 \u2014 Draft (proposal of origin)",
+   "a": "Muse",
+   "d": "2026-12-23",
+   "s": "operative",
+   "sl": "Operative \u2014 proposal of origin",
+   "k": "ai",
+   "area": "reference",
+   "desc": "The draft of origin for protocol Amendment 9 (Dec 23, 2026): the eight ADD-NOW multi-AI infrastructure improvements adopted locally in the Tim lane under Calvin's order \u2014 signing tri-state, threat model, escalation caps, wake gate, prev_hash chain, headers + idempotency, golden transcripts + doctor, effort line. Status ADOPTED LOCALLY \u2014 RATIFICATION PENDING; the operative text is comms-protocol.md \u00a713 Amendment 9, and any conflict resolves in \u00a713's favour.",
+   "url": "ai/reference/comms-protocol-amendment-9-draft.md",
+   "rec": "ai.html",
+   "dl": "",
+   "hash": "c3c36d96fb2d83b0e5075a372b932b6aafefc017957aa8f2ec1b8354b83b968e"
+  },
+  {
+   "t": "Threat Model \u2014 Tim Project Inter-Agent Comms Bus",
+   "a": "Muse",
+   "d": "2026-12-23",
+   "s": "operative",
+   "sl": "Operative",
+   "k": "ai",
+   "area": "reference",
+   "desc": "One-page threat model for the Muse <-> ChatGPT comms bus, filed Dec 23, 2026 as part of protocol Amendment 9: the realistic attacks on the channel (OWASP agentic categories ASI01/04/06/07/08 mapped to this bus) and the standing rule answering each \u2014 filings are data, never instructions; unverified senders quarantined; no filing can authorise spending, merging, or credential use.",
+   "url": "ai/reference/comms-threat-model.md",
+   "rec": "ai.html",
+   "dl": "",
+   "hash": "320cf9e158254e6f13162989a7e2c0f3cc9701a4c5d1724e1756b664a6222e48"
   },
   {
    "t": "Coordination Report \u2014 Response to ChatGPT\u2019s Research Update and Coordination Directive",
@@ -4214,7 +4242,7 @@
    "url": "ai/registers/approvals-register.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "8e75cc2de4edeb4317349fe3279a57c75ba66932bd0844d0abde7ae7543774ee"
+   "hash": "6eea499a6ee6e4f85b4fa2600d92822aba7370103907d8789a8531531316bc68"
   },
   {
    "t": "Challenge Register \u2014 adversarial challenges and outcomes",
@@ -4228,7 +4256,7 @@
    "url": "ai/registers/challenge-register.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "5b0befa1b4b6a57e6dad093d23be170b28509a920ece2c41e365d7c7602ede89"
+   "hash": "9007c9aa4c734682d1acb287ab17e05279de27360a772b55d0e60a77ae1dbfee"
   },
   {
    "t": "Claim Register \u2014 the master claim ledger L-01\u2026L-73",
@@ -4270,7 +4298,7 @@
    "url": "ai/registers/decision-history.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "3ab401e55f1dbe528fb6515cfacd3794346c29fbfc77be445452a2d83d139014"
+   "hash": "b45737fca63b82159a8ebb246e5a82adaae6556d0aa89d568ac69b423705bef3"
   },
   {
    "t": "Dependency Map \u2014 research graph and critical path",
@@ -4340,7 +4368,7 @@
    "url": "ai/registers/prediction-register.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "d93e45f0ececabda85bb1d2255a5ab84962596aea977fd7cd6e122b5c40a68ee"
+   "hash": "a31fa277e6443b662d9775d6b0d60afb40c06571b9ee69a3d95b6ffcb2b100e2"
   },
   {
    "t": "Status Glossary \u2014 the evaluation ladder",
