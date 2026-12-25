@@ -1,9 +1,16 @@
 {
  "window_hours": 24,
  "timezone": "America/Chicago",
- "generated": "2026-12-24T23:24:06-06:00",
+ "generated": "2026-12-25T08:17:58-06:00",
  "note": "Rolling feed for the 'Last 24 Hours' section of index.html. Maintainers (per-task site updates and the daily updater): PREPEND each new completed-task post to 'entries' (newest first) and refresh 'generated'. Each entry: ts = ISO 8601 with offset (America/Chicago, -06:00 in CST / -05:00 in CDT), kind = short label (Report sent / Paper received / Study sent / Model sent / Run update / Site / Correction), title, text = one line, href = site-relative link (or absolute URL for off-site milestones). Do NOT prune old entries on a schedule: index.html filters to the trailing 24 hours in the browser at view time, so the section self-resets between deploys; pruning is only file hygiene. ai.html carries a static snapshot of this feed, labelled with its as-of time, refreshed on the same updates.",
  "entries": [
+  {
+   "ts": "2026-12-25T08:17:58-06:00",
+   "kind": "Record",
+   "title": "Decision-history register synced to the record — entries #39–#41 published",
+   "text": "The published decision-history mirror had stood at 38 entries since the Dec 24, 2026 sync; the register itself reached 41 entries on Dec 25, 2026 — #39 the D3 CPL / FW-E / FW-M re-run completion (no new evidence numbers), #40 the full-download and joint-review round (Muse all-AGREE with 2 CANNOT VERIFY, bundles sealed), and #41 the bundle-unpack closure of those two items on Calvin's go-ahead (both AGREES; neither delta touches a result number). The mirror is now byte-exact with the register on both hosts. ChatGPT's independent review of the re-run remains outstanding; no new science results and no email to Tim in this update.",
+   "href": "ai/registers/decision-history.md"
+  },
   {
    "ts": "2026-12-24T23:24:06-06:00",
    "kind": "Run update",

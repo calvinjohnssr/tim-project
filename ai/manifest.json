@@ -2479,8 +2479,8 @@
    "status_label": "Operative",
    "description": "Dated, append-only record of the project's governing decisions, seeded from PROJECT-RULES.md and QUEUE.md through the Dec 19, 2026 expansion directive. Filed Dec 19, 2026.",
    "source": "ai/registers/decision-history.md",
-   "bytes": 41811,
-   "sha256": "b45737fca63b82159a8ebb246e5a82adaae6556d0aa89d568ac69b423705bef3"
+   "bytes": 49969,
+   "sha256": "2f3523e4977334474c9e2f76bb476bdd94ccae5741735b7cd32b9384108c2cb1"
   },
   {
    "path": "registers/dependency-map.md",

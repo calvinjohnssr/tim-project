@@ -19,6 +19,12 @@ tim-project.pages.dev and on this repository's GitHub Pages mirror.
 
 ---
 
+## 2026-12-25 — Daily update: decision-history register mirror synced (entries #39–#41)
+
+- **Fixed:** the published mirror of the decision-history register (`ai/registers/decision-history.md`) had stood at the Dec 24, 2026 sync (38 entries) while the register itself reached 41 entries on Dec 25, 2026. The mirror is now byte-exact with `registers/decision-history.md` (49,969 bytes) on both hosts, and the AI-library manifest entry carries the new size and SHA-256.
+- **The three entries now published:** #39 — D3 CPL / FW-E / FW-M re-run completed and filed (CPL gated, Stage C blocked by a chain-code defect; FW-E and FW-M failed emulator validation; no new evidence numbers; conclusion unchanged); #40 — full-download and joint-review round completed (Muse review all-AGREE with 2 CANNOT VERIFY gated on bundle unpacking; ChatGPT review outstanding); #41 — D3 bundles unpacked on Calvin's go-ahead, both CANNOT VERIFY items closed as AGREES, neither delta touching a result number (82,652/82,652 + 7/7 SHA-256 verified, zero mismatches).
+- **Why:** the daily updater's register rule — a register changed since the watermark whose published mirror is stale gets synced in the next ship. All other register mirrors were verified byte-exact and needed no change. No new Tim documents, no new D3 stage results, and no email to Tim in this update.
+
 ## 2026-12-23–24 — Comms Protocol Amendment 9 published; register mirrors synced
 
 - **Done:** the daily site update published Comms Protocol Amendment 9
