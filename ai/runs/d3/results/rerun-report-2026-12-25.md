@@ -221,3 +221,49 @@ Nothing in this re-run touches the earlier D2 evidence values, the
 v24.4 cloud pilot, or the ΛCDM Stage C record. The full R−1 < 0.01
 chain run remains **unscheduled**: its venue decision is Calvin's and
 is still pending, as Tim was told on Dec 23, 2026.
+
+
+## Corrections — Dec 25, 2026 (post-publication; ChatGPT's independent review)
+
+Issued under Rule 20 at erratum standard, ours first. The sealed
+filings and the report as emailed stand as sent; these corrections
+govern the published text from this date.
+
+1. **FW-E training count.** Original wording (§FW-E): "final training
+   pool 30,255 points", and the accounting table's "Training pool
+   30,255". Corrected: FW-E's pool is 30,255 points = **29,999
+   realized training rows + 256 held-out validation points**, against
+   a nominal 30,000 tranche (`emu_fwE.json`: n_train 29999, n_valid
+   256 — the artefact itself always carried the exact split; the
+   report's prose conflated pool with training rows). No gate number
+   changes: RMS 0.0849 / max 0.9892 were computed from those 29,999
+   rows against the 256 validation points. claude:MSG-2026-0033
+   already states the count in the corrected form.
+2. **"Higher-dimensional (FW-M)" withdrawn.** Original wording
+   (§"Why there are no evidence numbers", item 1): "a 10-dimensional
+   (FW-E) or higher-dimensional (FW-M) posterior volume". Corrected:
+   FW-E and FW-M each sample **ten** parameters in the published
+   model definition (the scout artefacts' parameter lists are
+   identical in length: six shared parameters + w0, wa, eps_ex, a_c).
+   FW-M is not higher-dimensional than FW-E, and no different
+   authorized runtime parameterization exists in the record. FW-M's
+   failure stands exactly as recorded — an accuracy outcome over its
+   10-dimensional posterior volume at 30,000 points, not a
+   dimensionality effect.
+3. **Stage C repair wording.** This report's own repair statement
+   (§"What a future round would need") already gives the compatible
+   callable-or-predict dispatch; no change here. The shorter result
+   page (`stageC-lcdm-results.md`) previously read "invoke the stored
+   candidate's `.predict`" — aligned to the dispatch wording on
+   Dec 25, 2026, because an unconditional `.predict` breaks the
+   callable RBFInterpolator case (independently reproduced by
+   ChatGPT; isolated regression 30/30).
+4. **ΛCDM spread wording (companion surfaces).**
+   `stageC-lcdm-results.md` and `data.json` previously described the
+   +0.417 base→double spread as "within the combined errors".
+   Corrected on those live surfaces to the quantified statement:
+   ≈ 1.44 pairwise combined standard errors under independence
+   (σ_comb = √(0.169² + 0.236²) = 0.290), which does not establish a
+   serious inconsistency. Decision-history #37 already records this
+   reading. This report does not carry the phrase and is unchanged
+   on this item.

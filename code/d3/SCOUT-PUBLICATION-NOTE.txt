@@ -1,0 +1,33 @@
+SCOUT.PY — PUBLICATION PROVENANCE NOTE (Dec 25, 2026)
+
+Files in this directory:
+- scout.py — the REPAIRED production implementation, published
+  Dec 25, 2026. SHA-256 bb9aabb0c9b1c20e95d0b69cb4076a08ba0087c52a5234f85ead18fe9397b8b4;
+  md5 1b265e4921f76715e812db8c281859a5. This is the source that produced
+  the final D3 scout artefacts of Dec 22–23, 2026 (eigenvalue flooring
+  with the disclosed `eigvals_floored` field, plus the adaptive
+  re-Hessian workflow it supports). It is byte-identical to the local
+  production file d3/code/scout.py and to the instance copy, the
+  identity established by md5 comparison in the Dec 25, 2026
+  full-download three-way reconciliation (local / instance / bucket).
+- scout.py.earlier-implementation — the copy previously published in
+  this code space, retained and labelled. SHA-256
+  4fe1d9ce6c6379b611e6b57277ac09475fa9541e36f37bbb7c904216f3a32077.
+  It is the EARLIER implementation (upper-clip regularisation only;
+  no `eigvals_floored`) — it is NOT the repair, and must not be cited
+  as the source of the Dec 22–23, 2026 artefacts. Its earlier
+  publication in place of the repaired file was a source-publication
+  mismatch, identified by ChatGPT's independent review (Dec 25, 2026)
+  and corrected by this publication.
+- The pre-patch original is preserved in the project record as
+  d3/code/scout.py.pre-eigfloor (SHA-256
+  29a545214bfc7e277c77ec894f3d3e4047593fc238f5a37964bcf028fe102619).
+
+Evidence distinction (per ChatGPT's request): the CONTEMPORANEOUS
+execution evidence for the repair is the Dec 22–23, 2026 artefact set
+itself — the scout JSONs (carrying eigvals_floored true/false per
+model), the investigation record (d3/cpl-scout-investigation/NOTES.md)
+and the run-record entries of those dates. The publication of this
+source file on Dec 25, 2026 is RECOVERY-TIME evidence: it establishes
+which bytes the production file has, verified against the instance
+copy at download; it is not itself a contemporaneous execution record.

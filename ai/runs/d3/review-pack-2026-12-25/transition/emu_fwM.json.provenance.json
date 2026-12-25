@@ -1,0 +1,64 @@
+{
+ "kind": "legacy-provenance-sidecar",
+ "sidecar_version": 1,
+ "transition": "aws-rerun-2026-12-25",
+ "original": {
+  "path": "d3/results/emu_fwM.json",
+  "sha256": "812d637e4aa23fea210561780aada366759535be97e02bc0b4eee962277ab839",
+  "bytes": 661,
+  "model_id": "fwm",
+  "artifact_kind": "emulator_gate"
+ },
+ "verified_provenance": {
+  "producer": {
+   "value": "d3/code/train_emu.py",
+   "basis": "the producing script, named in the re-run chain log and run record (AWS instance tim-project-d3, Dec 23–25, 2026); the instance's code tree is byte-identical to this tree for the producing files (md5 verified identical at transition, local tree vs instance: theory_routes.py c02e57b16ba1883c503d3f9ec62f88de, train_emu.py a3d08c886fe5f4cb145223329a0eaea9, gen_focused.py 7e75cf25f7779391b644a23484c43abb, scout.py 1b265e4921f76715e812db8c281859a5, stageC.py 6699e672a6cb0426096da9c9437aec80)"
+  },
+  "model_revision": {
+   "value": "147e04c6b7191e780e032067a40ed663afe67cbce4f595a37fdc191876d647fc",
+   "basis": "computed at transition by artifact_envelope.compute_model_revision from theory_routes' structures (the model definition the re-run executed; theory_routes.py byte-identical local vs instance, md5 above)"
+  },
+  "configuration_sha256": {
+   "value": "70aab2bbda5eddc6eed07bd972f4e4379d4dff3cdc601b15ccbc9fca213b0942",
+   "basis": "canonical hash of the configuration the payload itself records (gate targets 0.1/0.5, candidate set, n_pca rule)"
+  },
+  "input_manifest_sha256": {
+   "value": "7cca42ac8d9a9ee503fc56ebd80cb8a5e125ed44b6eff5149a9ce377cda3444c",
+   "basis": "transition input manifest at d3/runs/rerun-transition-2026-12-25/emu_fwM-input-manifest.json — the producers' selection scan replicated read-only on the instance (the pools live there) and asserted against the payload's counts; the manifest's canonical hash recomputed identically on this tree"
+  },
+  "acceptance_spec_sha256": {
+   "value": "56513fdcf6c0d2f7ee5419ee640773be2da47746daf7c9f606e29f692806e1ee",
+   "basis": "SHA-256 of d3/specs/emulator_gate-acceptance-v1.json, the versioned filing of the gate definition the payload asserts"
+  },
+  "started_at_utc": {
+   "value": "2026-12-25T05:01:21Z",
+   "basis": "chain.log timestamp on the instance for the final (artefact-producing) training run of this model"
+  },
+  "completed_at_utc": {
+   "value": "2026-12-25T05:02:59Z",
+   "basis": "the artefact file's mtime on the instance (UTC), corroborated by the chain log's gate line at the same second"
+  },
+  "gate_outcome": {
+   "passed": false,
+   "best": "nystroem",
+   "rms": 0.32048381992386976,
+   "maxabs": 4.067218198205865,
+   "n_train": 30000,
+   "n_valid": 256
+  }
+ },
+ "unresolved": [
+  {
+   "field": "run_id",
+   "reason": "no run identity was minted at production time; the re-run is identified in the record by its chain-log timestamps and the run record, not by a run identifier; a run_id minted now would be a fabrication"
+  },
+  {
+   "field": "environment_manifest_sha256",
+   "reason": "no environment manifest was written at production time; the instance environment was rebuilt bit-for-bit from this project's environment record at the Dec 22, 2026 migration (run record), but no manifest of the running process was produced, and none is reconstructed after the fact"
+  },
+  {
+   "field": "source_identity",
+   "reason": "the envelope-schema source identity of the code as run was not captured at production time. The producing files survive unedited on the instance and are byte-identical to this tree (md5 values in the producer basis above), but no source manifest was built by the run itself; not backfilled"
+  }
+ ]
+}

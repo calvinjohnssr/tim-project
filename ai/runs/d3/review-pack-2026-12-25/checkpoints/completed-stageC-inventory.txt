@@ -1,0 +1,10 @@
+COMPLETED STAGE C (ΛCDM) CHECKPOINT ARCHIVE — INVENTORY
+GENERATED Dec 25, 2026 for this review pack. The three dynesty .save binaries
+(~537 MB each) are NOT copied into this compact pack; they remain, bytes preserved,
+at d3/checkpoints/completed-stageC-lcdm-2026-12-21/ in the project record, with
+byte-identical mirrors in the S3 bucket download (d3/aws-archive/bucket/checkpoints/).
+SHA-256 below lets any holder of those trees verify identity against this pack.
+
+aa58fc0dba7fa8188288b688303bc9307a78520ec99b1fa273d3eb42f6a7e6e3  539224533  stageC_lcdm_base.save
+af1529b43c9dfe66442dc52a5020de96f0b6a6ef5f60b7967eb9ed45badb00ad  536700315  stageC_lcdm_double.save
+885aa67ea57be2b2c8beef90871846e5a356e199f67b9e5d719980b0ced4ae6e  536718941  stageC_lcdm_half.save

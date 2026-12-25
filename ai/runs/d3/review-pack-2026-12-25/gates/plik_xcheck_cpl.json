@@ -1,0 +1,21 @@
+{
+ "model": "cpl",
+ "theta_map": [
+  0.02235754,
+  0.12019464,
+  67.527171,
+  3.04572921,
+  0.96465816,
+  0.05543764,
+  -0.9078154,
+  -0.31569403
+ ],
+ "logL_fullplik_at_ref_nuisance": -1436.550914750644,
+ "fullplik_blocks": {
+  "planck_2018_highl_plik.TTTEEE": -1226.609749402381,
+  "planck_2018_lowl.TT": -11.812039432864196,
+  "planck_2018_lowl.EE": -198.12912591539887
+ },
+ "logL_pliklite_stack": -500.6764631013847,
+ "offset_fullplik_minus_lite": -935.8744516492594
+}

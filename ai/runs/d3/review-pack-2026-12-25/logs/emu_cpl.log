@@ -1,0 +1,1274 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 240, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 89, in main
+    tr, va = load_set(model)
+             ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 55, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_cpl/sample.npy'
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+[emu:cpl] load_set: 4000 train + 256 valid from point files (0 not in manifest, 0 sample mismatches skipped)
+[emu:cpl] train 4000 valid 256
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86234e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[emu:cpl] PCA comps 10 (truncation RMS 0.0168)
+[emu:cpl] mlp: RMS 0.2135 mean +0.0008 max 1.3937
+[emu:cpl] rbf_local: RMS 0.0786 mean +0.0157 max 0.8406
+[emu:cpl] nystroem: RMS 0.0790 mean +0.0161 max 0.6155
+[emu:cpl] BEST rbf_local RMS 0.0786 gate FAIL
+[emu:cpl] WARNING: envelope production failed (No module named 'atomic_write'); writing the BARE artefact — the reducer will judge it UNVERIFIED (S-8), never CURRENT
+[emu:cpl] wrote results/emu_cpl.json
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+[emu:cpl] load_set: 8000 train + 256 valid from point files (0 not in manifest, 0 sample mismatches skipped)
+[emu:cpl] train 8000 valid 256
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86234e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[emu:cpl] PCA comps 10 (truncation RMS 0.0167)
+[emu:cpl] mlp: RMS 0.1431 mean +0.0144 max 1.0053
+[emu:cpl] rbf_local: RMS 0.0584 mean +0.0095 max 0.4955
+[emu:cpl] nystroem: RMS 0.0556 mean +0.0104 max 0.4634
+[emu:cpl] BEST nystroem RMS 0.0556 gate PASS
+[emu:cpl] WARNING: envelope production failed (No module named 'atomic_write'); writing the BARE artefact — the reducer will judge it UNVERIFIED (S-8), never CURRENT
+[emu:cpl] wrote results/emu_cpl.json

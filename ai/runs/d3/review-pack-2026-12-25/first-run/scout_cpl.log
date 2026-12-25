@@ -1,0 +1,722 @@
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86206e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[exception handler] ---------------------------------------
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 149, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 116, in main
+    fp = neglogl(xmap + ei); fm = neglogl(xmap - ei)
+                 ^^^^
+UnboundLocalError: cannot access local variable 'xmap' where it is not associated with a value
+-------------------------------------------------------------
+
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86206e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[tools] *ERROR* Could not get config folder None. Reason: "'HOME'"
+[exception handler] ---------------------------------------
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 149, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 116, in main
+    fp = neglogl(xmap + ei); fm = neglogl(xmap - ei)
+                 ^^^^
+UnboundLocalError: cannot access local variable 'xmap' where it is not associated with a value
+-------------------------------------------------------------
+
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86206e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[tools] *ERROR* Could not get config folder None. Reason: "'HOME'"
+[exception handler] ---------------------------------------
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 149, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 116, in main
+    fp = neglogl(xmap + ei); fm = neglogl(xmap - ei)
+                 ^^^^
+UnboundLocalError: cannot access local variable 'xmap' where it is not associated with a value
+-------------------------------------------------------------
+
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86206e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[tools] *ERROR* Could not get config folder None. Reason: "'HOME'"
+[exception handler] ---------------------------------------
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 149, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 116, in main
+    fp = neglogl(xmap + ei); fm = neglogl(xmap - ei)
+                 ^^^^
+UnboundLocalError: cannot access local variable 'xmap' where it is not associated with a value
+-------------------------------------------------------------
+
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86206e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[tools] *ERROR* Could not get config folder None. Reason: "'HOME'"
+[exception handler] ---------------------------------------
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 149, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 116, in main
+    fp = neglogl(xmap + ei); fm = neglogl(xmap - ei)
+                 ^^^^
+UnboundLocalError: cannot access local variable 'xmap' where it is not associated with a value
+-------------------------------------------------------------
+
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86206e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[tools] *ERROR* Could not get config folder None. Reason: "'HOME'"
+[exception handler] ---------------------------------------
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 149, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 116, in main
+    fp = neglogl(xmap + ei); fm = neglogl(xmap - ei)
+                 ^^^^
+UnboundLocalError: cannot access local variable 'xmap' where it is not associated with a value
+-------------------------------------------------------------
+
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86297e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[scout:cpl] eval 1 logL=-502.311
+[scout:cpl] eval 2 logL=-504.900
+[scout:cpl] eval 3 logL=-567.586
+[scout:cpl] eval 4 logL=-574.561
+[scout:cpl] eval 5 logL=-714.015
+[scout:cpl] eval 6 logL=-507.162
+[scout:cpl] eval 7 logL=-645.140
+[scout:cpl] eval 8 logL=-7878.354
+[scout:cpl] eval 9 logL=-6297.267
+[scout:cpl] eval 10 logL=-2368.748
+[scout:cpl] eval 11 logL=-2156.910
+[scout:cpl] eval 12 logL=-2555.118
+[scout:cpl] eval 13 logL=-1533.777
+[scout:cpl] eval 14 logL=-7246.318
+[scout:cpl] eval 15 logL=-1454.921
+[scout:cpl] eval 16 logL=-1627.781
+[scout:cpl] eval 17 logL=-1052.192
+[scout:cpl] eval 18 logL=-2937.020
+[scout:cpl] eval 19 logL=-1021.634
+[scout:cpl] eval 20 logL=-1127.960
+[scout:cpl] eval 21 logL=-783.616
+[scout:cpl] eval 22 logL=-1563.398
+[scout:cpl] eval 23 logL=-769.769
+[scout:cpl] eval 24 logL=-857.787
+[scout:cpl] eval 25 logL=-639.333
+[scout:cpl] eval 26 logL=-1015.102
+[scout:cpl] eval 27 logL=-631.752
+[scout:cpl] eval 28 logL=-769.645
+[scout:cpl] eval 29 logL=-593.670
+[scout:cpl] eval 30 logL=-755.403
+[scout:cpl] eval 31 logL=-561.276
+[scout:cpl] eval 32 logL=-699.626
+[scout:cpl] eval 33 logL=-565.125
+[scout:cpl] eval 34 logL=-755.751
+[scout:cpl] eval 35 logL=-560.650
+[scout:cpl] eval 36 logL=-617.230
+[scout:cpl] eval 37 logL=-541.787
+[scout:cpl] eval 38 logL=-605.792
+[scout:cpl] eval 39 logL=-532.080
+[scout:cpl] eval 40 logL=-615.221
+[scout:cpl] eval 41 logL=-529.148
+[scout:cpl] eval 42 logL=-591.159
+[scout:cpl] eval 43 logL=-530.400
+[scout:cpl] eval 44 logL=-609.187
+[scout:cpl] eval 45 logL=-525.790
+[scout:cpl] eval 46 logL=-605.552
+[scout:cpl] eval 47 logL=-527.973
+[scout:cpl] eval 48 logL=-548.659
+[scout:cpl] eval 49 logL=-519.406
+[scout:cpl] eval 50 logL=-547.712
+[scout:cpl] eval 51 logL=-514.225
+[scout:cpl] eval 52 logL=-546.602
+[scout:cpl] eval 53 logL=-513.996
+[scout:cpl] eval 54 logL=-542.900
+[scout:cpl] eval 55 logL=-513.295
+[scout:cpl] eval 56 logL=-546.541
+[scout:cpl] eval 57 logL=-513.049
+[scout:cpl] eval 58 logL=-548.971
+[scout:cpl] eval 59 logL=-510.962
+[scout:cpl] eval 60 logL=-520.122
+[scout:cpl] eval 61 logL=-509.702
+[scout:cpl] eval 62 logL=-521.205
+[scout:cpl] eval 63 logL=-506.810
+[scout:cpl] eval 64 logL=-521.268
+[scout:cpl] eval 65 logL=-506.814
+[scout:cpl] eval 66 logL=-519.003
+[scout:cpl] eval 67 logL=-506.549
+[scout:cpl] eval 68 logL=-520.901
+[scout:cpl] eval 69 logL=-506.430
+[scout:cpl] eval 70 logL=-523.844
+[scout:cpl] eval 71 logL=-504.801
+[scout:cpl] eval 72 logL=-508.318
+[scout:cpl] eval 73 logL=-504.467
+[scout:cpl] eval 74 logL=-507.444
+[scout:cpl] eval 75 logL=-503.974
+[scout:cpl] eval 76 logL=-512.008
+[scout:cpl] eval 77 logL=-503.467
+[scout:cpl] eval 78 logL=-508.932
+[scout:cpl] eval 79 logL=-503.675
+[scout:cpl] eval 80 logL=-507.156
+[scout:cpl] eval 81 logL=-503.680
+[scout:cpl] eval 82 logL=-510.864
+[scout:cpl] eval 83 logL=-503.380
+[scout:cpl] eval 84 logL=-506.617
+[scout:cpl] eval 85 logL=-502.834
+[scout:cpl] eval 86 logL=-505.547
+[scout:cpl] eval 87 logL=-502.871
+[scout:cpl] eval 88 logL=-504.815
+[scout:cpl] eval 89 logL=-502.725
+[scout:cpl] eval 90 logL=-503.499
+[scout:cpl] eval 91 logL=-503.741
+[scout:cpl] eval 92 logL=-502.279
+[scout:cpl] eval 93 logL=-505.970
+[scout:cpl] eval 94 logL=-502.132
+[scout:cpl] eval 95 logL=-503.607
+[scout:cpl] eval 96 logL=-502.249
+[scout:cpl] eval 97 logL=-505.058
+[scout:cpl] eval 98 logL=-502.117
+[scout:cpl] eval 99 logL=-505.539
+[scout:cpl] eval 100 logL=-502.029
+[scout:cpl] eval 101 logL=-502.152
+[scout:cpl] eval 102 logL=-501.911
+[scout:cpl] eval 103 logL=-502.638
+[scout:cpl] eval 104 logL=-502.519
+[scout:cpl] eval 105 logL=-501.669
+[scout:cpl] eval 106 logL=-502.830
+[scout:cpl] eval 107 logL=-501.524
+[scout:cpl] eval 108 logL=-501.801
+[scout:cpl] eval 109 logL=-504.170
+[scout:cpl] eval 110 logL=-501.374
+[scout:cpl] eval 111 logL=-501.217
+[scout:cpl] eval 112 logL=-501.569
+[scout:cpl] eval 113 logL=-502.352
+[scout:cpl] eval 114 logL=-501.347
+[scout:cpl] eval 115 logL=-502.146
+[scout:cpl] eval 116 logL=-501.399
+[scout:cpl] eval 117 logL=-502.320
+[scout:cpl] eval 118 logL=-501.338
+[scout:cpl] eval 119 logL=-502.684
+[scout:cpl] eval 120 logL=-501.278
+[scout:cpl] eval 121 logL=-502.578
+[scout:cpl] eval 122 logL=-501.202
+[scout:cpl] eval 123 logL=-501.616
+[scout:cpl] eval 124 logL=-501.165
+[scout:cpl] eval 125 logL=-502.278
+[scout:cpl] eval 126 logL=-501.032
+[scout:cpl] eval 127 logL=-501.389
+[scout:cpl] eval 128 logL=-501.096
+[scout:cpl] eval 129 logL=-501.543
+[scout:cpl] eval 130 logL=-501.038
+[scout:cpl] eval 131 logL=-501.049
+[scout:cpl] eval 132 logL=-501.483
+[scout:cpl] eval 133 logL=-501.008
+[scout:cpl] eval 134 logL=-501.380
+[scout:cpl] eval 135 logL=-500.984
+[scout:cpl] eval 136 logL=-501.055
+[scout:cpl] eval 137 logL=-501.608
+[scout:cpl] eval 138 logL=-500.891
+[scout:cpl] eval 139 logL=-501.095
+[scout:cpl] eval 140 logL=-501.550
+[scout:cpl] eval 141 logL=-500.866
+[scout:cpl] eval 142 logL=-501.149
+[scout:cpl] eval 143 logL=-500.928
+[scout:cpl] eval 144 logL=-500.942
+[scout:cpl] eval 145 logL=-501.482
+[scout:cpl] eval 146 logL=-500.845
+[scout:cpl] eval 147 logL=-501.124
+[scout:cpl] eval 148 logL=-500.861
+[scout:cpl] eval 149 logL=-501.085
+[scout:cpl] eval 150 logL=-500.890
+[scout:cpl] eval 151 logL=-500.996
+[scout:cpl] eval 152 logL=-500.886
+[scout:cpl] eval 153 logL=-500.832
+[scout:cpl] eval 154 logL=-500.900
+[scout:cpl] eval 155 logL=-501.045
+[scout:cpl] eval 156 logL=-500.831
+[scout:cpl] eval 157 logL=-500.924
+[scout:cpl] eval 158 logL=-500.813
+[scout:cpl] eval 159 logL=-501.189
+[scout:cpl] eval 160 logL=-500.758
+[scout:cpl] eval 161 logL=-500.925
+[scout:cpl] eval 162 logL=-500.755
+[scout:cpl] eval 163 logL=-500.958
+[scout:cpl] eval 164 logL=-500.785
+[scout:cpl] eval 165 logL=-500.886
+[scout:cpl] eval 166 logL=-500.784
+[scout:cpl] eval 167 logL=-500.758
+[scout:cpl] eval 168 logL=-500.964
+[scout:cpl] eval 169 logL=-500.768
+[scout:cpl] eval 170 logL=-501.064
+[scout:cpl] eval 171 logL=-500.719
+[scout:cpl] eval 172 logL=-500.751
+[scout:cpl] eval 173 logL=-500.851
+[scout:cpl] eval 174 logL=-500.740
+[scout:cpl] eval 175 logL=-500.796
+[scout:cpl] eval 176 logL=-500.743
+[scout:cpl] eval 177 logL=-500.813
+[scout:cpl] eval 178 logL=-500.695
+[scout:cpl] eval 179 logL=-500.784
+[scout:cpl] eval 180 logL=-500.686
+[scout:cpl] eval 181 logL=-500.854
+[scout:cpl] eval 182 logL=-500.688
+[scout:cpl] eval 183 logL=-500.805
+[scout:cpl] eval 184 logL=-500.741
+[scout:cpl] eval 185 logL=-500.758
+[scout:cpl] eval 186 logL=-500.748
+[scout:cpl] eval 187 logL=-500.808
+[scout:cpl] eval 188 logL=-500.722
+[scout:cpl] eval 189 logL=-500.729
+[scout:cpl] eval 190 logL=-500.761
+[scout:cpl] eval 191 logL=-500.705
+[scout:cpl] eval 192 logL=-500.694
+[scout:cpl] eval 193 logL=-500.730
+[scout:cpl] eval 194 logL=-500.670
+[scout:cpl] eval 195 logL=-500.744
+[scout:cpl] eval 196 logL=-500.711
+[scout:cpl] eval 197 logL=-500.711
+[scout:cpl] eval 198 logL=-500.792
+[scout:cpl] eval 199 logL=-500.716
+[scout:cpl] eval 200 logL=-500.755
+[scout:cpl] eval 201 logL=-500.673
+[scout:cpl] eval 202 logL=-500.717
+[scout:cpl] eval 203 logL=-500.704
+[scout:cpl] eval 204 logL=-500.738
+[scout:cpl] eval 205 logL=-500.669
+[scout:cpl] eval 206 logL=-500.675
+[scout:cpl] eval 207 logL=-500.701
+[scout:cpl] eval 208 logL=-500.690
+[scout:cpl] eval 209 logL=-500.773
+[scout:cpl] eval 210 logL=-500.665
+[scout:cpl] eval 211 logL=-500.754
+[scout:cpl] eval 212 logL=-500.716
+[scout:cpl] eval 213 logL=-500.703
+[scout:cpl] eval 214 logL=-500.705
+[scout:cpl] eval 215 logL=-500.704
+[scout:cpl] eval 216 logL=-500.713
+[scout:cpl] eval 217 logL=-500.679
+[scout:cpl] eval 218 logL=-500.721
+[scout:cpl] eval 219 logL=-500.650
+[scout:cpl] eval 220 logL=-500.689
+[scout:cpl] eval 221 logL=-500.696
+[scout:cpl] eval 222 logL=-500.668
+[scout:cpl] eval 223 logL=-500.746
+[scout:cpl] eval 224 logL=-500.661
+[scout:cpl] eval 225 logL=-500.698
+[scout:cpl] eval 226 logL=-500.704
+[scout:cpl] eval 227 logL=-500.658
+[scout:cpl] eval 228 logL=-500.699
+[scout:cpl] eval 229 logL=-500.696
+[scout:cpl] eval 230 logL=-500.662
+[scout:cpl] eval 231 logL=-500.713
+[scout:cpl] eval 232 logL=-500.712
+[scout:cpl] eval 233 logL=-500.691
+[scout:cpl] eval 234 logL=-500.699
+[scout:cpl] eval 235 logL=-500.698
+[scout:cpl] eval 236 logL=-500.663
+[scout:cpl] eval 237 logL=-500.665
+[scout:cpl] eval 238 logL=-500.659
+[scout:cpl] eval 239 logL=-500.722
+[scout:cpl] eval 240 logL=-500.728
+[scout:cpl] eval 241 logL=-500.662
+[scout:cpl] eval 242 logL=-500.721
+[scout:cpl] eval 243 logL=-500.705
+[scout:cpl] eval 244 logL=-500.708
+[scout:cpl] eval 245 logL=-500.698
+[scout:cpl] eval 246 logL=-500.692
+[scout:cpl] eval 247 logL=-500.673
+[scout:cpl] eval 248 logL=-500.689
+[scout:cpl] eval 249 logL=-500.648
+[scout:cpl] eval 250 logL=-500.687
+[scout:cpl] eval 251 logL=-500.704
+[scout:cpl] eval 252 logL=-500.693
+[scout:cpl] eval 253 logL=-500.695
+[scout:cpl] eval 254 logL=-500.665
+[scout:cpl] eval 255 logL=-500.697
+[scout:cpl] eval 256 logL=-500.660
+[scout:cpl] eval 257 logL=-500.663
+[scout:cpl] eval 258 logL=-500.661
+[scout:cpl] eval 259 logL=-500.645
+[scout:cpl] eval 260 logL=-500.654
+[scout:cpl] eval 261 logL=-500.706
+[scout:cpl] eval 262 logL=-500.688
+[scout:cpl] eval 263 logL=-500.678
+[scout:cpl] eval 264 logL=-500.709
+[scout:cpl] eval 265 logL=-500.688
+[scout:cpl] eval 266 logL=-500.647
+[scout:cpl] eval 267 logL=-500.693
+[scout:cpl] eval 268 logL=-500.698
+[scout:cpl] eval 269 logL=-500.659
+[scout:cpl] eval 270 logL=-500.707
+[scout:cpl] eval 271 logL=-500.655
+[scout:cpl] eval 272 logL=-500.670
+[scout:cpl] eval 273 logL=-500.687
+[scout:cpl] eval 274 logL=-500.706
+[scout:cpl] eval 275 logL=-500.699
+[scout:cpl] eval 276 logL=-500.655
+[scout:cpl] eval 277 logL=-500.691
+[scout:cpl] eval 278 logL=-500.695
+[scout:cpl] eval 279 logL=-500.693
+[scout:cpl] eval 280 logL=-500.687
+[scout:cpl] eval 281 logL=-500.654
+[scout:cpl] eval 282 logL=-500.693
+[scout:cpl] eval 283 logL=-500.657
+[scout:cpl] eval 284 logL=-500.706
+[scout:cpl] eval 285 logL=-500.653
+[scout:cpl] eval 286 logL=-500.692
+[scout:cpl] eval 287 logL=-500.693
+[scout:cpl] eval 288 logL=-500.685
+[scout:cpl] eval 289 logL=-500.645
+[scout:cpl] eval 290 logL=-500.653
+[scout:cpl] eval 291 logL=-500.683
+[scout:cpl] eval 292 logL=-500.686
+[scout:cpl] eval 293 logL=-500.650
+[scout:cpl] eval 294 logL=-500.692
+[scout:cpl] eval 295 logL=-500.644
+[scout:cpl] eval 296 logL=-500.716
+[scout:cpl] eval 297 logL=-500.686
+[scout:cpl] eval 298 logL=-500.645
+[scout:cpl] eval 299 logL=-500.648
+[scout:cpl] eval 300 logL=-500.650
+[scout:cpl] eval 301 logL=-500.691
+[scout:cpl] eval 302 logL=-500.690
+[scout:cpl] eval 303 logL=-500.696
+[scout:cpl] eval 304 logL=-500.683
+[scout:cpl] eval 305 logL=-500.688
+[scout:cpl] eval 306 logL=-500.647
+[scout:cpl] eval 307 logL=-500.684
+[scout:cpl] eval 308 logL=-500.683
+[scout:cpl] eval 309 logL=-500.695
+[scout:cpl] eval 310 logL=-500.649
+[scout:cpl] eval 311 logL=-500.697
+[scout:cpl] eval 312 logL=-500.682
+[scout:cpl] eval 313 logL=-500.689
+[scout:cpl] eval 314 logL=-500.681
+[scout:cpl] eval 315 logL=-500.642
+[scout:cpl] eval 316 logL=-500.679
+[scout:cpl] eval 317 logL=-500.653
+[scout:cpl] eval 318 logL=-500.650
+[scout:cpl] eval 319 logL=-500.643
+[scout:cpl] eval 320 logL=-500.688
+[scout:cpl] eval 321 logL=-500.651
+[scout:cpl] eval 322 logL=-500.643
+[scout:cpl] eval 323 logL=-500.644
+[scout:cpl] eval 324 logL=-500.646
+[scout:cpl] eval 325 logL=-500.683
+[scout:cpl] eval 326 logL=-500.686
+[scout:cpl] eval 327 logL=-500.687
+[scout:cpl] eval 328 logL=-500.641
+[scout:cpl] eval 329 logL=-500.650
+[scout:cpl] eval 330 logL=-500.651
+[scout:cpl] eval 331 logL=-500.651
+[scout:cpl] eval 332 logL=-500.693
+[scout:cpl] eval 333 logL=-500.685
+[scout:cpl] eval 334 logL=-500.642
+[scout:cpl] eval 335 logL=-500.680
+[scout:cpl] eval 336 logL=-500.681
+[scout:cpl] eval 337 logL=-500.646
+[scout:cpl] eval 338 logL=-500.650
+[scout:cpl] eval 339 logL=-500.651
+[scout:cpl] eval 340 logL=-500.687
+[scout:cpl] eval 341 logL=-500.645
+[scout:cpl] eval 342 logL=-500.685
+[scout:cpl] eval 343 logL=-500.682
+[scout:cpl] eval 344 logL=-500.687
+[scout:cpl] eval 345 logL=-500.681
+[scout:cpl] eval 346 logL=-500.651
+[scout:cpl] eval 347 logL=-500.651
+[scout:cpl] eval 348 logL=-500.686
+[scout:cpl] eval 349 logL=-500.679
+[scout:cpl] eval 350 logL=-500.687
+[scout:cpl] eval 351 logL=-500.641
+[scout:cpl] eval 352 logL=-500.642
+[scout:cpl] eval 353 logL=-500.643
+[scout:cpl] eval 354 logL=-500.650
+[scout:cpl] eval 355 logL=-500.650
+[scout:cpl] eval 356 logL=-500.679
+[scout:cpl] eval 357 logL=-500.679
+[scout:cpl] eval 358 logL=-500.679
+[scout:cpl] eval 359 logL=-500.682
+[scout:cpl] eval 360 logL=-500.644
+[scout:cpl] eval 361 logL=-500.683
+[scout:cpl] eval 362 logL=-500.687
+[scout:cpl] eval 363 logL=-500.650
+[scout:cpl] eval 364 logL=-500.680
+[scout:cpl] eval 365 logL=-500.683
+[scout:cpl] eval 366 logL=-500.646
+[scout:cpl] eval 367 logL=-500.680
+[scout:cpl] eval 368 logL=-500.640
+[scout:cpl] eval 369 logL=-500.642
+[scout:cpl] eval 370 logL=-500.680
+[scout:cpl] eval 371 logL=-500.642
+[scout:cpl] eval 372 logL=-500.679
+[scout:cpl] eval 373 logL=-500.684
+[scout:cpl] eval 374 logL=-500.679
+[scout:cpl] eval 375 logL=-500.678
+[scout:cpl] eval 376 logL=-500.680
+[scout:cpl] eval 377 logL=-500.680
+[scout:cpl] eval 378 logL=-500.647
+[scout:cpl] eval 379 logL=-500.685
+[scout:cpl] eval 380 logL=-500.688
+[scout:cpl] eval 381 logL=-500.641
+[scout:cpl] eval 382 logL=-500.679
+[scout:cpl] eval 383 logL=-500.644
+[scout:cpl] eval 384 logL=-500.642
+[scout:cpl] eval 385 logL=-500.641
+[scout:cpl] eval 386 logL=-500.646
+[scout:cpl] eval 387 logL=-500.685
+[scout:cpl] eval 388 logL=-500.679
+[scout:cpl] eval 389 logL=-500.684
+[scout:cpl] eval 390 logL=-500.639
+[scout:cpl] eval 391 logL=-500.686
+[scout:cpl] eval 392 logL=-500.642
+[scout:cpl] eval 393 logL=-500.689
+[scout:cpl] eval 394 logL=-500.684
+[scout:cpl] eval 395 logL=-500.677
+[scout:cpl] eval 396 logL=-500.678
+[scout:cpl] eval 397 logL=-500.641
+[scout:cpl] eval 398 logL=-500.679
+[scout:cpl] eval 399 logL=-500.642
+[scout:cpl] eval 400 logL=-500.684
+[scout:cpl] eval 401 logL=-500.645
+[scout:cpl] eval 402 logL=-500.684
+[scout:cpl] eval 403 logL=-500.688
+[scout:cpl] eval 404 logL=-500.684
+[scout:cpl] eval 405 logL=-500.688
+[scout:cpl] eval 406 logL=-500.647
+[scout:cpl] eval 407 logL=-500.652
+[scout:cpl] eval 408 logL=-500.678
+[scout:cpl] eval 409 logL=-500.641
+[scout:cpl] eval 410 logL=-500.642
+[scout:cpl] eval 411 logL=-500.680
+[scout:cpl] eval 412 logL=-500.640
+[scout:cpl] eval 413 logL=-500.647
+[scout:cpl] eval 414 logL=-500.683
+[scout:cpl] eval 415 logL=-500.640
+[scout:cpl] eval 416 logL=-500.641
+[scout:cpl] eval 417 logL=-500.678
+[scout:cpl] eval 418 logL=-500.642
+[scout:cpl] eval 419 logL=-500.679
+[scout:cpl] eval 420 logL=-500.645
+[scout:cpl] eval 421 logL=-500.681
+[scout:cpl] eval 422 logL=-500.652
+[scout:cpl] eval 423 logL=-500.688
+[scout:cpl] eval 424 logL=-500.645
+[scout:cpl] eval 425 logL=-500.678
+[scout:cpl] eval 426 logL=-500.641
+[scout:cpl] eval 427 logL=-500.679
+[scout:cpl] eval 428 logL=-500.641
+[scout:cpl] eval 429 logL=-500.684
+[scout:cpl] eval 430 logL=-500.652
+[scout:cpl] eval 431 logL=-500.677
+[scout:cpl] eval 432 logL=-500.640
+[scout:cpl] eval 433 logL=-500.641
+[scout:cpl] eval 434 logL=-500.678
+[scout:cpl] eval 435 logL=-500.642
+[scout:cpl] eval 436 logL=-500.681
+[scout:cpl] eval 437 logL=-500.645
+[scout:cpl] eval 438 logL=-500.652
+[scout:cpl] eval 439 logL=-500.679
+[scout:cpl] eval 440 logL=-500.680
+[scout:cpl] eval 441 logL=-500.640
+[scout:cpl] eval 442 logL=-500.640
+[scout:cpl] eval 443 logL=-500.642
+[scout:cpl] eval 444 logL=-500.681
+[scout:cpl] eval 445 logL=-500.652
+[scout:cpl] eval 446 logL=-500.640
+[scout:cpl] eval 447 logL=-500.677
+[scout:cpl] eval 448 logL=-500.681
+[scout:cpl] eval 449 logL=-500.680
+[scout:cpl] eval 450 logL=-500.652
+[scout:cpl] eval 451 logL=-500.677
+[scout:cpl] eval 452 logL=-500.679
+[scout:cpl] eval 453 logL=-500.677
+[scout:cpl] eval 454 logL=-500.679
+[scout:cpl] eval 455 logL=-500.680
+[scout:cpl] eval 456 logL=-500.640
+[scout:cpl] eval 457 logL=-500.677
+[scout:cpl] eval 458 logL=-500.677
+[scout:cpl] eval 459 logL=-500.642
+[scout:cpl] eval 460 logL=-500.679
+[scout:cpl] eval 461 logL=-500.688
+[scout:cpl] eval 462 logL=-500.677
+[scout:cpl] eval 463 logL=-500.644
+[scout:cpl] eval 464 logL=-500.683
+[scout:cpl] eval 465 logL=-500.640
+[scout:cpl] eval 466 logL=-500.644
+[scout:cpl] eval 467 logL=-500.676
+[scout:cpl] eval 468 logL=-500.644
+[scout:cpl] eval 469 logL=-500.643
+[scout:cpl] eval 470 logL=-500.644
+[scout:cpl] MAP logL=-500.639 at [ 2.23575389e-02  1.20194643e-01  6.75271710e+01  3.04572921e+00
+  9.64658157e-01  5.54376423e-02 -9.07815402e-01 -3.15694033e-01]
+[scout:cpl] eval 471 logL=-502.730
+[scout:cpl] eval 472 logL=-502.683
+[scout:cpl] eval 473 logL=-515.205
+[scout:cpl] eval 474 logL=-515.462
+[scout:cpl] eval 475 logL=-514.583
+[scout:cpl] eval 476 logL=-515.234
+[scout:cpl] eval 477 logL=-548.179
+[scout:cpl] eval 478 logL=-546.179
+[scout:cpl] eval 479 logL=-501.857
+[scout:cpl] eval 480 logL=-501.601
+[scout:cpl] eval 481 logL=-541.204
+[scout:cpl] eval 482 logL=-542.345
+[scout:cpl] eval 483 logL=-1851.545
+[scout:cpl] eval 484 logL=-1363.369
+[scout:cpl] eval 485 logL=-1261.740
+[scout:cpl] eval 486 logL=-889.392
+[scout:cpl] eval 487 logL=-511.606
+[scout:cpl] eval 488 logL=-523.278
+[scout:cpl] eval 489 logL=-522.801
+[scout:cpl] eval 490 logL=-511.725
+[scout:cpl] eval 491 logL=-508.720
+[scout:cpl] eval 492 logL=-525.327
+[scout:cpl] eval 493 logL=-524.546
+[scout:cpl] eval 494 logL=-509.173
+[scout:cpl] eval 495 logL=-546.846
+[scout:cpl] eval 496 logL=-551.511
+[scout:cpl] eval 497 logL=-553.615
+[scout:cpl] eval 498 logL=-544.947
+[scout:cpl] eval 499 logL=-503.939
+[scout:cpl] eval 500 logL=-503.684
+[scout:cpl] eval 501 logL=-503.859
+[scout:cpl] eval 502 logL=-503.649
+[scout:cpl] eval 503 logL=-546.278
+[scout:cpl] eval 504 logL=-541.387
+[scout:cpl] eval 505 logL=-540.286
+[scout:cpl] eval 506 logL=-547.472
+[scout:cpl] eval 507 logL=-1775.332
+[scout:cpl] eval 508 logL=-1426.242
+[scout:cpl] eval 509 logL=-1932.602
+[scout:cpl] eval 510 logL=-1304.791
+[scout:cpl] eval 511 logL=-1204.378
+[scout:cpl] eval 512 logL=-932.219
+[scout:cpl] eval 513 logL=-1323.245
+[scout:cpl] eval 514 logL=-850.079
+[scout:cpl] eval 515 logL=-554.440
+[scout:cpl] eval 516 logL=-503.700
+[scout:cpl] eval 517 logL=-503.039
+[scout:cpl] eval 518 logL=-556.813
+[scout:cpl] eval 519 logL=-538.869
+[scout:cpl] eval 520 logL=-583.495
+[scout:cpl] eval 521 logL=-587.878
+[scout:cpl] eval 522 logL=-537.190
+[scout:cpl] eval 523 logL=-515.579
+[scout:cpl] eval 524 logL=-516.956
+[scout:cpl] eval 525 logL=-517.512
+[scout:cpl] eval 526 logL=-515.597
+[scout:cpl] eval 527 logL=-577.163
+[scout:cpl] eval 528 logL=-534.449
+[scout:cpl] eval 529 logL=-533.635
+[scout:cpl] eval 530 logL=-580.623
+[scout:cpl] eval 531 logL=-2081.123
+[scout:cpl] eval 532 logL=-1158.714
+[scout:cpl] eval 533 logL=-1641.829
+[scout:cpl] eval 534 logL=-1606.577
+[scout:cpl] eval 535 logL=-1440.655
+[scout:cpl] eval 536 logL=-760.162
+[scout:cpl] eval 537 logL=-1102.734
+[scout:cpl] eval 538 logL=-1054.030
+[scout:cpl] eval 539 logL=-555.027
+[scout:cpl] eval 540 logL=-566.883
+[scout:cpl] eval 541 logL=-570.614
+[scout:cpl] eval 542 logL=-553.246
+[scout:cpl] eval 543 logL=-514.523
+[scout:cpl] eval 544 logL=-516.795
+[scout:cpl] eval 545 logL=-517.782
+[scout:cpl] eval 546 logL=-514.872
+[scout:cpl] eval 547 logL=-561.484
+[scout:cpl] eval 548 logL=-549.652
+[scout:cpl] eval 549 logL=-548.785
+[scout:cpl] eval 550 logL=-564.341
+[scout:cpl] eval 551 logL=-2175.909
+[scout:cpl] eval 552 logL=-1177.138
+[scout:cpl] eval 553 logL=-1560.564
+[scout:cpl] eval 554 logL=-1573.947
+[scout:cpl] eval 555 logL=-1507.877
+[scout:cpl] eval 556 logL=-764.796
+[scout:cpl] eval 557 logL=-1047.688
+[scout:cpl] eval 558 logL=-1038.515
+[scout:cpl] eval 559 logL=-554.315
+[scout:cpl] eval 560 logL=-544.220
+[scout:cpl] eval 561 logL=-542.597
+[scout:cpl] eval 562 logL=-551.778
+[scout:cpl] eval 563 logL=-501.657
+[scout:cpl] eval 564 logL=-680.611
+[scout:cpl] eval 565 logL=-669.945
+[scout:cpl] eval 566 logL=-501.040
+[scout:cpl] eval 567 logL=-1861.468
+[scout:cpl] eval 568 logL=-1490.892
+[scout:cpl] eval 569 logL=-1932.422
+[scout:cpl] eval 570 logL=-1331.927
+[scout:cpl] eval 571 logL=-1274.904
+[scout:cpl] eval 572 logL=-985.611
+[scout:cpl] eval 573 logL=-1339.792
+[scout:cpl] eval 574 logL=-888.127
+[scout:cpl] eval 575 logL=-537.796
+[scout:cpl] eval 576 logL=-548.331
+[scout:cpl] eval 577 logL=-546.660
+[scout:cpl] eval 578 logL=-538.570
+[scout:cpl] eval 579 logL=-1843.003
+[scout:cpl] eval 580 logL=-1376.554
+[scout:cpl] eval 581 logL=-1862.183
+[scout:cpl] eval 582 logL=-1352.366
+[scout:cpl] eval 583 logL=-1255.156
+[scout:cpl] eval 584 logL=-898.205
+[scout:cpl] eval 585 logL=-1270.445
+[scout:cpl] eval 586 logL=-882.768
+[scout:cpl] eval 587 logL=-1924.209
+[scout:cpl] eval 588 logL=-1330.713
+[scout:cpl] eval 589 logL=-1860.100
+[scout:cpl] eval 590 logL=-1481.513
+[scout:cpl] eval 591 logL=-1331.276
+[scout:cpl] eval 592 logL=-885.276
+[scout:cpl] eval 593 logL=-1271.795
+[scout:cpl] eval 594 logL=-977.299
+[scout:cpl] eval 595 logL=-6272.686
+[scout:cpl] eval 596 logL=-603.549
+[scout:cpl] eval 597 logL=-593.149
+[scout:cpl] eval 598 logL=-2448.847
+[scout:cpl] wrote /home/hatch/workspace/tim-project/d3/results/scout_cpl.json; sigma=[1.93505524e-04 2.25877274e-03 1.66320615e+00 1.42806525e-02
+ 6.00114699e-03 7.90006990e-03 1.28259263e-02 3.35098435e-02]

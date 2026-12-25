@@ -1,0 +1,46 @@
+[chain 03:40:07] === cpl ===
+[chain 03:40:07] cpl generation to 4000
+[chain 04:10:16] cpl emulator train at 4000
+[chain 04:11:14] cpl gate not passed at 4000
+[chain 04:11:14] cpl generation to 8000
+[chain 04:40:29] cpl emulator train at 8000
+[chain 04:42:14] cpl GATE PASS at 8000
+[chain 04:42:14] cpl stageC base
+[chain 04:42:16] cpl stageC half
+[chain 04:42:18] cpl stageC double
+[chain 04:42:19] cpl plik cross-check
+[chain 04:42:21] === fwE ===
+[chain 04:42:21] fwE generation to 4000
+[chain 08:01:34] fwE emulator train at 4000
+[chain 08:02:22] fwE gate not passed at 4000
+[chain 08:02:22] fwE generation to 8000
+[chain 11:11:31] fwE emulator train at 8000
+[chain 11:12:10] fwE gate not passed at 8000
+[chain 11:12:10] fwE generation to 14000
+[chain 15:55:40] fwE emulator train at 14000
+[chain 15:58:40] fwE gate not passed at 14000
+[chain 15:58:40] fwE generation to 22000
+[chain 22:21:32] fwE emulator train at 22000
+[chain 22:26:10] fwE gate not passed at 22000
+[chain 22:26:10] fwE generation to 30000
+[chain 04:51:00] fwE emulator train at 30000
+[chain 04:59:45] fwE gate not passed at 30000
+[chain 04:59:45] fwE FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 04:59:45] === fwM ===
+[chain 04:59:45] fwM generation to 4000
+[chain 08:18:37] fwM emulator train at 4000
+[chain 08:19:06] fwM gate not passed at 4000
+[chain 08:19:06] fwM generation to 8000
+[chain 11:27:24] fwM emulator train at 8000
+[chain 11:28:22] fwM gate not passed at 8000
+[chain 11:28:22] fwM generation to 14000
+[chain 16:12:26] fwM emulator train at 14000
+[chain 16:13:56] fwM gate not passed at 14000
+[chain 16:13:56] fwM generation to 22000
+[chain 22:35:19] fwM emulator train at 22000
+[chain 22:37:33] fwM gate not passed at 22000
+[chain 22:37:33] fwM generation to 30000
+[chain 05:01:21] fwM emulator train at 30000
+[chain 05:02:59] fwM gate not passed at 30000
+[chain 05:02:59] fwM FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 05:02:59] RERUN COMPLETE -- cpl fwE fwM (Calvin-authorized re-run with fixed scout artefacts)

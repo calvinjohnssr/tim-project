@@ -64,8 +64,16 @@ def main():
         key = ",".join(f"{v:.8f}" for v in theta)
         if key in cache:
             return -cache[key]
-        cl = eval_model(model, theta)
-        val = logl(cl)
+        try:
+            cl = eval_model(model, theta)
+            val = logl(cl)
+        except Exception as e:
+            # CLASS failure at a trial point: large penalty, not
+            # cached (a transient failure must not poison the cache),
+            # optimiser/Hessian route around it instead of crashing.
+            print(f"[scout:{model}] eval FAILED at {theta}: "
+                  f"{type(e).__name__}: {str(e)[:200]}", flush=True)
+            return 1e6
         cache[key] = val
         n_new[0] += 1
         with open(cache_path, "w") as f:
@@ -73,8 +81,11 @@ def main():
         print(f"[scout:{model}] eval {len(cache)} logL={val:.3f}", flush=True)
         return -val
 
-    res = None
-    if os.environ.get("SCOUT_SKIP_OPT"):
+    # Dec 18, 2026 fix: the old code set res=None on BOTH branches and
+    # then tested `if res is None: pass`, so the optimiser never ran
+    # and xmap was unbound on the normal path (CPL scout crash).
+    skip_opt = bool(os.environ.get("SCOUT_SKIP_OPT")) and bool(cache)
+    if skip_opt:
         # take the best cached point as the MAP and go straight to
         # the Hessian (used when the optimiser has plateaued within
         # ~0.05 logL of the peak -- the ellipsoid centre does not
@@ -84,7 +95,6 @@ def main():
         f0 = -cache[best_key]
         print(f"[scout:{model}] SKIP_OPT: MAP from cache logL="
               f"{-f0:.3f} at {xmap}", flush=True)
-        res = None
         x0 = xmap
     else:
         x0 = np.array(STARTS[model], dtype=float)
@@ -92,7 +102,7 @@ def main():
     # searches wandered into deep-tail points (logL ~ -700) and burned
     # the evaluation budget; the cached evaluations are reused, so
     # switching optimiser loses nothing.
-    if res is None:
+    if skip_opt:
         pass  # SCOUT_SKIP_OPT path: xmap/f0 already set
     else:
         steps = np.array([HSTEP[n] for n in names]) * 2.0
@@ -129,6 +139,25 @@ def main():
     width2 = float(np.max((hi - lo) ** 2))
     clipped = w > width2
     w_clip = np.minimum(w, width2)
+    # Dec 22, 2026 fix (CPL scout investigation): floor NEGATIVE
+    # eigenvalues. The central-difference Hessian can come out
+    # indefinite when a mixed partial is differenced across the
+    # plik cliff face at the registered steps (CPL: HSTEP w0/wa =
+    # 0.15/0.4 is ~12 sigma of the local width; the (w0, wa) block
+    # alone has cross/sqrt(diag prod) = 1.18 > 1), so pinv(H)
+    # carries a negative eigenvalue (CPL: -2.77e-4; FW-E: -1.82).
+    # The old code clipped only from above, so the stored cov was
+    # not positive definite and gen_focused's Cholesky rejected it
+    # on every resume -- no focused pool, no emulator, no Stage C
+    # number, permanently. Mirror each negative eigenvalue to its
+    # absolute value (same order as the neighbouring measured
+    # widths); positive eigenvalues are untouched. The cov only
+    # shapes the emulator training ellipsoid and the Stage C
+    # containment diagnostic; the evidence integral (dynesty over
+    # the frozen prior box) does not use it. Disclosed in the
+    # output JSON as eigvals_floored, like eigvals_clipped.
+    floored = w_clip < 0
+    w_clip = np.where(floored, np.abs(w_clip), w_clip)
     cov = (V * w_clip) @ V.T
     cov = 0.5 * (cov + cov.T)
     out = {"model": model, "names": names,
@@ -136,6 +165,7 @@ def main():
            "chi2_map": 2 * f0, "cov": cov.tolist(),
            "cov_raw_eigvals": w.tolist(),
            "eigvals_clipped": bool(np.any(clipped)),
+           "eigvals_floored": bool(np.any(floored)),
            "hessian": H.tolist(), "n_cache_evals": len(cache),
            "n_new_evals": n_new[0]}
     outp = os.path.join(D3, "results", f"scout_{model}.json")

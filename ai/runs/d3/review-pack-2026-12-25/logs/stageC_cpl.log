@@ -1,0 +1,159 @@
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/dynesty/dynesty.py", line 838, in __call__
+    return self.func(np.asarray(x).copy(), *self.args, **self.kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 105, in loglike
+    cl = predict(np.asarray(theta))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 53, in predict
+    Zh = art["predict_z"](Xs) * art["zsd"] + art["zmu"]
+         ^^^^^^^^^^^^^^^^^^^^
+TypeError: 'Pipeline' object is not callable
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86234e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+Exception while calling loglikelihood function:
+  params: [ 2.48773066e-02  1.01548581e-01  8.12142783e+01  3.09116401e+00
+  1.00715641e+00  5.66486012e-02 -1.61162353e+00 -5.21976288e-01]
+  args: []
+  kwargs: {}
+  exception:
+[exception handler] ---------------------------------------
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 179, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 137, in main
+    sampler = dynesty.NestedSampler(loglike, ptform, len(names),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/dynesty/dynesty.py", line 688, in __new__
+    live_points, logvol_init, init_ncalls = _initialize_live_points(
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/dynesty/sampler.py", line 162, in _initialize_live_points
+    cur_live_logl = list(
+                    ^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/dynesty/utils.py", line 170, in __call__
+    ret = LoglOutput(self.loglikelihood(x), self.blob)
+                     ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/dynesty/dynesty.py", line 838, in __call__
+    return self.func(np.asarray(x).copy(), *self.args, **self.kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 105, in loglike
+    cl = predict(np.asarray(theta))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 53, in predict
+    Zh = art["predict_z"](Xs) * art["zsd"] + art["zmu"]
+         ^^^^^^^^^^^^^^^^^^^^
+TypeError: 'Pipeline' object is not callable
+-------------------------------------------------------------
+
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/dynesty/dynesty.py", line 838, in __call__
+    return self.func(np.asarray(x).copy(), *self.args, **self.kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 105, in loglike
+    cl = predict(np.asarray(theta))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 53, in predict
+    Zh = art["predict_z"](Xs) * art["zsd"] + art["zmu"]
+         ^^^^^^^^^^^^^^^^^^^^
+TypeError: 'Pipeline' object is not callable
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86234e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+Exception while calling loglikelihood function:
+  params: [ 2.19755950e-02  1.23460267e-01  6.88369772e+01  3.16110613e+00
+  1.02357046e+00  9.07294302e-02 -4.19007549e-01 -1.06776811e+00]
+  args: []
+  kwargs: {}
+  exception:
+[exception handler] ---------------------------------------
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 179, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 137, in main
+    sampler = dynesty.NestedSampler(loglike, ptform, len(names),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/dynesty/dynesty.py", line 688, in __new__
+    live_points, logvol_init, init_ncalls = _initialize_live_points(
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/dynesty/sampler.py", line 162, in _initialize_live_points
+    cur_live_logl = list(
+                    ^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/dynesty/utils.py", line 170, in __call__
+    ret = LoglOutput(self.loglikelihood(x), self.blob)
+                     ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/dynesty/dynesty.py", line 838, in __call__
+    return self.func(np.asarray(x).copy(), *self.args, **self.kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 105, in loglike
+    cl = predict(np.asarray(theta))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 53, in predict
+    Zh = art["predict_z"](Xs) * art["zsd"] + art["zmu"]
+         ^^^^^^^^^^^^^^^^^^^^
+TypeError: 'Pipeline' object is not callable
+-------------------------------------------------------------
+
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/dynesty/dynesty.py", line 838, in __call__
+    return self.func(np.asarray(x).copy(), *self.args, **self.kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 105, in loglike
+    cl = predict(np.asarray(theta))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 53, in predict
+    Zh = art["predict_z"](Xs) * art["zsd"] + art["zmu"]
+         ^^^^^^^^^^^^^^^^^^^^
+TypeError: 'Pipeline' object is not callable
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86234e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+Exception while calling loglikelihood function:
+  params: [2.10714623e-02 9.58515821e-02 5.61615040e+01 3.11227222e+00
+ 9.52052204e-01 7.44092747e-02 7.87668521e-01 1.20684875e-01]
+  args: []
+  kwargs: {}
+  exception:
+[exception handler] ---------------------------------------
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 179, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 137, in main
+    sampler = dynesty.NestedSampler(loglike, ptform, len(names),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/dynesty/dynesty.py", line 688, in __new__
+    live_points, logvol_init, init_ncalls = _initialize_live_points(
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/dynesty/sampler.py", line 162, in _initialize_live_points
+    cur_live_logl = list(
+                    ^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/dynesty/utils.py", line 170, in __call__
+    ret = LoglOutput(self.loglikelihood(x), self.blob)
+                     ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/dynesty/dynesty.py", line 838, in __call__
+    return self.func(np.asarray(x).copy(), *self.args, **self.kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 105, in loglike
+    cl = predict(np.asarray(theta))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/stageC.py", line 53, in predict
+    Zh = art["predict_z"](Xs) * art["zsd"] + art["zmu"]
+         ^^^^^^^^^^^^^^^^^^^^
+TypeError: 'Pipeline' object is not callable
+-------------------------------------------------------------
+

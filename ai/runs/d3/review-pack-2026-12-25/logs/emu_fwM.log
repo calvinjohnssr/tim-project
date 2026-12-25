@@ -1,0 +1,155 @@
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_fwM/sample.npy'
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_fwM/sample.npy'
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_fwM/sample.npy'
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_fwM/sample.npy'
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 322, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 106, in main
+    tr, va, tr_files, va_files = load_set(model)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/train_emu.py", line 67, in load_set
+    pts = np.load(os.path.join(d, "sample.npy"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/tim-project/d3/training/focused_fwM/sample.npy'
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+[emu:fwM] load_set: 4000 train + 256 valid from point files (0 not in manifest, 0 sample mismatches skipped)
+[emu:fwM] train 4000 valid 256
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86234e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[emu:fwM] PCA comps 20 (truncation RMS 0.0230)
+[emu:fwM] mlp: RMS 4.5147 mean -0.1688 max 37.3858
+[emu:fwM] rbf_local: RMS 2.0564 mean -0.2662 max 21.2939
+[emu:fwM] nystroem: RMS 1.0508 mean +0.0011 max 9.5470
+[emu:fwM] BEST nystroem RMS 1.0508 gate FAIL
+[emu:fwM] WARNING: envelope production failed (No module named 'atomic_write'); writing the BARE artefact — the reducer will judge it UNVERIFIED (S-8), never CURRENT
+[emu:fwM] wrote results/emu_fwM.json
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+[emu:fwM] load_set: 8000 train + 256 valid from point files (0 not in manifest, 0 sample mismatches skipped)
+[emu:fwM] train 8000 valid 256
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86234e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[emu:fwM] PCA comps 20 (truncation RMS 0.0243)
+[emu:fwM] mlp: RMS 2.6622 mean +0.5272 max 22.0813
+[emu:fwM] rbf_local: RMS 1.5847 mean -0.1189 max 12.5047
+[emu:fwM] nystroem: RMS 1.7492 mean -0.1181 max 21.9894
+[emu:fwM] BEST rbf_local RMS 1.5847 gate FAIL
+[emu:fwM] WARNING: envelope production failed (No module named 'atomic_write'); writing the BARE artefact — the reducer will judge it UNVERIFIED (S-8), never CURRENT
+[emu:fwM] wrote results/emu_fwM.json
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+[emu:fwM] load_set: 14000 train + 256 valid from point files (0 not in manifest, 0 sample mismatches skipped)
+[emu:fwM] train 14000 valid 256
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86234e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[emu:fwM] PCA comps 20 (truncation RMS 0.0242)
+[emu:fwM] mlp: RMS 4.1351 mean -1.4050 max 34.6063
+[emu:fwM] rbf_local: RMS 0.7914 mean -0.0754 max 6.5691
+[emu:fwM] nystroem: RMS 0.4455 mean -0.0090 max 4.2773
+[emu:fwM] BEST nystroem RMS 0.4455 gate FAIL
+[emu:fwM] WARNING: envelope production failed (No module named 'atomic_write'); writing the BARE artefact — the reducer will judge it UNVERIFIED (S-8), never CURRENT
+[emu:fwM] wrote results/emu_fwM.json
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+[emu:fwM] load_set: 22000 train + 256 valid from point files (0 not in manifest, 0 sample mismatches skipped)
+[emu:fwM] train 22000 valid 256
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86234e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[emu:fwM] PCA comps 20 (truncation RMS 0.0208)
+[emu:fwM] mlp: RMS 2.4655 mean -0.3702 max 16.2600
+[emu:fwM] rbf_local: RMS 0.8292 mean -0.0622 max 9.8178
+[emu:fwM] nystroem: RMS 0.4593 mean +0.0180 max 5.7271
+[emu:fwM] BEST nystroem RMS 0.4593 gate FAIL
+[emu:fwM] WARNING: envelope production failed (No module named 'atomic_write'); writing the BARE artefact — the reducer will judge it UNVERIFIED (S-8), never CURRENT
+[emu:fwM] wrote results/emu_fwM.json
+[emu] WARNING: acceptance spec unreadable (No module named 'atomic_write'); using the filed fallback thresholds 0.1/0.5
+[emu:fwM] load_set: 30000 train + 256 valid from point files (0 not in manifest, 0 sample mismatches skipped)
+[emu:fwM] train 30000 valid 256
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86234e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[emu:fwM] PCA comps 20 (truncation RMS 0.0199)
+[emu:fwM] mlp: RMS 2.7659 mean -0.5772 max 32.7999
+[emu:fwM] rbf_local: RMS 0.3902 mean +0.0177 max 2.9684
+[emu:fwM] nystroem: RMS 0.3205 mean +0.0174 max 4.0672
+[emu:fwM] BEST nystroem RMS 0.3205 gate FAIL
+[emu:fwM] WARNING: envelope production failed (No module named 'atomic_write'); writing the BARE artefact — the reducer will judge it UNVERIFIED (S-8), never CURRENT
+[emu:fwM] wrote results/emu_fwM.json

@@ -1,0 +1,1228 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/.venv-d2/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+[gen:cpl] pool drawn: 30000 train + 256 valid
+[gen:cpl] 4256 points to compute (target train 4000, valid 256; 0 recorded CLASS failures in target range skipped -- realised design = pool prefix minus failures, no replacements)
+[gen:cpl] point 0 done 0.7s
+[gen:cpl] point 100 done 0.4s
+[gen:cpl] point 200 done 0.4s
+[gen:cpl] point 300 done 0.4s
+[gen:cpl] point 400 done 0.4s
+[gen:cpl] point 500 done 0.4s
+[gen:cpl] point 600 done 0.4s
+[gen:cpl] point 700 done 0.4s
+[gen:cpl] point 800 done 0.4s
+[gen:cpl] point 900 done 0.4s
+[gen:cpl] point 1000 done 0.4s
+[gen:cpl] point 1100 done 0.4s
+[gen:cpl] point 1200 done 0.4s
+[gen:cpl] point 1300 done 0.4s
+[gen:cpl] point 1400 done 0.4s
+[gen:cpl] point 1500 done 0.4s
+[gen:cpl] point 1600 done 0.4s
+[gen:cpl] point 1700 done 0.4s
+[gen:cpl] point 1800 done 0.4s
+[gen:cpl] point 1900 done 0.4s
+[gen:cpl] point 2000 done 0.4s
+[gen:cpl] point 2100 done 0.4s
+[gen:cpl] point 2200 done 0.4s
+[gen:cpl] point 2300 done 0.4s
+[gen:cpl] point 2400 done 0.4s
+[gen:cpl] point 2500 done 0.4s
+[gen:cpl] point 2600 done 0.4s
+[gen:cpl] point 2700 done 0.4s
+[gen:cpl] point 2800 done 0.4s
+[gen:cpl] point 2900 done 0.4s
+[gen:cpl] point 3000 done 0.4s
+[gen:cpl] point 3100 done 0.4s
+[gen:cpl] point 3200 done 0.4s
+[gen:cpl] point 3300 done 0.4s
+[gen:cpl] point 3400 done 0.4s
+[gen:cpl] point 3500 done 0.4s
+[gen:cpl] point 3600 done 0.4s
+[gen:cpl] point 3700 done 0.4s
+[gen:cpl] point 3800 done 0.4s
+[gen:cpl] point 3900 done 0.4s
+[gen:cpl] point 30000 done 0.4s
+[gen:cpl] point 30100 done 0.4s
+[gen:cpl] point 30200 done 0.4s
+[gen:cpl] DONE up to train 4000 (0 new CLASS failures recorded this run, 0 total on record)
+[gen:cpl] 4000 points to compute (target train 8000, valid 256; 0 recorded CLASS failures in target range skipped -- realised design = pool prefix minus failures, no replacements)
+[gen:cpl] point 4000 done 0.8s
+[gen:cpl] point 4100 done 0.4s
+[gen:cpl] point 4200 done 0.4s
+[gen:cpl] point 4300 done 0.4s
+[gen:cpl] point 4400 done 0.4s
+[gen:cpl] point 4500 done 0.4s
+[gen:cpl] point 4600 done 0.4s
+[gen:cpl] point 4700 done 0.4s
+[gen:cpl] point 4800 done 0.4s
+[gen:cpl] point 4900 done 0.4s
+[gen:cpl] point 5000 done 0.4s
+[gen:cpl] point 5100 done 0.4s
+[gen:cpl] point 5200 done 0.4s
+[gen:cpl] point 5300 done 0.4s
+[gen:cpl] point 5400 done 0.4s
+[gen:cpl] point 5500 done 0.4s
+[gen:cpl] point 5600 done 0.4s
+[gen:cpl] point 5700 done 0.4s
+[gen:cpl] point 5800 done 0.4s
+[gen:cpl] point 5900 done 0.4s
+[gen:cpl] point 6000 done 0.4s
+[gen:cpl] point 6100 done 0.4s
+[gen:cpl] point 6200 done 0.4s
+[gen:cpl] point 6300 done 0.4s
+[gen:cpl] point 6400 done 0.4s
+[gen:cpl] point 6500 done 0.4s
+[gen:cpl] point 6600 done 0.4s
+[gen:cpl] point 6700 done 0.4s
+[gen:cpl] point 6800 done 0.4s
+[gen:cpl] point 6900 done 0.4s
+[gen:cpl] point 7000 done 0.4s
+[gen:cpl] point 7100 done 0.4s
+[gen:cpl] point 7200 done 0.4s
+[gen:cpl] point 7300 done 0.4s
+[gen:cpl] point 7400 done 0.4s
+[gen:cpl] point 7500 done 0.4s
+[gen:cpl] point 7600 done 0.4s
+[gen:cpl] point 7700 done 0.4s
+[gen:cpl] point 7800 done 0.4s
+[gen:cpl] point 7900 done 0.4s
+[gen:cpl] DONE up to train 8000 (0 new CLASS failures recorded this run, 0 total on record)

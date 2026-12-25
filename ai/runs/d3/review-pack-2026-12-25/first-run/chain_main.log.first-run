@@ -1,0 +1,720 @@
+[chain 00:48:27] === lcdm ===
+[chain 00:48:27] lcdm generation to 4000
+[chain 19:23:08] === lcdm ===
+[chain 19:23:08] lcdm generation to 4000
+[chain 20:47:15] === lcdm ===
+[chain 20:47:15] lcdm generation to 4000
+[chain 04:18:43] === lcdm ===
+[chain 04:18:43] lcdm generation to 4000
+[chain 13:46:58] === lcdm ===
+[chain 13:46:58] lcdm generation to 4000
+[chain 08:15:54] === lcdm ===
+[chain 08:15:54] lcdm generation to 4000
+[chain 08:45:32] === lcdm ===
+[chain 08:45:32] lcdm generation to 4000
+[chain 09:15:23] === lcdm ===
+[chain 09:15:23] lcdm generation to 4000
+[chain 09:45:32] === lcdm ===
+[chain 09:45:32] lcdm generation to 4000
+[chain 16:05:23] === lcdm ===
+[chain 16:05:24] lcdm generation to 4000
+[chain 16:29:18] lcdm emulator train at 4000
+[chain 16:29:45] lcdm gate not passed at 4000
+[chain 16:29:45] lcdm generation to 8000
+[chain 16:29:51] lcdm emulator train at 8000
+[chain 16:29:53] lcdm gate not passed at 8000
+[chain 16:29:53] lcdm generation to 14000
+[chain 16:29:56] lcdm emulator train at 14000
+[chain 16:30:02] lcdm gate not passed at 14000
+[chain 16:30:02] lcdm generation to 22000
+[chain 16:30:05] lcdm emulator train at 22000
+[chain 16:30:09] lcdm gate not passed at 22000
+[chain 16:30:09] lcdm generation to 30000
+[chain 16:30:12] lcdm emulator train at 30000
+[chain 16:30:16] lcdm gate not passed at 30000
+[chain 16:30:16] lcdm FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 16:30:16] === cpl ===
+[chain 16:30:16] cpl scout
+[chain 16:30:27] cpl SCOUT FAILED -- skipping model
+[chain 16:30:27] === fwE ===
+[chain 16:30:27] fwE scout
+[chain 16:30:40] fwE SCOUT FAILED -- skipping model
+[chain 16:30:40] === fwM ===
+[chain 16:30:40] fwM scout
+[chain 16:30:46] fwM SCOUT FAILED -- skipping model
+[chain 16:30:46] === mf1 ===
+[chain 16:30:46] mf1 scout
+[chain 16:30:52] mf1 SCOUT FAILED -- skipping model
+[chain 16:30:52] CHAIN COMPLETE
+[chain 16:46:02] === lcdm ===
+[chain 16:46:02] lcdm generation to 4000
+[chain 16:46:10] lcdm emulator train at 4000
+[chain 16:46:31] lcdm gate not passed at 4000
+[chain 16:46:31] lcdm generation to 8000
+[chain 16:46:36] lcdm emulator train at 8000
+[chain 16:46:53] lcdm gate not passed at 8000
+[chain 16:46:53] lcdm generation to 14000
+[chain 16:46:58] lcdm emulator train at 14000
+[chain 16:47:19] lcdm gate not passed at 14000
+[chain 16:47:19] lcdm generation to 22000
+[chain 16:47:24] lcdm emulator train at 22000
+[chain 16:47:44] lcdm gate not passed at 22000
+[chain 16:47:44] lcdm generation to 30000
+[chain 16:47:51] lcdm emulator train at 30000
+[chain 16:48:11] lcdm gate not passed at 30000
+[chain 16:48:11] lcdm FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 16:48:11] === cpl ===
+[chain 16:48:11] cpl scout
+[chain 16:48:23] cpl SCOUT FAILED -- skipping model
+[chain 16:48:23] === fwE ===
+[chain 16:48:23] fwE scout
+[chain 16:48:33] fwE SCOUT FAILED -- skipping model
+[chain 16:48:33] === fwM ===
+[chain 16:48:33] fwM scout
+[chain 16:48:36] fwM SCOUT FAILED -- skipping model
+[chain 16:48:36] === mf1 ===
+[chain 16:48:36] mf1 scout
+[chain 16:48:39] mf1 SCOUT FAILED -- skipping model
+[chain 16:48:39] CHAIN COMPLETE
+[chain 17:15:35] === lcdm ===
+[chain 17:15:35] lcdm generation to 4000
+[chain 17:15:41] lcdm emulator train at 4000
+[chain 17:16:03] lcdm gate not passed at 4000
+[chain 17:16:03] lcdm generation to 8000
+[chain 17:16:09] lcdm emulator train at 8000
+[chain 17:16:28] lcdm gate not passed at 8000
+[chain 17:16:28] lcdm generation to 14000
+[chain 17:16:32] lcdm emulator train at 14000
+[chain 17:16:48] lcdm gate not passed at 14000
+[chain 17:16:48] lcdm generation to 22000
+[chain 17:16:52] lcdm emulator train at 22000
+[chain 17:16:57] lcdm gate not passed at 22000
+[chain 17:16:57] lcdm generation to 30000
+[chain 17:17:01] lcdm emulator train at 30000
+[chain 17:17:05] lcdm gate not passed at 30000
+[chain 17:17:05] lcdm FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 17:17:05] === cpl ===
+[chain 17:17:05] cpl scout
+[chain 17:17:18] cpl SCOUT FAILED -- skipping model
+[chain 17:17:18] === fwE ===
+[chain 17:17:19] fwE scout
+[chain 17:17:29] fwE SCOUT FAILED -- skipping model
+[chain 17:17:29] === fwM ===
+[chain 17:17:29] fwM scout
+[chain 17:17:36] fwM SCOUT FAILED -- skipping model
+[chain 17:17:36] === mf1 ===
+[chain 17:17:36] mf1 scout
+[chain 17:17:43] mf1 SCOUT FAILED -- skipping model
+[chain 17:17:43] CHAIN COMPLETE
+[chain 17:45:39] === lcdm ===
+[chain 17:45:39] lcdm generation to 4000
+[chain 17:45:46] lcdm emulator train at 4000
+[chain 17:46:07] lcdm gate not passed at 4000
+[chain 17:46:07] lcdm generation to 8000
+[chain 17:46:12] lcdm emulator train at 8000
+[chain 17:46:33] lcdm gate not passed at 8000
+[chain 17:46:33] lcdm generation to 14000
+[chain 17:46:38] lcdm emulator train at 14000
+[chain 17:46:54] lcdm gate not passed at 14000
+[chain 17:46:54] lcdm generation to 22000
+[chain 17:46:59] lcdm emulator train at 22000
+[chain 17:47:19] lcdm gate not passed at 22000
+[chain 17:47:19] lcdm generation to 30000
+[chain 17:47:24] lcdm emulator train at 30000
+[chain 17:47:43] lcdm gate not passed at 30000
+[chain 17:47:43] lcdm FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 17:47:43] === cpl ===
+[chain 17:47:43] cpl scout
+[chain 17:47:57] cpl SCOUT FAILED -- skipping model
+[chain 17:47:57] === fwE ===
+[chain 17:47:57] fwE scout
+[chain 17:48:07] fwE SCOUT FAILED -- skipping model
+[chain 17:48:07] === fwM ===
+[chain 17:48:07] fwM scout
+[chain 17:48:09] fwM SCOUT FAILED -- skipping model
+[chain 17:48:09] === mf1 ===
+[chain 17:48:09] mf1 scout
+[chain 17:48:12] mf1 SCOUT FAILED -- skipping model
+[chain 17:48:12] CHAIN COMPLETE
+[chain 18:15:37] === lcdm ===
+[chain 18:15:37] lcdm generation to 4000
+[chain 18:15:45] lcdm emulator train at 4000
+[chain 18:16:08] lcdm gate not passed at 4000
+[chain 18:16:08] lcdm generation to 8000
+[chain 18:16:12] lcdm emulator train at 8000
+[chain 18:16:24] lcdm gate not passed at 8000
+[chain 18:16:24] lcdm generation to 14000
+[chain 18:16:28] lcdm emulator train at 14000
+[chain 18:16:36] lcdm gate not passed at 14000
+[chain 18:16:36] lcdm generation to 22000
+[chain 18:16:38] lcdm emulator train at 22000
+[chain 18:16:41] lcdm gate not passed at 22000
+[chain 18:16:41] lcdm generation to 30000
+[chain 18:16:43] lcdm emulator train at 30000
+[chain 18:16:45] lcdm gate not passed at 30000
+[chain 18:16:45] lcdm FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 18:16:45] === cpl ===
+[chain 18:16:45] cpl scout
+[chain 18:16:55] cpl SCOUT FAILED -- skipping model
+[chain 18:16:55] === fwE ===
+[chain 18:16:55] fwE scout
+[chain 18:17:06] fwE SCOUT FAILED -- skipping model
+[chain 18:17:06] === fwM ===
+[chain 18:17:06] fwM scout
+[chain 18:17:11] fwM SCOUT FAILED -- skipping model
+[chain 18:17:11] === mf1 ===
+[chain 18:17:11] mf1 scout
+[chain 18:17:13] mf1 SCOUT FAILED -- skipping model
+[chain 18:17:13] CHAIN COMPLETE
+[chain 18:29:43] === lcdm ===
+[chain 18:29:43] lcdm generation to 4000
+[chain 20:15:38] === lcdm ===
+[chain 20:15:38] lcdm generation to 4000
+[chain 20:27:59] lcdm emulator train at 4000
+[chain 20:33:09] lcdm GATE PASS at 4000
+[chain 20:33:09] lcdm stageC base
+[chain 22:15:28] === lcdm ===
+[chain 22:15:29] lcdm stageC base
+[chain 00:11:38] === lcdm ===
+[chain 00:11:38] lcdm stageC base
+[chain 02:15:36] === lcdm ===
+[chain 02:15:36] lcdm stageC base
+[chain 04:15:25] === lcdm ===
+[chain 04:15:25] lcdm stageC base
+[chain 06:15:29] === lcdm ===
+[chain 06:15:29] lcdm stageC base
+[chain 08:15:48] === lcdm ===
+[chain 08:15:48] lcdm stageC base
+[chain 10:15:34] === lcdm ===
+[chain 10:15:34] lcdm stageC base
+[chain 12:15:44] === lcdm ===
+[chain 12:15:44] lcdm stageC base
+[chain 14:16:01] === lcdm ===
+[chain 14:16:01] lcdm stageC base
+[chain 16:15:42] === lcdm ===
+[chain 16:15:42] lcdm stageC base
+[chain 18:15:56] === lcdm ===
+[chain 18:15:57] lcdm stageC base
+[chain 20:40:05] === lcdm ===
+[chain 20:40:05] lcdm stageC base
+[chain 22:45:51] === lcdm ===
+[chain 22:45:52] lcdm stageC base
+[chain 00:45:44] === lcdm ===
+[chain 00:45:44] lcdm stageC base
+[chain 02:15:58] === lcdm ===
+[chain 02:15:58] lcdm stageC base
+[chain 04:45:27] === lcdm ===
+[chain 04:45:27] lcdm stageC base
+[chain 06:15:51] === lcdm ===
+[chain 06:15:51] lcdm stageC base
+[chain 08:16:03] === lcdm ===
+[chain 08:16:03] lcdm stageC base
+[chain 10:15:54] === lcdm ===
+[chain 10:15:54] lcdm stageC base
+[chain 12:15:43] === lcdm ===
+[chain 12:15:43] lcdm stageC base
+[chain 14:15:47] === lcdm ===
+[chain 14:15:47] lcdm stageC base
+[chain 16:45:28] === lcdm ===
+[chain 16:45:28] lcdm stageC base
+[chain 18:16:03] === lcdm ===
+[chain 18:16:03] lcdm stageC base
+[chain 20:16:03] === lcdm ===
+[chain 20:16:03] lcdm stageC base
+[chain 22:45:43] === lcdm ===
+[chain 22:45:43] lcdm stageC base
+[chain 00:45:39] === lcdm ===
+[chain 00:45:40] lcdm stageC base
+[chain 02:45:26] === lcdm ===
+[chain 02:45:27] lcdm stageC base
+[chain 04:45:44] === lcdm ===
+[chain 04:45:44] lcdm stageC base
+[chain 06:15:38] === lcdm ===
+[chain 06:15:38] lcdm stageC base
+[chain 08:07:32] lcdm stageC half
+[chain 08:16:32] === lcdm ===
+[chain 08:16:32] lcdm stageC half
+[chain 09:29:50] lcdm stageC double
+[chain 10:45:32] === lcdm ===
+[chain 10:45:33] lcdm stageC double
+[chain 11:41:20] lcdm plik cross-check
+[chain 11:41:30] === cpl ===
+[chain 11:41:30] cpl scout
+[chain 12:11:16] cpl generation to 4000
+[chain 12:11:17] cpl emulator train at 4000
+[chain 12:11:17] cpl gate not passed at 4000
+[chain 12:11:17] cpl generation to 8000
+[chain 12:11:17] cpl emulator train at 8000
+[chain 12:11:18] cpl gate not passed at 8000
+[chain 12:11:18] cpl generation to 14000
+[chain 12:11:18] cpl emulator train at 14000
+[chain 12:11:18] cpl gate not passed at 14000
+[chain 12:11:18] cpl generation to 22000
+[chain 12:11:19] cpl emulator train at 22000
+[chain 12:11:19] cpl gate not passed at 22000
+[chain 12:11:19] cpl generation to 30000
+[chain 12:11:19] cpl emulator train at 30000
+[chain 12:11:20] cpl gate not passed at 30000
+[chain 12:11:20] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 12:11:20] === fwE ===
+[chain 12:11:20] fwE scout
+[chain 12:45:40] === lcdm ===
+[chain 12:45:40] === cpl ===
+[chain 12:45:40] cpl generation to 4000
+[chain 12:45:42] cpl emulator train at 4000
+[chain 12:45:43] cpl gate not passed at 4000
+[chain 12:45:43] cpl generation to 8000
+[chain 12:45:43] cpl emulator train at 8000
+[chain 12:45:43] cpl gate not passed at 8000
+[chain 12:45:43] cpl generation to 14000
+[chain 12:45:44] cpl emulator train at 14000
+[chain 12:45:44] cpl gate not passed at 14000
+[chain 12:45:44] cpl generation to 22000
+[chain 12:45:44] cpl emulator train at 22000
+[chain 12:45:45] cpl gate not passed at 22000
+[chain 12:45:45] cpl generation to 30000
+[chain 12:45:45] cpl emulator train at 30000
+[chain 12:45:45] cpl gate not passed at 30000
+[chain 12:45:45] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 12:45:46] === fwE ===
+[chain 12:45:46] fwE scout
+[chain 14:45:34] === lcdm ===
+[chain 14:45:34] === cpl ===
+[chain 14:45:34] cpl generation to 4000
+[chain 14:45:36] cpl emulator train at 4000
+[chain 14:45:36] cpl gate not passed at 4000
+[chain 14:45:36] cpl generation to 8000
+[chain 14:45:36] cpl emulator train at 8000
+[chain 14:45:37] cpl gate not passed at 8000
+[chain 14:45:37] cpl generation to 14000
+[chain 14:45:37] cpl emulator train at 14000
+[chain 14:45:38] cpl gate not passed at 14000
+[chain 14:45:38] cpl generation to 22000
+[chain 14:45:38] cpl emulator train at 22000
+[chain 14:45:38] cpl gate not passed at 22000
+[chain 14:45:38] cpl generation to 30000
+[chain 14:45:39] cpl emulator train at 30000
+[chain 14:45:39] cpl gate not passed at 30000
+[chain 14:45:39] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 14:45:39] === fwE ===
+[chain 14:45:39] fwE scout
+[chain 16:45:41] === lcdm ===
+[chain 16:45:41] === cpl ===
+[chain 16:45:41] cpl generation to 4000
+[chain 16:45:42] cpl emulator train at 4000
+[chain 16:45:43] cpl gate not passed at 4000
+[chain 16:45:43] cpl generation to 8000
+[chain 16:45:43] cpl emulator train at 8000
+[chain 16:45:43] cpl gate not passed at 8000
+[chain 16:45:43] cpl generation to 14000
+[chain 16:45:44] cpl emulator train at 14000
+[chain 16:45:44] cpl gate not passed at 14000
+[chain 16:45:44] cpl generation to 22000
+[chain 16:45:45] cpl emulator train at 22000
+[chain 16:45:45] cpl gate not passed at 22000
+[chain 16:45:45] cpl generation to 30000
+[chain 16:45:45] cpl emulator train at 30000
+[chain 16:45:46] cpl gate not passed at 30000
+[chain 16:45:46] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 16:45:46] === fwE ===
+[chain 16:45:46] fwE scout
+[chain 18:45:43] === lcdm ===
+[chain 18:45:43] === cpl ===
+[chain 18:45:43] cpl generation to 4000
+[chain 18:45:44] cpl emulator train at 4000
+[chain 18:45:44] cpl gate not passed at 4000
+[chain 18:45:44] cpl generation to 8000
+[chain 18:45:45] cpl emulator train at 8000
+[chain 18:45:45] cpl gate not passed at 8000
+[chain 18:45:45] cpl generation to 14000
+[chain 18:45:46] cpl emulator train at 14000
+[chain 18:45:46] cpl gate not passed at 14000
+[chain 18:45:46] cpl generation to 22000
+[chain 18:45:47] cpl emulator train at 22000
+[chain 18:45:47] cpl gate not passed at 22000
+[chain 18:45:47] cpl generation to 30000
+[chain 18:45:48] cpl emulator train at 30000
+[chain 18:45:48] cpl gate not passed at 30000
+[chain 18:45:48] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 18:45:48] === fwE ===
+[chain 18:45:48] fwE scout
+[chain 20:45:45] === lcdm ===
+[chain 20:45:46] === cpl ===
+[chain 20:45:46] cpl generation to 4000
+[chain 20:45:47] cpl emulator train at 4000
+[chain 20:45:48] cpl gate not passed at 4000
+[chain 20:45:48] cpl generation to 8000
+[chain 20:45:48] cpl emulator train at 8000
+[chain 20:45:49] cpl gate not passed at 8000
+[chain 20:45:49] cpl generation to 14000
+[chain 20:45:49] cpl emulator train at 14000
+[chain 20:45:49] cpl gate not passed at 14000
+[chain 20:45:49] cpl generation to 22000
+[chain 20:45:50] cpl emulator train at 22000
+[chain 20:45:50] cpl gate not passed at 22000
+[chain 20:45:50] cpl generation to 30000
+[chain 20:45:50] cpl emulator train at 30000
+[chain 20:45:51] cpl gate not passed at 30000
+[chain 20:45:51] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 20:45:51] === fwE ===
+[chain 20:45:51] fwE scout
+[chain 23:45:43] === lcdm ===
+[chain 23:45:44] === cpl ===
+[chain 23:45:44] cpl generation to 4000
+[chain 23:45:45] cpl emulator train at 4000
+[chain 23:45:46] cpl gate not passed at 4000
+[chain 23:45:46] cpl generation to 8000
+[chain 23:45:46] cpl emulator train at 8000
+[chain 23:45:47] cpl gate not passed at 8000
+[chain 23:45:47] cpl generation to 14000
+[chain 23:45:47] cpl emulator train at 14000
+[chain 23:45:48] cpl gate not passed at 14000
+[chain 23:45:48] cpl generation to 22000
+[chain 23:45:48] cpl emulator train at 22000
+[chain 23:45:48] cpl gate not passed at 22000
+[chain 23:45:48] cpl generation to 30000
+[chain 23:45:49] cpl emulator train at 30000
+[chain 23:45:49] cpl gate not passed at 30000
+[chain 23:45:49] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 23:45:49] === fwE ===
+[chain 23:45:49] fwE scout
+[chain 01:15:37] === lcdm ===
+[chain 01:15:37] === cpl ===
+[chain 01:15:37] cpl generation to 4000
+[chain 01:15:38] cpl emulator train at 4000
+[chain 01:15:39] cpl gate not passed at 4000
+[chain 01:15:39] cpl generation to 8000
+[chain 01:15:39] cpl emulator train at 8000
+[chain 01:15:40] cpl gate not passed at 8000
+[chain 01:15:40] cpl generation to 14000
+[chain 01:15:40] cpl emulator train at 14000
+[chain 01:15:41] cpl gate not passed at 14000
+[chain 01:15:41] cpl generation to 22000
+[chain 01:15:41] cpl emulator train at 22000
+[chain 01:15:42] cpl gate not passed at 22000
+[chain 01:15:42] cpl generation to 30000
+[chain 01:15:42] cpl emulator train at 30000
+[chain 01:15:42] cpl gate not passed at 30000
+[chain 01:15:42] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 01:15:42] === fwE ===
+[chain 01:15:42] fwE scout
+[chain 03:15:37] === lcdm ===
+[chain 03:15:37] === cpl ===
+[chain 03:15:38] cpl generation to 4000
+[chain 03:15:39] cpl emulator train at 4000
+[chain 03:15:40] cpl gate not passed at 4000
+[chain 03:15:40] cpl generation to 8000
+[chain 03:15:40] cpl emulator train at 8000
+[chain 03:15:40] cpl gate not passed at 8000
+[chain 03:15:40] cpl generation to 14000
+[chain 03:15:41] cpl emulator train at 14000
+[chain 03:15:41] cpl gate not passed at 14000
+[chain 03:15:41] cpl generation to 22000
+[chain 03:15:42] cpl emulator train at 22000
+[chain 03:15:42] cpl gate not passed at 22000
+[chain 03:15:42] cpl generation to 30000
+[chain 03:15:42] cpl emulator train at 30000
+[chain 03:15:43] cpl gate not passed at 30000
+[chain 03:15:43] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 03:15:43] === fwE ===
+[chain 03:15:43] fwE scout
+[chain 05:45:28] === lcdm ===
+[chain 05:45:29] === cpl ===
+[chain 05:45:29] cpl generation to 4000
+[chain 05:45:29] cpl emulator train at 4000
+[chain 05:45:30] cpl gate not passed at 4000
+[chain 05:45:30] cpl generation to 8000
+[chain 05:45:30] cpl emulator train at 8000
+[chain 05:45:31] cpl gate not passed at 8000
+[chain 05:45:31] cpl generation to 14000
+[chain 05:45:31] cpl emulator train at 14000
+[chain 05:45:32] cpl gate not passed at 14000
+[chain 05:45:32] cpl generation to 22000
+[chain 05:45:32] cpl emulator train at 22000
+[chain 05:45:32] cpl gate not passed at 22000
+[chain 05:45:32] cpl generation to 30000
+[chain 05:45:33] cpl emulator train at 30000
+[chain 05:45:33] cpl gate not passed at 30000
+[chain 05:45:33] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 05:45:33] === fwE ===
+[chain 05:45:33] fwE scout
+[chain 07:15:49] === lcdm ===
+[chain 07:15:49] === cpl ===
+[chain 07:15:49] cpl generation to 4000
+[chain 07:15:51] cpl emulator train at 4000
+[chain 07:15:52] cpl gate not passed at 4000
+[chain 07:15:52] cpl generation to 8000
+[chain 07:15:52] cpl emulator train at 8000
+[chain 07:15:53] cpl gate not passed at 8000
+[chain 07:15:53] cpl generation to 14000
+[chain 07:15:53] cpl emulator train at 14000
+[chain 07:15:53] cpl gate not passed at 14000
+[chain 07:15:53] cpl generation to 22000
+[chain 07:15:54] cpl emulator train at 22000
+[chain 07:15:54] cpl gate not passed at 22000
+[chain 07:15:54] cpl generation to 30000
+[chain 07:15:55] cpl emulator train at 30000
+[chain 07:15:55] cpl gate not passed at 30000
+[chain 07:15:55] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 07:15:55] === fwE ===
+[chain 07:15:55] fwE scout
+[chain 09:15:43] === lcdm ===
+[chain 09:15:43] === cpl ===
+[chain 09:15:43] cpl generation to 4000
+[chain 09:15:45] cpl emulator train at 4000
+[chain 09:15:45] cpl gate not passed at 4000
+[chain 09:15:45] cpl generation to 8000
+[chain 09:15:46] cpl emulator train at 8000
+[chain 09:15:46] cpl gate not passed at 8000
+[chain 09:15:46] cpl generation to 14000
+[chain 09:15:47] cpl emulator train at 14000
+[chain 09:15:47] cpl gate not passed at 14000
+[chain 09:15:47] cpl generation to 22000
+[chain 09:15:47] cpl emulator train at 22000
+[chain 09:15:48] cpl gate not passed at 22000
+[chain 09:15:48] cpl generation to 30000
+[chain 09:15:48] cpl emulator train at 30000
+[chain 09:15:49] cpl gate not passed at 30000
+[chain 09:15:49] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 09:15:49] === fwE ===
+[chain 09:15:49] fwE scout
+[chain 09:26:05] fwE generation to 4000
+[chain 09:26:05] fwE emulator train at 4000
+[chain 09:26:07] fwE gate not passed at 4000
+[chain 09:26:07] fwE generation to 8000
+[chain 09:26:07] fwE emulator train at 8000
+[chain 09:26:07] fwE gate not passed at 8000
+[chain 09:26:07] fwE generation to 14000
+[chain 09:26:08] fwE emulator train at 14000
+[chain 09:26:08] fwE gate not passed at 14000
+[chain 09:26:08] fwE generation to 22000
+[chain 09:26:09] fwE emulator train at 22000
+[chain 09:26:09] fwE gate not passed at 22000
+[chain 09:26:09] fwE generation to 30000
+[chain 09:26:09] fwE emulator train at 30000
+[chain 09:26:10] fwE gate not passed at 30000
+[chain 09:26:10] fwE FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 09:26:10] === fwM ===
+[chain 09:26:10] fwM scout
+[chain 11:15:25] === lcdm ===
+[chain 11:15:26] === cpl ===
+[chain 11:15:26] cpl generation to 4000
+[chain 11:15:26] cpl emulator train at 4000
+[chain 11:15:27] cpl gate not passed at 4000
+[chain 11:15:27] cpl generation to 8000
+[chain 11:15:27] cpl emulator train at 8000
+[chain 11:15:27] cpl gate not passed at 8000
+[chain 11:15:27] cpl generation to 14000
+[chain 11:15:28] cpl emulator train at 14000
+[chain 11:15:28] cpl gate not passed at 14000
+[chain 11:15:28] cpl generation to 22000
+[chain 11:15:28] cpl emulator train at 22000
+[chain 11:15:29] cpl gate not passed at 22000
+[chain 11:15:29] cpl generation to 30000
+[chain 11:15:29] cpl emulator train at 30000
+[chain 11:15:29] cpl gate not passed at 30000
+[chain 11:15:29] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 11:15:29] === fwE ===
+[chain 11:15:30] fwE generation to 4000
+[chain 11:15:30] fwE emulator train at 4000
+[chain 11:15:30] fwE gate not passed at 4000
+[chain 11:15:30] fwE generation to 8000
+[chain 11:15:31] fwE emulator train at 8000
+[chain 11:15:31] fwE gate not passed at 8000
+[chain 11:15:31] fwE generation to 14000
+[chain 11:15:31] fwE emulator train at 14000
+[chain 11:15:32] fwE gate not passed at 14000
+[chain 11:15:32] fwE generation to 22000
+[chain 11:15:32] fwE emulator train at 22000
+[chain 11:15:32] fwE gate not passed at 22000
+[chain 11:15:32] fwE generation to 30000
+[chain 11:15:33] fwE emulator train at 30000
+[chain 11:15:33] fwE gate not passed at 30000
+[chain 11:15:33] fwE FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 11:15:33] === fwM ===
+[chain 11:15:33] fwM scout
+[chain 13:16:57] === lcdm ===
+[chain 13:16:57] === cpl ===
+[chain 13:16:57] cpl generation to 4000
+[chain 13:16:58] cpl emulator train at 4000
+[chain 13:16:59] cpl gate not passed at 4000
+[chain 13:16:59] cpl generation to 8000
+[chain 13:16:59] cpl emulator train at 8000
+[chain 13:17:00] cpl gate not passed at 8000
+[chain 13:17:00] cpl generation to 14000
+[chain 13:17:00] cpl emulator train at 14000
+[chain 13:17:00] cpl gate not passed at 14000
+[chain 13:17:00] cpl generation to 22000
+[chain 13:17:01] cpl emulator train at 22000
+[chain 13:17:01] cpl gate not passed at 22000
+[chain 13:17:01] cpl generation to 30000
+[chain 13:17:01] cpl emulator train at 30000
+[chain 13:17:02] cpl gate not passed at 30000
+[chain 13:17:02] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 13:17:02] === fwE ===
+[chain 13:17:02] fwE generation to 4000
+[chain 13:17:03] fwE emulator train at 4000
+[chain 13:17:04] fwE gate not passed at 4000
+[chain 13:17:04] fwE generation to 8000
+[chain 13:17:04] fwE emulator train at 8000
+[chain 13:17:05] fwE gate not passed at 8000
+[chain 13:17:05] fwE generation to 14000
+[chain 13:17:05] fwE emulator train at 14000
+[chain 13:17:05] fwE gate not passed at 14000
+[chain 13:17:05] fwE generation to 22000
+[chain 13:17:06] fwE emulator train at 22000
+[chain 13:17:06] fwE gate not passed at 22000
+[chain 13:17:06] fwE generation to 30000
+[chain 13:17:07] fwE emulator train at 30000
+[chain 13:17:07] fwE gate not passed at 30000
+[chain 13:17:07] fwE FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 13:17:07] === fwM ===
+[chain 13:17:07] fwM scout
+[chain 15:15:50] === lcdm ===
+[chain 15:15:50] === cpl ===
+[chain 15:15:50] cpl generation to 4000
+[chain 15:15:51] cpl emulator train at 4000
+[chain 15:15:51] cpl gate not passed at 4000
+[chain 15:15:51] cpl generation to 8000
+[chain 15:15:52] cpl emulator train at 8000
+[chain 15:15:52] cpl gate not passed at 8000
+[chain 15:15:52] cpl generation to 14000
+[chain 15:15:53] cpl emulator train at 14000
+[chain 15:15:53] cpl gate not passed at 14000
+[chain 15:15:53] cpl generation to 22000
+[chain 15:15:53] cpl emulator train at 22000
+[chain 15:15:54] cpl gate not passed at 22000
+[chain 15:15:54] cpl generation to 30000
+[chain 15:15:54] cpl emulator train at 30000
+[chain 15:15:55] cpl gate not passed at 30000
+[chain 15:15:55] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 15:15:55] === fwE ===
+[chain 15:15:55] fwE generation to 4000
+[chain 15:15:55] fwE emulator train at 4000
+[chain 15:15:56] fwE gate not passed at 4000
+[chain 15:15:56] fwE generation to 8000
+[chain 15:15:56] fwE emulator train at 8000
+[chain 15:15:57] fwE gate not passed at 8000
+[chain 15:15:57] fwE generation to 14000
+[chain 15:15:57] fwE emulator train at 14000
+[chain 15:15:58] fwE gate not passed at 14000
+[chain 15:15:58] fwE generation to 22000
+[chain 15:15:58] fwE emulator train at 22000
+[chain 15:15:58] fwE gate not passed at 22000
+[chain 15:15:58] fwE generation to 30000
+[chain 15:15:59] fwE emulator train at 30000
+[chain 15:15:59] fwE gate not passed at 30000
+[chain 15:15:59] fwE FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 15:15:59] === fwM ===
+[chain 15:15:59] fwM scout
+[chain 17:15:37] === lcdm ===
+[chain 17:15:37] === cpl ===
+[chain 17:15:37] cpl generation to 4000
+[chain 17:15:38] cpl emulator train at 4000
+[chain 17:15:39] cpl gate not passed at 4000
+[chain 17:15:39] cpl generation to 8000
+[chain 17:15:39] cpl emulator train at 8000
+[chain 17:15:40] cpl gate not passed at 8000
+[chain 17:15:40] cpl generation to 14000
+[chain 17:15:40] cpl emulator train at 14000
+[chain 17:15:41] cpl gate not passed at 14000
+[chain 17:15:41] cpl generation to 22000
+[chain 17:15:41] cpl emulator train at 22000
+[chain 17:15:41] cpl gate not passed at 22000
+[chain 17:15:41] cpl generation to 30000
+[chain 17:15:42] cpl emulator train at 30000
+[chain 17:15:42] cpl gate not passed at 30000
+[chain 17:15:42] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 17:15:42] === fwE ===
+[chain 17:15:42] fwE generation to 4000
+[chain 17:15:44] fwE emulator train at 4000
+[chain 17:15:44] fwE gate not passed at 4000
+[chain 17:15:44] fwE generation to 8000
+[chain 17:15:44] fwE emulator train at 8000
+[chain 17:15:45] fwE gate not passed at 8000
+[chain 17:15:45] fwE generation to 14000
+[chain 17:15:45] fwE emulator train at 14000
+[chain 17:15:46] fwE gate not passed at 14000
+[chain 17:15:46] fwE generation to 22000
+[chain 17:15:46] fwE emulator train at 22000
+[chain 17:15:46] fwE gate not passed at 22000
+[chain 17:15:46] fwE generation to 30000
+[chain 17:15:47] fwE emulator train at 30000
+[chain 17:15:47] fwE gate not passed at 30000
+[chain 17:15:47] fwE FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 17:15:47] === fwM ===
+[chain 17:15:47] fwM scout
+[chain 18:46:24] === lcdm ===
+[chain 18:46:24] === cpl ===
+[chain 18:46:24] cpl generation to 4000
+[chain 18:46:25] cpl emulator train at 4000
+[chain 18:46:26] cpl gate not passed at 4000
+[chain 18:46:26] cpl generation to 8000
+[chain 18:46:26] cpl emulator train at 8000
+[chain 18:46:27] cpl gate not passed at 8000
+[chain 18:46:27] cpl generation to 14000
+[chain 18:46:27] cpl emulator train at 14000
+[chain 18:46:28] cpl gate not passed at 14000
+[chain 18:46:28] cpl generation to 22000
+[chain 18:46:28] cpl emulator train at 22000
+[chain 18:46:28] cpl gate not passed at 22000
+[chain 18:46:28] cpl generation to 30000
+[chain 18:46:29] cpl emulator train at 30000
+[chain 18:46:29] cpl gate not passed at 30000
+[chain 18:46:29] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 18:46:29] === fwE ===
+[chain 18:46:29] fwE generation to 4000
+[chain 18:46:31] fwE emulator train at 4000
+[chain 18:46:31] fwE gate not passed at 4000
+[chain 18:46:31] fwE generation to 8000
+[chain 18:46:31] fwE emulator train at 8000
+[chain 18:46:32] fwE gate not passed at 8000
+[chain 18:46:32] fwE generation to 14000
+[chain 18:46:32] fwE emulator train at 14000
+[chain 18:46:33] fwE gate not passed at 14000
+[chain 18:46:33] fwE generation to 22000
+[chain 18:46:33] fwE emulator train at 22000
+[chain 18:46:34] fwE gate not passed at 22000
+[chain 18:46:34] fwE generation to 30000
+[chain 18:46:34] fwE emulator train at 30000
+[chain 18:46:35] fwE gate not passed at 30000
+[chain 18:46:35] fwE FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 18:46:35] === fwM ===
+[chain 18:46:35] fwM scout
+[chain 19:16:31] === lcdm ===
+[chain 19:16:31] === cpl ===
+[chain 19:16:31] cpl generation to 4000
+[chain 19:16:33] cpl emulator train at 4000
+[chain 19:16:33] cpl gate not passed at 4000
+[chain 19:16:33] cpl generation to 8000
+[chain 19:16:34] cpl emulator train at 8000
+[chain 19:16:34] cpl gate not passed at 8000
+[chain 19:16:34] cpl generation to 14000
+[chain 19:16:34] cpl emulator train at 14000
+[chain 19:16:35] cpl gate not passed at 14000
+[chain 19:16:35] cpl generation to 22000
+[chain 19:16:35] cpl emulator train at 22000
+[chain 19:16:36] cpl gate not passed at 22000
+[chain 19:16:36] cpl generation to 30000
+[chain 19:16:36] cpl emulator train at 30000
+[chain 19:16:37] cpl gate not passed at 30000
+[chain 19:16:37] cpl FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 19:16:37] === fwE ===
+[chain 19:16:37] fwE generation to 4000
+[chain 19:16:39] fwE emulator train at 4000
+[chain 19:16:39] fwE gate not passed at 4000
+[chain 19:16:39] fwE generation to 8000
+[chain 19:16:39] fwE emulator train at 8000
+[chain 19:16:40] fwE gate not passed at 8000
+[chain 19:16:40] fwE generation to 14000
+[chain 19:16:40] fwE emulator train at 14000
+[chain 19:16:41] fwE gate not passed at 14000
+[chain 19:16:41] fwE generation to 22000
+[chain 19:16:41] fwE emulator train at 22000
+[chain 19:16:42] fwE gate not passed at 22000
+[chain 19:16:42] fwE generation to 30000
+[chain 19:16:42] fwE emulator train at 30000
+[chain 19:16:43] fwE gate not passed at 30000
+[chain 19:16:43] fwE FAILED VALIDATION at 30000 -- no evidence number (per brief)
+[chain 19:16:43] === fwM ===
+[chain 19:16:43] fwM scout

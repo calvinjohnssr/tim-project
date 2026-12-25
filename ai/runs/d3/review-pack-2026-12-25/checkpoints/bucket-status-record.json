@@ -1,0 +1,290 @@
+{
+ "kind": "d3-status-record",
+ "version": 2,
+ "models": {
+  "lcdm": {
+   "label_name": "ΛCDM",
+   "gate_disposition": "PASS",
+   "gate_artifact": "d3/results/emu_lcdm.json",
+   "gate_detail": {
+    "best": "rbf_local",
+    "rms": 0.03641120338314685,
+    "maxabs": 0.11323358470519906,
+    "rms_target": 0.1,
+    "max_target": 0.5,
+    "n_train": 3998,
+    "n_valid": 255
+   },
+   "gate_payload_present": true,
+   "applicability": "CURRENT-LEGACY",
+   "applicability_diagnostics": [
+    {
+     "code": "legacy-transition",
+     "artifact": "d3/results/emu_lcdm.json",
+     "model": "lcdm",
+     "message": "d3/results/emu_lcdm.json is counted under the adopted legacy transition (calvin-2026-12-21) — provenance established by sidecar d3/results/emu_lcdm.json.provenance.json, original bytes preserved (legacy provenance — transition)",
+     "severity": "warning"
+    }
+   ],
+   "activity": "RUNNING",
+   "checkpoint": {
+    "present": true,
+    "artifact": "d3/checkpoints/stageC_lcdm_base.save",
+    "cell": "stageC_lcdm_base.save — 539,224,533 bytes, last written 2026-12-21 08:07 UTC (read from disk at page generation)",
+    "state": "present",
+    "diagnostics": [],
+    "size": 539224533,
+    "mtime_epoch": 1797840449.788747,
+    "mtime_utc": "2026-12-21 08:07 UTC"
+   },
+   "stage_label": "Stage C — base sampling RUNNING",
+   "evidence": {
+    "state": "checkpoint_only",
+    "cell": "None yet — no Stage C result filed",
+    "artifact": "d3/results/stageD_lcdm.json",
+    "ungated": false,
+    "applicability": null
+   },
+   "consistency_violation": null
+  },
+  "cpl": {
+   "label_name": "CPL",
+   "gate_disposition": "NOT RUN",
+   "gate_artifact": "d3/results/emu_cpl.json",
+   "gate_detail": null,
+   "gate_payload_present": false,
+   "applicability": "UNVERIFIED",
+   "applicability_diagnostics": [
+    {
+     "code": "provenance-missing",
+     "artifact": "d3/results/emu_cpl.json",
+     "model": "cpl",
+     "message": "d3/results/emu_cpl.json carries no provenance envelope and is not named by the registry's legacy transition — applicability UNVERIFIED (provenance-missing)",
+     "severity": "warning"
+    }
+   ],
+   "activity": "NOT RUN",
+   "checkpoint": {
+    "present": false,
+    "artifact": "d3/checkpoints/stageC_cpl_base.save",
+    "cell": null,
+    "state": "absent",
+    "diagnostics": []
+   },
+   "stage_label": "Stage B — not yet gated",
+   "evidence": {
+    "state": "none",
+    "cell": "None yet",
+    "artifact": "d3/results/stageD_cpl.json",
+    "ungated": false,
+    "applicability": null
+   },
+   "consistency_violation": null
+  },
+  "fwe": {
+   "label_name": "FW-E",
+   "gate_disposition": "NOT RUN",
+   "gate_artifact": "d3/results/emu_fwe.json",
+   "gate_detail": null,
+   "gate_payload_present": false,
+   "applicability": "UNVERIFIED",
+   "applicability_diagnostics": [
+    {
+     "code": "provenance-missing",
+     "artifact": "d3/results/emu_fwe.json",
+     "model": "fwe",
+     "message": "d3/results/emu_fwe.json carries no provenance envelope and is not named by the registry's legacy transition — applicability UNVERIFIED (provenance-missing)",
+     "severity": "warning"
+    }
+   ],
+   "activity": "NOT RUN",
+   "checkpoint": {
+    "present": false,
+    "artifact": "d3/checkpoints/stageC_fwe_base.save",
+    "cell": null,
+    "state": "absent",
+    "diagnostics": []
+   },
+   "stage_label": "Stage B — not yet gated",
+   "evidence": {
+    "state": "none",
+    "cell": "None yet",
+    "artifact": "d3/results/stageD_fwe.json",
+    "ungated": false,
+    "applicability": null
+   },
+   "consistency_violation": null
+  },
+  "fwm": {
+   "label_name": "FW-M",
+   "gate_disposition": "NOT RUN",
+   "gate_artifact": "d3/results/emu_fwm.json",
+   "gate_detail": null,
+   "gate_payload_present": false,
+   "applicability": "UNVERIFIED",
+   "applicability_diagnostics": [
+    {
+     "code": "provenance-missing",
+     "artifact": "d3/results/emu_fwm.json",
+     "model": "fwm",
+     "message": "d3/results/emu_fwm.json carries no provenance envelope and is not named by the registry's legacy transition — applicability UNVERIFIED (provenance-missing)",
+     "severity": "warning"
+    }
+   ],
+   "activity": "NOT RUN",
+   "checkpoint": {
+    "present": false,
+    "artifact": "d3/checkpoints/stageC_fwm_base.save",
+    "cell": null,
+    "state": "absent",
+    "diagnostics": []
+   },
+   "stage_label": "Stage B — not yet gated (route OPEN)",
+   "evidence": {
+    "state": "none",
+    "cell": "None yet",
+    "artifact": "d3/results/stageD_fwm.json",
+    "ungated": false,
+    "applicability": null
+   },
+   "consistency_violation": null
+  },
+  "mf1": {
+   "label_name": "MF-1",
+   "gate_disposition": "NOT RUN",
+   "gate_artifact": "d3/results/emu_mf1.json",
+   "gate_detail": null,
+   "gate_payload_present": false,
+   "applicability": "UNVERIFIED",
+   "applicability_diagnostics": [
+    {
+     "code": "provenance-missing",
+     "artifact": "d3/results/emu_mf1.json",
+     "model": "mf1",
+     "message": "d3/results/emu_mf1.json carries no provenance envelope and is not named by the registry's legacy transition — applicability UNVERIFIED (provenance-missing)",
+     "severity": "warning"
+    }
+   ],
+   "activity": "NOT RUN",
+   "checkpoint": {
+    "present": false,
+    "artifact": "d3/checkpoints/stageC_mf1_base.save",
+    "cell": null,
+    "state": "absent",
+    "diagnostics": []
+   },
+   "stage_label": "Stage B — not yet gated",
+   "evidence": {
+    "state": "none",
+    "cell": "None yet",
+    "artifact": "d3/results/stageD_mf1.json",
+    "ungated": false,
+    "applicability": null
+   },
+   "consistency_violation": null
+  }
+ },
+ "fwm_fork_gates": {
+  "disposition": "PASS",
+  "text": "Fork-extension gates PASSED: ε→0 recovery rel. RMS 1.03×10⁻⁴; fiducial σ₈ 0.8229 (fork) vs 0.8192 (D2 integrator), +0.45% (legacy provenance — transition)",
+  "route_open": true,
+  "artifact": "d3/results/fwm_gates.json",
+  "applicability": "CURRENT-LEGACY",
+  "applicability_diagnostics": [
+   {
+    "code": "legacy-transition",
+    "artifact": "d3/results/fwm_gates.json",
+    "model": "fwm",
+    "message": "d3/results/fwm_gates.json is counted under the adopted legacy transition (calvin-2026-12-21) — provenance established by sidecar d3/results/fwm_gates.json.provenance.json, original bytes preserved (legacy provenance — transition)",
+    "severity": "warning"
+   }
+  ]
+ },
+ "aggregate": {
+  "gated_count": 1,
+  "gated_labels": [
+   "ΛCDM"
+  ],
+  "total_models": 5
+ },
+ "programme": {
+  "state": "RUNNING",
+  "stage_name": "Stage C",
+  "stage_display": "Stage C — ΛCDM base running",
+  "running_label": "ΛCDM",
+  "running_key": "lcdm",
+  "headline": "D3 full-Planck evidence RUNNING — Stage C, ΛCDM base; 1 of 5 models gated; ",
+  "evidence_numbers_exist": false,
+  "evidence_sentence": "no D3 evidence numbers exist yet"
+ },
+ "narrative_check": {
+  "d3_status": {
+   "state": "RUNNING",
+   "stage": "Stage C — ΛCDM complete in all three modes (base/half/double, Dec 21, 2026); CPL failed validation — no evidence number; chain in FW-E scout (Alt A + B adopted Dec 17, 2026, 18:10 CST; ΛCDM emulator gate passed Dec 18, 2026, 14:33 CST)"
+  },
+  "agrees": true
+ },
+ "registry": {
+  "path": "d3/expected-runs.json",
+  "available": true,
+  "sha256": "b2bd7480b7cc511ff4a46ef7731dba91f9424c778e3a62d3c52ec4781ac44a57",
+  "registry_version": 1
+ },
+ "diagnostics": [
+  {
+   "code": "legacy-transition",
+   "artifact": "d3/results/fwm_gates.json",
+   "model": "fwm",
+   "message": "d3/results/fwm_gates.json is counted under the adopted legacy transition (calvin-2026-12-21) — provenance established by sidecar d3/results/fwm_gates.json.provenance.json, original bytes preserved (legacy provenance — transition)",
+   "severity": "warning"
+  },
+  {
+   "code": "legacy-transition",
+   "artifact": "d3/results/emu_lcdm.json",
+   "model": "lcdm",
+   "message": "d3/results/emu_lcdm.json is counted under the adopted legacy transition (calvin-2026-12-21) — provenance established by sidecar d3/results/emu_lcdm.json.provenance.json, original bytes preserved (legacy provenance — transition)",
+   "severity": "warning"
+  },
+  {
+   "code": "provenance-missing",
+   "artifact": "d3/results/emu_cpl.json",
+   "model": "cpl",
+   "message": "d3/results/emu_cpl.json carries no provenance envelope and is not named by the registry's legacy transition — applicability UNVERIFIED (provenance-missing)",
+   "severity": "warning"
+  },
+  {
+   "code": "provenance-missing",
+   "artifact": "d3/results/emu_fwe.json",
+   "model": "fwe",
+   "message": "d3/results/emu_fwe.json carries no provenance envelope and is not named by the registry's legacy transition — applicability UNVERIFIED (provenance-missing)",
+   "severity": "warning"
+  },
+  {
+   "code": "provenance-missing",
+   "artifact": "d3/results/emu_fwm.json",
+   "model": "fwm",
+   "message": "d3/results/emu_fwm.json carries no provenance envelope and is not named by the registry's legacy transition — applicability UNVERIFIED (provenance-missing)",
+   "severity": "warning"
+  },
+  {
+   "code": "provenance-missing",
+   "artifact": "d3/results/emu_mf1.json",
+   "model": "mf1",
+   "message": "d3/results/emu_mf1.json carries no provenance envelope and is not named by the registry's legacy transition — applicability UNVERIFIED (provenance-missing)",
+   "severity": "warning"
+  }
+ ],
+ "consistency_violations": [],
+ "publication_blockers": [],
+ "inputs": {
+  "d3/results/fwm_gates.json": "c26666835e5a6a0435e74cfb4b4b0eb5800a21f9e571308bad225d282ed0c9cd",
+  "d3/results/emu_lcdm.json": "a3ccd2c0d07d245d911f9e248c8b897561dfc3a13faaf001e18bcda999a5a967"
+ },
+ "checkpoint_binding": {
+  "d3/checkpoints/stageC_lcdm_base.save": {
+   "size": 539224533,
+   "mtime_epoch": 1797840449.788747
+  }
+ },
+ "snapshot_id": "847c362bec654290c000481f576862787a2d1a6b95826dd356ac4e37e11ed3f5"
+}

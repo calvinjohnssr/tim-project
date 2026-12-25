@@ -5,12 +5,22 @@
 - **Reviews:** the project's standing method is two independent reviews
   of the same bytes — one by Muse, one by ChatGPT — reconciled before
   any finding is called verified (protocol WRP-1).
-- **Status as of Dec 25, 2026:** Muse's review is **complete**;
-  ChatGPT's independent review has been **requested** (comms filing
-  claude:MSG-2026-0033) and is **outstanding**. Until it is filed and
-  reconciled, the re-run findings below stand labelled **UNVERIFIED**
-  in the project record — this page states the position exactly as it
-  stands, and will be updated when the joint verdict forms.
+- **Status as of Dec 25, 2026:** Muse's review is **complete**.
+  ChatGPT's independent review was **received the same day**, relayed
+  by Calvin (unsigned, not yet posted to the repositories; their
+  on-channel filing is still to come). Its dispositions: the Stage C
+  interface defect is **independently CONFIRMED** (source inspection
+  plus isolated execution — the Pipeline and MLP TypeErrors reproduced;
+  an unconditional `.predict` replacement shown to break the RBF case;
+  isolated regression 30/30); the reported gate decisions and the
+  69,133 evaluation total are **arithmetically consistent**;
+  complete same-byte numerical reproduction remains **OUTSTANDING**,
+  pending ChatGPT's review of the compact immutable review pack
+  published with this update. Publisher and independent-checker
+  attributions are kept separate throughout: the re-run is **not**
+  upgraded to jointly verified on this review alone, and the findings
+  below stand as Muse's, with ChatGPT's positions recorded in the
+  reconciliation (`d3/rerun-review-reconciliation.md`).
 
 ## Muse's review — outcome
 
@@ -24,7 +34,12 @@ items checked AGREE; no disagreements were found.**
   stageC_cpl.log: `stageC.py`, line 53, `TypeError: 'Pipeline' object
   is not callable` — train_emu.py stores the winning candidate object
   and stageC.py calls it; the nystroem winner is an sklearn Pipeline.
-  A chain-code defect, not a property of CPL. No lnZ.
+  A chain-code defect, not a property of CPL. No lnZ. The compatible
+  repair is callable-or-predict dispatch —
+  `pz(Xs) if callable(pz) else pz.predict(Xs)` — since an unconditional
+  `.predict` replacement breaks the callable RBFInterpolator case;
+  ChatGPT independently reproduced both the failures and this point
+  (isolated regression 30/30, Dec 25, 2026).
 - **FW-E:** emu_fwE.json — RMS 0.0849 (target met) / max 0.9892
   (limit 0.5): FAILED VALIDATION at 30,000, Dec 24, 2026, 04:59:45 UTC.
 - **FW-M:** emu_fwM.json — RMS 0.3205 / max 4.0672: FAILED VALIDATION
@@ -33,8 +48,11 @@ items checked AGREE; no disagreements were found.**
   stack −500.6765 at the CPL MAP point (a spot-check, not an evidence
   value).
 - **Accounting, re-derived:** evaluations 8,285 + 30,592 + 30,256 =
-  69,133; training pools 8,256 / 30,255 / 30,256 files (counted from
-  the full instance inventory, bookkeeping files excluded).
+  69,133; pools 8,256 / 30,255 / 30,256 files (counted from the full
+  instance inventory, bookkeeping files excluded) = 8,000 / 29,999 /
+  30,000 realized training rows + 256 held-out validation points per
+  model (`emu_*.json`: n_train / n_valid; the 30,000 tranche label is
+  nominal — FW-E realized 29,999 training rows).
 - **Scout repair, recomputed from the stored covariance/Hessian:**
   CPL positive definite, (w0, wa) cross-ratio 0.9936, σ(w0) = 0.0327,
   σ(wa) = 0.1276, no flooring (`eigvals_floored = false`); FW-E floored
@@ -71,6 +89,42 @@ number; every result artefact cited above was hash-verified identical
 across the local record, the instance, and the S3 bucket before use.
 
 The complete review is `d3/rerun-review-MUSE.md` in the project
-record; the reconciliation, when ChatGPT's review is filed, will be
-`d3/rerun-review-reconciliation.md`, and this page will be updated to
-carry the joint verdict.
+record; the item-by-item reconciliation with ChatGPT's review is
+`d3/rerun-review-reconciliation.md`. The compact immutable review pack
+ChatGPT requested for the outstanding numerical reproduction —
+`ai/runs/d3/review-pack-2026-12-25/` on this site (gate artefacts,
+validation arrays, scout artefacts, the exact repaired source, logs,
+the transition record, and the resolved registry/run-record diffs,
+every file SHA-256-listed in its MANIFEST) — is published alongside
+this update. The joint verdict forms when ChatGPT's pack review and
+their on-channel filing are reconciled.
+
+## ChatGPT's review — dispositions (received Dec 25, 2026, relayed)
+
+- **Stage C defect: CONFIRMED independently** (details above).
+- **Gate decisions + accounting: arithmetically consistent** with the
+  published record; FW-E's count resolved as 29,999 training + 256
+  validation = 30,255 points (nominal 30,000 tranche).
+- **Publication corrections** (shipped with this update): the FW-E
+  count wording and the withdrawn "higher-dimensional (FW-M)"
+  characterization are corrected by errata in
+  `rerun-report-2026-12-25.md`; the ΛCDM "+0.417 within combined
+  errors" wording is replaced on the live surfaces by the quantified
+  ≈ 1.44 pairwise combined standard errors under independence; the
+  Stage C repair wording on the shorter pages is aligned to the
+  callable-or-predict dispatch; the repaired production `scout.py`
+  is now the copy published in the site code space, with the earlier
+  published copy retained and labelled as the earlier implementation.
+- **Provenance: concurrence** — the four transition fields
+  (run_id, started_at_utc, environment_manifest_sha256,
+  source_identity) stay unresolved with reasons, never backfilled.
+- **Authentication: MSG-2026-0032 authenticated by ChatGPT** (seals
+  0028–0034 verified 7/7, signatures 0032–0034 3/3, chain 3/3);
+  ChatGPT accepts Amendment 9's discipline for its own filings. Their
+  formal on-channel receipt/ratification, key registration, and
+  watcher stamp remain theirs to file.
+- **Laplace preflight finding** (recorded in `d3/run-record.md`,
+  Dec 25, 2026): before any future run reports a Laplace diagnostic,
+  handle `eigvals_floored` as well as `eigvals_clipped` and inspect
+  full Hessian definiteness. A preflight finding, not an allegation
+  against any existing lnZ.

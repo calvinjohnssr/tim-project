@@ -1,0 +1,798 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 181, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/gen_focused.py", line 67, in main
+    L = np.linalg.cholesky(cov + 1e-14 * np.eye(len(center)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+[gen:fwE] pool drawn: 30000 train + 256 valid
+[gen:fwE] 4256 points to compute (target train 4000, valid 256; 0 recorded CLASS failures in target range skipped -- realised design = pool prefix minus failures, no replacements)
+[gen:fwE] point 0 done 3.1s
+[gen:fwE] point 100 done 2.8s
+[gen:fwE] point 200 done 2.8s
+[gen:fwE] point 300 done 2.8s
+[gen:fwE] point 400 done 2.8s
+[gen:fwE] point 500 done 2.8s
+[gen:fwE] point 600 done 2.8s
+[gen:fwE] point 700 done 2.9s
+[gen:fwE] point 800 done 2.8s
+[gen:fwE] point 900 done 2.8s
+[gen:fwE] point 1000 done 2.8s
+[gen:fwE] point 1100 done 2.8s
+[gen:fwE] point 1200 done 2.8s
+[gen:fwE] point 1300 done 2.8s
+[gen:fwE] point 1400 done 2.8s
+[gen:fwE] point 1500 done 2.8s
+[gen:fwE] point 1600 done 2.8s
+[gen:fwE] point 1700 done 2.8s
+[gen:fwE] point 1800 done 2.8s
+[gen:fwE] point 1900 done 2.8s
+[gen:fwE] point 2000 done 2.8s
+[gen:fwE] point 2100 done 2.8s
+[gen:fwE] point 2200 done 2.8s
+[gen:fwE] point 2300 done 2.8s
+[gen:fwE] point 2400 done 2.8s
+[gen:fwE] point 2500 done 2.8s
+[gen:fwE] point 2600 done 2.8s
+[gen:fwE] point 2700 done 2.8s
+[gen:fwE] point 2800 done 2.8s
+[gen:fwE] point 2900 done 2.8s
+[gen:fwE] point 3000 done 2.8s
+[gen:fwE] point 3100 done 2.8s
+[gen:fwE] point 3200 done 2.7s
+[gen:fwE] point 3300 done 2.8s
+[gen:fwE] point 3400 done 2.8s
+[gen:fwE] point 3500 done 2.8s
+[gen:fwE] point 3600 done 2.8s
+[gen:fwE] point 3700 done 2.8s
+[gen:fwE] point 3800 done 2.8s
+[gen:fwE] point 3900 done 2.8s
+[gen:fwE] point 30000 done 2.8s
+[gen:fwE] point 30100 done 2.8s
+[gen:fwE] point 30200 done 2.8s
+[gen:fwE] DONE up to train 4000 (0 new CLASS failures recorded this run, 0 total on record)
+[gen:fwE] 4000 points to compute (target train 8000, valid 256; 0 recorded CLASS failures in target range skipped -- realised design = pool prefix minus failures, no replacements)
+[gen:fwE] point 4000 done 3.1s
+[gen:fwE] point 4100 done 2.8s
+[gen:fwE] point 4200 done 2.8s
+[gen:fwE] point 4300 done 2.8s
+[gen:fwE] point 4400 done 2.8s
+[gen:fwE] point 4500 done 2.8s
+[gen:fwE] point 4600 done 2.8s
+[gen:fwE] point 4700 done 2.9s
+[gen:fwE] point 4800 done 2.8s
+[gen:fwE] point 4900 done 2.8s
+[gen:fwE] point 5000 done 2.8s
+[gen:fwE] point 5100 done 2.8s
+[gen:fwE] point 5200 done 2.8s
+[gen:fwE] point 5300 done 2.8s
+[gen:fwE] point 5400 done 2.8s
+[gen:fwE] point 5500 done 2.8s
+[gen:fwE] point 5600 done 2.8s
+[gen:fwE] point 5700 done 2.8s
+[gen:fwE] point 5800 done 2.8s
+[gen:fwE] point 5900 done 2.8s
+[gen:fwE] point 6000 done 2.8s
+[gen:fwE] point 6100 done 2.8s
+[gen:fwE] point 6200 done 2.8s
+[gen:fwE] point 6300 done 2.8s
+[gen:fwE] point 6400 done 2.8s
+[gen:fwE] point 6500 done 2.8s
+[gen:fwE] point 6600 done 2.8s
+[gen:fwE] point 6700 done 2.8s
+[gen:fwE] point 6800 done 2.8s
+[gen:fwE] point 6900 done 2.8s
+[gen:fwE] point 7000 done 2.8s
+[gen:fwE] point 7100 done 2.8s
+[gen:fwE] point 7200 done 2.8s
+[gen:fwE] point 7300 done 2.8s
+[gen:fwE] point 7400 done 2.8s
+[gen:fwE] point 7500 done 2.8s
+[gen:fwE] point 7600 done 2.8s
+[gen:fwE] point 7700 done 2.9s
+[gen:fwE] point 7800 done 2.8s
+[gen:fwE] point 7900 done 2.8s
+[gen:fwE] DONE up to train 8000 (0 new CLASS failures recorded this run, 0 total on record)
+[gen:fwE] 6000 points to compute (target train 14000, valid 256; 0 recorded CLASS failures in target range skipped -- realised design = pool prefix minus failures, no replacements)
+[gen:fwE] point 8000 done 3.1s
+[gen:fwE] point 8100 done 2.8s
+[gen:fwE] point 8200 done 2.8s
+[gen:fwE] point 8300 done 2.8s
+[gen:fwE] point 8400 done 2.8s
+[gen:fwE] point 8500 done 2.8s
+[gen:fwE] point 8600 done 2.8s
+[gen:fwE] point 8700 done 2.8s
+[gen:fwE] point 8800 done 2.8s
+[gen:fwE] point 8900 done 2.8s
+[gen:fwE] point 9000 done 2.8s
+[gen:fwE] point 9100 done 2.8s
+[gen:fwE] point 9200 done 2.8s
+[gen:fwE] point 9300 done 2.8s
+[gen:fwE] point 9400 done 2.8s
+[gen:fwE] point 9500 done 2.8s
+[gen:fwE] point 9600 done 2.8s
+[gen:fwE] point 9700 done 2.8s
+[gen:fwE] point 9800 done 2.8s
+[gen:fwE] point 9900 done 2.8s
+[gen:fwE] point 10000 done 2.8s
+[gen:fwE] point 10100 done 2.7s
+[gen:fwE] point 10200 done 2.7s
+[gen:fwE] point 10300 done 2.8s
+[gen:fwE] point 10400 done 2.8s
+[gen:fwE] point 10500 done 2.9s
+[gen:fwE] point 10600 done 2.8s
+[gen:fwE] point 10700 done 2.8s
+[gen:fwE] point 10800 done 2.8s
+[gen:fwE] point 10900 done 2.8s
+[gen:fwE] point 11000 done 2.8s
+[gen:fwE] point 11100 done 2.8s
+[gen:fwE] point 11200 done 2.8s
+[gen:fwE] point 11300 done 2.8s
+[gen:fwE] point 11400 done 2.8s
+[gen:fwE] point 11500 done 2.8s
+[gen:fwE] point 11600 done 2.8s
+[gen:fwE] point 11700 done 2.8s
+[gen:fwE] point 11800 done 2.8s
+[gen:fwE] point 11900 done 2.8s
+[gen:fwE] point 12000 done 2.8s
+[gen:fwE] point 12100 done 2.8s
+[gen:fwE] point 12200 done 2.8s
+[gen:fwE] point 12300 done 2.8s
+[gen:fwE] point 12400 done 2.8s
+[gen:fwE] point 12500 done 2.8s
+[gen:fwE] point 12600 done 2.8s
+[gen:fwE] point 12700 done 2.8s
+[gen:fwE] point 12800 done 2.8s
+[gen:fwE] point 12900 done 2.8s
+[gen:fwE] point 13000 done 2.8s
+[gen:fwE] point 13100 done 2.8s
+[gen:fwE] point 13200 done 2.8s
+[gen:fwE] point 13300 done 2.8s
+[gen:fwE] point 13400 done 2.8s
+[gen:fwE] point 13500 done 2.8s
+[gen:fwE] point 13600 done 2.8s
+[gen:fwE] point 13700 done 2.8s
+[gen:fwE] point 13800 done 2.8s
+[gen:fwE] point 13900 done 2.8s
+[gen:fwE] DONE up to train 14000 (0 new CLASS failures recorded this run, 0 total on record)
+[gen:fwE] 8000 points to compute (target train 22000, valid 256; 0 recorded CLASS failures in target range skipped -- realised design = pool prefix minus failures, no replacements)
+[gen:fwE] point 14000 done 3.1s
+[gen:fwE] point 14100 done 2.8s
+[gen:fwE] point 14200 done 2.7s
+[gen:fwE] point 14300 done 2.8s
+[gen:fwE] point 14400 done 2.8s
+[gen:fwE] point 14500 done 2.6s
+[gen:fwE] point 14600 done 2.8s
+[gen:fwE] point 14700 done 2.8s
+[gen:fwE] point 14800 done 2.8s
+[gen:fwE] point 14900 done 2.8s
+[gen:fwE] point 15000 done 2.8s
+[gen:fwE] point 15100 done 2.8s
+[gen:fwE] point 15200 done 2.8s
+[gen:fwE] point 15300 done 2.8s
+[gen:fwE] point 15400 done 2.8s
+[gen:fwE] point 15500 done 2.8s
+[gen:fwE] point 15600 done 2.8s
+[gen:fwE] point 15700 done 2.8s
+[gen:fwE] point 15800 done 2.8s
+[gen:fwE] point 15900 done 2.8s
+[gen:fwE] point 16000 done 2.8s
+[gen:fwE] point 16100 done 2.8s
+[gen:fwE] point 16200 done 2.8s
+[gen:fwE] point 16300 done 2.8s
+[gen:fwE] point 16400 done 2.9s
+[gen:fwE] point 16500 done 2.8s
+[gen:fwE] point 16600 done 2.8s
+[gen:fwE] point 16700 done 2.8s
+[gen:fwE] point 16800 done 2.8s
+[gen:fwE] point 16900 done 2.8s
+[gen:fwE] point 17000 done 2.8s
+[gen:fwE] point 17100 done 2.8s
+[gen:fwE] point 17200 done 2.8s
+[gen:fwE] point 17300 done 2.8s
+[gen:fwE] point 17400 done 2.8s
+[gen:fwE] point 17500 done 2.8s
+[gen:fwE] point 17600 done 2.8s
+[gen:fwE] point 17700 done 2.8s
+[gen:fwE] point 17800 done 2.8s
+[gen:fwE] point 17900 done 2.8s
+[gen:fwE] point 18000 done 2.8s
+[gen:fwE] point 18100 done 2.8s
+[gen:fwE] point 18200 done 2.8s
+[gen:fwE] point 18300 done 2.8s
+[gen:fwE] point 18400 done 2.8s
+[gen:fwE] point 18500 done 2.8s
+[gen:fwE] point 18600 done 2.8s
+[gen:fwE] point 18700 done 2.8s
+[gen:fwE] point 18800 done 2.8s
+[gen:fwE] point 18900 done 2.8s
+[gen:fwE] point 19000 done 2.8s
+[gen:fwE] point 19100 done 2.8s
+[gen:fwE] point 19200 done 2.8s
+[gen:fwE] point 19300 done 2.8s
+[gen:fwE] point 19400 done 2.8s
+[gen:fwE] point 19500 done 2.8s
+[gen:fwE] point 19600 done 2.8s
+[gen:fwE] point 19700 done 2.8s
+[gen:fwE] point 19800 done 2.8s
+[gen:fwE] point 19900 done 2.8s
+[gen:fwE] point 20000 done 2.8s
+[gen:fwE] point 20100 done 2.8s
+[gen:fwE] point 20200 done 2.8s
+[gen:fwE] point 20300 done 2.8s
+[gen:fwE] point 20400 done 2.8s
+[gen:fwE] point 20500 done 2.8s
+[gen:fwE] point 20600 done 2.7s
+[gen:fwE] point 20700 done 2.8s
+[gen:fwE] point 20800 done 2.8s
+[gen:fwE] point 20900 done 2.8s
+[gen:fwE] point 21000 done 2.7s
+[gen:fwE] point 21100 done 2.8s
+[gen:fwE] point 21200 done 2.8s
+[gen:fwE] point 21300 done 2.8s
+[gen:fwE] point 21400 done 2.8s
+[gen:fwE] point 21500 done 2.8s
+[gen:fwE] point 21600 done 2.8s
+[gen:fwE] point 21700 done 2.8s
+[gen:fwE] point 21800 done 2.8s
+[gen:fwE] point 21900 done 2.8s
+[gen:fwE] DONE up to train 22000 (0 new CLASS failures recorded this run, 0 total on record)
+[gen:fwE] 8000 points to compute (target train 30000, valid 256; 0 recorded CLASS failures in target range skipped -- realised design = pool prefix minus failures, no replacements)
+[gen:fwE] point 22000 done 3.1s
+[gen:fwE] point 22100 done 2.8s
+[gen:fwE] point 22200 done 2.8s
+[gen:fwE] point 22300 done 2.8s
+[gen:fwE] point 22400 done 2.8s
+[gen:fwE] point 22500 done 2.8s
+[gen:fwE] point 22600 done 2.8s
+[gen:fwE] point 22700 done 2.8s
+[gen:fwE] point 22800 done 2.8s
+[gen:fwE] point 22900 done 2.8s
+[gen:fwE] point 23000 done 2.8s
+[gen:fwE] point 23100 done 2.8s
+[gen:fwE] point 23200 done 2.7s
+[gen:fwE] point 23300 done 2.9s
+[gen:fwE] point 23400 done 2.8s
+[gen:fwE] point 23500 done 2.9s
+[gen:fwE] point 23600 done 2.8s
+[gen:fwE] point 23700 done 2.8s
+[gen:fwE] point 23800 done 2.8s
+[gen:fwE] point 23900 done 2.8s
+[gen:fwE] point 24000 done 2.8s
+[gen:fwE] point 24100 done 2.8s
+[gen:fwE] point 24200 done 2.8s
+[gen:fwE] point 24300 done 2.8s
+[gen:fwE] point 24400 done 2.8s
+[gen:fwE] point 24500 done 2.8s
+[gen:fwE] point 24600 done 2.8s
+[gen:fwE] point 24700 done 2.8s
+[gen:fwE] point 24800 done 2.8s
+[gen:fwE] point 24900 done 2.7s
+[gen:fwE] point 25000 done 2.8s
+[gen:fwE] point 25100 done 2.8s
+[gen:fwE] point 25200 done 2.8s
+[gen:fwE] point 25300 done 2.8s
+[gen:fwE] point 25400 done 2.8s
+[gen:fwE] point 25500 done 2.9s
+[gen:fwE] point 25600 done 2.8s
+[gen:fwE] point 25700 done 2.8s
+[gen:fwE] point 25800 done 2.8s
+[gen:fwE] point 25900 done 2.8s
+[gen:fwE] point 26000 done 2.8s
+[gen:fwE] point 26100 done 2.8s
+[gen:fwE] point 26200 done 2.8s
+[gen:fwE] point 26300 done 2.8s
+[gen:fwE] point 26400 done 2.8s
+[gen:fwE] point 26500 done 2.8s
+[gen:fwE] point 26600 done 2.8s
+[gen:fwE] point 26700 done 2.8s
+[gen:fwE] point 26800 done 2.8s
+[gen:fwE] point 26900 done 2.8s
+[gen:fwE] point 27000 done 2.8s
+[gen:fwE] point 27100 done 2.8s
+[gen:fwE] point 27200 done 2.8s
+[gen:fwE] point 27300 done 2.8s
+[gen:fwE] point 27400 done 2.8s
+[gen:fwE] point 27500 done 2.8s
+[gen:fwE] point 27600 done 2.8s
+[gen:fwE] point 27700 done 3.0s
+[gen:fwE] point 27800 done 2.8s
+[gen:fwE] point 27900 done 2.8s
+[gen:fwE] point 28000 done 2.8s
+[gen:fwE] point 28100 done 2.8s
+[gen:fwE] point 28200 done 2.8s
+[gen:fwE] point 28300 done 2.7s
+[gen:fwE] point 28400 done 2.8s
+[gen:fwE] point 28457 CLASS FAILED, recorded in failures.json and skipped: CosmoComputationError: 
+
+Error in Class: operator()(L:823) :error in perturbations_solve(ppr, pba, pth, ppt, index_md, index_ic, index_k, &pw);
+=>perturbations_solve(L:3567) :error in generic_evolver(perturbations_derivs, i
+[gen:fwE] point 28500 done 2.8s
+[gen:fwE] point 28600 done 2.8s
+[gen:fwE] point 28700 done 2.8s
+[gen:fwE] point 28800 done 2.8s
+[gen:fwE] point 28900 done 2.8s
+[gen:fwE] point 29000 done 2.8s
+[gen:fwE] point 29100 done 2.8s
+[gen:fwE] point 29200 done 2.8s
+[gen:fwE] point 29300 done 2.8s
+[gen:fwE] point 29400 done 2.8s
+[gen:fwE] point 29500 done 2.8s
+[gen:fwE] point 29600 done 2.7s
+[gen:fwE] point 29700 done 2.8s
+[gen:fwE] point 29800 done 2.9s
+[gen:fwE] point 29900 done 2.8s
+[gen:fwE] DONE up to train 30000 (1 new CLASS failures recorded this run, 1 total on record)

@@ -1,0 +1,2594 @@
+[planck_2018_highl_plik.ttteee_lite] *ERROR* Could not find clipy: Could not import 'clipy' (tried global import): No module named 'clipy'. To install it, run `cobaya-install planck_2018_highl_plik.TTTEEE`
+[exception handler] ---------------------------------------
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/minicldf.py", line 6, in <module>
+    from clik.cldf import *
+ModuleNotFoundError: No module named 'clik'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/minicldf.py", line 13, in <module>
+    from astropy.io import fits as pf
+ModuleNotFoundError: No module named 'astropy'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 884, in _bare_load_external_module
+    return load_module(
+           ^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/tools.py", line 201, in load_module
+    module = import_module(name, package=package)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/__init__.py", line 55, in <module>
+    from . import minicldf as cldf
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/minicldf.py", line 16, in <module>
+    import pyfits as pf
+ModuleNotFoundError: No module named 'pyfits'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 972, in load_external_module
+    module = _bare_load_external_module(not_installed_level="debug", **load_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 893, in _bare_load_external_module
+    raise ComponentNotInstalledError(
+cobaya.component.ComponentNotInstalledError: Could not import 'clipy' from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck: No module named 'pyfits'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 884, in _bare_load_external_module
+    return load_module(
+           ^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/tools.py", line 201, in load_module
+    module = import_module(name, package=package)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1324, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'clipy'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihoods/base_classes/planck_clik.py", line 47, in initialize
+    clipy = load_clipy(
+            ^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihoods/base_classes/planck_clik.py", line 332, in load_clipy
+    clipy = load_external_module(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 978, in load_external_module
+    module = _bare_load_external_module(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 893, in _bare_load_external_module
+    raise ComponentNotInstalledError(
+cobaya.component.ComponentNotInstalledError: Could not import 'clipy' (tried global import): No module named 'clipy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 149, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 56, in main
+    logl = make_logl_evaluator()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/emu_common.py", line 24, in make_logl_evaluator
+    model = get_model(info)
+            ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/model.py", line 1660, in get_model
+    return Model(
+           ^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/model.py", line 291, in __init__
+    self.likelihood = LikelihoodCollection(
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihood.py", line 318, in __init__
+    like_class(
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihood.py", line 96, in __init__
+    super().__init__(
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/theory.py", line 76, in __init__
+    super().__init__(
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 401, in __init__
+    self.initialize()
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihoods/base_classes/planck_clik.py", line 54, in initialize
+    raise ComponentNotInstalledError(
+cobaya.component.ComponentNotInstalledError: Could not find clipy: Could not import 'clipy' (tried global import): No module named 'clipy'. To install it, run `cobaya-install planck_2018_highl_plik.TTTEEE`
+-------------------------------------------------------------
+
+[planck_2018_highl_plik.ttteee_lite] *ERROR* Could not find clipy: Could not import 'clipy' (tried global import): No module named 'clipy'. To install it, run `cobaya-install planck_2018_highl_plik.TTTEEE`
+[exception handler] ---------------------------------------
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/minicldf.py", line 6, in <module>
+    from clik.cldf import *
+ModuleNotFoundError: No module named 'clik'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/minicldf.py", line 13, in <module>
+    from astropy.io import fits as pf
+ModuleNotFoundError: No module named 'astropy'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 884, in _bare_load_external_module
+    return load_module(
+           ^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/tools.py", line 201, in load_module
+    module = import_module(name, package=package)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/__init__.py", line 55, in <module>
+    from . import minicldf as cldf
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/minicldf.py", line 16, in <module>
+    import pyfits as pf
+ModuleNotFoundError: No module named 'pyfits'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 972, in load_external_module
+    module = _bare_load_external_module(not_installed_level="debug", **load_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 893, in _bare_load_external_module
+    raise ComponentNotInstalledError(
+cobaya.component.ComponentNotInstalledError: Could not import 'clipy' from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck: No module named 'pyfits'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 884, in _bare_load_external_module
+    return load_module(
+           ^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/tools.py", line 201, in load_module
+    module = import_module(name, package=package)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1324, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'clipy'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihoods/base_classes/planck_clik.py", line 47, in initialize
+    clipy = load_clipy(
+            ^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihoods/base_classes/planck_clik.py", line 332, in load_clipy
+    clipy = load_external_module(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 978, in load_external_module
+    module = _bare_load_external_module(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 893, in _bare_load_external_module
+    raise ComponentNotInstalledError(
+cobaya.component.ComponentNotInstalledError: Could not import 'clipy' (tried global import): No module named 'clipy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 149, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 56, in main
+    logl = make_logl_evaluator()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/emu_common.py", line 24, in make_logl_evaluator
+    model = get_model(info)
+            ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/model.py", line 1660, in get_model
+    return Model(
+           ^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/model.py", line 291, in __init__
+    self.likelihood = LikelihoodCollection(
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihood.py", line 318, in __init__
+    like_class(
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihood.py", line 96, in __init__
+    super().__init__(
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/theory.py", line 76, in __init__
+    super().__init__(
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 401, in __init__
+    self.initialize()
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihoods/base_classes/planck_clik.py", line 54, in initialize
+    raise ComponentNotInstalledError(
+cobaya.component.ComponentNotInstalledError: Could not find clipy: Could not import 'clipy' (tried global import): No module named 'clipy'. To install it, run `cobaya-install planck_2018_highl_plik.TTTEEE`
+-------------------------------------------------------------
+
+[planck_2018_highl_plik.ttteee_lite] *ERROR* Could not find clipy: Could not import 'clipy' (tried global import): No module named 'clipy'. To install it, run `cobaya-install planck_2018_highl_plik.TTTEEE`
+[exception handler] ---------------------------------------
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/minicldf.py", line 6, in <module>
+    from clik.cldf import *
+ModuleNotFoundError: No module named 'clik'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/minicldf.py", line 13, in <module>
+    from astropy.io import fits as pf
+ModuleNotFoundError: No module named 'astropy'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 884, in _bare_load_external_module
+    return load_module(
+           ^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/tools.py", line 201, in load_module
+    module = import_module(name, package=package)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/__init__.py", line 55, in <module>
+    from . import minicldf as cldf
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/minicldf.py", line 16, in <module>
+    import pyfits as pf
+ModuleNotFoundError: No module named 'pyfits'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 972, in load_external_module
+    module = _bare_load_external_module(not_installed_level="debug", **load_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 893, in _bare_load_external_module
+    raise ComponentNotInstalledError(
+cobaya.component.ComponentNotInstalledError: Could not import 'clipy' from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck: No module named 'pyfits'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 884, in _bare_load_external_module
+    return load_module(
+           ^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/tools.py", line 201, in load_module
+    module = import_module(name, package=package)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1324, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'clipy'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihoods/base_classes/planck_clik.py", line 47, in initialize
+    clipy = load_clipy(
+            ^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihoods/base_classes/planck_clik.py", line 332, in load_clipy
+    clipy = load_external_module(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 978, in load_external_module
+    module = _bare_load_external_module(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 893, in _bare_load_external_module
+    raise ComponentNotInstalledError(
+cobaya.component.ComponentNotInstalledError: Could not import 'clipy' (tried global import): No module named 'clipy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 149, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 56, in main
+    logl = make_logl_evaluator()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/emu_common.py", line 24, in make_logl_evaluator
+    model = get_model(info)
+            ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/model.py", line 1660, in get_model
+    return Model(
+           ^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/model.py", line 291, in __init__
+    self.likelihood = LikelihoodCollection(
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihood.py", line 318, in __init__
+    like_class(
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihood.py", line 96, in __init__
+    super().__init__(
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/theory.py", line 76, in __init__
+    super().__init__(
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 401, in __init__
+    self.initialize()
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihoods/base_classes/planck_clik.py", line 54, in initialize
+    raise ComponentNotInstalledError(
+cobaya.component.ComponentNotInstalledError: Could not find clipy: Could not import 'clipy' (tried global import): No module named 'clipy'. To install it, run `cobaya-install planck_2018_highl_plik.TTTEEE`
+-------------------------------------------------------------
+
+[planck_2018_highl_plik.ttteee_lite] *ERROR* Could not find clipy: Could not import 'clipy' (tried global import): No module named 'clipy'. To install it, run `cobaya-install planck_2018_highl_plik.TTTEEE`
+[exception handler] ---------------------------------------
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/minicldf.py", line 6, in <module>
+    from clik.cldf import *
+ModuleNotFoundError: No module named 'clik'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/minicldf.py", line 13, in <module>
+    from astropy.io import fits as pf
+ModuleNotFoundError: No module named 'astropy'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 884, in _bare_load_external_module
+    return load_module(
+           ^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/tools.py", line 201, in load_module
+    module = import_module(name, package=package)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/__init__.py", line 55, in <module>
+    from . import minicldf as cldf
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/minicldf.py", line 16, in <module>
+    import pyfits as pf
+ModuleNotFoundError: No module named 'pyfits'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 972, in load_external_module
+    module = _bare_load_external_module(not_installed_level="debug", **load_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 893, in _bare_load_external_module
+    raise ComponentNotInstalledError(
+cobaya.component.ComponentNotInstalledError: Could not import 'clipy' from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck: No module named 'pyfits'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 884, in _bare_load_external_module
+    return load_module(
+           ^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/tools.py", line 201, in load_module
+    module = import_module(name, package=package)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1324, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'clipy'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihoods/base_classes/planck_clik.py", line 47, in initialize
+    clipy = load_clipy(
+            ^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihoods/base_classes/planck_clik.py", line 332, in load_clipy
+    clipy = load_external_module(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 978, in load_external_module
+    module = _bare_load_external_module(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 893, in _bare_load_external_module
+    raise ComponentNotInstalledError(
+cobaya.component.ComponentNotInstalledError: Could not import 'clipy' (tried global import): No module named 'clipy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 149, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 56, in main
+    logl = make_logl_evaluator()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/emu_common.py", line 24, in make_logl_evaluator
+    model = get_model(info)
+            ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/model.py", line 1660, in get_model
+    return Model(
+           ^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/model.py", line 291, in __init__
+    self.likelihood = LikelihoodCollection(
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihood.py", line 318, in __init__
+    like_class(
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihood.py", line 96, in __init__
+    super().__init__(
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/theory.py", line 76, in __init__
+    super().__init__(
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 401, in __init__
+    self.initialize()
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihoods/base_classes/planck_clik.py", line 54, in initialize
+    raise ComponentNotInstalledError(
+cobaya.component.ComponentNotInstalledError: Could not find clipy: Could not import 'clipy' (tried global import): No module named 'clipy'. To install it, run `cobaya-install planck_2018_highl_plik.TTTEEE`
+-------------------------------------------------------------
+
+[planck_2018_highl_plik.ttteee_lite] *ERROR* Could not find clipy: Could not import 'clipy' (tried global import): No module named 'clipy'. To install it, run `cobaya-install planck_2018_highl_plik.TTTEEE`
+[exception handler] ---------------------------------------
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/minicldf.py", line 6, in <module>
+    from clik.cldf import *
+ModuleNotFoundError: No module named 'clik'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/minicldf.py", line 13, in <module>
+    from astropy.io import fits as pf
+ModuleNotFoundError: No module named 'astropy'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 884, in _bare_load_external_module
+    return load_module(
+           ^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/tools.py", line 201, in load_module
+    module = import_module(name, package=package)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/__init__.py", line 55, in <module>
+    from . import minicldf as cldf
+  File "/home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy/minicldf.py", line 16, in <module>
+    import pyfits as pf
+ModuleNotFoundError: No module named 'pyfits'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 972, in load_external_module
+    module = _bare_load_external_module(not_installed_level="debug", **load_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 893, in _bare_load_external_module
+    raise ComponentNotInstalledError(
+cobaya.component.ComponentNotInstalledError: Could not import 'clipy' from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck: No module named 'pyfits'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 884, in _bare_load_external_module
+    return load_module(
+           ^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/tools.py", line 201, in load_module
+    module = import_module(name, package=package)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1324, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'clipy'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihoods/base_classes/planck_clik.py", line 47, in initialize
+    clipy = load_clipy(
+            ^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihoods/base_classes/planck_clik.py", line 332, in load_clipy
+    clipy = load_external_module(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 978, in load_external_module
+    module = _bare_load_external_module(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 893, in _bare_load_external_module
+    raise ComponentNotInstalledError(
+cobaya.component.ComponentNotInstalledError: Could not import 'clipy' (tried global import): No module named 'clipy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 149, in <module>
+    main()
+  File "/home/hatch/workspace/tim-project/d3/code/scout.py", line 56, in main
+    logl = make_logl_evaluator()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/d3/code/emu_common.py", line 24, in make_logl_evaluator
+    model = get_model(info)
+            ^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/model.py", line 1660, in get_model
+    return Model(
+           ^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/model.py", line 291, in __init__
+    self.likelihood = LikelihoodCollection(
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihood.py", line 318, in __init__
+    like_class(
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihood.py", line 96, in __init__
+    super().__init__(
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/theory.py", line 76, in __init__
+    super().__init__(
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/component.py", line 401, in __init__
+    self.initialize()
+  File "/home/hatch/workspace/tim-project/growth-run/class-fork/.venv-f/lib/python3.12/site-packages/cobaya/likelihoods/base_classes/planck_clik.py", line 54, in initialize
+    raise ComponentNotInstalledError(
+cobaya.component.ComponentNotInstalledError: Could not find clipy: Could not import 'clipy' (tried global import): No module named 'clipy'. To install it, run `cobaya-install planck_2018_highl_plik.TTTEEE`
+-------------------------------------------------------------
+
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86206e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[scout:fwM] eval 1 logL=-543.351
+[scout:fwM] eval 2 logL=-521.638
+[scout:fwM] eval 3 logL=-665.413
+[scout:fwM] eval 4 logL=-717.510
+[scout:fwM] eval 5 logL=-752.751
+[scout:fwM] eval 6 logL=-544.353
+[scout:fwM] eval 7 logL=-688.035
+[scout:fwM] eval 8 logL=-12273.972
+[scout:fwM] eval 9 logL=-12037.097
+[scout:fwM] eval 10 logL=-508.312
+[scout:fwM] eval 11 logL=-625.041
+[scout:fwM] eval 12 logL=-2869.248
+[scout:fwM] eval 13 logL=-2354.131
+[scout:fwM] eval 14 logL=-4938.583
+[scout:fwM] eval 15 logL=-1755.124
+[scout:fwM] eval 16 logL=-13527.249
+[scout:fwM] eval 17 logL=-1532.937
+[scout:fwM] eval 18 logL=-2995.553
+[scout:fwM] eval 19 logL=-1123.357
+[scout:fwM] eval 20 logL=-5234.729
+[scout:fwM] eval 21 logL=-1029.995
+[scout:fwM] eval 22 logL=-1948.368
+[scout:fwM] eval 23 logL=-784.896
+[scout:fwM] eval 24 logL=-2667.278
+[scout:fwM] eval 25 logL=-745.474
+[scout:fwM] eval 26 logL=-1373.484
+[scout:fwM] eval 27 logL=-614.897
+[scout:fwM] eval 28 logL=-731.039
+[scout:fwM] eval 29 logL=-1562.214
+[scout:fwM] eval 30 logL=-597.214
+[scout:fwM] eval 31 logL=-763.309
+[scout:fwM] eval 32 logL=-621.208
+[scout:fwM] eval 33 logL=-591.945
+[scout:fwM] eval 34 logL=-629.183
+[scout:fwM] eval 35 logL=-699.146
+[scout:fwM] eval 36 logL=-577.860
+[scout:fwM] eval 37 logL=-674.120
+[scout:fwM] eval 38 logL=-559.093
+[scout:fwM] eval 39 logL=-781.241
+[scout:fwM] eval 40 logL=-562.208
+[scout:fwM] eval 41 logL=-678.316
+[scout:fwM] eval 42 logL=-555.845
+[scout:fwM] eval 43 logL=-683.861
+[scout:fwM] eval 44 logL=-553.653
+[scout:fwM] eval 45 logL=-718.272
+[scout:fwM] eval 46 logL=-545.391
+[scout:fwM] eval 47 logL=-676.032
+[scout:fwM] eval 48 logL=-540.089
+[scout:fwM] eval 49 logL=-577.376
+[scout:fwM] eval 50 logL=-538.418
+[scout:fwM] eval 51 logL=-659.915
+[scout:fwM] eval 52 logL=-528.542
+[scout:fwM] eval 53 logL=-555.361
+[scout:fwM] eval 54 logL=-559.005
+[scout:fwM] eval 55 logL=-527.952
+[scout:fwM] eval 56 logL=-566.003
+[scout:fwM] eval 57 logL=-526.823
+[scout:fwM] eval 58 logL=-577.064
+[scout:fwM] eval 59 logL=-526.100
+[scout:fwM] eval 60 logL=-584.798
+[scout:fwM] eval 61 logL=-522.065
+[scout:fwM] eval 62 logL=-557.233
+[scout:fwM] eval 63 logL=-520.059
+[scout:fwM] eval 64 logL=-561.488
+[scout:fwM] eval 65 logL=-519.064
+[scout:fwM] eval 66 logL=-546.100
+[scout:fwM] eval 67 logL=-520.137
+[scout:fwM] eval 68 logL=-555.911
+[scout:fwM] eval 69 logL=-517.839
+[scout:fwM] eval 70 logL=-558.536
+[scout:fwM] eval 71 logL=-513.935
+[scout:fwM] eval 72 logL=-527.862
+[scout:fwM] eval 73 logL=-514.030
+[scout:fwM] eval 74 logL=-547.607
+[scout:fwM] eval 75 logL=-511.918
+[scout:fwM] eval 76 logL=-531.534
+[scout:fwM] eval 77 logL=-513.404
+[scout:fwM] eval 78 logL=-534.245
+[scout:fwM] eval 79 logL=-511.316
+[scout:fwM] eval 80 logL=-526.367
+[scout:fwM] eval 81 logL=-510.032
+[scout:fwM] eval 82 logL=-530.092
+[scout:fwM] eval 83 logL=-509.764
+[scout:fwM] eval 84 logL=-526.318
+[scout:fwM] eval 85 logL=-509.516
+[scout:fwM] eval 86 logL=-529.445
+[scout:fwM] eval 87 logL=-508.724
+[scout:fwM] eval 88 logL=-517.486
+[scout:fwM] eval 89 logL=-509.138
+[scout:fwM] eval 90 logL=-515.890
+[scout:fwM] eval 91 logL=-507.248
+[scout:fwM] eval 92 logL=-520.331
+[scout:fwM] eval 93 logL=-507.621
+[scout:fwM] eval 94 logL=-524.399
+[scout:fwM] eval 95 logL=-506.388
+[scout:fwM] eval 96 logL=-519.898
+[scout:fwM] eval 97 logL=-505.776
+[scout:fwM] eval 98 logL=-525.128
+[scout:fwM] eval 99 logL=-505.349
+[scout:fwM] eval 100 logL=-506.956
+[scout:fwM] eval 101 logL=-515.592
+[scout:fwM] eval 102 logL=-504.830
+[scout:fwM] eval 103 logL=-510.388
+[scout:fwM] eval 104 logL=-505.015
+[scout:fwM] eval 105 logL=-513.518
+[scout:fwM] eval 106 logL=-504.568
+[scout:fwM] eval 107 logL=-512.852
+[scout:fwM] eval 108 logL=-504.340
+[scout:fwM] eval 109 logL=-504.883
+[scout:fwM] eval 110 logL=-509.515
+[scout:fwM] eval 111 logL=-504.128
+[scout:fwM] eval 112 logL=-508.897
+[scout:fwM] eval 113 logL=-503.875
+[scout:fwM] eval 114 logL=-511.305
+[scout:fwM] eval 115 logL=-503.639
+[scout:fwM] eval 116 logL=-510.719
+[scout:fwM] eval 117 logL=-503.278
+[scout:fwM] eval 118 logL=-507.428
+[scout:fwM] eval 119 logL=-503.153
+[scout:fwM] eval 120 logL=-510.182
+[scout:fwM] eval 121 logL=-502.721
+[scout:fwM] eval 122 logL=-503.806
+[scout:fwM] eval 123 logL=-508.701
+[scout:fwM] eval 124 logL=-502.911
+[scout:fwM] eval 125 logL=-505.588
+[scout:fwM] eval 126 logL=-502.810
+[scout:fwM] eval 127 logL=-506.603
+[scout:fwM] eval 128 logL=-502.552
+[scout:fwM] eval 129 logL=-506.657
+[scout:fwM] eval 130 logL=-502.389
+[scout:fwM] eval 131 logL=-507.152
+[scout:fwM] eval 132 logL=-502.269
+[scout:fwM] eval 133 logL=-505.146
+[scout:fwM] eval 134 logL=-502.208
+[scout:fwM] eval 135 logL=-503.716
+[scout:fwM] eval 136 logL=-502.291
+[scout:fwM] eval 137 logL=-505.280
+[scout:fwM] eval 138 logL=-502.178
+[scout:fwM] eval 139 logL=-504.961
+[scout:fwM] eval 140 logL=-501.956
+[scout:fwM] eval 141 logL=-503.874
+[scout:fwM] eval 142 logL=-502.024
+[scout:fwM] eval 143 logL=-503.765
+[scout:fwM] eval 144 logL=-501.960
+[scout:fwM] eval 145 logL=-504.318
+[scout:fwM] eval 146 logL=-501.725
+[scout:fwM] eval 147 logL=-504.650
+[scout:fwM] eval 148 logL=-501.663
+[scout:fwM] eval 149 logL=-502.394
+[scout:fwM] eval 150 logL=-501.657
+[scout:fwM] eval 151 logL=-503.204
+[scout:fwM] eval 152 logL=-501.593
+[scout:fwM] eval 153 logL=-502.747
+[scout:fwM] eval 154 logL=-501.587
+[scout:fwM] eval 155 logL=-503.554
+[scout:fwM] eval 156 logL=-501.436
+[scout:fwM] eval 157 logL=-502.446
+[scout:fwM] eval 158 logL=-501.596
+[scout:fwM] eval 159 logL=-502.066
+[scout:fwM] eval 160 logL=-501.459
+[scout:fwM] eval 161 logL=-502.464
+[scout:fwM] eval 162 logL=-501.460
+[scout:fwM] eval 163 logL=-502.379
+[scout:fwM] eval 164 logL=-501.452
+[scout:fwM] eval 165 logL=-502.331
+[scout:fwM] eval 166 logL=-501.433
+[scout:fwM] eval 167 logL=-502.240
+[scout:fwM] eval 168 logL=-501.312
+[scout:fwM] eval 169 logL=-502.337
+[scout:fwM] eval 170 logL=-501.297
+[scout:fwM] eval 171 logL=-502.261
+[scout:fwM] eval 172 logL=-501.272
+[scout:fwM] eval 173 logL=-501.882
+[scout:fwM] eval 174 logL=-501.267
+[scout:fwM] eval 175 logL=-501.583
+[scout:fwM] eval 176 logL=-501.815
+[scout:fwM] eval 177 logL=-501.283
+[scout:fwM] eval 178 logL=-501.521
+[scout:fwM] eval 179 logL=-501.238
+[scout:fwM] eval 180 logL=-501.641
+[scout:fwM] eval 181 logL=-501.211
+[scout:fwM] eval 182 logL=-501.471
+[scout:fwM] eval 183 logL=-501.177
+[scout:fwM] eval 184 logL=-501.525
+[scout:fwM] eval 185 logL=-501.220
+[scout:fwM] eval 186 logL=-501.694
+[scout:fwM] eval 187 logL=-501.218
+[scout:fwM] eval 188 logL=-501.636
+[scout:fwM] eval 189 logL=-501.188
+[scout:fwM] eval 190 logL=-501.574
+[scout:fwM] eval 191 logL=-501.124
+[scout:fwM] eval 192 logL=-501.618
+[scout:fwM] eval 193 logL=-501.120
+[scout:fwM] eval 194 logL=-501.116
+[scout:fwM] eval 195 logL=-501.198
+[scout:fwM] eval 196 logL=-501.277
+[scout:fwM] eval 197 logL=-501.116
+[scout:fwM] eval 198 logL=-501.376
+[scout:fwM] eval 199 logL=-501.101
+[scout:fwM] eval 200 logL=-501.422
+[scout:fwM] eval 201 logL=-501.014
+[scout:fwM] eval 202 logL=-501.178
+[scout:fwM] eval 203 logL=-501.621
+[scout:fwM] eval 204 logL=-501.058
+[scout:fwM] eval 205 logL=-501.500
+[scout:fwM] eval 206 logL=-501.028
+[scout:fwM] eval 207 logL=-500.975
+[scout:fwM] eval 208 logL=-501.090
+[scout:fwM] eval 209 logL=-501.280
+[scout:fwM] eval 210 logL=-501.096
+[scout:fwM] eval 211 logL=-501.352
+[scout:fwM] eval 212 logL=-501.096
+[scout:fwM] eval 213 logL=-501.092
+[scout:fwM] eval 214 logL=-501.131
+[scout:fwM] eval 215 logL=-501.036
+[scout:fwM] eval 216 logL=-501.349
+[scout:fwM] eval 217 logL=-501.035
+[scout:fwM] eval 218 logL=-501.231
+[scout:fwM] eval 219 logL=-501.030
+[scout:fwM] eval 220 logL=-501.037
+[scout:fwM] eval 221 logL=-501.354
+[scout:fwM] eval 222 logL=-501.003
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86297e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[scout:fwM] eval 223 logL=-500.978
+[scout:fwM] eval 224 logL=-501.114
+[scout:fwM] eval 225 logL=-500.948
+[scout:fwM] eval 226 logL=-501.067
+[scout:fwM] eval 227 logL=-500.959
+[scout:fwM] eval 228 logL=-501.115
+[scout:fwM] eval 229 logL=-501.037
+[scout:fwM] eval 230 logL=-501.012
+[scout:fwM] eval 231 logL=-501.036
+[scout:fwM] eval 232 logL=-500.974
+[scout:fwM] eval 233 logL=-500.990
+[scout:fwM] eval 234 logL=-501.075
+[scout:fwM] eval 235 logL=-501.050
+[scout:fwM] eval 236 logL=-501.011
+[scout:fwM] eval 237 logL=-501.014
+[scout:fwM] eval 238 logL=-501.016
+[scout:fwM] eval 239 logL=-501.086
+[scout:fwM] eval 240 logL=-501.081
+[scout:fwM] eval 241 logL=-500.960
+[scout:fwM] eval 242 logL=-501.104
+[scout:fwM] eval 243 logL=-501.023
+[scout:fwM] eval 244 logL=-501.080
+[scout:fwM] eval 245 logL=-501.007
+[scout:fwM] eval 246 logL=-501.069
+[scout:fwM] eval 247 logL=-500.993
+[scout:fwM] eval 248 logL=-500.974
+[scout:fwM] eval 249 logL=-500.980
+[scout:fwM] eval 250 logL=-500.975
+[scout:fwM] eval 251 logL=-501.019
+[scout:fwM] eval 252 logL=-500.988
+[scout:fwM] eval 253 logL=-501.015
+[scout:fwM] eval 254 logL=-500.986
+[scout:fwM] eval 255 logL=-501.023
+[scout:fwM] eval 256 logL=-500.928
+[scout:fwM] eval 257 logL=-501.014
+[scout:fwM] eval 258 logL=-500.973
+[scout:fwM] eval 259 logL=-501.030
+[scout:fwM] eval 260 logL=-500.975
+[scout:fwM] eval 261 logL=-500.932
+[scout:fwM] eval 262 logL=-500.978
+[scout:fwM] eval 263 logL=-501.009
+[scout:fwM] eval 264 logL=-500.971
+[scout:fwM] eval 265 logL=-500.988
+[scout:fwM] eval 266 logL=-500.958
+[scout:fwM] eval 267 logL=-501.000
+[scout:fwM] eval 268 logL=-500.961
+[scout:fwM] eval 269 logL=-500.937
+[scout:fwM] eval 270 logL=-500.954
+[scout:fwM] eval 271 logL=-501.032
+[scout:fwM] eval 272 logL=-500.964
+[scout:fwM] eval 273 logL=-500.971
+[scout:fwM] eval 274 logL=-500.963
+[scout:fwM] eval 275 logL=-500.966
+[scout:fwM] eval 276 logL=-500.959
+[scout:fwM] eval 277 logL=-500.980
+[scout:fwM] eval 278 logL=-500.966
+[scout:fwM] eval 279 logL=-500.921
+[scout:fwM] eval 280 logL=-500.994
+[scout:fwM] eval 281 logL=-500.940
+[scout:fwM] eval 282 logL=-501.013
+[scout:fwM] eval 283 logL=-500.971
+[scout:fwM] eval 284 logL=-500.954
+[scout:fwM] eval 285 logL=-501.008
+[scout:fwM] eval 286 logL=-500.956
+[scout:fwM] eval 287 logL=-500.961
+[scout:fwM] eval 288 logL=-500.963
+[scout:fwM] eval 289 logL=-501.053
+[scout:fwM] eval 290 logL=-500.977
+[scout:fwM] eval 291 logL=-500.971
+[scout:fwM] eval 292 logL=-501.044
+[scout:fwM] eval 293 logL=-500.940
+[scout:fwM] eval 294 logL=-500.925
+[scout:fwM] eval 295 logL=-500.989
+[scout:fwM] eval 296 logL=-500.966
+[scout:fwM] eval 297 logL=-501.019
+[scout:fwM] eval 298 logL=-500.889
+[scout:fwM] eval 299 logL=-500.983
+[scout:fwM] eval 300 logL=-500.964
+[scout:fwM] eval 301 logL=-500.910
+[scout:fwM] eval 302 logL=-500.968
+[scout:fwM] eval 303 logL=-500.926
+[scout:fwM] eval 304 logL=-500.963
+[scout:fwM] eval 305 logL=-500.963
+[scout:fwM] eval 306 logL=-500.908
+[scout:fwM] eval 307 logL=-500.983
+[scout:fwM] eval 308 logL=-500.986
+[scout:fwM] eval 309 logL=-500.964
+[scout:fwM] eval 310 logL=-500.916
+[scout:fwM] eval 311 logL=-500.931
+[scout:fwM] eval 312 logL=-500.976
+[scout:fwM] eval 313 logL=-500.882
+[scout:fwM] eval 314 logL=-500.953
+[scout:fwM] eval 315 logL=-500.958
+[scout:fwM] eval 316 logL=-500.963
+[scout:fwM] eval 317 logL=-500.955
+[scout:fwM] eval 318 logL=-500.992
+[scout:fwM] eval 319 logL=-500.958
+[scout:fwM] eval 320 logL=-500.962
+[scout:fwM] eval 321 logL=-500.899
+[scout:fwM] eval 322 logL=-500.905
+[scout:fwM] eval 323 logL=-500.955
+[scout:fwM] eval 324 logL=-500.974
+[scout:fwM] eval 325 logL=-500.953
+[scout:fwM] eval 326 logL=-500.988
+[scout:fwM] eval 327 logL=-500.949
+[scout:fwM] eval 328 logL=-500.959
+[scout:fwM] eval 329 logL=-500.949
+[scout:fwM] eval 330 logL=-500.962
+[scout:fwM] eval 331 logL=-500.954
+[scout:fwM] eval 332 logL=-500.915
+[scout:fwM] eval 333 logL=-500.898
+[scout:fwM] eval 334 logL=-500.968
+[scout:fwM] eval 335 logL=-500.907
+[scout:fwM] eval 336 logL=-500.981
+[scout:fwM] eval 337 logL=-500.992
+[scout:fwM] eval 338 logL=-500.947
+[scout:fwM] eval 339 logL=-500.946
+[scout:fwM] eval 340 logL=-500.954
+[scout:fwM] eval 341 logL=-500.915
+[scout:fwM] eval 342 logL=-500.960
+[scout:fwM] eval 343 logL=-500.958
+[scout:fwM] eval 344 logL=-500.948
+[scout:fwM] eval 345 logL=-500.982
+[scout:fwM] eval 346 logL=-500.990
+[scout:fwM] eval 347 logL=-500.964
+[scout:fwM] eval 348 logL=-500.969
+[scout:fwM] eval 349 logL=-500.954
+[scout:fwM] eval 350 logL=-500.955
+[scout:fwM] eval 351 logL=-500.944
+[scout:fwM] eval 352 logL=-500.946
+[scout:fwM] eval 353 logL=-500.948
+[scout:fwM] eval 354 logL=-500.957
+[scout:fwM] eval 355 logL=-500.889
+[scout:fwM] eval 356 logL=-500.949
+[scout:fwM] eval 357 logL=-500.943
+[scout:fwM] eval 358 logL=-500.943
+[scout:fwM] eval 359 logL=-500.955
+[scout:fwM] eval 360 logL=-500.950
+[scout:fwM] eval 361 logL=-500.955
+[scout:fwM] eval 362 logL=-500.949
+[scout:fwM] eval 363 logL=-500.946
+[scout:fwM] eval 364 logL=-500.887
+[scout:fwM] eval 365 logL=-500.944
+[scout:fwM] eval 366 logL=-500.979
+[scout:fwM] eval 367 logL=-500.986
+[scout:fwM] eval 368 logL=-500.957
+[scout:fwM] eval 369 logL=-500.955
+[scout:fwM] eval 370 logL=-500.943
+[scout:fwM] eval 371 logL=-500.942
+[scout:fwM] eval 372 logL=-500.944
+[scout:fwM] eval 373 logL=-500.875
+[scout:fwM] eval 374 logL=-500.945
+[scout:fwM] eval 375 logL=-500.946
+[scout:fwM] eval 376 logL=-500.947
+[scout:fwM] eval 377 logL=-500.934
+[scout:fwM] eval 378 logL=-500.950
+[scout:fwM] eval 379 logL=-500.974
+[scout:fwM] eval 380 logL=-500.950
+[scout:fwM] eval 381 logL=-500.957
+[scout:fwM] eval 382 logL=-500.954
+[scout:fwM] eval 383 logL=-500.949
+[scout:fwM] eval 384 logL=-500.993
+[scout:fwM] eval 385 logL=-500.902
+[scout:fwM] eval 386 logL=-500.943
+[scout:fwM] eval 387 logL=-500.944
+[scout:fwM] eval 388 logL=-500.944
+[scout:fwM] eval 389 logL=-500.945
+[scout:fwM] eval 390 logL=-500.945
+[scout:fwM] eval 391 logL=-500.948
+[scout:fwM] eval 392 logL=-500.950
+[scout:fwM] eval 393 logL=-500.970
+[scout:fwM] eval 394 logL=-500.960
+[scout:fwM] eval 395 logL=-500.973
+[scout:fwM] eval 396 logL=-500.950
+[scout:fwM] eval 397 logL=-500.904
+[scout:fwM] eval 398 logL=-500.954
+[scout:fwM] eval 399 logL=-500.954
+[scout:fwM] eval 400 logL=-500.942
+[scout:fwM] eval 401 logL=-500.970
+[scout:fwM] eval 402 logL=-500.943
+[scout:fwM] eval 403 logL=-500.904
+[scout:fwM] eval 404 logL=-500.944
+[scout:fwM] eval 405 logL=-500.945
+[scout:fwM] eval 406 logL=-500.877
+[scout:fwM] eval 407 logL=-500.878
+[scout:fwM] eval 408 logL=-500.948
+[scout:fwM] eval 409 logL=-500.883
+[scout:fwM] eval 410 logL=-500.948
+[scout:fwM] eval 411 logL=-500.946
+[scout:fwM] eval 412 logL=-500.944
+[scout:fwM] eval 413 logL=-500.950
+[scout:fwM] eval 414 logL=-500.944
+[scout:fwM] eval 415 logL=-500.961
+[scout:fwM] eval 416 logL=-500.941
+[scout:fwM] eval 417 logL=-500.947
+[scout:fwM] eval 418 logL=-500.875
+[scout:fwM] eval 419 logL=-500.941
+[scout:fwM] eval 420 logL=-500.948
+[scout:fwM] eval 421 logL=-500.943
+[scout:fwM] eval 422 logL=-500.944
+[scout:fwM] eval 423 logL=-500.943
+[scout:fwM] eval 424 logL=-500.943
+[scout:fwM] eval 425 logL=-500.944
+[scout:fwM] eval 426 logL=-500.873
+[scout:fwM] eval 427 logL=-500.951
+[scout:fwM] eval 428 logL=-500.941
+[scout:fwM] eval 429 logL=-500.941
+[scout:fwM] eval 430 logL=-500.941
+[scout:fwM] eval 431 logL=-500.942
+[scout:fwM] eval 432 logL=-500.943
+[scout:fwM] eval 433 logL=-500.943
+[scout:fwM] eval 434 logL=-500.950
+[scout:fwM] eval 435 logL=-500.944
+[scout:fwM] eval 436 logL=-500.956
+[scout:fwM] eval 437 logL=-500.875
+[scout:fwM] eval 438 logL=-500.872
+[scout:fwM] eval 439 logL=-500.871
+[scout:fwM] eval 440 logL=-500.940
+[scout:fwM] eval 441 logL=-500.873
+[scout:fwM] eval 442 logL=-500.943
+[scout:fwM] eval 443 logL=-500.941
+[scout:fwM] eval 444 logL=-500.942
+[scout:fwM] eval 445 logL=-500.941
+[scout:fwM] eval 446 logL=-500.903
+[scout:fwM] eval 447 logL=-500.944
+[scout:fwM] eval 448 logL=-500.941
+[scout:fwM] eval 449 logL=-500.941
+[scout:fwM] eval 450 logL=-500.940
+[scout:fwM] eval 451 logL=-500.940
+[scout:fwM] eval 452 logL=-500.944
+[scout:fwM] eval 453 logL=-500.940
+[scout:fwM] eval 454 logL=-500.940
+[scout:fwM] eval 455 logL=-500.943
+[scout:fwM] eval 456 logL=-500.941
+[scout:fwM] eval 457 logL=-500.944
+[scout:fwM] eval 458 logL=-500.873
+[scout:fwM] eval 459 logL=-500.941
+[scout:fwM] eval 460 logL=-500.942
+[scout:fwM] eval 461 logL=-500.942
+[scout:fwM] eval 462 logL=-500.939
+[scout:fwM] eval 463 logL=-500.943
+[scout:fwM] eval 464 logL=-500.940
+[scout:fwM] eval 465 logL=-500.939
+[scout:fwM] eval 466 logL=-500.941
+[scout:fwM] eval 467 logL=-500.943
+[scout:fwM] eval 468 logL=-500.942
+[scout:fwM] eval 469 logL=-500.900
+[scout:fwM] eval 470 logL=-500.873
+[scout:fwM] eval 471 logL=-500.940
+[scout:fwM] eval 472 logL=-500.942
+[scout:fwM] eval 473 logL=-500.942
+[scout:fwM] eval 474 logL=-500.941
+[scout:fwM] eval 475 logL=-500.942
+[scout:fwM] eval 476 logL=-500.942
+[scout:fwM] eval 477 logL=-500.944
+[scout:fwM] eval 478 logL=-500.941
+[scout:fwM] eval 479 logL=-500.940
+[scout:fwM] eval 480 logL=-500.942
+[scout:fwM] eval 481 logL=-500.939
+[scout:fwM] eval 482 logL=-500.940
+[scout:fwM] eval 483 logL=-500.872
+[scout:fwM] eval 484 logL=-500.940
+[scout:fwM] eval 485 logL=-500.870
+[scout:fwM] eval 486 logL=-500.942
+[scout:fwM] eval 487 logL=-500.944
+[scout:fwM] eval 488 logL=-500.875
+[scout:fwM] eval 489 logL=-500.942
+[scout:fwM] eval 490 logL=-500.940
+[scout:fwM] eval 491 logL=-500.874
+[scout:fwM] eval 492 logL=-500.903
+[scout:fwM] eval 493 logL=-500.942
+[scout:fwM] eval 494 logL=-500.873
+[scout:fwM] eval 495 logL=-500.942
+[scout:fwM] eval 496 logL=-500.943
+[scout:fwM] eval 497 logL=-500.940
+[scout:fwM] eval 498 logL=-500.940
+[scout:fwM] eval 499 logL=-500.941
+[scout:fwM] eval 500 logL=-500.942
+[scout:fwM] eval 501 logL=-500.943
+[scout:fwM] eval 502 logL=-500.944
+[scout:fwM] eval 503 logL=-500.939
+[scout:fwM] eval 504 logL=-500.940
+[scout:fwM] eval 505 logL=-500.940
+[scout:fwM] eval 506 logL=-500.940
+[scout:fwM] eval 507 logL=-500.941
+[scout:fwM] eval 508 logL=-500.942
+[scout:fwM] eval 509 logL=-500.874
+[scout:fwM] eval 510 logL=-500.939
+[scout:fwM] eval 511 logL=-500.943
+[scout:fwM] eval 512 logL=-500.942
+[scout:fwM] eval 513 logL=-500.942
+[scout:fwM] eval 514 logL=-500.939
+[scout:fwM] eval 515 logL=-500.939
+[scout:fwM] eval 516 logL=-500.940
+[scout:fwM] eval 517 logL=-500.940
+[scout:fwM] eval 518 logL=-500.872
+[scout:fwM] eval 519 logL=-500.941
+[scout:fwM] eval 520 logL=-500.940
+[scout:fwM] eval 521 logL=-500.941
+[scout:fwM] eval 522 logL=-500.873
+[scout:fwM] eval 523 logL=-500.943
+[scout:fwM] eval 524 logL=-500.942
+[scout:fwM] eval 525 logL=-500.874
+[scout:fwM] eval 526 logL=-500.940
+[scout:fwM] eval 527 logL=-500.941
+[scout:fwM] eval 528 logL=-500.941
+[scout:fwM] eval 529 logL=-500.872
+[scout:fwM] eval 530 logL=-500.942
+[scout:fwM] eval 531 logL=-500.943
+[scout:fwM] eval 532 logL=-500.939
+[scout:fwM] eval 533 logL=-500.939
+[scout:fwM] eval 534 logL=-500.940
+[scout:fwM] eval 535 logL=-500.940
+[scout:fwM] eval 536 logL=-500.940
+[scout:fwM] eval 537 logL=-500.940
+[scout:fwM] eval 538 logL=-500.941
+[scout:fwM] eval 539 logL=-500.939
+[scout:fwM] eval 540 logL=-500.940
+[scout:fwM] eval 541 logL=-500.941
+[scout:fwM] eval 542 logL=-500.941
+[scout:fwM] eval 543 logL=-500.940
+[scout:fwM] eval 544 logL=-500.939
+[scout:fwM] eval 545 logL=-500.939
+[scout:fwM] eval 546 logL=-500.871
+[scout:fwM] eval 547 logL=-500.899
+[scout:fwM] eval 548 logL=-500.940
+[scout:fwM] eval 549 logL=-500.899
+[scout:fwM] eval 550 logL=-500.940
+[scout:fwM] eval 551 logL=-500.941
+[scout:fwM] eval 552 logL=-500.941
+[scout:fwM] eval 553 logL=-500.941
+[scout:fwM] eval 554 logL=-500.941
+[scout:fwM] eval 555 logL=-500.942
+[scout:fwM] eval 556 logL=-500.941
+[scout:fwM] eval 557 logL=-500.939
+[scout:fwM] eval 558 logL=-500.871
+[scout:fwM] eval 559 logL=-500.939
+[scout:fwM] eval 560 logL=-500.871
+[scout:fwM] eval 561 logL=-500.939
+[scout:fwM] eval 562 logL=-500.871
+[scout:fwM] eval 563 logL=-500.872
+[scout:fwM] eval 564 logL=-500.940
+[scout:fwM] eval 565 logL=-500.940
+[scout:fwM] eval 566 logL=-500.941
+[scout:fwM] eval 567 logL=-500.942
+[scout:fwM] eval 568 logL=-500.941
+[scout:fwM] eval 569 logL=-500.939
+[scout:fwM] eval 570 logL=-500.939
+[scout:fwM] eval 571 logL=-500.940
+[scout:fwM] eval 572 logL=-500.940
+[scout:fwM] eval 573 logL=-500.939
+[scout:fwM] eval 574 logL=-500.939
+[scout:fwM] eval 575 logL=-500.939
+[scout:fwM] eval 576 logL=-500.940
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86206e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[scout:fwM] eval 577 logL=-500.899
+[scout:fwM] eval 578 logL=-500.941
+[scout:fwM] eval 579 logL=-500.942
+[scout:fwM] eval 580 logL=-500.942
+[scout:fwM] eval 581 logL=-500.940
+[scout:fwM] eval 582 logL=-500.939
+[scout:fwM] eval 583 logL=-500.939
+[scout:fwM] eval 584 logL=-500.899
+[scout:fwM] eval 585 logL=-500.940
+[scout:fwM] eval 586 logL=-500.871
+[scout:fwM] eval 587 logL=-500.940
+[scout:fwM] eval 588 logL=-500.940
+[scout:fwM] eval 589 logL=-500.940
+[scout:fwM] eval 590 logL=-500.941
+[scout:fwM] eval 591 logL=-500.942
+[scout:fwM] eval 592 logL=-500.942
+[scout:fwM] eval 593 logL=-500.939
+[scout:fwM] eval 594 logL=-500.871
+[scout:fwM] eval 595 logL=-500.939
+[scout:fwM] eval 596 logL=-500.939
+[scout:fwM] eval 597 logL=-500.939
+[scout:fwM] eval 598 logL=-500.899
+[scout:fwM] eval 599 logL=-500.941
+[scout:fwM] eval 600 logL=-500.940
+[scout:fwM] eval 601 logL=-500.940
+[scout:fwM] eval 602 logL=-500.941
+[scout:fwM] eval 603 logL=-500.874
+[scout:fwM] eval 604 logL=-500.940
+[scout:fwM] eval 605 logL=-500.941
+[scout:fwM] eval 606 logL=-500.939
+[scout:fwM] eval 607 logL=-500.940
+[scout:fwM] eval 608 logL=-500.940
+[scout:fwM] eval 609 logL=-500.941
+[scout:fwM] eval 610 logL=-500.940
+[scout:fwM] eval 611 logL=-500.939
+[scout:fwM] eval 612 logL=-500.941
+[scout:fwM] eval 613 logL=-500.940
+[scout:fwM] eval 614 logL=-500.939
+[scout:fwM] eval 615 logL=-500.939
+[scout:fwM] eval 616 logL=-500.940
+[scout:fwM] eval 617 logL=-500.940
+[scout:fwM] eval 618 logL=-500.871
+[scout:fwM] eval 619 logL=-500.940
+[scout:fwM] eval 620 logL=-500.940
+[scout:fwM] eval 621 logL=-500.942
+[scout:fwM] eval 622 logL=-500.941
+[scout:fwM] eval 623 logL=-500.939
+[scout:fwM] eval 624 logL=-500.939
+[scout:fwM] eval 625 logL=-500.939
+[scout:fwM] eval 626 logL=-500.939
+[scout:fwM] eval 627 logL=-500.939
+[scout:fwM] eval 628 logL=-500.939
+[scout:fwM] eval 629 logL=-500.940
+[scout:fwM] eval 630 logL=-500.940
+[scout:fwM] eval 631 logL=-500.940
+[scout:fwM] eval 632 logL=-500.941
+[scout:fwM] eval 633 logL=-500.942
+[scout:fwM] eval 634 logL=-500.871
+[scout:fwM] eval 635 logL=-500.940
+[scout:fwM] eval 636 logL=-500.940
+[scout:fwM] eval 637 logL=-500.940
+[scout:fwM] eval 638 logL=-500.940
+[scout:fwM] eval 639 logL=-500.939
+[scout:fwM] eval 640 logL=-500.899
+[scout:fwM] eval 641 logL=-500.940
+[scout:fwM] eval 642 logL=-500.939
+[scout:fwM] eval 643 logL=-500.939
+[scout:fwM] eval 644 logL=-500.939
+[scout:fwM] eval 645 logL=-500.940
+[scout:fwM] eval 646 logL=-500.939
+[scout:fwM] eval 647 logL=-500.940
+[scout:fwM] eval 648 logL=-500.939
+[scout:fwM] eval 649 logL=-500.941
+[scout:fwM] eval 650 logL=-500.939
+[scout:fwM] eval 651 logL=-500.940
+[scout:fwM] eval 652 logL=-500.939
+[scout:fwM] eval 653 logL=-500.940
+[scout:fwM] eval 654 logL=-500.939
+[scout:fwM] eval 655 logL=-500.941
+[scout:fwM] eval 656 logL=-500.939
+[scout:fwM] eval 657 logL=-500.939
+[scout:fwM] eval 658 logL=-500.939
+[scout:fwM] eval 659 logL=-500.939
+[scout:fwM] eval 660 logL=-500.939
+[scout:fwM] eval 661 logL=-500.939
+[scout:fwM] eval 662 logL=-500.939
+[scout:fwM] eval 663 logL=-500.939
+[scout:fwM] eval 664 logL=-500.939
+[scout:fwM] eval 665 logL=-500.942
+[scout:fwM] eval 666 logL=-500.941
+[scout:fwM] eval 667 logL=-500.942
+[scout:fwM] eval 668 logL=-500.941
+[scout:fwM] eval 669 logL=-500.942
+[scout:fwM] eval 670 logL=-500.941
+[scout:fwM] eval 671 logL=-500.939
+[scout:fwM] eval 672 logL=-500.940
+[scout:fwM] eval 673 logL=-500.939
+[scout:fwM] eval 674 logL=-500.939
+[scout:fwM] eval 675 logL=-500.939
+[scout:fwM] eval 676 logL=-500.871
+[scout:fwM] eval 677 logL=-500.939
+[scout:fwM] eval 678 logL=-500.939
+[scout:fwM] eval 679 logL=-500.871
+[scout:fwM] eval 680 logL=-500.939
+[scout:fwM] eval 681 logL=-500.939
+[scout:fwM] eval 682 logL=-500.939
+[scout:fwM] eval 683 logL=-500.899
+[scout:fwM] eval 684 logL=-500.939
+[scout:fwM] eval 685 logL=-500.939
+[scout:fwM] eval 686 logL=-500.939
+[scout:fwM] eval 687 logL=-500.939
+[scout:fwM] eval 688 logL=-500.939
+[scout:fwM] eval 689 logL=-500.939
+[scout:fwM] eval 690 logL=-500.939
+[scout:fwM] eval 691 logL=-500.871
+[scout:fwM] eval 692 logL=-500.939
+[scout:fwM] eval 693 logL=-500.939
+[scout:fwM] eval 694 logL=-500.939
+[scout:fwM] eval 695 logL=-500.939
+[scout:fwM] eval 696 logL=-500.939
+[scout:fwM] eval 697 logL=-500.871
+[scout:fwM] eval 698 logL=-500.871
+[scout:fwM] eval 699 logL=-500.871
+[scout:fwM] eval 700 logL=-500.939
+[scout:fwM] eval 701 logL=-500.939
+[scout:fwM] eval 702 logL=-500.939
+[scout:fwM] eval 703 logL=-500.939
+[scout:fwM] eval 704 logL=-500.940
+[scout:fwM] eval 705 logL=-500.939
+[scout:fwM] eval 706 logL=-500.939
+[scout:fwM] eval 707 logL=-500.939
+[scout:fwM] eval 708 logL=-500.940
+[scout:fwM] eval 709 logL=-500.939
+[scout:fwM] eval 710 logL=-500.939
+[scout:fwM] eval 711 logL=-500.939
+[scout:fwM] eval 712 logL=-500.939
+[scout:fwM] eval 713 logL=-500.871
+[scout:fwM] eval 714 logL=-500.939
+[scout:fwM] eval 715 logL=-500.939
+[scout:fwM] eval 716 logL=-500.939
+[scout:fwM] eval 717 logL=-500.939
+[scout:fwM] eval 718 logL=-500.939
+[scout:fwM] eval 719 logL=-500.939
+[scout:fwM] eval 720 logL=-500.939
+[scout:fwM] eval 721 logL=-500.939
+[scout:fwM] eval 722 logL=-500.871
+[scout:fwM] eval 723 logL=-500.940
+[scout:fwM] eval 724 logL=-500.939
+[scout:fwM] eval 725 logL=-500.939
+[scout:fwM] eval 726 logL=-500.939
+[scout:fwM] eval 727 logL=-500.939
+[scout:fwM] eval 728 logL=-500.939
+[scout:fwM] eval 729 logL=-500.939
+[scout:fwM] eval 730 logL=-500.939
+[scout:fwM] eval 731 logL=-500.939
+[scout:fwM] eval 732 logL=-500.871
+[scout:fwM] eval 733 logL=-500.939
+[scout:fwM] eval 734 logL=-500.939
+[scout:fwM] eval 735 logL=-500.899
+[scout:fwM] eval 736 logL=-500.899
+[scout:fwM] eval 737 logL=-500.939
+[scout:fwM] eval 738 logL=-500.939
+[scout:fwM] eval 739 logL=-500.871
+[scout:fwM] eval 740 logL=-500.939
+[scout:fwM] eval 741 logL=-500.939
+[scout:fwM] eval 742 logL=-500.939
+[scout:fwM] eval 743 logL=-500.939
+[scout:fwM] eval 744 logL=-500.871
+[scout:fwM] eval 745 logL=-500.939
+[scout:fwM] eval 746 logL=-500.871
+[scout:fwM] eval 747 logL=-500.899
+[scout:fwM] eval 748 logL=-500.939
+[scout:fwM] eval 749 logL=-500.939
+[scout:fwM] eval 750 logL=-500.939
+[scout:fwM] eval 751 logL=-500.940
+[scout:fwM] eval 752 logL=-500.939
+[scout:fwM] eval 753 logL=-500.899
+[scout:fwM] eval 754 logL=-500.940
+[scout:fwM] eval 755 logL=-500.939
+[scout:fwM] eval 756 logL=-500.939
+[scout:fwM] eval 757 logL=-500.939
+[scout:fwM] eval 758 logL=-500.939
+[scout:fwM] eval 759 logL=-500.899
+[scout:fwM] eval 760 logL=-500.940
+[scout:fwM] eval 761 logL=-500.871
+[scout:fwM] eval 762 logL=-500.939
+[scout:fwM] eval 763 logL=-500.939
+[scout:fwM] eval 764 logL=-500.939
+[scout:fwM] eval 765 logL=-500.939
+[scout:fwM] eval 766 logL=-500.871
+[scout:fwM] eval 767 logL=-500.940
+[scout:fwM] eval 768 logL=-500.939
+[scout:fwM] eval 769 logL=-500.939
+[scout:fwM] eval 770 logL=-500.939
+[scout:fwM] eval 771 logL=-500.939
+[scout:fwM] eval 772 logL=-500.939
+[scout:fwM] eval 773 logL=-500.940
+[scout:fwM] eval 774 logL=-500.939
+[scout:fwM] eval 775 logL=-500.871
+[scout:fwM] eval 776 logL=-500.939
+[scout:fwM] eval 777 logL=-500.939
+[scout:fwM] eval 778 logL=-500.939
+[scout:fwM] eval 779 logL=-500.939
+[scout:fwM] eval 780 logL=-500.940
+[scout:fwM] eval 781 logL=-500.871
+[scout:fwM] eval 782 logL=-500.940
+[scout:fwM] eval 783 logL=-500.939
+[scout:fwM] eval 784 logL=-500.870
+[scout:fwM] eval 785 logL=-500.940
+[scout:fwM] eval 786 logL=-500.940
+[scout:fwM] eval 787 logL=-500.939
+[scout:fwM] eval 788 logL=-500.940
+[scout:fwM] eval 789 logL=-500.939
+[scout:fwM] eval 790 logL=-500.939
+[scout:fwM] eval 791 logL=-500.939
+[scout:fwM] eval 792 logL=-500.939
+[scout:fwM] eval 793 logL=-500.940
+[scout:fwM] eval 794 logL=-500.939
+[scout:fwM] eval 795 logL=-500.939
+[scout:fwM] eval 796 logL=-500.939
+[scout:fwM] eval 797 logL=-500.939
+[scout:fwM] eval 798 logL=-500.939
+[scout:fwM] eval 799 logL=-500.871
+[scout:fwM] eval 800 logL=-500.939
+[scout:fwM] eval 801 logL=-500.939
+[scout:fwM] eval 802 logL=-500.939
+[scout:fwM] eval 803 logL=-500.871
+[scout:fwM] eval 804 logL=-500.871
+[scout:fwM] eval 805 logL=-500.939
+[scout:fwM] eval 806 logL=-500.871
+[scout:fwM] eval 807 logL=-500.939
+[scout:fwM] eval 808 logL=-500.871
+[scout:fwM] eval 809 logL=-500.871
+[scout:fwM] eval 810 logL=-500.939
+[scout:fwM] eval 811 logL=-500.939
+[scout:fwM] eval 812 logL=-500.939
+[scout:fwM] eval 813 logL=-500.939
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86206e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[scout:fwM] eval 814 logL=-500.939
+[scout:fwM] eval 815 logL=-500.939
+[scout:fwM] eval 816 logL=-500.939
+[scout:fwM] eval 817 logL=-500.939
+[scout:fwM] eval 818 logL=-500.939
+[scout:fwM] eval 819 logL=-500.939
+[scout:fwM] eval 820 logL=-500.939
+[scout:fwM] eval 821 logL=-500.939
+[scout:fwM] eval 822 logL=-500.939
+[scout:fwM] eval 823 logL=-500.939
+[scout:fwM] eval 824 logL=-500.939
+[scout:fwM] eval 825 logL=-500.939
+[scout:fwM] eval 826 logL=-500.939
+[scout:fwM] eval 827 logL=-500.939
+[scout:fwM] eval 828 logL=-500.939
+[scout:fwM] eval 829 logL=-500.939
+[scout:fwM] eval 830 logL=-500.939
+[scout:fwM] eval 831 logL=-500.939
+[scout:fwM] eval 832 logL=-500.871
+[scout:fwM] eval 833 logL=-500.939
+[scout:fwM] eval 834 logL=-500.939
+[scout:fwM] eval 835 logL=-500.939
+[scout:fwM] eval 836 logL=-500.939
+[scout:fwM] eval 837 logL=-500.939
+[scout:fwM] eval 838 logL=-500.871
+[scout:fwM] eval 839 logL=-500.939
+[scout:fwM] eval 840 logL=-500.939
+[scout:fwM] eval 841 logL=-500.939
+[scout:fwM] eval 842 logL=-500.939
+[scout:fwM] eval 843 logL=-500.939
+[scout:fwM] eval 844 logL=-500.939
+[scout:fwM] eval 845 logL=-500.939
+[scout:fwM] eval 846 logL=-500.871
+[scout:fwM] eval 847 logL=-500.939
+[scout:fwM] eval 848 logL=-500.939
+[scout:fwM] eval 849 logL=-500.939
+[scout:fwM] eval 850 logL=-500.939
+[scout:fwM] eval 851 logL=-500.939
+[scout:fwM] eval 852 logL=-500.939
+[scout:fwM] eval 853 logL=-500.939
+[scout:fwM] eval 854 logL=-500.939
+[scout:fwM] eval 855 logL=-500.939
+[scout:fwM] eval 856 logL=-500.939
+[scout:fwM] eval 857 logL=-500.871
+[scout:fwM] eval 858 logL=-500.939
+[scout:fwM] eval 859 logL=-500.939
+[scout:fwM] eval 860 logL=-500.871
+[scout:fwM] eval 861 logL=-500.939
+[scout:fwM] eval 862 logL=-500.939
+[scout:fwM] eval 863 logL=-500.939
+[scout:fwM] eval 864 logL=-500.939
+[scout:fwM] eval 865 logL=-500.939
+[scout:fwM] eval 866 logL=-500.939
+[scout:fwM] eval 867 logL=-500.939
+[scout:fwM] eval 868 logL=-500.899
+[scout:fwM] eval 869 logL=-500.939
+[scout:fwM] eval 870 logL=-500.939
+[scout:fwM] eval 871 logL=-500.939
+[scout:fwM] eval 872 logL=-500.939
+[scout:fwM] eval 873 logL=-500.940
+[scout:fwM] eval 874 logL=-500.939
+[scout:fwM] eval 875 logL=-500.939
+[scout:fwM] eval 876 logL=-500.871
+[scout:fwM] eval 877 logL=-500.939
+[scout:fwM] eval 878 logL=-500.939
+[scout:fwM] eval 879 logL=-500.871
+[scout:fwM] eval 880 logL=-500.871
+[scout:fwM] eval 881 logL=-500.871
+[scout:fwM] eval 882 logL=-500.939
+[scout:fwM] eval 883 logL=-500.899
+[scout:fwM] eval 884 logL=-500.899
+[scout:fwM] eval 885 logL=-500.939
+[scout:fwM] eval 886 logL=-500.939
+[scout:fwM] eval 887 logL=-500.871
+[scout:fwM] eval 888 logL=-500.939
+[scout:fwM] eval 889 logL=-500.939
+[scout:fwM] eval 890 logL=-500.939
+[scout:fwM] eval 891 logL=-500.939
+[scout:fwM] eval 892 logL=-500.939
+[scout:fwM] eval 893 logL=-500.871
+[scout:fwM] eval 894 logL=-500.899
+[scout:fwM] eval 895 logL=-500.939
+[scout:fwM] eval 896 logL=-500.939
+[scout:fwM] eval 897 logL=-500.899
+[scout:fwM] eval 898 logL=-500.871
+[scout:fwM] eval 899 logL=-500.939
+[scout:fwM] eval 900 logL=-500.939
+[scout:fwM] eval 901 logL=-500.939
+[scout:fwM] eval 902 logL=-500.939
+[scout:fwM] eval 903 logL=-500.939
+[scout:fwM] eval 904 logL=-500.939
+[scout:fwM] eval 905 logL=-500.871
+[scout:fwM] eval 906 logL=-500.939
+[scout:fwM] eval 907 logL=-500.939
+[scout:fwM] eval 908 logL=-500.939
+[scout:fwM] eval 909 logL=-500.939
+[scout:fwM] eval 910 logL=-500.939
+[scout:fwM] eval 911 logL=-500.939
+[scout:fwM] eval 912 logL=-500.939
+[scout:fwM] eval 913 logL=-500.939
+[scout:fwM] eval 914 logL=-500.939
+[scout:fwM] eval 915 logL=-500.939
+[scout:fwM] eval 916 logL=-500.939
+[scout:fwM] eval 917 logL=-500.871
+[scout:fwM] eval 918 logL=-500.939
+[scout:fwM] eval 919 logL=-500.939
+[scout:fwM] eval 920 logL=-500.899
+[scout:fwM] eval 921 logL=-500.939
+[scout:fwM] eval 922 logL=-500.939
+[scout:fwM] eval 923 logL=-500.939
+[scout:fwM] eval 924 logL=-500.940
+[scout:fwM] eval 925 logL=-500.939
+[scout:fwM] eval 926 logL=-500.939
+[scout:fwM] eval 927 logL=-500.939
+[scout:fwM] eval 928 logL=-500.939
+[scout:fwM] eval 929 logL=-500.939
+[scout:fwM] eval 930 logL=-500.939
+[scout:fwM] eval 931 logL=-500.939
+[scout:fwM] eval 932 logL=-500.939
+[scout:fwM] eval 933 logL=-500.939
+[scout:fwM] eval 934 logL=-500.939
+[scout:fwM] eval 935 logL=-500.939
+[scout:fwM] eval 936 logL=-500.871
+[scout:fwM] eval 937 logL=-500.939
+[scout:fwM] eval 938 logL=-500.871
+[scout:fwM] eval 939 logL=-500.939
+[scout:fwM] eval 940 logL=-500.939
+[scout:fwM] eval 941 logL=-500.939
+[scout:fwM] eval 942 logL=-500.939
+[scout:fwM] eval 943 logL=-500.870
+[scout:fwM] eval 944 logL=-500.939
+[scout:fwM] eval 945 logL=-500.939
+[scout:fwM] eval 946 logL=-500.939
+[scout:fwM] eval 947 logL=-500.870
+[scout:fwM] eval 948 logL=-500.939
+[scout:fwM] eval 949 logL=-500.899
+[scout:fwM] eval 950 logL=-500.939
+[scout:fwM] eval 951 logL=-500.939
+[scout:fwM] eval 952 logL=-500.939
+[scout:fwM] eval 953 logL=-500.939
+[scout:fwM] eval 954 logL=-500.939
+[scout:fwM] eval 955 logL=-500.939
+[scout:fwM] eval 956 logL=-500.939
+[scout:fwM] eval 957 logL=-500.939
+[scout:fwM] eval 958 logL=-500.870
+[scout:fwM] eval 959 logL=-500.939
+[scout:fwM] eval 960 logL=-500.939
+[scout:fwM] eval 961 logL=-500.870
+[scout:fwM] eval 962 logL=-500.940
+[scout:fwM] eval 963 logL=-500.939
+[scout:fwM] eval 964 logL=-500.940
+[scout:fwM] eval 965 logL=-500.939
+[scout:fwM] eval 966 logL=-500.939
+[scout:fwM] eval 967 logL=-500.940
+[scout:fwM] eval 968 logL=-500.939
+[scout:fwM] eval 969 logL=-500.871
+[scout:fwM] eval 970 logL=-500.939
+[scout:fwM] eval 971 logL=-500.939
+[scout:fwM] eval 972 logL=-500.871
+[scout:fwM] eval 973 logL=-500.939
+[scout:fwM] eval 974 logL=-500.939
+[scout:fwM] eval 975 logL=-500.939
+[scout:fwM] eval 976 logL=-500.939
+[scout:fwM] eval 977 logL=-500.939
+[scout:fwM] eval 978 logL=-500.939
+[scout:fwM] eval 979 logL=-500.939
+[scout:fwM] eval 980 logL=-500.939
+[scout:fwM] eval 981 logL=-500.940
+[scout:fwM] eval 982 logL=-500.939
+[scout:fwM] eval 983 logL=-500.899
+[scout:fwM] eval 984 logL=-500.871
+[scout:fwM] eval 985 logL=-500.939
+[scout:fwM] eval 986 logL=-500.871
+[scout:fwM] eval 987 logL=-500.939
+[scout:fwM] eval 988 logL=-500.939
+[scout:fwM] eval 989 logL=-500.939
+[scout:fwM] eval 990 logL=-500.939
+[scout:fwM] eval 991 logL=-500.871
+[scout:fwM] eval 992 logL=-500.871
+[scout:fwM] eval 993 logL=-500.871
+[scout:fwM] eval 994 logL=-500.940
+[scout:fwM] eval 995 logL=-500.871
+[scout:fwM] eval 996 logL=-500.939
+[scout:fwM] eval 997 logL=-500.939
+[scout:fwM] eval 998 logL=-500.940
+[scout:fwM] eval 999 logL=-500.939
+[scout:fwM] eval 1000 logL=-500.871
+[scout:fwM] eval 1001 logL=-500.871
+[scout:fwM] eval 1002 logL=-500.939
+[scout:fwM] eval 1003 logL=-500.940
+[scout:fwM] eval 1004 logL=-500.939
+[scout:fwM] eval 1005 logL=-500.939
+[scout:fwM] eval 1006 logL=-500.939
+[scout:fwM] eval 1007 logL=-500.939
+[scout:fwM] eval 1008 logL=-500.939
+[scout:fwM] eval 1009 logL=-500.939
+[scout:fwM] eval 1010 logL=-500.939
+[scout:fwM] eval 1011 logL=-500.939
+[scout:fwM] eval 1012 logL=-500.939
+[scout:fwM] eval 1013 logL=-500.939
+[scout:fwM] eval 1014 logL=-500.939
+[scout:fwM] eval 1015 logL=-500.939
+[scout:fwM] eval 1016 logL=-500.939
+[scout:fwM] eval 1017 logL=-500.940
+[scout:fwM] eval 1018 logL=-500.871
+[scout:fwM] eval 1019 logL=-500.939
+[scout:fwM] eval 1020 logL=-500.939
+[scout:fwM] eval 1021 logL=-500.939
+[scout:fwM] eval 1022 logL=-500.939
+[scout:fwM] eval 1023 logL=-500.939
+[scout:fwM] eval 1024 logL=-500.871
+[scout:fwM] eval 1025 logL=-500.939
+[scout:fwM] eval 1026 logL=-500.939
+[scout:fwM] eval 1027 logL=-500.939
+[scout:fwM] eval 1028 logL=-500.939
+[scout:fwM] eval 1029 logL=-500.939
+[scout:fwM] eval 1030 logL=-500.939
+[scout:fwM] eval 1031 logL=-500.939
+[scout:fwM] eval 1032 logL=-500.939
+[scout:fwM] eval 1033 logL=-500.939
+[scout:fwM] eval 1034 logL=-500.939
+[scout:fwM] eval 1035 logL=-500.939
+[scout:fwM] eval 1036 logL=-500.871
+[scout:fwM] eval 1037 logL=-500.939
+[scout:fwM] eval 1038 logL=-500.939
+[scout:fwM] eval 1039 logL=-500.939
+[scout:fwM] eval 1040 logL=-500.939
+[scout:fwM] eval 1041 logL=-500.939
+[scout:fwM] eval 1042 logL=-500.939
+[scout:fwM] eval 1043 logL=-500.939
+[scout:fwM] eval 1044 logL=-500.939
+[scout:fwM] eval 1045 logL=-500.871
+[scout:fwM] eval 1046 logL=-500.939
+[scout:fwM] eval 1047 logL=-500.939
+[scout:fwM] eval 1048 logL=-500.939
+[scout:fwM] eval 1049 logL=-500.939
+[scout:fwM] eval 1050 logL=-500.939
+[scout:fwM] eval 1051 logL=-500.939
+[scout:fwM] eval 1052 logL=-500.939
+[scout:fwM] eval 1053 logL=-500.871
+[scout:fwM] eval 1054 logL=-500.939
+[scout:fwM] eval 1055 logL=-500.939
+[scout:fwM] eval 1056 logL=-500.939
+[scout:fwM] eval 1057 logL=-500.939
+[scout:fwM] eval 1058 logL=-500.939
+[scout:fwM] eval 1059 logL=-500.939
+[scout:fwM] eval 1060 logL=-500.939
+[scout:fwM] eval 1061 logL=-500.939
+[scout:fwM] eval 1062 logL=-500.939
+[scout:fwM] eval 1063 logL=-500.939
+[scout:fwM] eval 1064 logL=-500.899
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86206e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[scout:fwM] eval 1065 logL=-500.871
+[scout:fwM] eval 1066 logL=-500.871
+[scout:fwM] eval 1067 logL=-500.939
+[scout:fwM] eval 1068 logL=-500.939
+[scout:fwM] eval 1069 logL=-500.939
+[scout:fwM] eval 1070 logL=-500.939
+[scout:fwM] eval 1071 logL=-500.939
+[scout:fwM] eval 1072 logL=-500.939
+[scout:fwM] eval 1073 logL=-500.939
+[scout:fwM] eval 1074 logL=-500.939
+[scout:fwM] eval 1075 logL=-500.939
+[scout:fwM] eval 1076 logL=-500.939
+[scout:fwM] eval 1077 logL=-500.939
+[scout:fwM] eval 1078 logL=-500.939
+[scout:fwM] eval 1079 logL=-500.939
+[scout:fwM] eval 1080 logL=-500.939
+[scout:fwM] eval 1081 logL=-500.939
+[scout:fwM] eval 1082 logL=-500.939
+[scout:fwM] eval 1083 logL=-500.939
+[scout:fwM] eval 1084 logL=-500.871
+[scout:fwM] eval 1085 logL=-500.939
+[scout:fwM] eval 1086 logL=-500.871
+[scout:fwM] eval 1087 logL=-500.939
+[scout:fwM] eval 1088 logL=-500.939
+[scout:fwM] eval 1089 logL=-500.940
+[scout:fwM] eval 1090 logL=-500.939
+[scout:fwM] eval 1091 logL=-500.871
+[scout:fwM] eval 1092 logL=-500.939
+[scout:fwM] eval 1093 logL=-500.899
+[scout:fwM] eval 1094 logL=-500.899
+[scout:fwM] eval 1095 logL=-500.939
+[scout:fwM] eval 1096 logL=-500.939
+[scout:fwM] eval 1097 logL=-500.939
+[scout:fwM] eval 1098 logL=-500.939
+[scout:fwM] eval 1099 logL=-500.939
+[scout:fwM] eval 1100 logL=-500.939
+[scout:fwM] eval 1101 logL=-500.939
+[scout:fwM] eval 1102 logL=-500.939
+[scout:fwM] eval 1103 logL=-500.939
+[scout:fwM] eval 1104 logL=-500.939
+[scout:fwM] eval 1105 logL=-500.939
+[scout:fwM] eval 1106 logL=-500.939
+[scout:fwM] eval 1107 logL=-500.939
+[scout:fwM] eval 1108 logL=-500.871
+[scout:fwM] eval 1109 logL=-500.939
+[scout:fwM] eval 1110 logL=-500.939
+[scout:fwM] eval 1111 logL=-500.939
+[scout:fwM] eval 1112 logL=-500.871
+[scout:fwM] eval 1113 logL=-500.899
+[scout:fwM] eval 1114 logL=-500.939
+[scout:fwM] eval 1115 logL=-500.939
+[scout:fwM] eval 1116 logL=-500.939
+[scout:fwM] eval 1117 logL=-500.939
+[scout:fwM] eval 1118 logL=-500.939
+[scout:fwM] eval 1119 logL=-500.939
+[scout:fwM] eval 1120 logL=-500.940
+[scout:fwM] eval 1121 logL=-500.939
+[scout:fwM] eval 1122 logL=-500.939
+[scout:fwM] eval 1123 logL=-500.939
+[scout:fwM] eval 1124 logL=-500.939
+[scout:fwM] eval 1125 logL=-500.939
+[scout:fwM] eval 1126 logL=-500.871
+[scout:fwM] eval 1127 logL=-500.939
+[scout:fwM] eval 1128 logL=-500.939
+[scout:fwM] eval 1129 logL=-500.939
+[scout:fwM] eval 1130 logL=-500.939
+[scout:fwM] eval 1131 logL=-500.939
+[scout:fwM] eval 1132 logL=-500.939
+[scout:fwM] eval 1133 logL=-500.939
+[scout:fwM] eval 1134 logL=-500.939
+[scout:fwM] eval 1135 logL=-500.939
+[scout:fwM] eval 1136 logL=-500.871
+[scout:fwM] eval 1137 logL=-500.939
+[scout:fwM] eval 1138 logL=-500.939
+[scout:fwM] eval 1139 logL=-500.939
+[scout:fwM] eval 1140 logL=-500.939
+[scout:fwM] eval 1141 logL=-500.939
+[scout:fwM] eval 1142 logL=-500.939
+[scout:fwM] eval 1143 logL=-500.939
+[scout:fwM] eval 1144 logL=-500.939
+[scout:fwM] eval 1145 logL=-500.939
+[scout:fwM] eval 1146 logL=-500.939
+[scout:fwM] eval 1147 logL=-500.871
+[scout:fwM] eval 1148 logL=-500.939
+[scout:fwM] eval 1149 logL=-500.871
+[scout:fwM] eval 1150 logL=-500.871
+[scout:fwM] eval 1151 logL=-500.939
+[scout:fwM] eval 1152 logL=-500.939
+[scout:fwM] eval 1153 logL=-500.940
+[scout:fwM] eval 1154 logL=-500.939
+[scout:fwM] eval 1155 logL=-500.939
+[scout:fwM] eval 1156 logL=-500.939
+[scout:fwM] eval 1157 logL=-500.939
+[scout:fwM] eval 1158 logL=-500.939
+[scout:fwM] eval 1159 logL=-500.939
+[scout:fwM] eval 1160 logL=-500.939
+[scout:fwM] eval 1161 logL=-500.939
+[scout:fwM] eval 1162 logL=-500.939
+[scout:fwM] eval 1163 logL=-500.871
+[scout:fwM] eval 1164 logL=-500.939
+[scout:fwM] eval 1165 logL=-500.871
+[scout:fwM] eval 1166 logL=-500.939
+[scout:fwM] eval 1167 logL=-500.899
+[scout:fwM] eval 1168 logL=-500.939
+[scout:fwM] eval 1169 logL=-500.939
+[scout:fwM] eval 1170 logL=-500.939
+[scout:fwM] eval 1171 logL=-500.939
+[scout:fwM] eval 1172 logL=-500.939
+[scout:fwM] eval 1173 logL=-500.939
+[scout:fwM] eval 1174 logL=-500.939
+[scout:fwM] eval 1175 logL=-500.900
+[scout:fwM] eval 1176 logL=-500.939
+[scout:fwM] eval 1177 logL=-500.939
+[scout:fwM] eval 1178 logL=-500.939
+[scout:fwM] eval 1179 logL=-500.939
+[scout:fwM] eval 1180 logL=-500.939
+[scout:fwM] eval 1181 logL=-500.939
+[scout:fwM] eval 1182 logL=-500.939
+[scout:fwM] eval 1183 logL=-500.871
+[scout:fwM] eval 1184 logL=-500.939
+[scout:fwM] eval 1185 logL=-500.939
+[scout:fwM] eval 1186 logL=-500.871
+[scout:fwM] eval 1187 logL=-500.939
+[scout:fwM] eval 1188 logL=-500.939
+[scout:fwM] eval 1189 logL=-500.940
+[scout:fwM] eval 1190 logL=-500.939
+[scout:fwM] eval 1191 logL=-500.939
+[scout:fwM] eval 1192 logL=-500.939
+[scout:fwM] eval 1193 logL=-500.871
+[scout:fwM] eval 1194 logL=-500.939
+[scout:fwM] eval 1195 logL=-500.939
+[scout:fwM] eval 1196 logL=-500.940
+[scout:fwM] eval 1197 logL=-500.939
+[scout:fwM] eval 1198 logL=-500.871
+[scout:fwM] eval 1199 logL=-500.900
+[scout:fwM] eval 1200 logL=-500.870
+[scout:fwM] eval 1201 logL=-500.939
+[scout:fwM] eval 1202 logL=-500.939
+[scout:fwM] eval 1203 logL=-500.940
+[scout:fwM] eval 1204 logL=-500.939
+[scout:fwM] eval 1205 logL=-500.939
+[scout:fwM] eval 1206 logL=-500.939
+[scout:fwM] eval 1207 logL=-500.871
+[scout:fwM] eval 1208 logL=-500.939
+[scout:fwM] eval 1209 logL=-500.939
+[scout:fwM] eval 1210 logL=-500.940
+[scout:fwM] eval 1211 logL=-500.939
+[scout:fwM] eval 1212 logL=-500.939
+[scout:fwM] eval 1213 logL=-500.939
+[scout:fwM] eval 1214 logL=-500.939
+[scout:fwM] eval 1215 logL=-500.939
+[scout:fwM] eval 1216 logL=-500.940
+[scout:fwM] eval 1217 logL=-500.939
+[scout:fwM] eval 1218 logL=-500.871
+[scout:fwM] eval 1219 logL=-500.939
+[scout:fwM] eval 1220 logL=-500.899
+[scout:fwM] eval 1221 logL=-500.939
+[scout:fwM] eval 1222 logL=-500.939
+[scout:fwM] eval 1223 logL=-500.939
+[scout:fwM] eval 1224 logL=-500.939
+[scout:fwM] eval 1225 logL=-500.939
+[scout:fwM] eval 1226 logL=-500.940
+[scout:fwM] eval 1227 logL=-500.939
+[scout:fwM] eval 1228 logL=-500.939
+[scout:fwM] eval 1229 logL=-500.939
+[scout:fwM] eval 1230 logL=-500.939
+[scout:fwM] eval 1231 logL=-500.871
+[scout:fwM] eval 1232 logL=-500.939
+[scout:fwM] eval 1233 logL=-500.871
+[scout:fwM] eval 1234 logL=-500.939
+[scout:fwM] eval 1235 logL=-500.939
+[scout:fwM] eval 1236 logL=-500.939
+[scout:fwM] eval 1237 logL=-500.939
+[scout:fwM] eval 1238 logL=-500.939
+[scout:fwM] eval 1239 logL=-500.939
+[scout:fwM] eval 1240 logL=-500.939
+[scout:fwM] eval 1241 logL=-500.939
+[scout:fwM] eval 1242 logL=-500.939
+[scout:fwM] eval 1243 logL=-500.939
+[scout:fwM] eval 1244 logL=-500.939
+[scout:fwM] eval 1245 logL=-500.939
+[scout:fwM] eval 1246 logL=-500.939
+[scout:fwM] eval 1247 logL=-500.939
+[scout:fwM] eval 1248 logL=-500.939
+[scout:fwM] eval 1249 logL=-500.939
+[scout:fwM] eval 1250 logL=-500.939
+[scout:fwM] eval 1251 logL=-500.939
+[scout:fwM] eval 1252 logL=-500.871
+[scout:fwM] eval 1253 logL=-500.899
+[scout:fwM] eval 1254 logL=-500.939
+[scout:fwM] eval 1255 logL=-500.939
+[scout:fwM] eval 1256 logL=-500.939
+[scout:fwM] eval 1257 logL=-500.939
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86206e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[scout:fwM] eval 1258 logL=-500.939
+[scout:fwM] eval 1259 logL=-500.939
+[scout:fwM] eval 1260 logL=-500.939
+[scout:fwM] eval 1261 logL=-500.939
+[scout:fwM] eval 1262 logL=-500.939
+[scout:fwM] eval 1263 logL=-500.940
+[scout:fwM] eval 1264 logL=-500.939
+[scout:fwM] eval 1265 logL=-500.939
+[scout:fwM] eval 1266 logL=-500.939
+[scout:fwM] eval 1267 logL=-500.939
+[scout:fwM] eval 1268 logL=-500.939
+[scout:fwM] eval 1269 logL=-500.939
+[scout:fwM] eval 1270 logL=-500.939
+[scout:fwM] eval 1271 logL=-500.939
+[scout:fwM] eval 1272 logL=-500.939
+[scout:fwM] eval 1273 logL=-500.939
+[scout:fwM] eval 1274 logL=-500.939
+[scout:fwM] eval 1275 logL=-500.939
+[scout:fwM] eval 1276 logL=-500.939
+[scout:fwM] eval 1277 logL=-500.939
+[scout:fwM] eval 1278 logL=-500.939
+[scout:fwM] eval 1279 logL=-500.939
+[scout:fwM] eval 1280 logL=-500.939
+[scout:fwM] eval 1281 logL=-500.939
+[scout:fwM] eval 1282 logL=-500.939
+[scout:fwM] eval 1283 logL=-500.939
+[scout:fwM] eval 1284 logL=-500.899
+[scout:fwM] eval 1285 logL=-500.939
+[scout:fwM] eval 1286 logL=-500.939
+[scout:fwM] eval 1287 logL=-500.939
+[scout:fwM] eval 1288 logL=-500.939
+[scout:fwM] eval 1289 logL=-500.939
+[scout:fwM] eval 1290 logL=-500.939
+[scout:fwM] eval 1291 logL=-500.939
+[scout:fwM] eval 1292 logL=-500.939
+[scout:fwM] eval 1293 logL=-500.939
+[scout:fwM] eval 1294 logL=-500.939
+[scout:fwM] eval 1295 logL=-500.939
+[scout:fwM] eval 1296 logL=-500.939
+[scout:fwM] eval 1297 logL=-500.939
+[scout:fwM] eval 1298 logL=-500.939
+[scout:fwM] eval 1299 logL=-500.939
+[scout:fwM] eval 1300 logL=-500.871
+[scout:fwM] eval 1301 logL=-500.939
+[scout:fwM] eval 1302 logL=-500.939
+[scout:fwM] eval 1303 logL=-500.939
+[scout:fwM] eval 1304 logL=-500.939
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86206e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[scout:fwM] eval 1305 logL=-500.939
+[scout:fwM] eval 1306 logL=-500.871
+[scout:fwM] eval 1307 logL=-500.939
+[scout:fwM] eval 1308 logL=-500.939
+[scout:fwM] eval 1309 logL=-500.939
+[scout:fwM] eval 1310 logL=-500.939
+[scout:fwM] eval 1311 logL=-500.939
+[scout:fwM] eval 1312 logL=-500.939
+[scout:fwM] eval 1313 logL=-500.871
+[scout:fwM] eval 1314 logL=-500.939
+[scout:fwM] eval 1315 logL=-500.939
+[scout:fwM] eval 1316 logL=-500.939
+[scout:fwM] eval 1317 logL=-500.939
+[scout:fwM] eval 1318 logL=-500.939
+[scout:fwM] eval 1319 logL=-500.939
+[scout:fwM] eval 1320 logL=-500.939
+[scout:fwM] eval 1321 logL=-500.939
+[scout:fwM] eval 1322 logL=-500.939
+[scout:fwM] eval 1323 logL=-500.871
+[scout:fwM] eval 1324 logL=-500.939
+[scout:fwM] eval 1325 logL=-500.939
+[scout:fwM] eval 1326 logL=-500.939
+[scout:fwM] eval 1327 logL=-500.939
+[scout:fwM] eval 1328 logL=-500.939
+[scout:fwM] eval 1329 logL=-500.871
+[scout:fwM] eval 1330 logL=-500.939
+[scout:fwM] eval 1331 logL=-500.939
+[scout:fwM] eval 1332 logL=-500.939
+[scout:fwM] eval 1333 logL=-500.939
+[scout:fwM] eval 1334 logL=-500.939
+[scout:fwM] eval 1335 logL=-500.899
+[scout:fwM] eval 1336 logL=-500.939
+[scout:fwM] eval 1337 logL=-500.939
+[scout:fwM] eval 1338 logL=-500.940
+[scout:fwM] eval 1339 logL=-500.939
+[scout:fwM] eval 1340 logL=-500.939
+[scout:fwM] eval 1341 logL=-500.939
+[scout:fwM] eval 1342 logL=-500.939
+[scout:fwM] eval 1343 logL=-500.939
+[scout:fwM] eval 1344 logL=-500.939
+[scout:fwM] eval 1345 logL=-500.939
+[scout:fwM] eval 1346 logL=-500.939
+[scout:fwM] eval 1347 logL=-500.939
+[scout:fwM] eval 1348 logL=-500.939
+[scout:fwM] eval 1349 logL=-500.939
+[scout:fwM] eval 1350 logL=-500.940
+[scout:fwM] eval 1351 logL=-500.939
+[scout:fwM] eval 1352 logL=-500.871
+[scout:fwM] eval 1353 logL=-500.939
+[scout:fwM] eval 1354 logL=-500.939
+[scout:fwM] eval 1355 logL=-500.871
+[scout:fwM] eval 1356 logL=-500.939
+[scout:fwM] eval 1357 logL=-500.939
+[scout:fwM] eval 1358 logL=-500.939
+[scout:fwM] eval 1359 logL=-500.939
+[scout:fwM] eval 1360 logL=-500.939
+[scout:fwM] eval 1361 logL=-500.871
+[scout:fwM] eval 1362 logL=-500.939
+[scout:fwM] eval 1363 logL=-500.871
+[scout:fwM] eval 1364 logL=-500.939
+[scout:fwM] eval 1365 logL=-500.939
+[scout:fwM] eval 1366 logL=-500.939
+[scout:fwM] eval 1367 logL=-500.871
+[scout:fwM] eval 1368 logL=-500.939
+[scout:fwM] eval 1369 logL=-500.871
+[scout:fwM] eval 1370 logL=-500.939
+[scout:fwM] eval 1371 logL=-500.939
+[scout:fwM] eval 1372 logL=-500.939
+[scout:fwM] eval 1373 logL=-500.939
+[scout:fwM] eval 1374 logL=-500.939
+[scout:fwM] eval 1375 logL=-500.939
+[scout:fwM] eval 1376 logL=-500.939
+[scout:fwM] eval 1377 logL=-500.939
+[scout:fwM] eval 1378 logL=-500.871
+[scout:fwM] eval 1379 logL=-500.939
+[planck_2018_highl_plik.ttteee_lite] `clipy` module loaded successfully from /home/hatch/workspace/tim-project/growth-run/cobaya_packages/code/planck/clipy/clipy
+----
+clipy_0.15
+Checking likelihood '/home/hatch/workspace/tim-project/growth-run/cobaya_packages/data/planck_2018/baseline/plc_3.0/hi_l/plik_lite/plik_lite_v22_TTTEEE.clik' on test data. got -292.286 expected -292.286 (diff -3.86234e-09)
+----
+before crop : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+after crop  : TT 30 -> 2508, TE 30 -> 1996, EE 30 -> 1996
+[scout:fwM] eval 1380 logL=-500.939
+[scout:fwM] eval 1381 logL=-500.939
+[scout:fwM] eval 1382 logL=-500.939
+[scout:fwM] eval 1383 logL=-500.939
+[scout:fwM] eval 1384 logL=-500.939
+[scout:fwM] eval 1385 logL=-500.939
+[scout:fwM] eval 1386 logL=-500.939
+[scout:fwM] eval 1387 logL=-500.899
+[scout:fwM] eval 1388 logL=-500.939
+[scout:fwM] eval 1389 logL=-500.939
+[scout:fwM] eval 1390 logL=-500.871
+[scout:fwM] eval 1391 logL=-500.900
+[scout:fwM] eval 1392 logL=-500.939
+[scout:fwM] eval 1393 logL=-500.939
+[scout:fwM] eval 1394 logL=-500.940
+[scout:fwM] eval 1395 logL=-500.939
+[scout:fwM] eval 1396 logL=-500.939
+[scout:fwM] eval 1397 logL=-500.939
+[scout:fwM] eval 1398 logL=-500.939
+[scout:fwM] eval 1399 logL=-500.871
+[scout:fwM] eval 1400 logL=-500.939
+[scout:fwM] eval 1401 logL=-500.940
+[scout:fwM] eval 1402 logL=-500.939
+[scout:fwM] eval 1403 logL=-500.871
+[scout:fwM] eval 1404 logL=-500.939
+[scout:fwM] eval 1405 logL=-500.871
+[scout:fwM] eval 1406 logL=-500.939
+[scout:fwM] eval 1407 logL=-500.939
+[scout:fwM] eval 1408 logL=-500.939
+[scout:fwM] eval 1409 logL=-500.939
+[scout:fwM] eval 1410 logL=-500.939
+[scout:fwM] eval 1411 logL=-500.939
+[scout:fwM] eval 1412 logL=-500.871
+[scout:fwM] eval 1413 logL=-500.939
+[scout:fwM] eval 1414 logL=-500.939
+[scout:fwM] eval 1415 logL=-500.939
+[scout:fwM] eval 1416 logL=-500.939
+[scout:fwM] eval 1417 logL=-500.871
+[scout:fwM] eval 1418 logL=-500.939
+[scout:fwM] eval 1419 logL=-500.939
+[scout:fwM] eval 1420 logL=-500.939
+[scout:fwM] eval 1421 logL=-500.939
+[scout:fwM] eval 1422 logL=-500.939
+[scout:fwM] eval 1423 logL=-500.871
+[scout:fwM] eval 1424 logL=-500.940
+[scout:fwM] eval 1425 logL=-500.939
+[scout:fwM] eval 1426 logL=-500.939
+[scout:fwM] eval 1427 logL=-500.939
+[scout:fwM] eval 1428 logL=-500.939
+[scout:fwM] eval 1429 logL=-500.939
+[scout:fwM] eval 1430 logL=-500.939
+[scout:fwM] eval 1431 logL=-500.939
+[scout:fwM] eval 1432 logL=-500.939
+[scout:fwM] eval 1433 logL=-500.871
+[scout:fwM] eval 1434 logL=-500.939
+[scout:fwM] eval 1435 logL=-500.939
+[scout:fwM] eval 1436 logL=-500.939
+[scout:fwM] eval 1437 logL=-500.939
+[scout:fwM] eval 1438 logL=-500.939
+[scout:fwM] eval 1439 logL=-500.939
+[scout:fwM] eval 1440 logL=-500.939
+[scout:fwM] eval 1441 logL=-500.939
+[scout:fwM] eval 1442 logL=-500.871
+[scout:fwM] eval 1443 logL=-500.939
+[scout:fwM] eval 1444 logL=-500.939
+[scout:fwM] eval 1445 logL=-500.939
+[scout:fwM] eval 1446 logL=-500.939
+[scout:fwM] eval 1447 logL=-500.939
+[scout:fwM] eval 1448 logL=-500.870
+[scout:fwM] eval 1449 logL=-500.939
+[scout:fwM] eval 1450 logL=-500.871
+[scout:fwM] eval 1451 logL=-500.871
+[scout:fwM] eval 1452 logL=-500.939
+[scout:fwM] eval 1453 logL=-500.939
+[scout:fwM] eval 1454 logL=-500.871
+[scout:fwM] eval 1455 logL=-500.939
+[scout:fwM] eval 1456 logL=-500.939
+[scout:fwM] eval 1457 logL=-500.939
+[scout:fwM] eval 1458 logL=-500.899
+[scout:fwM] eval 1459 logL=-500.939
+[scout:fwM] eval 1460 logL=-500.939
+[scout:fwM] eval 1461 logL=-500.939
+[scout:fwM] eval 1462 logL=-500.939
+[scout:fwM] eval 1463 logL=-500.939
+[scout:fwM] eval 1464 logL=-500.939
+[scout:fwM] eval 1465 logL=-500.939
+[scout:fwM] eval 1466 logL=-500.900
+[scout:fwM] eval 1467 logL=-500.939
+[scout:fwM] eval 1468 logL=-500.940
+[scout:fwM] eval 1469 logL=-500.939
+[scout:fwM] eval 1470 logL=-500.939
+[scout:fwM] eval 1471 logL=-500.939
+[scout:fwM] eval 1472 logL=-500.939
+[scout:fwM] eval 1473 logL=-500.939
+[scout:fwM] eval 1474 logL=-500.939
+[scout:fwM] eval 1475 logL=-500.939
+[scout:fwM] eval 1476 logL=-500.871
+[scout:fwM] eval 1477 logL=-500.939
+[scout:fwM] eval 1478 logL=-500.871
+[scout:fwM] eval 1479 logL=-500.939
+[scout:fwM] eval 1480 logL=-500.939
+[scout:fwM] eval 1481 logL=-500.871
+[scout:fwM] eval 1482 logL=-500.939
+[scout:fwM] eval 1483 logL=-500.939
+[scout:fwM] eval 1484 logL=-500.871
+[scout:fwM] eval 1485 logL=-500.871
+[scout:fwM] eval 1486 logL=-500.939
+[scout:fwM] eval 1487 logL=-500.939
+[scout:fwM] eval 1488 logL=-500.939
+[scout:fwM] eval 1489 logL=-500.899
+[scout:fwM] eval 1490 logL=-500.939
+[scout:fwM] eval 1491 logL=-500.939
+[scout:fwM] eval 1492 logL=-500.871
+[scout:fwM] eval 1493 logL=-500.939
+[scout:fwM] eval 1494 logL=-500.939
+[scout:fwM] eval 1495 logL=-500.939
+[scout:fwM] eval 1496 logL=-500.939
+[scout:fwM] eval 1497 logL=-500.871
+[scout:fwM] eval 1498 logL=-500.939
+[scout:fwM] eval 1499 logL=-500.939
+[scout:fwM] eval 1500 logL=-500.939
+[scout:fwM] eval 1501 logL=-500.939
+[scout:fwM] eval 1502 logL=-500.939
+[scout:fwM] eval 1503 logL=-500.939
+[scout:fwM] eval 1504 logL=-500.871
+[scout:fwM] eval 1505 logL=-500.939
+[scout:fwM] eval 1506 logL=-500.939
+[scout:fwM] eval 1507 logL=-500.940
+[scout:fwM] eval 1508 logL=-500.939
+[scout:fwM] eval 1509 logL=-500.939
+[scout:fwM] eval 1510 logL=-500.939
+[scout:fwM] eval 1511 logL=-500.939
+[scout:fwM] eval 1512 logL=-500.939
+[scout:fwM] eval 1513 logL=-500.940
+[scout:fwM] eval 1514 logL=-500.939
+[scout:fwM] eval 1515 logL=-500.940
+[scout:fwM] eval 1516 logL=-500.871
+[scout:fwM] eval 1517 logL=-500.939
+[scout:fwM] eval 1518 logL=-500.939
+[scout:fwM] eval 1519 logL=-500.939
+[scout:fwM] eval 1520 logL=-500.939
+[scout:fwM] eval 1521 logL=-500.939
+[scout:fwM] eval 1522 logL=-500.900
+[scout:fwM] eval 1523 logL=-500.939
+[scout:fwM] eval 1524 logL=-500.939
+[scout:fwM] eval 1525 logL=-500.871
+[scout:fwM] eval 1526 logL=-500.939
+[scout:fwM] eval 1527 logL=-500.939
+[scout:fwM] eval 1528 logL=-500.939
+[scout:fwM] eval 1529 logL=-500.940
+[scout:fwM] eval 1530 logL=-500.939
+[scout:fwM] eval 1531 logL=-500.939
+[scout:fwM] eval 1532 logL=-500.939
+[scout:fwM] eval 1533 logL=-500.939
+[scout:fwM] eval 1534 logL=-500.939
+[scout:fwM] eval 1535 logL=-500.871
+[scout:fwM] eval 1536 logL=-500.939
+[scout:fwM] eval 1537 logL=-500.939
+[scout:fwM] eval 1538 logL=-500.939
+[scout:fwM] eval 1539 logL=-500.939
+[scout:fwM] eval 1540 logL=-500.939
+[scout:fwM] eval 1541 logL=-500.939
+[scout:fwM] eval 1542 logL=-500.871
+[scout:fwM] eval 1543 logL=-500.939
+[scout:fwM] eval 1544 logL=-500.939
+[scout:fwM] eval 1545 logL=-500.899
+[scout:fwM] eval 1546 logL=-500.939
+[scout:fwM] eval 1547 logL=-500.939
+[scout:fwM] eval 1548 logL=-500.939
+[scout:fwM] eval 1549 logL=-500.939
+[scout:fwM] eval 1550 logL=-500.939
+[scout:fwM] eval 1551 logL=-500.939
+[scout:fwM] eval 1552 logL=-500.939
+[scout:fwM] eval 1553 logL=-500.940
+[scout:fwM] eval 1554 logL=-500.939
+[scout:fwM] eval 1555 logL=-500.939
+[scout:fwM] eval 1556 logL=-500.939
+[scout:fwM] eval 1557 logL=-500.939
+[scout:fwM] eval 1558 logL=-500.871
+[scout:fwM] eval 1559 logL=-500.939
+[scout:fwM] eval 1560 logL=-500.939
+[scout:fwM] eval 1561 logL=-500.939
+[scout:fwM] eval 1562 logL=-500.939
+[scout:fwM] eval 1563 logL=-500.899
+[scout:fwM] eval 1564 logL=-500.939
+[scout:fwM] eval 1565 logL=-500.871
+[scout:fwM] eval 1566 logL=-500.939
+[scout:fwM] eval 1567 logL=-500.939
+[scout:fwM] eval 1568 logL=-500.939
+[scout:fwM] eval 1569 logL=-500.939
+[scout:fwM] eval 1570 logL=-500.939
+[scout:fwM] eval 1571 logL=-500.939
+[scout:fwM] eval 1572 logL=-500.939
+[scout:fwM] eval 1573 logL=-500.939
+[scout:fwM] eval 1574 logL=-500.940
+[scout:fwM] eval 1575 logL=-500.939
+[scout:fwM] eval 1576 logL=-500.939
+[scout:fwM] eval 1577 logL=-500.939
+[scout:fwM] eval 1578 logL=-500.871
+[scout:fwM] eval 1579 logL=-500.939
+[scout:fwM] eval 1580 logL=-500.939
+[scout:fwM] eval 1581 logL=-500.939
+[scout:fwM] eval 1582 logL=-500.939
+[scout:fwM] eval 1583 logL=-500.939
+[scout:fwM] eval 1584 logL=-500.939
+[scout:fwM] eval 1585 logL=-500.939
+[scout:fwM] eval 1586 logL=-500.939
+[scout:fwM] eval 1587 logL=-500.871
+[scout:fwM] eval 1588 logL=-500.940
+[scout:fwM] eval 1589 logL=-500.939
+[scout:fwM] eval 1590 logL=-500.939
+[scout:fwM] eval 1591 logL=-500.939
+[scout:fwM] eval 1592 logL=-500.939
+[scout:fwM] eval 1593 logL=-500.939
+[scout:fwM] eval 1594 logL=-500.939
+[scout:fwM] eval 1595 logL=-500.939
+[scout:fwM] eval 1596 logL=-500.939
+[scout:fwM] eval 1597 logL=-500.940
+[scout:fwM] eval 1598 logL=-500.940
+[scout:fwM] eval 1599 logL=-500.939
+[scout:fwM] eval 1600 logL=-500.939
+[scout:fwM] eval 1601 logL=-500.939
+[scout:fwM] eval 1602 logL=-500.939
+[scout:fwM] eval 1603 logL=-500.871
+[scout:fwM] eval 1604 logL=-500.939
+[scout:fwM] eval 1605 logL=-500.939
+[scout:fwM] eval 1606 logL=-500.939
+[scout:fwM] eval 1607 logL=-500.939
+[scout:fwM] eval 1608 logL=-500.939
+[scout:fwM] eval 1609 logL=-500.939
+[scout:fwM] eval 1610 logL=-500.939
+[scout:fwM] eval 1611 logL=-500.939
+[scout:fwM] eval 1612 logL=-500.871
+[scout:fwM] eval 1613 logL=-500.939
+[scout:fwM] eval 1614 logL=-500.939
+[scout:fwM] eval 1615 logL=-500.871
+[scout:fwM] eval 1616 logL=-500.939
+[scout:fwM] eval 1617 logL=-500.939
+[scout:fwM] eval 1618 logL=-500.939
+[scout:fwM] eval 1619 logL=-500.939
+[scout:fwM] eval 1620 logL=-500.939
+[scout:fwM] eval 1621 logL=-500.939
+[scout:fwM] eval 1622 logL=-500.939
+[scout:fwM] eval 1623 logL=-500.939
+[scout:fwM] eval 1624 logL=-500.939
+[scout:fwM] eval 1625 logL=-500.939
+[scout:fwM] eval 1626 logL=-500.871
+[scout:fwM] eval 1627 logL=-500.939
+[scout:fwM] eval 1628 logL=-500.939
+[scout:fwM] eval 1629 logL=-500.939
+[scout:fwM] eval 1630 logL=-500.940
+[scout:fwM] eval 1631 logL=-500.939
+[scout:fwM] eval 1632 logL=-500.939
+[scout:fwM] eval 1633 logL=-500.939
+[scout:fwM] eval 1634 logL=-500.939
+[scout:fwM] eval 1635 logL=-500.939
+[scout:fwM] eval 1636 logL=-500.939
+[scout:fwM] eval 1637 logL=-500.939
+[scout:fwM] eval 1638 logL=-500.939
+[scout:fwM] eval 1639 logL=-500.939
+[scout:fwM] eval 1640 logL=-500.939
+[scout:fwM] eval 1641 logL=-500.939
+[scout:fwM] eval 1642 logL=-500.939
+[scout:fwM] eval 1643 logL=-500.939
+[scout:fwM] eval 1644 logL=-500.939
+[scout:fwM] eval 1645 logL=-500.939
+[scout:fwM] eval 1646 logL=-500.871
+[scout:fwM] eval 1647 logL=-500.939
+[scout:fwM] eval 1648 logL=-500.939
+[scout:fwM] eval 1649 logL=-500.871
+[scout:fwM] eval 1650 logL=-500.939
+[scout:fwM] eval 1651 logL=-500.939
+[scout:fwM] eval 1652 logL=-500.939
+[scout:fwM] eval 1653 logL=-500.939
+[scout:fwM] eval 1654 logL=-500.939
+[scout:fwM] eval 1655 logL=-500.939
+[scout:fwM] eval 1656 logL=-500.939
+[scout:fwM] eval 1657 logL=-500.871
+[scout:fwM] eval 1658 logL=-500.939
+[scout:fwM] eval 1659 logL=-500.939
+[scout:fwM] eval 1660 logL=-500.939
+[scout:fwM] eval 1661 logL=-500.939
+[scout:fwM] eval 1662 logL=-500.939
+[scout:fwM] eval 1663 logL=-500.939
+[scout:fwM] eval 1664 logL=-500.939
+[scout:fwM] eval 1665 logL=-500.939
+[scout:fwM] eval 1666 logL=-500.939
+[scout:fwM] eval 1667 logL=-500.870
+[scout:fwM] eval 1668 logL=-500.939
+[scout:fwM] eval 1669 logL=-500.940
+[scout:fwM] eval 1670 logL=-500.939
+[scout:fwM] eval 1671 logL=-500.939
+[scout:fwM] eval 1672 logL=-500.939
+[scout:fwM] eval 1673 logL=-500.939
+[scout:fwM] eval 1674 logL=-500.939
+[scout:fwM] eval 1675 logL=-500.939
+[scout:fwM] eval 1676 logL=-500.939
+[scout:fwM] eval 1677 logL=-500.939
+[scout:fwM] eval 1678 logL=-500.939
+[scout:fwM] eval 1679 logL=-500.939
+[scout:fwM] eval 1680 logL=-500.939
+[scout:fwM] eval 1681 logL=-500.939
+[scout:fwM] eval 1682 logL=-500.899
+[scout:fwM] eval 1683 logL=-500.871
+[scout:fwM] eval 1684 logL=-500.871
+[scout:fwM] eval 1685 logL=-500.939
+[scout:fwM] eval 1686 logL=-500.939
+[scout:fwM] eval 1687 logL=-500.939
+[scout:fwM] eval 1688 logL=-500.939
+[scout:fwM] eval 1689 logL=-500.939
+[scout:fwM] eval 1690 logL=-500.939
+[scout:fwM] eval 1691 logL=-500.939
+[scout:fwM] eval 1692 logL=-500.939
+[scout:fwM] eval 1693 logL=-500.939
+[scout:fwM] eval 1694 logL=-500.871
+[scout:fwM] eval 1695 logL=-500.871
+[scout:fwM] eval 1696 logL=-500.871
+[scout:fwM] eval 1697 logL=-500.899
+[scout:fwM] eval 1698 logL=-500.939
+[scout:fwM] eval 1699 logL=-500.939
+[scout:fwM] eval 1700 logL=-500.871
+[scout:fwM] eval 1701 logL=-500.939
+[scout:fwM] eval 1702 logL=-500.871
+[scout:fwM] eval 1703 logL=-500.939
+[scout:fwM] eval 1704 logL=-500.871
+[scout:fwM] eval 1705 logL=-500.939
+[scout:fwM] eval 1706 logL=-500.939
+[scout:fwM] eval 1707 logL=-500.939
+[scout:fwM] eval 1708 logL=-500.939
+[scout:fwM] eval 1709 logL=-500.939
+[scout:fwM] eval 1710 logL=-500.939
+[scout:fwM] eval 1711 logL=-500.939
+[scout:fwM] eval 1712 logL=-500.939
+[scout:fwM] eval 1713 logL=-500.939
+[scout:fwM] eval 1714 logL=-500.939
+[scout:fwM] eval 1715 logL=-500.939
+[scout:fwM] eval 1716 logL=-500.939
+[scout:fwM] eval 1717 logL=-500.939
+[scout:fwM] eval 1718 logL=-500.939
+[scout:fwM] eval 1719 logL=-500.939
+[scout:fwM] eval 1720 logL=-500.939
+[scout:fwM] eval 1721 logL=-500.939
+[scout:fwM] eval 1722 logL=-500.939
+[scout:fwM] eval 1723 logL=-500.939
+[scout:fwM] eval 1724 logL=-500.939
+[scout:fwM] eval 1725 logL=-500.939
+[scout:fwM] eval 1726 logL=-500.939
+[scout:fwM] eval 1727 logL=-500.939
+[scout:fwM] eval 1728 logL=-500.939
+[scout:fwM] eval 1729 logL=-500.871
+[scout:fwM] eval 1730 logL=-500.939
+[scout:fwM] eval 1731 logL=-500.870
+[scout:fwM] eval 1732 logL=-500.939
+[scout:fwM] eval 1733 logL=-500.939
+[scout:fwM] eval 1734 logL=-500.939
+[scout:fwM] eval 1735 logL=-500.871
+[scout:fwM] eval 1736 logL=-500.939
+[scout:fwM] eval 1737 logL=-500.939
+[scout:fwM] eval 1738 logL=-500.939
+[scout:fwM] eval 1739 logL=-500.939
+[scout:fwM] eval 1740 logL=-500.939
+[scout:fwM] eval 1741 logL=-500.939
+[scout:fwM] eval 1742 logL=-500.939
+[scout:fwM] eval 1743 logL=-500.939
+[scout:fwM] eval 1744 logL=-500.939
+[scout:fwM] eval 1745 logL=-500.870
+[scout:fwM] eval 1746 logL=-500.939
+[scout:fwM] eval 1747 logL=-500.939
+[scout:fwM] eval 1748 logL=-500.871
+[scout:fwM] eval 1749 logL=-500.940
+[scout:fwM] eval 1750 logL=-500.939
+[scout:fwM] eval 1751 logL=-500.939
+[scout:fwM] eval 1752 logL=-500.939
+[scout:fwM] eval 1753 logL=-500.871
+[scout:fwM] eval 1754 logL=-500.939
+[scout:fwM] eval 1755 logL=-500.939
+[scout:fwM] eval 1756 logL=-500.871
+[scout:fwM] eval 1757 logL=-500.939
+[scout:fwM] eval 1758 logL=-500.939
+[scout:fwM] eval 1759 logL=-500.939
+[scout:fwM] eval 1760 logL=-500.871
+[scout:fwM] eval 1761 logL=-500.871
+[scout:fwM] eval 1762 logL=-500.939
+[scout:fwM] eval 1763 logL=-500.939
+[scout:fwM] eval 1764 logL=-500.939
+[scout:fwM] eval 1765 logL=-500.939
+[scout:fwM] eval 1766 logL=-500.939
+[scout:fwM] eval 1767 logL=-500.939
+[scout:fwM] eval 1768 logL=-500.939
+[scout:fwM] eval 1769 logL=-500.939
+[scout:fwM] eval 1770 logL=-500.939
+[scout:fwM] eval 1771 logL=-500.939
+[scout:fwM] MAP logL=-500.870 at [ 2.24140009e-02  1.19501101e-01  6.73381753e+01  3.04472622e+00
+  9.66378980e-01  5.57782135e-02 -8.62942968e-01 -2.24641010e-01
+  9.07717102e-02  7.08044736e-01]
+[scout:fwM] eval 1772 logL=-503.131
+[scout:fwM] eval 1773 logL=-502.747
+[scout:fwM] eval 1774 logL=-514.087
+[scout:fwM] eval 1775 logL=-514.642
+[scout:fwM] eval 1776 logL=-517.674
+[scout:fwM] eval 1777 logL=-517.975
+[scout:fwM] eval 1778 logL=-548.031
+[scout:fwM] eval 1779 logL=-546.780
+[scout:fwM] eval 1780 logL=-502.125
+[scout:fwM] eval 1781 logL=-501.793
+[scout:fwM] eval 1782 logL=-541.769
+[scout:fwM] eval 1783 logL=-542.376
+[scout:fwM] eval 1784 logL=-2366.781
+[scout:fwM] eval 1785 logL=-1653.394
+[scout:fwM] eval 1786 logL=-1639.730
+[scout:fwM] eval 1787 logL=-1036.295
+[scout:fwM] eval 1788 logL=-516.886
+[scout:fwM] eval 1789 logL=-517.112
+[scout:fwM] eval 1790 logL=-508.743
+[scout:fwM] eval 1791 logL=-513.670
+[scout:fwM] eval 1792 logL=-511.078
+[scout:fwM] eval 1793 logL=-522.270
+[scout:fwM] eval 1794 logL=-521.152
+[scout:fwM] eval 1795 logL=-511.208
+[scout:fwM] eval 1796 logL=-511.214
+[scout:fwM] eval 1797 logL=-528.875
+[scout:fwM] eval 1798 logL=-528.056
+[scout:fwM] eval 1799 logL=-511.060
+[scout:fwM] eval 1800 logL=-546.881
+[scout:fwM] eval 1801 logL=-552.238
+[scout:fwM] eval 1802 logL=-553.432
+[scout:fwM] eval 1803 logL=-545.255
+[scout:fwM] eval 1804 logL=-504.358
+[scout:fwM] eval 1805 logL=-504.045
+[scout:fwM] eval 1806 logL=-503.965
+[scout:fwM] eval 1807 logL=-503.683
+[scout:fwM] eval 1808 logL=-546.883
+[scout:fwM] eval 1809 logL=-541.569
+[scout:fwM] eval 1810 logL=-540.587
+[scout:fwM] eval 1811 logL=-547.472
+[scout:fwM] eval 1812 logL=-2277.435
+[scout:fwM] eval 1813 logL=-1726.604
+[scout:fwM] eval 1814 logL=-2459.036
+[scout:fwM] eval 1815 logL=-1584.195
+[scout:fwM] eval 1816 logL=-1569.868
+[scout:fwM] eval 1817 logL=-1086.970
+[scout:fwM] eval 1818 logL=-1712.631
+[scout:fwM] eval 1819 logL=-989.900
+[scout:fwM] eval 1820 logL=-527.578
+[scout:fwM] eval 1821 logL=-510.798
+[scout:fwM] eval 1822 logL=-510.301
+[scout:fwM] eval 1823 logL=-527.598
+[scout:fwM] eval 1824 logL=-504.987
+[scout:fwM] eval 1825 logL=-523.403
+[scout:fwM] eval 1826 logL=-516.513
+[scout:fwM] eval 1827 logL=-507.971
+[scout:fwM] eval 1828 logL=-557.232
+[scout:fwM] eval 1829 logL=-504.228
+[scout:fwM] eval 1830 logL=-504.220
+[scout:fwM] eval 1831 logL=-559.452
+[scout:fwM] eval 1832 logL=-537.680
+[scout:fwM] eval 1833 logL=-582.489
+[scout:fwM] eval 1834 logL=-586.350
+[scout:fwM] eval 1835 logL=-537.017
+[scout:fwM] eval 1836 logL=-514.564
+[scout:fwM] eval 1837 logL=-515.737
+[scout:fwM] eval 1838 logL=-516.630
+[scout:fwM] eval 1839 logL=-514.814
+[scout:fwM] eval 1840 logL=-576.151
+[scout:fwM] eval 1841 logL=-533.587
+[scout:fwM] eval 1842 logL=-533.407
+[scout:fwM] eval 1843 logL=-579.193
+[scout:fwM] eval 1844 logL=-2609.010
+[scout:fwM] eval 1845 logL=-1421.325
+[scout:fwM] eval 1846 logL=-2138.442
+[scout:fwM] eval 1847 logL=-1922.510
+[scout:fwM] eval 1848 logL=-1836.278
+[scout:fwM] eval 1849 logL=-886.325
+[scout:fwM] eval 1850 logL=-1459.907
+[scout:fwM] eval 1851 logL=-1220.670
+[scout:fwM] eval 1852 logL=-504.030
+[scout:fwM] eval 1853 logL=-556.736
+[scout:fwM] eval 1854 logL=-557.179
+[scout:fwM] eval 1855 logL=-504.133
+[scout:fwM] eval 1856 logL=-540.013
+[scout:fwM] eval 1857 logL=-503.593
+[scout:fwM] eval 1858 logL=-503.941
+[scout:fwM] eval 1859 logL=-551.207
+[scout:fwM] eval 1860 logL=-557.174
+[scout:fwM] eval 1861 logL=-570.878
+[scout:fwM] eval 1862 logL=-573.725
+[scout:fwM] eval 1863 logL=-555.614
+[scout:fwM] eval 1864 logL=-517.527
+[scout:fwM] eval 1865 logL=-519.961
+[scout:fwM] eval 1866 logL=-520.638
+[scout:fwM] eval 1867 logL=-517.443
+[scout:fwM] eval 1868 logL=-565.339
+[scout:fwM] eval 1869 logL=-552.015
+[scout:fwM] eval 1870 logL=-551.004
+[scout:fwM] eval 1871 logL=-567.525
+[scout:fwM] eval 1872 logL=-2780.715
+[scout:fwM] eval 1873 logL=-1419.369
+[scout:fwM] eval 1874 logL=-1990.910
+[scout:fwM] eval 1875 logL=-1915.231
+[scout:fwM] eval 1876 logL=-1970.057
+[scout:fwM] eval 1877 logL=-877.652
+[scout:fwM] eval 1878 logL=-1349.159
+[scout:fwM] eval 1879 logL=-1223.794
+[scout:fwM] eval 1880 logL=-500.897
+[scout:fwM] eval 1881 logL=-566.245
+[scout:fwM] eval 1882 logL=-567.316
+[scout:fwM] eval 1883 logL=-501.019
+[scout:fwM] eval 1884 logL=-547.994
+[scout:fwM] eval 1885 logL=-501.166
+[scout:fwM] eval 1886 logL=-502.756
+[scout:fwM] eval 1887 logL=-560.342
+[scout:fwM] eval 1888 logL=-554.215
+[scout:fwM] eval 1889 logL=-544.068
+[scout:fwM] eval 1890 logL=-543.244
+[scout:fwM] eval 1891 logL=-552.337
+[scout:fwM] eval 1892 logL=-501.821
+[scout:fwM] eval 1893 logL=-680.363
+[scout:fwM] eval 1894 logL=-670.875
+[scout:fwM] eval 1895 logL=-501.365
+[scout:fwM] eval 1896 logL=-2377.325
+[scout:fwM] eval 1897 logL=-1797.018
+[scout:fwM] eval 1898 logL=-2446.860
+[scout:fwM] eval 1899 logL=-1606.444
+[scout:fwM] eval 1900 logL=-1650.412
+[scout:fwM] eval 1901 logL=-1142.630
+[scout:fwM] eval 1902 logL=-1719.979
+[scout:fwM] eval 1903 logL=-1025.266
+[scout:fwM] eval 1904 logL=-572.324
+[scout:fwM] eval 1905 logL=-556.770
+[scout:fwM] eval 1906 logL=-554.864
+[scout:fwM] eval 1907 logL=-570.157
+[scout:fwM] eval 1908 logL=-550.646
+[scout:fwM] eval 1909 logL=-568.214
+[scout:fwM] eval 1910 logL=-559.670
+[scout:fwM] eval 1911 logL=-552.493
+[scout:fwM] eval 1912 logL=-538.375
+[scout:fwM] eval 1913 logL=-548.377
+[scout:fwM] eval 1914 logL=-547.190
+[scout:fwM] eval 1915 logL=-538.578
+[scout:fwM] eval 1916 logL=-2357.195
+[scout:fwM] eval 1917 logL=-1668.804
+[scout:fwM] eval 1918 logL=-2378.483
+[scout:fwM] eval 1919 logL=-1640.196
+[scout:fwM] eval 1920 logL=-1631.892
+[scout:fwM] eval 1921 logL=-1046.601
+[scout:fwM] eval 1922 logL=-1649.649
+[scout:fwM] eval 1923 logL=-1028.135
+[scout:fwM] eval 1924 logL=-519.522
+[scout:fwM] eval 1925 logL=-517.000
+[scout:fwM] eval 1926 logL=-516.427
+[scout:fwM] eval 1927 logL=-519.364
+[scout:fwM] eval 1928 logL=-509.048
+[scout:fwM] eval 1929 logL=-516.149
+[scout:fwM] eval 1930 logL=-510.588
+[scout:fwM] eval 1931 logL=-513.352
+[scout:fwM] eval 1932 logL=-2437.232
+[scout:fwM] eval 1933 logL=-1605.299
+[scout:fwM] eval 1934 logL=-2376.622
+[scout:fwM] eval 1935 logL=-1787.227
+[scout:fwM] eval 1936 logL=-1711.117
+[scout:fwM] eval 1937 logL=-1022.908
+[scout:fwM] eval 1938 logL=-1648.504
+[scout:fwM] eval 1939 logL=-1134.046
+[scout:fwM] eval 1940 logL=-550.246
+[scout:fwM] eval 1941 logL=-564.641
+[scout:fwM] eval 1942 logL=-566.157
+[scout:fwM] eval 1943 logL=-551.718
+[scout:fwM] eval 1944 logL=-554.275
+[scout:fwM] eval 1945 logL=-547.913
+[scout:fwM] eval 1946 logL=-545.316
+[scout:fwM] eval 1947 logL=-562.022
+[scout:fwM] eval 1948 logL=-9079.240
+[scout:fwM] eval 1949 logL=-626.317
+[scout:fwM] eval 1950 logL=-612.452
+[scout:fwM] eval 1951 logL=-3090.991
+[scout:fwM] eval 1952 logL=-2071.228
+[scout:fwM] eval 1953 logL=-2689.719
+[scout:fwM] eval 1954 logL=-1961.968
+[scout:fwM] eval 1955 logL=-1378.606
+[scout:fwM] eval 1956 logL=-2587.602
+[scout:fwM] eval 1957 logL=-2101.092
+[scout:fwM] eval 1958 logL=-1459.411
+[scout:fwM] eval 1959 logL=-1925.538
+[scout:fwM] eval 1960 logL=-1383.917
+[scout:fwM] eval 1961 logL=-1929.974
+[scout:fwM] eval 1962 logL=-1236.063
+[scout:fwM] eval 1963 logL=-866.452
+[scout:fwM] eval 1964 logL=-1833.711
+[scout:fwM] eval 1965 logL=-1416.008
+[scout:fwM] eval 1966 logL=-914.075
+[scout:fwM] eval 1967 logL=-1216.197
+[scout:fwM] eval 1968 logL=-501.046
+[scout:fwM] eval 1969 logL=-576.909
+[scout:fwM] eval 1970 logL=-535.810
+[scout:fwM] eval 1971 logL=-503.510
+/home/hatch/workspace/tim-project/d3/code/scout.py:155: RuntimeWarning: invalid value encountered in sqrt
+  f"{np.sqrt(np.diag(cov))}", flush=True)
+[scout:fwM] wrote /home/hatch/workspace/tim-project/d3/results/scout_fwM.json; sigma=[       nan        nan        nan 0.01385492        nan 0.00543013
+        nan        nan        nan        nan]

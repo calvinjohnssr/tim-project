@@ -1,0 +1,360 @@
+{
+ "registry_version": 1,
+ "entries": [
+  {
+   "model_id": "lcdm",
+   "stage_id": "stageB_gate",
+   "artifact_kind": "emulator_gate",
+   "expected_producer": "d3/code/train_emu.py",
+   "expected_model_revision": "0c60d8bc16ef8ef6201d36ca6fdc5592247a27f1ad95753fa87a1c5a50f3ee1f",
+   "expected_configuration_sha256": "9cd05a5b453e9f3e7631d583daf52ff62a4fdf532b7bd6acb908935914b8a697",
+   "expected_acceptance_spec_sha256": "56513fdcf6c0d2f7ee5419ee640773be2da47746daf7c9f606e29f692806e1ee",
+   "expected_input_manifest_sha256": "6472bb0a4aa77d731094342cecee5f06d31240ad54df5e5572122a013a3dcfca",
+   "accepted_source_identities": [
+    {
+     "source_tree_sha256": "68caced4ead7a57b0d64fcc1220f12a3ed637878f1eda742e7f2640a84dc94af",
+     "source_manifest_sha256": "aff38c635e2eca3b197665881614e9171f31c742ee1d5f93019cb78f15cf36e1",
+     "source_identity_kind": "content-manifest",
+     "source_commit": null
+    }
+   ],
+   "accepted_environment_sha256": [],
+   "authorized_input_manifest_sha256": [],
+   "authorized_supersessions": [],
+   "compatibility": {
+    "input_manifest": "exact"
+   },
+   "prerequisites": [
+    {
+     "artifact_kind": "scout_result",
+     "model_id": "lcdm"
+    }
+   ],
+   "expected_source_note": "the accepted source identity is computed at migration from the producing files as revised by the second-hardening implementation; it authorises FUTURE enveloped artefacts for this pair. The legacy artefact's own source identity is unrecoverable and is not asserted (see its sidecar's unresolved list).",
+   "legacy": {
+    "artifact_sha256": "a3ccd2c0d07d245d911f9e248c8b897561dfc3a13faaf001e18bcda999a5a967",
+    "sidecar_path": "d3/results/emu_lcdm.json.provenance.json",
+    "sidecar_sha256": "09932c821d20b46001e8ab00676c2de2c80dacb2ed2df8ba08209102b56c63fc",
+    "transition": "calvin-2026-12-21"
+   }
+  },
+  {
+   "model_id": "fwm",
+   "stage_id": "stageB_fork",
+   "artifact_kind": "fork_gates",
+   "expected_producer": "d3/code/fwm_gates.py",
+   "expected_model_revision": "147e04c6b7191e780e032067a40ed663afe67cbce4f595a37fdc191876d647fc",
+   "expected_configuration_sha256": "6baf47ad62931ed436ede45c13286bbad734b712daa5395c7f9703bf698e1b5e",
+   "expected_acceptance_spec_sha256": "3ce571c2ce3129580abfe82c61e690631d5c0814caf293ccf7c5281f39463f3c",
+   "expected_input_manifest_sha256": "3b51731f28a83da6a43d5c89f2050df4bc105ca7dd199c1190058f1afbd081c1",
+   "accepted_source_identities": [
+    {
+     "source_tree_sha256": "2e95599a6aadefcfabcccfd41b849c4adcf89080473c05f4f77e32963b37365c",
+     "source_manifest_sha256": "63b1217e65b1dbb617c3cbaa7e00307d61dff8fceba6e927a00f3a5efce9a64a",
+     "source_identity_kind": "content-manifest",
+     "source_commit": null
+    }
+   ],
+   "accepted_environment_sha256": [],
+   "authorized_input_manifest_sha256": [],
+   "authorized_supersessions": [],
+   "compatibility": {
+    "input_manifest": "exact"
+   },
+   "prerequisites": [],
+   "expected_source_note": "the accepted source identity is computed at migration from the producing files as revised by the second-hardening implementation; it authorises FUTURE enveloped artefacts for this pair. The legacy artefact's own source identity is unrecoverable and is not asserted (see its sidecar's unresolved list).",
+   "legacy": {
+    "artifact_sha256": "c26666835e5a6a0435e74cfb4b4b0eb5800a21f9e571308bad225d282ed0c9cd",
+    "sidecar_path": "d3/results/fwm_gates.json.provenance.json",
+    "sidecar_sha256": "e4e5465efb934bb4242c70f6a1b10b519bf2eb6e236762de27e442cb8862517c",
+    "transition": "calvin-2026-12-21"
+   }
+  },
+  {
+   "model_id": "cpl",
+   "stage_id": "stageB_gate",
+   "artifact_kind": "emulator_gate",
+   "expected_producer": "d3/code/train_emu.py",
+   "expected_model_revision": "8c8e04aaaab9025d530e8cc05553c93fbc7f49a8515f3bb5b335a92ef0036c86",
+   "expected_configuration_sha256": "0e7b9cd69a558325e1d8ef5fa2507d6928f3b95fb45ac955d0f9f55f6b959dfc",
+   "expected_acceptance_spec_sha256": "56513fdcf6c0d2f7ee5419ee640773be2da47746daf7c9f606e29f692806e1ee",
+   "expected_input_manifest_sha256": "02f1f10b95fe454b5d61afe089388bb3e0cc1d56ae8282ec4d0abcb2f40cbb1c",
+   "accepted_source_identities": [
+    {
+     "source_tree_sha256": "68caced4ead7a57b0d64fcc1220f12a3ed637878f1eda742e7f2640a84dc94af",
+     "source_manifest_sha256": "aff38c635e2eca3b197665881614e9171f31c742ee1d5f93019cb78f15cf36e1",
+     "source_identity_kind": "content-manifest",
+     "source_commit": null
+    }
+   ],
+   "accepted_environment_sha256": [],
+   "authorized_input_manifest_sha256": [],
+   "authorized_supersessions": [],
+   "compatibility": {
+    "input_manifest": "exact"
+   },
+   "prerequisites": [
+    {
+     "artifact_kind": "scout_result",
+     "model_id": "cpl"
+    }
+   ],
+   "expected_source_note": "the accepted source identity is computed at the re-run transition from the producing files of this tree (byte-identical to the instance tree the re-run executed); it authorises FUTURE enveloped artefacts for this pair. The re-run artefact's own envelope-schema source identity was not captured at production and is not asserted (see its sidecar's unresolved list).",
+   "legacy": {
+    "artifact_sha256": "f9f53f84b0834635f86883286aafaa107f20a9216417d8c940e4b346b95affac",
+    "sidecar_path": "d3/results/emu_cpl.json.provenance.json",
+    "sidecar_sha256": "cc25019c8a6630b9233b95bc2a3fb2c154aa4b006a03c91b7dcfccdbf10446c0",
+    "transition": "aws-rerun-2026-12-25"
+   }
+  },
+  {
+   "model_id": "fwe",
+   "stage_id": "stageB_gate",
+   "artifact_kind": "emulator_gate",
+   "expected_producer": "d3/code/train_emu.py",
+   "expected_model_revision": "05406b23f33cbee5b7a590dffd63df8986eb2b7c4c2fa418e18c68080dbeb9da",
+   "expected_configuration_sha256": "9752801f284503ca35ab1ae96e1388c758627be1373580a6cb897b9aa39f6fa5",
+   "expected_acceptance_spec_sha256": "56513fdcf6c0d2f7ee5419ee640773be2da47746daf7c9f606e29f692806e1ee",
+   "expected_input_manifest_sha256": "4a28ae511b324d6560f032ffcb78372af744aceb61b6b1c79fca6313968a10e5",
+   "accepted_source_identities": [
+    {
+     "source_tree_sha256": "68caced4ead7a57b0d64fcc1220f12a3ed637878f1eda742e7f2640a84dc94af",
+     "source_manifest_sha256": "aff38c635e2eca3b197665881614e9171f31c742ee1d5f93019cb78f15cf36e1",
+     "source_identity_kind": "content-manifest",
+     "source_commit": null
+    }
+   ],
+   "accepted_environment_sha256": [],
+   "authorized_input_manifest_sha256": [],
+   "authorized_supersessions": [],
+   "compatibility": {
+    "input_manifest": "exact"
+   },
+   "prerequisites": [
+    {
+     "artifact_kind": "scout_result",
+     "model_id": "fwe"
+    }
+   ],
+   "expected_source_note": "the accepted source identity is computed at the re-run transition from the producing files of this tree (byte-identical to the instance tree the re-run executed); it authorises FUTURE enveloped artefacts for this pair. The re-run artefact's own envelope-schema source identity was not captured at production and is not asserted (see its sidecar's unresolved list).",
+   "legacy": {
+    "artifact_sha256": "c608ecf0e17bd61774b9a8c72df8b6304903be2f3a5b8a04bea9c15d98a3428c",
+    "sidecar_path": "d3/results/emu_fwE.json.provenance.json",
+    "sidecar_sha256": "87d0ef61c32362ce158a87558f1e08dc043416c895132f3cc848a2457fc4d0ca",
+    "transition": "aws-rerun-2026-12-25"
+   }
+  },
+  {
+   "model_id": "fwm",
+   "stage_id": "stageB_gate",
+   "artifact_kind": "emulator_gate",
+   "expected_producer": "d3/code/train_emu.py",
+   "expected_model_revision": "147e04c6b7191e780e032067a40ed663afe67cbce4f595a37fdc191876d647fc",
+   "expected_configuration_sha256": "70aab2bbda5eddc6eed07bd972f4e4379d4dff3cdc601b15ccbc9fca213b0942",
+   "expected_acceptance_spec_sha256": "56513fdcf6c0d2f7ee5419ee640773be2da47746daf7c9f606e29f692806e1ee",
+   "expected_input_manifest_sha256": "7cca42ac8d9a9ee503fc56ebd80cb8a5e125ed44b6eff5149a9ce377cda3444c",
+   "accepted_source_identities": [
+    {
+     "source_tree_sha256": "68caced4ead7a57b0d64fcc1220f12a3ed637878f1eda742e7f2640a84dc94af",
+     "source_manifest_sha256": "aff38c635e2eca3b197665881614e9171f31c742ee1d5f93019cb78f15cf36e1",
+     "source_identity_kind": "content-manifest",
+     "source_commit": null
+    }
+   ],
+   "accepted_environment_sha256": [],
+   "authorized_input_manifest_sha256": [],
+   "authorized_supersessions": [],
+   "compatibility": {
+    "input_manifest": "exact"
+   },
+   "prerequisites": [
+    {
+     "artifact_kind": "scout_result",
+     "model_id": "fwm"
+    }
+   ],
+   "expected_source_note": "the accepted source identity is computed at the re-run transition from the producing files of this tree (byte-identical to the instance tree the re-run executed); it authorises FUTURE enveloped artefacts for this pair. The re-run artefact's own envelope-schema source identity was not captured at production and is not asserted (see its sidecar's unresolved list).",
+   "legacy": {
+    "artifact_sha256": "812d637e4aa23fea210561780aada366759535be97e02bc0b4eee962277ab839",
+    "sidecar_path": "d3/results/emu_fwM.json.provenance.json",
+    "sidecar_sha256": "b34e1b7dc021300d35cd52db68e9d62e5c128a03c9f1dc34b9aed60523b2fd91",
+    "transition": "aws-rerun-2026-12-25"
+   }
+  },
+  {
+   "model_id": "mf1",
+   "stage_id": "stageB_gate",
+   "artifact_kind": "emulator_gate",
+   "expected_producer": "d3/code/artifact_envelope.py",
+   "expected_model_revision": null,
+   "expected_configuration_sha256": null,
+   "expected_acceptance_spec_sha256": null,
+   "expected_input_manifest_sha256": null,
+   "accepted_source_identities": [],
+   "accepted_environment_sha256": [],
+   "authorized_input_manifest_sha256": [],
+   "authorized_supersessions": [],
+   "compatibility": {
+    "input_manifest": "exact"
+   },
+   "prerequisites": [
+    {
+     "artifact_kind": "scout_result",
+     "model_id": "mf1"
+    }
+   ]
+  },
+  {
+   "model_id": "fwm",
+   "stage_id": "stageB_gate",
+   "artifact_kind": "emulator_gate",
+   "expected_producer": "d3/code/train_emu.py",
+   "expected_model_revision": "147e04c6b7191e780e032067a40ed663afe67cbce4f595a37fdc191876d647fc",
+   "expected_configuration_sha256": "70aab2bbda5eddc6eed07bd972f4e4379d4dff3cdc601b15ccbc9fca213b0942",
+   "expected_acceptance_spec_sha256": "56513fdcf6c0d2f7ee5419ee640773be2da47746daf7c9f606e29f692806e1ee",
+   "expected_input_manifest_sha256": "7cca42ac8d9a9ee503fc56ebd80cb8a5e125ed44b6eff5149a9ce377cda3444c",
+   "accepted_source_identities": [
+    {
+     "source_tree_sha256": "68caced4ead7a57b0d64fcc1220f12a3ed637878f1eda742e7f2640a84dc94af",
+     "source_manifest_sha256": "aff38c635e2eca3b197665881614e9171f31c742ee1d5f93019cb78f15cf36e1",
+     "source_identity_kind": "content-manifest",
+     "source_commit": null
+    }
+   ],
+   "accepted_environment_sha256": [],
+   "authorized_input_manifest_sha256": [],
+   "authorized_supersessions": [],
+   "compatibility": {
+    "input_manifest": "exact"
+   },
+   "prerequisites": [
+    {
+     "artifact_kind": "scout_result",
+     "model_id": "fwm"
+    }
+   ],
+   "expected_source_note": "the accepted source identity is computed at the re-run transition from the producing files of this tree (byte-identical to the instance tree the re-run executed); it authorises FUTURE enveloped artefacts for this pair. The re-run artefact's own envelope-schema source identity was not captured at production and is not asserted (see its sidecar's unresolved list).",
+   "legacy": {
+    "artifact_sha256": "812d637e4aa23fea210561780aada366759535be97e02bc0b4eee962277ab839",
+    "sidecar_path": "d3/results/emu_fwM.json.provenance.json",
+    "sidecar_sha256": "b34e1b7dc021300d35cd52db68e9d62e5c128a03c9f1dc34b9aed60523b2fd91",
+    "transition": "aws-rerun-2026-12-25"
+   }
+  },
+  {
+   "model_id": "lcdm",
+   "stage_id": "stageD_evidence",
+   "artifact_kind": "stageD_evidence",
+   "expected_producer": "d3/code/artifact_envelope.py",
+   "expected_model_revision": null,
+   "expected_configuration_sha256": null,
+   "expected_acceptance_spec_sha256": null,
+   "expected_input_manifest_sha256": null,
+   "accepted_source_identities": [],
+   "accepted_environment_sha256": [],
+   "authorized_input_manifest_sha256": [],
+   "authorized_supersessions": [],
+   "compatibility": {
+    "input_manifest": "exact"
+   },
+   "prerequisites": [
+    {
+     "artifact_kind": "stage_evidence",
+     "model_id": "lcdm"
+    }
+   ]
+  },
+  {
+   "model_id": "cpl",
+   "stage_id": "stageD_evidence",
+   "artifact_kind": "stageD_evidence",
+   "expected_producer": "d3/code/artifact_envelope.py",
+   "expected_model_revision": null,
+   "expected_configuration_sha256": null,
+   "expected_acceptance_spec_sha256": null,
+   "expected_input_manifest_sha256": null,
+   "accepted_source_identities": [],
+   "accepted_environment_sha256": [],
+   "authorized_input_manifest_sha256": [],
+   "authorized_supersessions": [],
+   "compatibility": {
+    "input_manifest": "exact"
+   },
+   "prerequisites": [
+    {
+     "artifact_kind": "stage_evidence",
+     "model_id": "cpl"
+    }
+   ]
+  },
+  {
+   "model_id": "fwe",
+   "stage_id": "stageD_evidence",
+   "artifact_kind": "stageD_evidence",
+   "expected_producer": "d3/code/artifact_envelope.py",
+   "expected_model_revision": null,
+   "expected_configuration_sha256": null,
+   "expected_acceptance_spec_sha256": null,
+   "expected_input_manifest_sha256": null,
+   "accepted_source_identities": [],
+   "accepted_environment_sha256": [],
+   "authorized_input_manifest_sha256": [],
+   "authorized_supersessions": [],
+   "compatibility": {
+    "input_manifest": "exact"
+   },
+   "prerequisites": [
+    {
+     "artifact_kind": "stage_evidence",
+     "model_id": "fwe"
+    }
+   ]
+  },
+  {
+   "model_id": "fwm",
+   "stage_id": "stageD_evidence",
+   "artifact_kind": "stageD_evidence",
+   "expected_producer": "d3/code/artifact_envelope.py",
+   "expected_model_revision": null,
+   "expected_configuration_sha256": null,
+   "expected_acceptance_spec_sha256": null,
+   "expected_input_manifest_sha256": null,
+   "accepted_source_identities": [],
+   "accepted_environment_sha256": [],
+   "authorized_input_manifest_sha256": [],
+   "authorized_supersessions": [],
+   "compatibility": {
+    "input_manifest": "exact"
+   },
+   "prerequisites": [
+    {
+     "artifact_kind": "stage_evidence",
+     "model_id": "fwm"
+    }
+   ]
+  },
+  {
+   "model_id": "mf1",
+   "stage_id": "stageD_evidence",
+   "artifact_kind": "stageD_evidence",
+   "expected_producer": "d3/code/artifact_envelope.py",
+   "expected_model_revision": null,
+   "expected_configuration_sha256": null,
+   "expected_acceptance_spec_sha256": null,
+   "expected_input_manifest_sha256": null,
+   "accepted_source_identities": [],
+   "accepted_environment_sha256": [],
+   "authorized_input_manifest_sha256": [],
+   "authorized_supersessions": [],
+   "compatibility": {
+    "input_manifest": "exact"
+   },
+   "prerequisites": [
+    {
+     "artifact_kind": "stage_evidence",
+     "model_id": "mf1"
+    }
+   ]
+  }
+ ]
+}
