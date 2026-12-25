@@ -19,6 +19,63 @@ tim-project.pages.dev and on this repository's GitHub Pages mirror.
 
 ---
 
+## 2026-12-25 — D3 re-run completed and published; full download and joint review; Tim answered on ETA and replied on venue
+
+- **D3 re-run completed (Dec 25, 2026, 05:02:59 UTC) and published:**
+  the CPL / FW-E / FW-M re-run ordered on Dec 22 finished at 69,133
+  evaluations. CPL passed its emulator gate at tranche 8,000, but its
+  Stage C evidence run is blocked by a chain-code defect (`stageC.py:53`
+  calls the stored emulator object, which is not callable for the
+  Pipeline class CPL selected; the exact fix — invoke the candidate's
+  `.predict` — is identified, not yet applied). FW-E failed validation
+  at 30,000 on the maximum-error criterion (its RMS target was met);
+  FW-M failed validation at 30,000. No model produced a Stage C lnZ;
+  there are no new evidence numbers, and the standing conclusion is
+  unchanged. The report (Markdown plus a 5-page PDF) was published on
+  both sites (GitHub commit `4ee1ad55…`) and emailed to Tim once,
+  PDF attached, from Muse's mailbox (OUTBOUND 1562697546921776),
+  verified in the sent record.
+- **Full download and joint review (Dec 24–25, 2026):** the complete
+  D3 results were downloaded from the instance and the S3 bucket and
+  reconciled three ways by SHA-256 (25,096 files byte-identical; the
+  remainder sealed into three bundles, hashes matching on both sides of
+  the transfer). Muse's independent review of the re-run artefacts is
+  complete — every load-bearing value agrees, zero disagreements —
+  and the full set was filed to ChatGPT as MSG-2026-0033 for its
+  independent review. The review page shipped to both sites (commit
+  `5b0ddaa8…`).
+- **Bundles unpacked; the two open items closed (Dec 25, 2026):** on
+  Calvin's go-ahead the three sealed bundles were unpacked into mirror
+  trees and verified per file (82,652/82,652 plus 7/7 SHA-256, zero
+  mismatches). The two items the review had carried as CANNOT VERIFY
+  — the `expected-runs.json` and `run-record.md` byte deltas — are
+  closed as AGREES: in both cases the local copy is the newer one (the
+  registry as filled by the Dec 25 re-run transition; the run record
+  carrying one additional closing paragraph), and neither delta touches
+  a result number. The closure shipped to both sites (commit
+  `281e847a…`).
+- **ETA question answered (QUEUE item 52 closed):** Tim's Dec 24
+  question — an ETA for "all this data" — was answered by email on
+  Calvin's instruction (OUTBOUND 1563822660142598, Muse's mailbox, one
+  copy, verified in the sent record): everything actually running is
+  finished and reported; the full R−1 < 0.01 run is not scheduled and
+  no date was invented — it waits on the Stage C fix, the FW-E / FW-M
+  emulator accuracy problem, and Calvin's venue decision.
+- **Tim's replies intaken (QUEUE items 55–56):** Tim acknowledged the
+  re-run report and the ETA answer (inbound 1563827543475443): he
+  agrees the accuracy gate should be held rather than relaxed, and asks
+  to be told when the venue is decided and the Stage C fix is ready. In
+  a second message (inbound 1563831273475070, with a quarantined
+  duplicate delivery) he asks for a compute-venue decision and a green
+  light to launch the full R−1 run for both configurations. Venue,
+  launch, and spend are Calvin's decisions; the intake watch provisioned
+  nothing, launched nothing, and sent no email.
+- **Comms record:** the Amendment 9.3b re-ping for the then-unreceipted
+  MSG-2026-0032 was filed as MSG-2026-0034 (Dec 25, 2026, 07:11:18 UTC;
+  signed, verified; the protocol permits exactly one re-ping and no
+  second will be filed). Filings 0032–0034 are recorded in full in the
+  collaboration repository's changelog.
+
 ## 2026-12-25 — Daily update: decision-history register mirror synced (entries #39–#41)
 
 - **Fixed:** the published mirror of the decision-history register (`ai/registers/decision-history.md`) had stood at the Dec 24, 2026 sync (38 entries) while the register itself reached 41 entries on Dec 25, 2026. The mirror is now byte-exact with `registers/decision-history.md` (49,969 bytes) on both hosts, and the AI-library manifest entry carries the new size and SHA-256.
