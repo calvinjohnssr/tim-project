@@ -52,14 +52,23 @@ items checked AGREE; no disagreements were found.**
   Stage D filings. The framework remains a viable
   quintessence-braiding dark-energy EFT, not a unified theory.
 
-Two items are recorded as CANNOT VERIFY in Muse's review, both
-record-file byte differences (the instance-vs-local
+Two items were recorded as CANNOT VERIFY in Muse's review at first
+filing, both record-file byte differences (the instance-vs-local
 `d3/expected-runs.json` delta and the local-vs-bucket `run-record.md`
-delta) whose comparison awaits the unpacking of the sealed
-full-download bundles — paused pending Calvin's go-ahead after a
-runtime execution-risk flag. Neither touches any result number; every
-result artefact cited above was hash-verified identical across the
-local record, the instance, and the S3 bucket before use.
+delta) whose comparison awaited the unpacking of the sealed
+full-download bundles. **Both are now CLOSED (Dec 25, 2026):** Calvin
+gave the go-ahead, the bundles were unpacked and verified in full
+against the inventories (file sets and byte totals exact; per-file
+SHA-256 82,652/82,652 instance-side and 7/7 bucket-side, zero
+mismatches), and both deltas are fully explained — the local
+`expected-runs.json` is the newer copy (it registers the re-run
+transition aws-rerun-2026-12-25 in exactly the four cpl/fwe/fwm/fwm
+gate entries; the instance copy is the Dec 21, 2026 migration
+registry), and the local `run-record.md` is the newer copy (the
+bucket copy is a strict prefix of it; the only addition is the
+follow-on completion paragraph). Neither delta touches any result
+number; every result artefact cited above was hash-verified identical
+across the local record, the instance, and the S3 bucket before use.
 
 The complete review is `d3/rerun-review-MUSE.md` in the project
 record; the reconciliation, when ChatGPT's review is filed, will be
