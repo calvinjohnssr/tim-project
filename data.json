@@ -3,7 +3,7 @@
   "title": "The Tim Project — UDO-EFT Fact-Checks & Unification Work",
   "what": "This site is the public reference for a running fact-check of a series of physics papers by Timothy Reynolds (\"Tim\"), who has been building a proposed unified field theory (UDO-EFT) since 1998 out of a personal philosophy — the vacuum as an invisible fluid / pressure system — with AI assistance (Google Gemini / \"Neon A.I.\"). Since December 2026, every version has been checked claim by claim against primary sources (collaboration papers, PDG, original papers), with every load-bearing number independently recomputed, his own code extracted and run, and the results emailed back to him. This site collects the whole record: every scorecard, every claim verdict, every registered prediction, and every correction — including the project's own mistakes.",
   "all_versions_verdict": "The framework is a viable, reproducible quintessence-braiding dark-energy EFT (BAO χ² ≈ 9.3–9.5 vs CPL 9.9, ΛCDM 14.6 on the BAO-only instrument; joint 28-point instrument: CPL 29.8, project 34.7, Tim 35.3, ΛCDM 57.0), NOT a unified theory — the matter sector is input in every version, the galaxy/MOND sector never became dynamics, and Tim's field cannot be both dark matter and dark energy in his action's kinetic structure. V4 restates the same conclusion at the framework's strongest: a consistent, empirically uncontradicted dark-sector phenomenology with six registered kill-sets, solving nothing toward a unified field theory.",
-  "current_state": "The queue Calvin set is complete: the D2 growth run, the checklist check, and MF-1 (the project's own model) were all finished, reported, and emailed to Tim on Dec 17, 2026. D3 — the full-Planck-likelihood evidence run, the one named remainder — is RUNNING.",
+  "current_state": "The queue Calvin set is complete: the D2 growth run, the checklist check, and MF-1 (the project's own model) were all finished, reported, and emailed to Tim on Dec 17, 2026. D3 — the full-Planck-likelihood evidence run, the one named remainder — is COMPLETE: the CPL / FW-E / FW-M re-run finished on Dec 25, 2026 (the scout-covariance repair held; CPL passed its emulator gate, its Stage C blocked by a chain-code defect; FW-E and FW-M failed emulator validation; no new evidence numbers). The framework's current filed form is UDO-EFT v24.4, and its full R−1 < 0.01 comparative run against ΛCDM is RUNNING on the AWS machine (launched Dec 25, 2026, baseline chains first).",
   "headline_numbers": [
    {
     "value": "+6.33 / +6.31",
@@ -22,8 +22,8 @@
     "label": "FW-E Planck penalty at its fiducial point (Δχ², point evaluation) — the full-Planck evidence is still outstanding"
    },
    {
-    "value": "D3 RUNNING",
-    "label": "Full-Planck evidence for ΛCDM, CPL, FW-E, FW-M, MF-1 — the named remainder, now in progress (Stage C — ΛCDM complete in all three modes Dec 21, 2026; CPL failed validation, no number; chain in FW-E scout; ΛCDM emulator gate passed Dec 18, 2026)"
+    "value": "D3 COMPLETE — Dec 25, 2026",
+    "label": "Full-Planck evidence for ΛCDM, CPL, FW-E, FW-M, MF-1 — the named remainder, decided (Stage C — ΛCDM complete in all three modes; CPL emulator gate passed in the Dec 23–25 re-run, Stage C blocked by the stageC.py:53 defect; FW-E and FW-M failed validation; 2/5 gated, Alt A+B). The v24.4 full run (R−1 < 0.01) is now running on AWS."
    }
   ]
  },
@@ -478,11 +478,12 @@
   },
   {
    "id": "d3",
-   "date": "Dec 17-21, 2026 — RUNNING (Stage C)",
+   "date": "Dec 17–25, 2026 — COMPLETE",
    "title": "D3 — full-Planck evidence run",
-   "kind": "Computation (in progress)",
+   "kind": "Computation (project's own)",
    "tally": null,
    "headlines": [
+    "STATUS: COMPLETE — Dec 25, 2026 (05:02:59 UTC): the CPL / FW-E / FW-M re-run on AWS finished and no D3 stage is running. The scout-covariance defect that failed all three models in the first run was root-caused (finite-difference Hessian steps of ~12σ differenced across the plik cliff) and repaired — disclosed eigenvalue flooring in scout.py plus an adaptive re-Hessian at 0.5σ steps: CPL's measured Hessian is positive definite (no flooring; σ(w0) = 0.0327, σ(wa) = 0.1276); FW-E's artefact floored with disclosure; FW-M's recovery artefact regenerated from its cache at zero new evaluations. Outcomes: CPL's emulator gate PASSED at tranche 8,000 (Nyström RMS 0.0556, max 0.4634) but Stage C crashed in ~2 s in all three modes (TypeError: 'Pipeline' object is not callable at stageC.py:53) — no CPL lnZ; the CPL plik cross-check completed (−500.676). FW-E FAILED VALIDATION at 30,000 (Dec 24, 2026): RMS 0.0849 met the target, max 0.9892 did not. FW-M FAILED VALIDATION at 30,000 (Dec 25, 2026): RMS 0.3205, max 4.0672. Evaluations: CPL 8,285; FW-E 30,592; FW-M 30,256 — 69,133 total; no new lnZ and no new ΔlnZ vs ΛCDM. ΛCDM Stage C stands as filed Dec 21, 2026 (below). No Stage D evidence numbers exist for any model. 2 of 5 models gated (ΛCDM and CPL). Full record: ai/runs/d3/results/rerun-report-2026-12-25.md. The AWS machine was reassigned to other project work on Dec 24, 2026 and returned to Tim work on Dec 25, 2026, where it now runs the UDO-EFT v24.4 full run (separate entry).",
     "STATUS: RUNNING — Stage C: ΛCDM COMPLETE in all three modes (base ln Z −520.795 ± 0.169; half −520.531 ± 0.236; double −520.378 ± 0.236; Dec 21, 2026); CPL failed validation — no evidence number; chain in FW-E scout. Stage A pilot is COMPLETE: NO-GO for the route as designed — flat full-prior-box emulator training measured ΔlogL RMS 1228 at N = 256 (scaling exponent −0.43 → ~10¹² points/model for RMS 0.1, infeasible). CLASS per-point cost median 3.41 s (n = 320); plik_lite 0.0017 s/call vs full plik 0.124 s/call (73×).",
     "Registered predictions scored: D3-P1 CONFIRMED; D3-P2 FAILED; D3-P3 FAILED as registered, with surviving clauses. The full Stage A report is filed as a document (D3 Stage A — Pilot Report).",
     "Calvin adopted Alternative A (posterior-focused training, costed ~140 CPU-hours for five models) + Alternative B (plik_lite Stage C stack) on Dec 17, 2026 at 18:10 CST; Stages B–D authorised. Stage C priors, KAT-1…3 and new predictions D3-P4/P5 were frozen in the ledger before any Stage B training.",
@@ -916,7 +917,20 @@
    "headlines": [
     "The v24.4 comparative run's cloud pilot ran on a rented AWS machine (m6i.4xlarge, 16 vCPU / 64 GiB) under Calvin's promotional-credit authorisation: the package transferred and hash-verified 15/15, the environment built, and the self-check PASSED for both configurations — baseline and model reference points reproduced the Dec 20, 2026 preflight values to ≤1.5×10⁻⁶, the model running through the validated hi_class bridge. Tim's YAMLs stayed byte-identical throughout.",
     "Benchmark (full stack, the configs' own settings): baseline 46.0 s per evaluation, model 88.4 s, N_safe = 3 concurrent chains. Pilot outcome: the BASELINE chain COMPLETED 500/500 stored samples (the checkpoint-resume test passed 25 → 50 rows exactly); the MODEL chains stopped cleanly at the first machine's registered failsafe at 335/500 (174 + 161 across two chains; zero solver failures and zero stability diagnostics in 2,613 model evaluations), then resumed on a second machine under Calvin's order and COMPLETED 500/500 (250 + 250) on Dec 23, 2026 — zero nonfinite rows, zero solver failures and zero stability diagnostics across both full chains. H₀ > 70.1 fraction 0.0 in every stored sample of both configurations (PILOT-ONLY statistic — the registered mode-A scoring of the H₀ ≤ 70.1 cap belongs to the full chains and is not discharged by pilot samples).",
-    "A sampling defect in the model configuration was found and remedied without touching Tim's files: Cobaya's sample storage rejects the string-valued expansion_smg input, so a worker-side shim stores that one derived column as NaN after evaluation (theory input, likelihoods and logpost untouched; the YAML-level fix was tested and rejected by the self-check gate, evidence preserved). The first instance stopped on schedule — 32.09 h elapsed, credit estimate ≈ $24.90 (an estimate, not a console figure), inside the $50 promotional-credit cap. The continuation instance (Dec 22–23, 2026) ran on promotional credits only, completed both model chains, synced every output home checksum-verified (22/22), then shut down and was terminated, its root volume deleted. The full R−1 < 0.01 run was NOT executed — the pilot does not authorise it; the decision is Calvin's, on these measured rates. Full record: ai/runs/v244-cloud-pilot/run-record.md; machine outputs: ai/reference/v244-cloud-pilot/."
+    "A sampling defect in the model configuration was found and remedied without touching Tim's files: Cobaya's sample storage rejects the string-valued expansion_smg input, so a worker-side shim stores that one derived column as NaN after evaluation (theory input, likelihoods and logpost untouched; the YAML-level fix was tested and rejected by the self-check gate, evidence preserved). The first instance stopped on schedule — 32.09 h elapsed, credit estimate ≈ $24.90 (an estimate, not a console figure), inside the $50 promotional-credit cap. The continuation instance (Dec 22–23, 2026) ran on promotional credits only, completed both model chains, synced every output home checksum-verified (22/22), then shut down and was terminated, its root volume deleted. The full R−1 < 0.01 run was NOT executed — the pilot does not authorise it; the decision is Calvin's, on these measured rates. Full record: ai/runs/v244-cloud-pilot/run-record.md; machine outputs: ai/reference/v244-cloud-pilot/.",
+    "Dec 25, 2026 follow-on: the venue decision the pilot left open is made — Calvin returned the AWS machine to Tim work, and the full R−1 < 0.01 comparative run LAUNCHED on it on Dec 25, 2026 (18:29:03 UTC), baseline chains first, the model phase following automatically, under the scoring registered at preflight (Δk = +2; the H0 ≤ 70.1 cap scored in mode A). See the UDO-EFT v24.4 full-run entry."
+   ]
+  },
+  {
+   "id": "udo-eft-v244-full-run",
+   "date": "Dec 25, 2026",
+   "title": "UDO-EFT v24.4 — the current form: full-run configuration and launch",
+   "kind": "Computation (project's own)",
+   "tally": null,
+   "headlines": [
+    "CURRENT FORM: UDO-EFT v24.4 is the framework's current filed form, superseding BPL-EFT v4.1 (Dec 19, 2026) as the operative version. The comparative-run configuration is Tim's own: the model file udo_eft_v24_4_full.yaml (SHA-256 0a1f7e0c…07a) against the baseline lcdm_baseline_full.yaml (SHA-256 4a56ef9c…f17) — the v24.3 thawing branch with x_K only; H0 and m_e are sampled, not locked. Baseline equivalence was verified FAIR on all ten protocol points at preflight (Dec 20, 2026), and the scoring was registered before any chain ran: Δk = +2, ΔAIC = Δχ²_min + 4, and the H0 ≤ 70.1 cap scored in mode A.",
+    "PILOT COMPLETE (Dec 23, 2026): the cloud pilot on the AWS machine (m6i.4xlarge, 16 vCPU / 64 GiB) finished both configurations at 500/500 stored samples — baseline 500/500 and model 500/500 — with zero solver failures, zero stability diagnostics and zero nonfinite logpost rows, the self-check gate having passed both configurations before sampling. The model configuration's string-valued expansion_smg input cannot be stored by Cobaya's sample storage, so a worker-side storage shim stores that one derived column as NaN after evaluation (theory input, priors, likelihoods and logpost untouched; Tim's YAMLs byte-identical throughout) — Tim approved the shim on Dec 22, 2026.",
+    "FULL RUN LAUNCHED (Dec 25, 2026): the venue is decided — the same AWS machine, which Calvin assigned back to Tim work on Dec 25, 2026. The full R−1 < 0.01 comparative run launched at 18:29:03 UTC with the baseline chains (fullA / fullB / fullC) sampling first; the model phase follows automatically when the baseline phase exits. Registered deliverables at convergence: Δχ² and ΔAIC vs ΛCDM, the formal mode-A scoring of the H0 ≤ 70.1 cap, converged best-fit parameters and the chain files, and the void addendum's Tables A and B re-evaluated at the chain MAP. No full-run results exist yet and none are projected."
    ]
   }
  ],
@@ -3127,7 +3141,7 @@
   "window_hours": 24,
   "enforced": "in the browser at view time — index.html hides entries older than 24 hours, so the section self-resets between deploys",
   "section": "index.html, view 'Last 24 hours'",
-  "ai_html_snapshot": "static snapshot in ai.html, as of Dec 25, 2026, 8:17 AM CST",
+  "ai_html_snapshot": "static snapshot in ai.html, as of Dec 25, 2026, 6:22 PM CST",
   "seeded_entries": 3
  },
  "code_space": {

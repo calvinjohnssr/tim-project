@@ -4280,11 +4280,11 @@
    "sl": "Operative",
    "k": "ai",
    "area": "registers",
-   "desc": "The consolidated corrections record: Muse's C-01\u2026C-14 and O-1\u2026O-9, Tim's nine v19.5 fixes and H-1\u2026H-17, cross-walk C1/C2/C3, the P3 sigma_8 correction, the medium.py / P-25 correction, the two formal Rule 20 correction packages delivered to Tim, and \u00a7G site-record corrections S-1\u2026S-6 (Dec 20, 2026) plus S-7\u2026S-14 \u2014 the eight OPEN adversarial findings from the CG-C3C4-01 execution-package self-review (duplicate JSON keys, revision/provenance, staleness, hash/parse race, checkpoint disappearance/directory, non-atomic record write, snapshot divergence), entered Dec 20, 2026 as findings for a future separately identified repair revision \u2014 plus S-15/S-16, the dated severity-reconciliation entries (Dec 20, 2026) recording the accepted HIGH grades for S-13 and S-14 per ChatGPT's independent assessment and the second-hardening design \u00a74.0, with the original publisher grades (minor / low) preserved untouched in the S-13/S-14 entries and the explicit statement that neither classification implies current live scientific evidence was corrupted (\u00a7G now 16 entries; register total 70). Extracted Dec 19, 2026; mirror synced Dec 20, 2026.",
+   "desc": "The consolidated corrections record: Muse's C-01\u2026C-14 and O-1\u2026O-9, Tim's nine v19.5 fixes and H-1\u2026H-17, cross-walk C1/C2/C3, the P3 sigma_8 correction, the medium.py / P-25 correction, the two formal Rule 20 correction packages delivered to Tim, and \u00a7G site-record corrections S-1\u2026S-20 \u2014 S-1\u2026S-6 (Dec 20, 2026); S-7\u2026S-14, the eight OPEN adversarial findings from the CG-C3C4-01 execution-package self-review, entered Dec 20, 2026 as findings; S-15/S-16, the dated severity-reconciliation entries (Dec 20, 2026) recording the accepted HIGH grades for S-13 and S-14; and S-17\u2026S-20, the D3 re-run publication corrections from ChatGPT's independent review (Dec 25, 2026), with S-17 and S-18 marked RESOLVED on their delivery to Tim (errata email, Muse Mail outbound 1564238330101031, Dec 25, 2026) (\u00a7G now 20 entries; register total 74). Extracted Dec 19, 2026; mirror synced Dec 25, 2026.",
    "url": "ai/registers/corrections-register.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "aae40396dec541d3c933f7eeb4ebc9b5031f6d23725f434b8a7655514cd43c33"
+   "hash": "e056b46c4c691bc241dd9c13f45edff626d3d22134643bb9ea0277adf335bf62"
   },
   {
    "t": "Decision History \u2014 the permanent governing record",
@@ -4294,11 +4294,11 @@
    "sl": "Operative",
    "k": "ai",
    "area": "registers",
-   "desc": "Dated, append-only record of the project's governing decisions, seeded from PROJECT-RULES.md and QUEUE.md through the Dec 19, 2026 expansion directive. Filed Dec 19, 2026.",
+   "desc": "Dated, append-only record of the project's governing decisions, seeded from PROJECT-RULES.md and QUEUE.md through the Dec 19, 2026 expansion directive. Filed Dec 19, 2026; mirror synced Dec 25, 2026 through entry #44 (entries #42 the v24.4 venue decision and full-run launch, #43 the ChatGPT-review response round, #44 the S-17/S-18 errata delivery to Tim).",
    "url": "ai/registers/decision-history.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "2f3523e4977334474c9e2f76bb476bdd94ccae5741735b7cd32b9384108c2cb1"
+   "hash": "d744c869210cec70d27b5a757a52760cf6ddacbe97c9acdc3b85e6440578ab37"
   },
   {
    "t": "Dependency Map \u2014 research graph and critical path",
