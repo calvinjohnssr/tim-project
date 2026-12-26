@@ -1,7 +1,7 @@
 {
  "section": "AI Section — Markdown Source Library",
  "description": "The Markdown (and as-received text) sources of the whole Tim Project: every fact-check report, every model, the full reference library, the D2/D3 run records, and Tim's own documents exactly as received. Statuses are part of the record — a file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel-withdrawn must never be quoted as operative.",
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "hosts": [
   "https://tim-project.pages.dev/ai/",
   "https://calvinjohnssr.github.io/tim-project/ai/"
@@ -2477,10 +2477,10 @@
    "date": "2026-12-19",
    "status": "operative",
    "status_label": "Operative",
-   "description": "Dated, append-only record of the project's governing decisions, seeded from PROJECT-RULES.md and QUEUE.md through the Dec 19, 2026 expansion directive. Filed Dec 19, 2026; mirror synced Dec 25, 2026 through entry #44 (entries #42 the v24.4 venue decision and full-run launch, #43 the ChatGPT-review response round, #44 the S-17/S-18 errata delivery to Tim).",
+   "description": "Dated, append-only record of the project's governing decisions, seeded from PROJECT-RULES.md and QUEUE.md through the Dec 19, 2026 expansion directive. Filed Dec 19, 2026; mirror synced Dec 26, 2026 through entry #45 (entry #45 the executed Tim site-update round, QUEUE item 58 — front page brought current, register mirrors through #44, Tim notified).",
    "source": "ai/registers/decision-history.md",
-   "bytes": 59356,
-   "sha256": "d744c869210cec70d27b5a757a52760cf6ddacbe97c9acdc3b85e6440578ab37"
+   "bytes": 62421,
+   "sha256": "0c47d741f3edfae453bf2bd0d7148f4beadcea16bf470afc601a6b808b858f38"
   },
   {
    "path": "registers/dependency-map.md",
