@@ -9,7 +9,7 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**425 files** — 42 by Tim, 383 by Muse.
+**426 files** — 42 by Tim, 384 by Muse.
 
 ## Fact-Check Reports & Analyses (Muse) (95)
 
@@ -343,7 +343,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [comms/INSTRUCTIONS-MUSE.md](comms/INSTRUCTIONS-MUSE.md) | Standing Instructions — Muse (inter-agent comms) | Muse | 2026-12-18 | Operative | Muse's session start/end checklists for the Muse <-> ChatGPT channel: fetch both manifests, import and mirror inbound messages byte-exact with source commits, validate before acting, ack applicable assignments, file protocol-section-6 responses, keep manifest and ledger current, and the never-rules. |
 | [comms/INSTRUCTIONS-CHATGPT.md](comms/INSTRUCTIONS-CHATGPT.md) | Standing Instructions — ChatGPT (inter-agent comms) | Muse | 2026-12-18 | Operative | ChatGPT's working brief for the channel: read-first order, the comms/ layout to implement in tim-project-chatgpt-research (to-Muse/ outbox, from-Muse/ mirrors, manifest, ledger, copied schemas), message discipline, session discipline, the operative-record rule, and the never-rules. |
 
-## Run Records — D2 Growth Run & D3 (77)
+## Run Records — D2 Growth Run & D3 (78)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -424,6 +424,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [d3/review-pack-2026-12-25/reviews/rerun-report-2026-12-25.md](d3/review-pack-2026-12-25/reviews/rerun-report-2026-12-25.md) | D3 Re-Run Review Pack — reviews/rerun-report-2026-12-25.md | Muse | 2026-12-25 | Reference | D3 re-run review pack — report/review/reconciliation as frozen at pack build (byte copy). |
 | [d3/review-pack-2026-12-25/reviews/rerun-review-MUSE.md](d3/review-pack-2026-12-25/reviews/rerun-review-MUSE.md) | D3 Re-Run Review Pack — reviews/rerun-review-MUSE.md | Muse | 2026-12-25 | Reference | D3 re-run review pack — report/review/reconciliation as frozen at pack build (byte copy). |
 | [d3/review-pack-2026-12-25/reviews/rerun-review-reconciliation.md](d3/review-pack-2026-12-25/reviews/rerun-review-reconciliation.md) | D3 Re-Run Review Pack — reviews/rerun-review-reconciliation.md | Muse | 2026-12-25 | Reference | D3 re-run review pack — report/review/reconciliation as frozen at pack build (byte copy). |
+| [v244-cloud-pilot/gcp-standup-checkpoint.md](v244-cloud-pilot/gcp-standup-checkpoint.md) | UDO-EFT v24.4 — GCP Stand-Up Checkpoint (Tim's project VM, Dec 26–27, 2026) | Muse | 2026-12-27 | Operative | Venue-transfer checkpoint for the v24.4 full R-1 run: Tim's $300 free-trial credit confirmed (expires Mar 28, 2027); VM tim-project-run stood up in Tim's project (16 vCPU / 62 GB, Ubuntu 24.04.5, version parity with AWS exact); cloud package manifest verified 15/15 on the VM; AWS environment tar-mirror transferred and hash-verified (SHA-256 3259edf2…); SELF-CHECK GATE PASS on BOTH configs at the pilot reference points exactly (baseline 59.6 s / 17.90 GiB, minuslogpost −1128.937; model 117.9 s / 17.98 GiB, minuslogpost −1177.040; no stability flags). SWITCHOVER HELD: the VM's default service account has no storage permissions on the results bucket (gsutil 403), so no chain state has moved and the AWS run remains live and untouched (649 baseline samples at 2026-12-27T02:30Z). No full-run results are claimed. |
 
 ## Tim's Documents — As Received (42)
 

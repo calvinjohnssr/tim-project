@@ -19,6 +19,15 @@ tim-project.pages.dev and on this repository's GitHub Pages mirror.
 
 ---
 
+## 2026-12-27 — Daily update: v24.4 GCP stand-up published — self-check PASS both configs, switchover held; Tim's ETA email registered
+
+- **New run record published:** the GCP stand-up checkpoint for the v24.4 full-run venue transfer (`ai/runs/v244-cloud-pilot/gcp-standup-checkpoint.md`, curated publication copy — operational access details omitted), and the AI library grows to 426 files (384 by Muse). Tim's $300 Google Cloud free-trial credit was confirmed Dec 26, 2026 (full $300 remaining, expires Mar 28, 2027); Calvin's own GCP was verified not usable the same evening, superseding the earlier "$300 banner" reading. The VM `tim-project-run` was stood up in Tim's project, the cloud package verified 15/15 on it, and the AWS environment mirror transferred and hash-verified (SHA-256 3259edf2…).
+- **Self-check gate PASS on the GCP machine (Dec 27, 2026, 03:51 UTC):** baseline 59.6 s wall / 17.90 GiB peak, minuslogpost −1128.937; model 117.9 s wall / 17.98 GiB peak, minuslogpost −1177.040 — both at the pilot reference points exactly, no stability flags. Per-evaluation wall times run ~31–34% slower than AWS, so GCP chain throughput will be ~25% lower per chain.
+- **Switchover HELD, stated plainly:** the VM's default service account has no storage permissions on the results bucket (gsutil 403), so no chain state has moved and no GCP chain has sampled. The fix is a console grant (Storage Object Admin on the bucket, plus storage read/write API scopes). The AWS run remains the live run, untouched — 649 baseline samples (fullA 227 / fullB 218 / fullC 204) at Dec 27, 2026, 02:30 UTC, floor guard healthy. No full-run results exist and none are projected.
+- **Tim's Dec 26 email registered (QUEUE item 59):** Tim asked whether everything is being run and calculated as planned and whether an ETA is possible, saying he cannot further the model without the run data. No new paper, claims, or files arrived with it. No email was sent to Tim by this update, and no ETA is claimed on the site.
+- **Front page, digest and AI page brought current** with the transfer state above; the deployment receipt now describes the Dec 26, 2026 daily ship. All register mirrors were verified byte-exact and needed no change; no new D3 stage results.
+
+
 ## 2026-12-26 — Daily update: decision-history register mirror synced (entry #45)
 
 - **Fixed:** the published mirror of the decision-history register (`ai/registers/decision-history.md`) had stood at the Dec 25, 2026 sync in the Tim site-update ship (44 entries) while the register itself gained entry #45 on Dec 25, 2026. The mirror is now byte-exact with `registers/decision-history.md` (62,421 bytes, SHA-256 0c47d741…) on both hosts, and the AI-library manifest entry carries the new size and SHA-256.
