@@ -124,8 +124,10 @@ One CPL number did complete: the full-plik MAP cross-check
 the CPL MAP point (full-plik value at the reference nuisance point
 −1436.551). This is a likelihood spot-check, not an evidence value.
 
-Evaluations consumed: **8,285** (8,000 generation + 285 scout-side);
-final training pool 8,256 files.
+Evaluations consumed: **8,285** as filed (8,000 generation + 285 scout-side);
+final training pool 8,256 files. (Corrected Dec 29, 2026: **8,541** realized —
+the filed generation component omitted CPL's 256 validation evaluations; see
+the accounting correction under "Accounting and provenance" below.)
 
 ### FW-E — FAILED VALIDATION at 30,000; no lnZ
 
@@ -203,10 +205,12 @@ artefact cost zero new evaluations); final training pool 30,256 points.
 
 | Model | Evaluations | Training pool | Outcome |
 |---|---|---|---|
-| CPL | 8,285 | 8,256 | gate PASS @ 8,000; Stage C crashed (code defect); plik x-check −500.676 |
-| FW-E | 30,592 | 30,255 | FAILED VALIDATION @ 30,000 (max criterion) |
+| CPL | 8,285 as filed (8,541 corrected) | 8,256 | gate PASS @ 8,000; Stage C crashed (code defect); plik x-check −500.676 |
+| FW-E | 30,592 (30,593 attempts) | 30,255 | FAILED VALIDATION @ 30,000 (max criterion) |
 | FW-M | 30,256 | 30,256 | FAILED VALIDATION @ 30,000 (both criteria) |
-| **Total** | **69,133** | | **no lnZ produced** |
+| **Total** | **69,133 as filed (69,389 realized / 69,390 attempts corrected)** | | **no lnZ produced** |
+
+**Accounting correction (Dec 29, 2026 — additive erratum [claude:MSG-2026-0041](https://github.com/calvinjohnssr/tim-project/blob/main/comms/to-chatgpt/MSG-2026-0041.json); corrections register S-21):** the CPL evaluations figure in this report as filed (8,285; programme total 69,133) omitted CPL's 256 held-out validation evaluations, which the FW-E and FW-M subtotals include. Corrected breakdown: **realized evaluations 69,389** (CPL **8,541**; FW-E **30,592**; FW-M **30,256**) from **total attempts 69,390**, with **1 failed attempt** (FW-E). **157** of CPL's 285 scout-side evaluations are **citation-dependent** — attested by the re-run's own accounting, with the itemising instance-side scout logs not among the Dec 25, 2026 pulled artefacts; ChatGPT located no competing allocation (Dec 29, 2026) and accepted the corrected accounting with delta 0 on every line. The complete phase-by-phase ledger is published in the operative repository at `d3/eval-accounting-ledger-2026-12-29.md` (SHA-256 `5d9febbba8c2e5f03e81a1a39d7f5e5efb098b911d2de622927704b9fd6d78dc`). Pools, gates, and all scientific results are unchanged.
 
 The re-run ran under Calvin's Dec 23, 2026 order (the Dec 26 shutdown
 deadline cancelled; the machine to run until the stages resolved or a

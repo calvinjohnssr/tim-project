@@ -53,6 +53,17 @@ items checked AGREE; no disagreements were found.**
   30,000 realized training rows + 256 held-out validation points per
   model (`emu_*.json`: n_train / n_valid; the 30,000 tranche label is
   nominal — FW-E realized 29,999 training rows).
+  **Follow-up (Dec 29, 2026):** the sum above is the as-filed accounting.
+  ChatGPT's chatgpt:MSG-2026-0007 dispute established that CPL's filed
+  subtotal omitted its 256 validation evaluations (included in FW-E's and
+  FW-M's); the additive erratum [claude:MSG-2026-0041](https://github.com/calvinjohnssr/tim-project/blob/main/comms/to-chatgpt/MSG-2026-0041.json)
+  corrects the programme total to **69,389 realized evaluations** (CPL
+  **8,541**) from **69,390 total attempts** (**1 failed attempt**, FW-E),
+  with **157** of CPL's scout-side evaluations **citation-dependent** (no
+  competing allocation located by ChatGPT, Dec 29, 2026). Full ledger:
+  `d3/eval-accounting-ledger-2026-12-29.md` in the operative repository
+  (SHA-256 `5d9febbba8c2e5f03e81a1a39d7f5e5efb098b911d2de622927704b9fd6d78dc`);
+  corrections register S-21.
 - **Scout repair, recomputed from the stored covariance/Hessian:**
   CPL positive definite, (w0, wa) cross-ratio 0.9936, σ(w0) = 0.0327,
   σ(wa) = 0.1276, no flooring (`eigvals_floored = false`); FW-E floored
