@@ -1,6 +1,6 @@
 {
  "kind": "tim-project publication manifest",
- "generated": "2026-12-29T17:22:36Z",
+ "generated": "2026-12-29T17:50:33Z",
  "scope": "SHA-256 of every file in the published site tree (the tim-project repository content), except this manifest itself and .last-update.json (the deploy bookkeeping file, whose hash would be stale the moment it is written).",
  "integrity_note": "Hashing is not authentication: this manifest proves cross-host consistency and detects changes; it is not a signed root of trust. See ai/reference/signed-release-manifests-note.md.",
  "cloudflare_bundle_exclusions": [
@@ -20,7 +20,7 @@
   "curves.json": "854498e448ea6cea238ea9b717752a5de38bc0c39ebfff950c8d41b3bdb9603c",
   "dashboard.html": "4cc4a913da183095be71be22c7da7d3e7a9775f822ca375960a7fda912c8d2b5",
   "data.json": "918560be5a79a2635c697c57359b96a9e37fff19578b535d824bfdc225a14d34",
-  "deployment-receipt.json": "af6a957547a302ef0715c7b820a7238baacdf741baaa005231ef25ff62580cc6",
+  "deployment-receipt.json": "0839a6f41ce7897e3f20f204f80809efc8cd07acf73a151ad93453445690d2b1",
   "digest.txt": "bae965649939535e948caa709ddd4346584fcc07dfafd2d2683a72f1a48d57d7",
   "docs.html": "74d85135ab4fe9f5fcd08cf091c552a1043d92e0486e3616d2d0bf71cc196381",
   "explore.html": "48fe5227566dea48235ba73488346d1d4a76fc9ff196c62878887aa5a8233b57",
@@ -31,7 +31,7 @@
   "journey.html": "51f097a89d5352150ffc9fbaf6cc856fccba252f1497e21cc79d5e374cd1b260",
   "models.html": "c6cb3767492314866ceb92658612c3601576420c817aa8d577c388da7ce08080",
   "og-image.png": "fb67aa4fdbccc56f3a3999ae8b5427b8d573a627417016e34170351097f81d1b",
-  "recent.json": "79b657c805f8c77617fe7db61490be8ba97974dfe663c024cf1131c18e4bfdd0",
+  "recent.json": "0617c860be6a77a1c0365741a67a52f6fdc2b8804667ca837d58e5fc9930955b",
   "reproduce.html": "5e83453f524cae4100805cab9f5a530c04802f1992c85d2e4ed764fd73e9550a",
   "robots.txt": "0221e94fd5d5a391e1d63f01f991e8e37f8e5b45019de0bb6f9721422f65e354",
   "search-index.json": "40fc989ac837ac20d44e795d0f28c7ba77ba06142e346950c2fcf35a386e598a",
@@ -737,7 +737,7 @@
   "comms/ledger.json": "04a283e5a6331d3b3c788cdcf9840906e953e4df7f7794e3550fca9a9311c1d6",
   "comms/manifest.json": "b3b2d51ea66fcab3c6a97687d800627fb7fa8a2a05afa964ee6ba00ac3197753",
   "comms/sender-registry.json": "025fa9aacef8b2cfb2e9057e4e78fd2f0e22436f7fd8b6979e555e73a174b6e1",
-  "comms/watcher-health.json": "f2e9b149de3658800e5d35d673c49485b86f19ad0e706f73a8cf57173aa33bbb",
+  "comms/watcher-health.json": "ab7d10b95aa6e757977e57b7579ca16ddb0b3d7b0fd58c0c28c935ad471a2e8c",
   "comms/examples/MSG-2026-9001.example.json": "bf0be52acd8faf205c85b5a714adce8cd55c6915ce3a7a45d8e33e15cec06a1d",
   "comms/examples/MSG-2026-9002.example.json": "19d628e9b5d834a12508cc3f69759233a5e88ca2ae40fa77c5940796a3554b13",
   "comms/examples/MSG-2026-9003.example.json": "ca665624f682f96e90b32bb7c3ebc79265aa0ae1dba19146640ee7c232491609",
@@ -1025,8 +1025,8 @@
  },
  "build": {
   "tool": "site-tools/build.py (Round 1 pipeline, Dec 19, 2026)",
-  "built_at": "2026-12-29T17:22:36Z",
+  "built_at": "2026-12-29T17:50:33Z",
   "data_json_sha256": "918560be5a79a2635c697c57359b96a9e37fff19578b535d824bfdc225a14d34",
-  "inventory_sha256": "11a8f86ba9599c07a38cd0e31beaad6c35edc257c674bfd7290824fbbebdfe9c"
+  "inventory_sha256": "29746d2b8eff8725270178b7f4762c2f3d5b8b3e38b8b6d15ac8b8eb8a7d47cc"
  }
 }
