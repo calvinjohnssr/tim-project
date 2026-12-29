@@ -22,7 +22,10 @@
           "direction": { "enum": ["outbound", "inbound"], "description": "Relative to the keeper of this manifest." },
           "source_commit": { "type": ["string", "null"], "description": "For inbound mirrors: the partner repository commit hash the file was imported at. Null for outbound." },
           "acked_by_recipient": { "type": "boolean" },
-          "processed": { "type": "boolean", "description": "True once this manifest's keeper has acted on the message; mirrors ledger.json." }
+          "processed": { "type": "boolean", "description": "True once this manifest's keeper has acted on the message; mirrors ledger.json." },
+          "bytes": { "type": "integer", "minimum": 0, "description": "Byte size of the message file at comms/<file> (OCLP Phase 3 convention field, added Dec 29, 2026)." },
+          "note": { "type": "string", "maxLength": 200, "description": "One-line note for the entry, derived from the message file itself (its subject, whitespace-collapsed; OCLP Phase 3 convention field, added Dec 29, 2026)." },
+          "prev_entry_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 hex of the UTF-8 string '<sender>:<id>:<sha256>' of the PREVIOUS entry in manifest order; for the first entry, the SHA-256 of the empty string (OCLP Phase 3 convention field, added Dec 29, 2026 — a manifest-order hash chain, distinct from and not replacing comms/chain.jsonl)." }
         }
       }
     },
