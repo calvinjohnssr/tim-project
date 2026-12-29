@@ -1,10 +1,10 @@
 {
  "kind": "deployment-receipt",
  "describes": "the last verified deployment of this site \u2014 never the ship that carries this file",
- "cloudflare_deployment_id": "fc756049-6e35-45a0-a5d9-f4b8152e8947",
- "github_commit": "234c3f880c03a409b24ddb92ca14449cec35383b",
- "publication_manifest_sha256": "6dde86f1776574518af62b3550783aabad2ea5bf6c8f476c4ef96e7571fc689c",
- "deployment_verified_utc": "2026-12-29T15:46:50Z",
- "last_pass": "protocol-mirror-amendment10",
+ "cloudflare_deployment_id": "b4ba786f-e8e1-4ece-a043-5ecefa1ba544",
+ "github_commit": "b20fc712bda761337689175e35e237eea21e1467",
+ "publication_manifest_sha256": "33783956803e485cf4decb02f0852f1eccd579859262b4f4add6eed7ceaeb081",
+ "deployment_verified_utc": "2026-12-29T17:04:12Z",
+ "last_pass": "accounting-erratum-2026-12-29",
  "note": "Identities are those verified live on both hosts at the completion of the named pass. This file is regenerated from the local ship watermark at the start of the following ship; the in-flight ship's own identities are unknowable at build time and are never claimed here."
 }

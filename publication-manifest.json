@@ -1,6 +1,6 @@
 {
  "kind": "tim-project publication manifest",
- "generated": "2026-12-29T17:00:43Z",
+ "generated": "2026-12-29T17:08:49Z",
  "scope": "SHA-256 of every file in the published site tree (the tim-project repository content), except this manifest itself and .last-update.json (the deploy bookkeeping file, whose hash would be stale the moment it is written).",
  "integrity_note": "Hashing is not authentication: this manifest proves cross-host consistency and detects changes; it is not a signed root of trust. See ai/reference/signed-release-manifests-note.md.",
  "cloudflare_bundle_exclusions": [
@@ -15,23 +15,23 @@
   "CHANGELOG.md": "e63b651fa4a5df164833deba1e5b79a7f96afc3bce6e2c12fed8132c9ab760e4",
   "README.md": "96c86ddecc84b1556a5e15c53de5dcce017576664c2f5ef31b58f89ef0d365dc",
   "_headers": "c8982ca73297dfac27448e9356629b1d4c43dc0f308a96d4b75e2b6ed5ea5050",
-  "ai.html": "ff8b59c626a1723df3f76a2603ed6deff139b92f1a6c76418f80f2a31032de7e",
+  "ai.html": "4e8353dda10d97e6cd75f4b1e414efccc807663bb24466bf87c352e6d74cb23a",
   "apple-touch-icon.png": "014c4198f4d3e8641e9e26ea04bf361aa2681307f2bc14e8fe51804c9951dfd9",
   "curves.json": "854498e448ea6cea238ea9b717752a5de38bc0c39ebfff950c8d41b3bdb9603c",
-  "dashboard.html": "5fb76189385efd98fe982345d27bffa5b1ae80dd413a3338046f14a39b20155b",
+  "dashboard.html": "4cc4a913da183095be71be22c7da7d3e7a9775f822ca375960a7fda912c8d2b5",
   "data.json": "918560be5a79a2635c697c57359b96a9e37fff19578b535d824bfdc225a14d34",
-  "deployment-receipt.json": "b5fc3554f588df414b6b04c6e7984a70115dc820b5cf5b94cdcc732a37624c0e",
-  "digest.txt": "a725b08d3d2bc5050b440fe9dded8fe31e9afa136bad27dba13701aa2f6fda96",
+  "deployment-receipt.json": "7968bd90ea4361d204382d91c5d837bbcfc5df8d17d7452df1dbd15444720134",
+  "digest.txt": "bae965649939535e948caa709ddd4346584fcc07dfafd2d2683a72f1a48d57d7",
   "docs.html": "74d85135ab4fe9f5fcd08cf091c552a1043d92e0486e3616d2d0bf71cc196381",
-  "explore.html": "6e044b408b9f94bacc46279fcaee8bdb8d2f2c330dc743e33db81a46a4080d0b",
+  "explore.html": "48fe5227566dea48235ba73488346d1d4a76fc9ff196c62878887aa5a8233b57",
   "favicon.ico": "935bcdcc44f125c38b39b420ff636f3a7be5edcdc5674917bb5efc8a05f5755d",
   "favicon.svg": "47925d77a22b6e4ae56eeef67967152efe2a0720ccd574e2758a1e4a8ec0f5cb",
   "glossary.html": "0716c62498917c48fd52d4ff958c021851363a3d7cb6e51fc54f2f7b198f5510",
-  "index.html": "13641ee29c23c5136fa239e458f0188e622e0951d35f4a41d072d3efc4195f24",
-  "journey.html": "7ac49bb682721d76bbf69586e865b9f777787d4c5ee1217e21cbd8f4320440af",
-  "models.html": "da822f2db7cedcdb5270522e4a8e45b2f8516e97bcf5a09a0cbd2461b8073707",
+  "index.html": "2481d88008b7c28908870e7b67b2fb7b8d995e9c17ecc40a6cdd8573663bcc5a",
+  "journey.html": "51f097a89d5352150ffc9fbaf6cc856fccba252f1497e21cc79d5e374cd1b260",
+  "models.html": "c6cb3767492314866ceb92658612c3601576420c817aa8d577c388da7ce08080",
   "og-image.png": "fb67aa4fdbccc56f3a3999ae8b5427b8d573a627417016e34170351097f81d1b",
-  "recent.json": "7381512f557d90adab2778efc8591e24a32c5ff97b8a996beea9080531c32b9b",
+  "recent.json": "79b657c805f8c77617fe7db61490be8ba97974dfe663c024cf1131c18e4bfdd0",
   "reproduce.html": "5e83453f524cae4100805cab9f5a530c04802f1992c85d2e4ed764fd73e9550a",
   "robots.txt": "0221e94fd5d5a391e1d63f01f991e8e37f8e5b45019de0bb6f9721422f65e354",
   "search-index.json": "40fc989ac837ac20d44e795d0f28c7ba77ba06142e346950c2fcf35a386e598a",
@@ -1024,8 +1024,8 @@
  },
  "build": {
   "tool": "site-tools/build.py (Round 1 pipeline, Dec 19, 2026)",
-  "built_at": "2026-12-29T17:00:43Z",
+  "built_at": "2026-12-29T17:08:49Z",
   "data_json_sha256": "918560be5a79a2635c697c57359b96a9e37fff19578b535d824bfdc225a14d34",
-  "inventory_sha256": "7355c59346d1302868444976855d19ac23150e702caa14e324b5f6c89e5035ac"
+  "inventory_sha256": "a5efa527ea55c64e583e7299d3fb7f9b1fd7a155c7e79391f605e48306011d1b"
  }
 }
