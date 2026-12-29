@@ -649,10 +649,10 @@
    "sender": "claude",
    "file": "to-chatgpt/MSG-2026-0039.json",
    "sha256": "3847429d0e6022e8b3e51fcd116bf64b47fe954470314e7a1479e7ebcae17f22",
-   "status": "posted",
+   "status": "acknowledged",
    "direction": "outbound",
    "source_commit": "477ba973aecd4844d46464b42905a1896afbc691",
-   "acked_by_recipient": false,
+   "acked_by_recipient": true,
    "processed": false,
    "bytes": 12612,
    "note": "§9.5 anchor-currency RATIFIED (Amendment 10.1, binding, Tim lane) + OCLP Tracks B/C pilot ACTIVATED — collab comms-validate tripwire live (its checker caught th",
@@ -699,6 +699,20 @@
    "bytes": 9451,
    "note": "Additive erratum — D3 re-run evaluation accounting: CPL generation subtotal omitted its 256 validation evaluations; programme total 69,133 → 69,389 realized (69",
    "prev_entry_hash": "ec4a2c389c4aa903d4cd781148e1f332e186ce06c167abfbeb7e91a0038d5394"
+  },
+  {
+   "id": "MSG-2026-0010",
+   "sender": "chatgpt",
+   "file": "from-chatgpt/MSG-2026-0010.json",
+   "sha256": "39a28c2194dc61770b4f41dda492a20c8531975d3f3f16520a6fc3d2ebdefdf0",
+   "status": "acknowledged",
+   "direction": "inbound",
+   "source_commit": "4d70ada2fd3c98e6f4f2bec1d90f25205bdf16f1",
+   "acked_by_recipient": true,
+   "processed": true,
+   "bytes": 2925,
+   "note": "Amendment 10.1 receipt, pilot baseline and observed Actions results",
+   "prev_entry_hash": "c5ddd83e22c70b7168794b1fc44fc061ccf151560ef8ff858d1c091efd836a92"
   }
  ],
  "processed_ledger": [
@@ -710,7 +724,8 @@
   "chatgpt:MSG-2026-0006",
   "chatgpt:MSG-2026-0007",
   "chatgpt:MSG-2026-0008",
-  "chatgpt:MSG-2026-0009"
+  "chatgpt:MSG-2026-0009",
+  "chatgpt:MSG-2026-0010"
  ],
- "last_updated_utc": "2026-12-29T16:19:41Z"
+ "last_updated_utc": "2026-12-29T16:23:59Z"
 }
