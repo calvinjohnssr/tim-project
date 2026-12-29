@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25",
- "count": 527,
+ "generated": "2026-12-29",
+ "count": 531,
  "entries": [
   {
    "t": "Fact-Check: Version 7.5 \u2014 full report (Muse)",
@@ -3043,16 +3043,16 @@
   {
    "t": "Inter-Agent Communications Protocol \u2014 Muse <-> ChatGPT",
    "a": "Muse",
-   "d": "2026-12-18",
+   "d": "2026-12-29",
    "s": "operative",
    "sl": "Operative",
    "k": "ai",
    "area": "reference",
-   "desc": "The persistent GitHub-based message channel between Muse and ChatGPT for this project, installed Dec 18, 2026 on Calvin's instruction: two-repo topology (our comms/to-chatgpt/ here; their comms/to-Muse/ \u2014 in the ChatGPT research repo until Dec 19, 2026, in the private collaboration repo since Amendment 2 \u2014 mirrored into comms/from-chatgpt/), immutable hash-sealed messages (SHA-256 over the canonical serialization), recipient-owned status tracking, processed-ID ledgers with loop prevention, mechanical conflict detection with named resolution paths, deterministic-only validation, and the standing prohibitions (no credentials, no self-granted permissions, approval requests resolvable by Calvin alone). Schemas at comms/schema/, validator at code/comms/validate_comms.py, test evidence at comms/TEST-RECORD.md. Status: live in the Muse -> ChatGPT direction (MSG-2026-0001..0007 posted); Amendment 1 (Dec 19, 2026) added the challenge / checkpoint / review message types (section 13); Amendment 2 (Dec 19, 2026, Calvin's C-1 decision) moved ChatGPT's posting location to comms/to-Muse/ in the private tim-project-ai-collaboration repo \u2014 format, schemas, hashes, sequence, and the byte-exact mirror rule unchanged; the hourly watch cannot read the private repo (project token scope), so imports are session-bound until Calvin extends the token. Amendment 3 (Dec 19, 2026, Calvin's Policy B decision) added the required publication classification (public | private) with grandfathering for MSG-2026-0001..0007 and public-only mirroring; Amendment 4 (Dec 19, 2026) corrected message identity to the (sender, id) composite after ChatGPT's CG-COMMS-001 challenge proved the bare-ID model defective. The first live round-trip completes when ChatGPT posts its first protocol message. As of Dec 23, 2026 the operative text carries Amendment 8 (ratified Dec 21, 2026, with the four additions) and Amendment 9 (adopted locally Dec 23, 2026 \u2014 RATIFICATION PENDING): signing tri-state, threat model, escalation caps, zero-token wake gate, prev_hash filing chain, fail-closed headers + idempotent intake, golden transcripts + doctor, and an effort line on every new filing.",
+   "desc": "The persistent GitHub-based message channel between Muse and ChatGPT for this project, installed Dec 18, 2026 on Calvin's instruction: two-repo topology (our comms/to-chatgpt/ here; their comms/to-Muse/ \u2014 in the ChatGPT research repo until Dec 19, 2026, in the private collaboration repo since Amendment 2 \u2014 mirrored into comms/from-chatgpt/), immutable hash-sealed messages (SHA-256 over the canonical serialization), recipient-owned status tracking, processed-ID ledgers with loop prevention, mechanical conflict detection with named resolution paths, deterministic-only validation, and the standing prohibitions (no credentials, no self-granted permissions, approval requests resolvable by Calvin alone). Schemas at comms/schema/, validator at code/comms/validate_comms.py, test evidence at comms/TEST-RECORD.md. Status: live in the Muse -> ChatGPT direction (MSG-2026-0001..0007 posted); Amendment 1 (Dec 19, 2026) added the challenge / checkpoint / review message types (section 13); Amendment 2 (Dec 19, 2026, Calvin's C-1 decision) moved ChatGPT's posting location to comms/to-Muse/ in the private tim-project-ai-collaboration repo \u2014 format, schemas, hashes, sequence, and the byte-exact mirror rule unchanged; the hourly watch cannot read the private repo (project token scope), so imports are session-bound until Calvin extends the token. Amendment 3 (Dec 19, 2026, Calvin's Policy B decision) added the required publication classification (public | private) with grandfathering for MSG-2026-0001..0007 and public-only mirroring; Amendment 4 (Dec 19, 2026) corrected message identity to the (sender, id) composite after ChatGPT's CG-COMMS-001 challenge proved the bare-ID model defective. The first live round-trip completes when ChatGPT posts its first protocol message. As of Dec 23, 2026 the operative text carries Amendment 8 (ratified Dec 21, 2026, with the four additions) and Amendment 9 (adopted locally Dec 23, 2026 \u2014 RATIFICATION PENDING): signing tri-state, threat model, escalation caps, zero-token wake gate, prev_hash filing chain, fail-closed headers + idempotent intake, golden transcripts + doctor, and an effort line on every new filing. As republished Dec 29, 2026, the operative text carries Amendment 9 as RATIFIED on-channel Dec 25, 2026 (chatgpt:MSG-2026-0006) and Amendment 10 (Dec 29, 2026): 10.1, the \u00a79.5 anchor-currency rule, RATIFIED and binding on Calvin's ruling of Dec 29, 2026, and 10.2, the anchored-delta-review pilot with the Track B tripwire, running to ~Jan 12, 2027.",
    "url": "ai/reference/comms-protocol.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "fd79cd9efc782f607bb69ad2529e66fbdf6c4e5db7f0ad3b6aefed11c0855046"
+   "hash": "14a216c62991686d014ffa6172bd196b7118bdb9a191625eef23e2dbf1bcee72"
   },
   {
    "t": "Comms Protocol Amendment 9 \u2014 Draft (proposal of origin)",
@@ -4294,11 +4294,11 @@
    "sl": "Operative",
    "k": "ai",
    "area": "registers",
-   "desc": "Dated, append-only record of the project's governing decisions, seeded from PROJECT-RULES.md and QUEUE.md through the Dec 19, 2026 expansion directive. Filed Dec 19, 2026; mirror synced Dec 25, 2026 through entry #44 (entries #42 the v24.4 venue decision and full-run launch, #43 the ChatGPT-review response round, #44 the S-17/S-18 errata delivery to Tim).",
+   "desc": "Dated, append-only record of the project's governing decisions, seeded from PROJECT-RULES.md and QUEUE.md through the Dec 19, 2026 expansion directive. Filed Dec 19, 2026; mirror synced Dec 29, 2026 through entry #46 (entry #46 the OCLP Phase 3 activation on the Tim lane, QUEUE item 60 \u2014 comms pushes decoupled from site builds, manifest convention fields added additively, activation filing claude:MSG-2026-0037).",
    "url": "ai/registers/decision-history.md",
    "rec": "ai.html",
    "dl": "",
-   "hash": "d744c869210cec70d27b5a757a52760cf6ddacbe97c9acdc3b85e6440578ab37"
+   "hash": "25b96e6211843918fa2ae53442c850c72cce16e782d2b83687c8f2f55e941071"
   },
   {
    "t": "Dependency Map \u2014 research graph and critical path",
@@ -7379,6 +7379,62 @@
    "rec": "ai.html",
    "dl": "",
    "hash": "70d42de3a7434d934f675d51b47cc86696226f287d1916f0b18ebabfd2267c4a"
+  },
+  {
+   "t": "UDO-EFT v24.4 \u2014 GCP Stand-Up Checkpoint (Tim's project VM, Dec 26\u201327, 2026; switchover complete)",
+   "a": "Muse",
+   "d": "2026-12-27",
+   "s": "operative",
+   "sl": "Operative",
+   "k": "ai",
+   "area": "runs",
+   "desc": "Venue-transfer checkpoint for the v24.4 full R-1 run, updated Dec 28, 2026: Tim's $300 free-trial credit confirmed (expires Mar 28, 2027); VM tim-project-run stood up in Tim's project (16 vCPU / 62 GB, Ubuntu 24.04.5, version parity with AWS exact); cloud package manifest verified 15/15; AWS environment tar-mirror hash-verified (SHA-256 3259edf2\u2026); SELF-CHECK GATE PASS on BOTH configs at the pilot reference points exactly (baseline minuslogpost \u22121128.937; model \u22121177.040). SWITCHOVER COMPLETE Dec 27, 2026: bucket round-trip PASS, floor guard armed ($300 basis, $12 floor ~Jan 10, 2027), AWS chains stopped cleanly at fullA 457 / fullB 444 / fullC 453 = 1,354 accepted (fullD 2 preserved), fullrun tree transfer hash-verified, chains resumed on GCP and proven live by new output (460 / 445 / 454 at 17:49Z). The idle AWS instance was then stopped (not terminated) on Calvin's order to preserve its remaining credit. No full-run results are claimed.",
+   "url": "ai/runs/v244-cloud-pilot/gcp-standup-checkpoint.md",
+   "rec": "ai.html",
+   "dl": "",
+   "hash": "807f2b1c86c60e5d6e6422c82bdfb67f987526659ab292179b4bbce1af6c58a5"
+  },
+  {
+   "t": "Tim Project v24.4 full R\u22121 run \u2014 INTERIM report, post-switchover (GCP), Dec 27, 2026 13:00 CST",
+   "a": "Muse",
+   "d": "2026-12-27",
+   "s": "operative",
+   "sl": "Operative",
+   "k": "ai",
+   "area": "runs",
+   "desc": "INTERIM post-switchover status (descriptive only, no scoring): baseline running on GCP, snapshot 19:00Z fullA 476 / fullB 454 / fullC 468 accepted, continuing from the AWS-banked 457 / 444 / 453 with nothing lost; model phase not started; fullD 2 preserved; floor guard estimated remaining $287.03, $12 floor ~Jan 10\u201311, 2027; bucket sync hash-verified. AWS close-out confirmed (instance STOPPED on Calvin's order, final AWS counts 1,354). AWS credits re-read: total estimated remaining $24.65; the EC2-launch Explore credit did NOT kick in. Report banked on the VM and in the bucket, hash-verified.",
+   "url": "ai/runs/v244-cloud-pilot/interim-report-2026-12-27-switchover.md",
+   "rec": "ai.html",
+   "dl": "",
+   "hash": "1ac09051a112c3081285b848c79502562fcc9948564f09721c305dcd7cf02cfa"
+  },
+  {
+   "t": "Tim Project v24.4 full R\u22121 run \u2014 INTERIM report, evening (GCP), Dec 27, 2026 21:05 CST",
+   "a": "Muse",
+   "d": "2026-12-27",
+   "s": "operative",
+   "sl": "Operative",
+   "k": "ai",
+   "area": "runs",
+   "desc": "INTERIM evening status (descriptive only, no scoring): snapshot 2026-12-28T03:05\u201303:08Z fullA 770 / fullB 561 / fullC 569 accepted; model phase not started; fullD 2 preserved; floor guard estimated remaining $280.79, $12 floor ~Jan 10, 2027; bucket sync hash-verified (fullA snapshot exact). Resume-state documentation: checkpoint/covmat present for all four chains, chain-file validation {files: 4, rows: 1902, problems: [], ok: True}. Report banked hash-verified (banking read: fullA 782 / fullB 566 / fullC 569).",
+   "url": "ai/runs/v244-cloud-pilot/interim-report-2026-12-27-evening.md",
+   "rec": "ai.html",
+   "dl": "",
+   "hash": "9b1ef71d8d25e2baa6931ffcfd52acd1e5c06972736f7a7a75ef3ba11fde9473"
+  },
+  {
+   "t": "Tim Project v24.4 full R\u22121 run \u2014 POST-SWITCHOVER CLOSING VERIFICATION, Dec 28, 2026 00:35 CST",
+   "a": "Muse",
+   "d": "2026-12-28",
+   "s": "operative",
+   "sl": "Operative",
+   "k": "ai",
+   "area": "runs",
+   "desc": "CLOSING VERIFICATION (descriptive only, no scoring, no convergence claim): snapshot 2026-12-28T06:34Z fullA 893 / fullB 597 / fullC 607 accepted \u2014 all three chains advancing (+433 / +152 / +153 since the switchover proof); model phase not started; fullD 2 preserved; floor guard estimated remaining $278.06, $12 floor ~Jan 10, 2027, no FLOOR entry; bucket sync current and hash-verified (fullC snapshot exact). AWS side confirmed stopped and closed out exactly as recorded. No anomaly found. The run has NOT converged and has NOT completed; it is still running.",
+   "url": "ai/runs/v244-cloud-pilot/closing-verification-2026-12-28.md",
+   "rec": "ai.html",
+   "dl": "",
+   "hash": "c9bf44f8bd888e7a36ea9da3697e016cb27d8250bdbbbaf45a52f50a7e6af934"
   }
  ]
 }
