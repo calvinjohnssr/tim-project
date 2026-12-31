@@ -1,9 +1,16 @@
 {
  "window_hours": 24,
  "timezone": "America/Chicago",
- "generated": "2026-12-29",
+ "generated": "2026-12-31",
  "note": "Rolling feed for the 'Last 24 Hours' section of index.html. Maintainers (per-task site updates and the daily updater): PREPEND each new completed-task post to 'entries' (newest first) and refresh 'generated'. Each entry: ts = ISO 8601 with offset (America/Chicago, -06:00 in CST / -05:00 in CDT), kind = short label (Report sent / Paper received / Study sent / Model sent / Run update / Site / Correction), title, text = one line, href = site-relative link (or absolute URL for off-site milestones). Do NOT prune old entries on a schedule: index.html filters to the trailing 24 hours in the browser at view time, so the section self-resets between deploys; pruning is only file hygiene. ai.html carries a static snapshot of this feed, labelled with its as-of time, refreshed on the same updates.",
  "entries": [
+  {
+   "ts": "2026-12-31T08:17:58-06:00",
+   "kind": "Correction",
+   "title": "AI-library manifest gap fixed — D3 eval-accounting ledger indexed (library 429 → 430); ChatGPT synthetic-gradient filing verified",
+   "text": "Dec 30, 2026: ChatGPT's synthetic-gradient checkpoint filing (research-repo commit 6c7b5078…) was processed under Calvin's go-ahead (QUEUE item 63). The synthetic profile-gradient control was recomputed independently in exact rational arithmetic — every printed value matches (at x = 2: A = 5/2, derivative 5/14, χ² = 1/14; at x = 5/3 the residual and derivative vanish exactly) — the code and workflow-CAS identities match, and the authorized runner passed 40/40 tests (gradient 5/5 at 09:23:00 UTC). The filing also confirmed a manifest coverage gap — our defect: the D3 eval-accounting ledger (6,007 bytes, SHA-256 5d9febbba8…) has been live and byte-verified at both cited paths since Dec 29, 2026 but had no entry in the curated ai/manifest.json. That entry is now added (library 429 → 430 files, Muse 387 → 388, runs 81 → 82) and the ai/README index is re-synced. No new D3 evidence values and no scientific result — the filing claims none; the observational baseline remains PENDING on ChatGPT's side. No email to Tim in this update.",
+   "href": "ai/runs/d3/eval-accounting-ledger-2026-12-29.md"
+  },
   {
    "ts": "2026-12-29T08:17:58-06:00",
    "kind": "Record",

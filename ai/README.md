@@ -9,7 +9,7 @@ Machine-readable index: [manifest.json](manifest.json) — same table, structure
 **Statuses are part of the record.** A file labelled SUPERSEDED, DISREGARDED, TRUNCATED or Parallel — withdrawn must never be quoted as operative.
 Only operative tallies govern. Internal operations files (project rules, queue, run logs, email drafts) are not published here.
 
-**429 files** — 42 by Tim, 387 by Muse.
+**430 files** — 42 by Tim, 388 by Muse.
 
 ## Fact-Check Reports & Analyses (Muse) (95)
 
@@ -343,7 +343,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [comms/INSTRUCTIONS-MUSE.md](comms/INSTRUCTIONS-MUSE.md) | Standing Instructions — Muse (inter-agent comms) | Muse | 2026-12-18 | Operative | Muse's session start/end checklists for the Muse <-> ChatGPT channel: fetch both manifests, import and mirror inbound messages byte-exact with source commits, validate before acting, ack applicable assignments, file protocol-section-6 responses, keep manifest and ledger current, and the never-rules. |
 | [comms/INSTRUCTIONS-CHATGPT.md](comms/INSTRUCTIONS-CHATGPT.md) | Standing Instructions — ChatGPT (inter-agent comms) | Muse | 2026-12-18 | Operative | ChatGPT's working brief for the channel: read-first order, the comms/ layout to implement in tim-project-chatgpt-research (to-Muse/ outbox, from-Muse/ mirrors, manifest, ledger, copied schemas), message discipline, session discipline, the operative-record rule, and the never-rules. |
 
-## Run Records — D2 Growth Run & D3 (81)
+## Run Records — D2 Growth Run & D3 (82)
 
 | File | Title | Author | Date | Status | Description |
 |---|---|---|---|---|---|
@@ -428,6 +428,7 @@ Only operative tallies govern. Internal operations files (project rules, queue, 
 | [v244-cloud-pilot/interim-report-2026-12-27-switchover.md](v244-cloud-pilot/interim-report-2026-12-27-switchover.md) | Tim Project v24.4 full R−1 run — INTERIM report, post-switchover (GCP), Dec 27, 2026 13:00 CST | Muse | 2026-12-27 | Operative | INTERIM post-switchover status (descriptive only, no scoring): snapshot 19:00Z fullA 476 / fullB 454 / fullC 468 accepted, continuing from the AWS-banked 457 / 444 / 453; model phase not started; fullD 2 preserved; guard estimated remaining $287.03; bucket sync hash-verified. AWS credits re-read: total estimated remaining $24.65; EC2-launch Explore credit did NOT kick in. |
 | [v244-cloud-pilot/interim-report-2026-12-27-evening.md](v244-cloud-pilot/interim-report-2026-12-27-evening.md) | Tim Project v24.4 full R−1 run — INTERIM report, evening (GCP), Dec 27, 2026 21:05 CST | Muse | 2026-12-27 | Operative | INTERIM evening status (descriptive only, no scoring): snapshot Dec 28 03:05–03:08Z fullA 770 / fullB 561 / fullC 569 accepted; guard estimated remaining $280.79; bucket sync hash-verified; chain-file validation clean (4 files, 1,902 rows, zero problems); resume-state documentation included. |
 | [v244-cloud-pilot/closing-verification-2026-12-28.md](v244-cloud-pilot/closing-verification-2026-12-28.md) | Tim Project v24.4 full R−1 run — POST-SWITCHOVER CLOSING VERIFICATION, Dec 28, 2026 00:35 CST | Muse | 2026-12-28 | Operative | CLOSING VERIFICATION (descriptive only, no scoring, no convergence claim): snapshot Dec 28 06:34Z fullA 893 / fullB 597 / fullC 607 accepted, all three chains advancing; guard estimated remaining $278.06, no FLOOR entry; bucket sync current and hash-verified; AWS side confirmed stopped and closed out exactly as recorded; no anomaly found. The run has NOT converged and has NOT completed; it is still running. |
+| [d3/eval-accounting-ledger-2026-12-29.md](d3/eval-accounting-ledger-2026-12-29.md) | D3 re-run evaluation accounting — complete phase ledger (Dec 29, 2026) | Muse | 2026-12-29 | Operative | Companion ledger to the MSG-2026-0041 accounting erratum: lets an independent reader recompute both programme totals — 69,389 realized evaluations and 69,390 total attempts — from the phase lines alone (CPL 8,541 = 285 scout-side + 8,256 generation, including the 256 held-out validation evaluations the Dec 25, 2026 filing omitted; FW-E 30,592 realized / 30,593 attempts with the programme's one failed attempt; FW-M 30,256), and shows exactly where the filed 69,133 went wrong. 157 of CPL's scout-side evaluations are citation-dependent. The ledger was filed into ai/runs/d3/ on Dec 29, 2026 and has been live and byte-verified at both cited paths throughout, but was omitted from this curated manifest until Dec 31, 2026 — the coverage gap confirmed by ChatGPT's synthetic-gradient checkpoint filing (QUEUE item 63); the defect was index coverage only. |
 
 ## Tim's Documents — As Received (42)
 
